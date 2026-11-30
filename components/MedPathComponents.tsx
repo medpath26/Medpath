@@ -3840,6 +3840,12 @@ const commonClinicalTopics: ClinicalTopic[] = [
   { title: "Infection prevention", description: "Use approved infection-control practices.", checklist: ["Perform hand hygiene at appropriate moments.", "Select PPE according to facility policy and precautions.", "Report breaks in technique to your supervising professional."] }
 ];
 const clinicalTopicsByProgram: Record<string, ClinicalTopic> = {
+  "Respiratory Therapist": { title: "Respiratory care readiness", description: "Prepare for supervised respiratory care.", checklist: ["Review patient identity, orders, and your assigned role.", "Check equipment using facility procedures before use.", "Communicate changes in breathing promptly to the supervising team."] },
+  "Physical Therapist": { title: "Movement assessment readiness", description: "Prepare for supervised mobility assessment.", checklist: ["Review the patient's goals and relevant precautions.", "Check the environment and required assistance before mobility.", "Report unexpected symptoms to your clinical instructor."] },
+  "Occupational Therapist": { title: "Participation assessment readiness", description: "Prepare for supervised activity-based assessment.", checklist: ["Ask about the activities and goals that matter to the client.", "Observe task and environmental barriers within your assigned role.", "Discuss findings and safety concerns with your supervisor."] },
+  "Paramedic": { title: "Advanced EMS readiness", description: "Prepare for supervised field care.", checklist: ["Review scene safety and local medical direction.", "Check assigned supplies and equipment before response.", "Communicate changes and interventions during patient handoff."] },
+  "Medical Laboratory Technician": { title: "Laboratory workflow readiness", description: "Prepare for supervised laboratory practice.", checklist: ["Review specimen identification and acceptance policy.", "Check assigned quality-control and equipment procedures.", "Escalate specimen or result discrepancies to the supervisor."] },
+  "Dental Hygienist": { title: "Dental hygiene readiness", description: "Prepare for supervised preventive oral care.", checklist: ["Review patient history and identify relevant changes.", "Check instrument processing and infection-prevention procedures.", "Discuss the care plan and any uncertainty with your instructor."] },
   "Medical Assistant": { title: "Patient intake", description: "Practice supervised ambulatory patient intake.", checklist: ["Confirm patient identity and explain your student role.","Review accurate vital-sign collection and documentation.","Escalate unexpected findings to your supervisor."] },
   "Surgical Technologist": { title: "Surgical field readiness", description: "Prepare for the supervised operating-room environment.", checklist: ["Review scrub attire and sterile boundaries.","Identify contamination and report it immediately.","Follow instrument and sponge count protocols with the team."] },
   "Sterile Processing Technician": { title: "Instrument reprocessing", description: "Prepare for safe sterile-processing workflow.", checklist: ["Separate dirty and clean work areas.","Review manufacturer instructions for instrument processing.","Report damage or failed processing checks."] },
@@ -3861,6 +3867,30 @@ const clinicalTopicsByProgram: Record<string, ClinicalTopic> = {
   "Registered Nurse (RN)": { title: "Nursing clinical readiness", description: "Prepare for supervised nursing clinical rotations.", checklist: ["Review head-to-toe assessment and vital signs.","Practice SBAR communication and patient safety checks.","Perform medications and procedures only under authorized supervision."] }
 };
 const additionalClinicalTopicsByProgram: Record<string, ClinicalTopic[]> = {
+  "Respiratory Therapist": [
+    { title: "Respiratory observations", description: "Practice supervised assessment and reporting.", checklist: ["Review relevant observations and patient concerns.", "Check monitoring equipment according to policy.", "Communicate changes using the facility's escalation process."] },
+    { title: "Equipment and handoff", description: "Prepare for safe equipment use and team transitions.", checklist: ["Perform assigned pre-use checks.", "Identify and report equipment concerns.", "Include current support and patient response in handoff."] }
+  ],
+  "Physical Therapist": [
+    { title: "Mobility and fall prevention", description: "Review a safe supervised mobility session.", checklist: ["Check precautions and assistance needs.", "Prepare the space and any approved equipment.", "Reassess symptoms and communicate concerns."] },
+    { title: "Patient goals", description: "Connect observed movement to patient priorities.", checklist: ["Ask about meaningful daily activities.", "Observe the assigned task with appropriate support.", "Document findings according to clinical policy."] }
+  ],
+  "Occupational Therapist": [
+    { title: "Activity and environment", description: "Explore factors affecting daily participation.", checklist: ["Identify a client-selected activity.", "Observe task steps and environmental barriers.", "Discuss possible adaptations with your supervisor."] },
+    { title: "Collaborative goals", description: "Practice client-centered planning.", checklist: ["Ask about priorities and preferences.", "Review relevant assessment findings.", "Document goals and feedback under supervision."] }
+  ],
+  "Paramedic": [
+    { title: "Field assessment", description: "Prepare to assess and reassess within local protocols.", checklist: ["Identify scene hazards and available resources.", "Review your assigned assessment role.", "Report a change in the patient's condition promptly."] },
+    { title: "Medication and handoff safety", description: "Practice verification and communication.", checklist: ["Follow local medication checks and supervision requirements.", "Clarify discrepancies before proceeding.", "Communicate interventions and patient response during handoff."] }
+  ],
+  "Medical Laboratory Technician": [
+    { title: "Specimen integrity", description: "Review specimen handling under supervision.", checklist: ["Verify required identifiers and the order.", "Follow the laboratory's acceptance and transport procedures.", "Escalate labeling or handling discrepancies."] },
+    { title: "Quality control and reporting", description: "Practice laboratory quality processes.", checklist: ["Review assigned quality-control procedures.", "Report out-of-range controls or equipment concerns.", "Follow policy for verification and critical-result communication."] }
+  ],
+  "Dental Hygienist": [
+    { title: "Oral assessment preparation", description: "Prepare for supervised patient assessment.", checklist: ["Review and update patient history according to policy.", "Prepare instruments and confirm their processing status.", "Record observations within your assigned scope."] },
+    { title: "Patient education", description: "Practice individualized oral-health communication.", checklist: ["Ask about patient goals and concerns.", "Demonstrate approved techniques under supervision.", "Check understanding and document education as required."] }
+  ],
   "Medical Assistant": [
     { title: "Rooming and vital signs", description: "Review pathway-specific readiness and supervised responsibilities.", checklist: ["Prepare room and calibrated equipment","Document readings accurately under supervision","Report abnormal measurements promptly"] },
     { title: "Specimen and procedure support", description: "Practice safe communication, workflow, and escalation.", checklist: ["Verify orders and patient identity","Prepare labeled supplies using clinic policy","Follow permitted specimen-handling procedures"] }

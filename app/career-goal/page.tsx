@@ -3,6 +3,42 @@ import { careers } from "@/lib/medpath-data";
 import { healthcarePathways } from "@/lib/healthcare-pathways";
 
 const pathwayActions: Record<string, string[]> = {
+  "Respiratory Therapist": [
+    "Compare accredited respiratory therapy programs and their admission and clinical placement requirements.",
+    "Complete an eligible respiratory therapy education program and supervised clinical training.",
+    "Document required clinical experience and verify the credentialing route that applies to your exam date.",
+    "Review current NBRC examination eligibility and the licensure rules of your state."
+  ],
+  "Physical Therapist": [
+    "Compare accredited Doctor of Physical Therapy programs and their prerequisites.",
+    "Complete an eligible DPT program and required supervised clinical education.",
+    "Keep records of the clinical training and documents required by your licensing jurisdiction.",
+    "Review NPTE-PT eligibility and the applicable state licensure requirements."
+  ],
+  "Occupational Therapist": [
+    "Compare accredited graduate occupational therapy programs and admission requirements.",
+    "Complete a qualifying occupational therapy program and required supervised fieldwork.",
+    "Document program completion and the fieldwork required by your credentialing route.",
+    "Review NBCOT OTR examination eligibility and state licensing requirements."
+  ],
+  "Paramedic": [
+    "Check EMT and other prerequisites for state-approved paramedic programs.",
+    "Complete an eligible paramedic program with classroom, clinical, and field components.",
+    "Document required supervised clinical and field experience.",
+    "Review National Registry examination eligibility and your state EMS licensing requirements."
+  ],
+  "Medical Laboratory Technician": [
+    "Compare accredited MLT programs and their admissions and supervised laboratory training requirements.",
+    "Complete an eligible laboratory technician program and supervised laboratory training.",
+    "Document the education and laboratory experience required by your chosen credential route.",
+    "Review ASCP MLT eligibility and any state laboratory personnel licensing requirements."
+  ],
+  "Dental Hygienist": [
+    "Compare accredited dental hygiene programs and state-specific admission or licensing requirements.",
+    "Complete an eligible dental hygiene program and supervised clinical training.",
+    "Document program completion and any required clinical examinations or competencies.",
+    "Review NBDHE eligibility and the additional examination and licensing requirements in your state."
+  ],
   "Certified Nursing Assistant": [
     "Find your state's approved nurse aide training programs and compare class schedules and costs.",
     "Complete the required nurse aide classroom and supervised skills training.",
