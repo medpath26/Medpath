@@ -19,6 +19,12 @@ export const healthcarePathways = [
   { id: "sterile-processing", label: "Sterile Processing Technician", flashcardCategory: "Sterile Processing" },
   { id: "surgeon", label: "Surgeon (MD/DO Specialty)", flashcardCategory: "Surgery" },
   { id: "surgical-technologist", label: "Surgical Technologist", flashcardCategory: "Surgical Technology" },
+  { id: "respiratory-therapist", label: "Respiratory Therapist", flashcardCategory: "Respiratory Therapist" },
+  { id: "physical-therapist", label: "Physical Therapist", flashcardCategory: "Physical Therapist" },
+  { id: "occupational-therapist", label: "Occupational Therapist", flashcardCategory: "Occupational Therapist" },
+  { id: "paramedic", label: "Paramedic", flashcardCategory: "Paramedic" },
+  { id: "medical-laboratory-technician", label: "Medical Laboratory Technician", flashcardCategory: "Medical Laboratory Technician" },
+  { id: "dental-hygienist", label: "Dental Hygienist", flashcardCategory: "Dental Hygienist" },
 ] as const;
 
 export type HealthcarePathwayId = (typeof healthcarePathways)[number]["id"];

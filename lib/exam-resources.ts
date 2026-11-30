@@ -1,6 +1,24 @@
 /** Starter study categories based on cited public resources, not official blueprints. */
 export type ExamResource = { name: string; url: string; topics: readonly string[] };
 const resources: Record<string, { pathways: readonly string[]; aliases: readonly string[]; resource: ExamResource }> = {
+  respiratory: { pathways: ['Respiratory Therapist'], aliases: ['nbrc respiratory therapy examination'], resource: {
+    name: 'NBRC Respiratory Therapy Examination', url: 'https://www.nbrc.org/nbrcexaminations/', topics: []
+  } },
+  physicalTherapy: { pathways: ['Physical Therapist'], aliases: ['npte-pt'], resource: {
+    name: 'NPTE-PT', url: 'https://www.fsbpt.org/Free-Resources/NPTE-Development/NPTE-Content', topics: []
+  } },
+  occupationalTherapy: { pathways: ['Occupational Therapist'], aliases: ['nbcot otr'], resource: {
+    name: 'NBCOT OTR', url: 'https://www.nbcot.org/get-certified/prepare', topics: []
+  } },
+  paramedic: { pathways: ['Paramedic'], aliases: ['nremt paramedic'], resource: {
+    name: 'NREMT Paramedic', url: 'https://nremt.org/Handbooks/Paramedic/About-The-Examination', topics: []
+  } },
+  medicalLab: { pathways: ['Medical Laboratory Technician'], aliases: ['ascp mlt'], resource: {
+    name: 'ASCP MLT', url: 'https://www.ascp.org/boc/explore-credentials/view-all-credentials/MLT', topics: []
+  } },
+  dentalHygiene: { pathways: ['Dental Hygienist'], aliases: ['nbdhe'], resource: {
+    name: 'NBDHE', url: 'https://jcnde.ada.org/nbdhe', topics: []
+  } },
   tsc: { pathways: ['Surgical Technologist'], aliases: ['ncct ts-c', 'ts-c'], resource: {
     name: 'NCCT TS-C', url: 'https://www.ncctinc.com/Documents/24%20TS-C%20DTP.pdf',
     topics: ['Asepsis and operating-room safety', 'Instruments and surgical procedures', 'Patient positioning and preparation', 'Postoperative tasks and equipment']

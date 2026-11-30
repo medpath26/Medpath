@@ -1114,6 +1114,18 @@ export function Atlas({
 export function Practice({ initialMode, plan, program }: { initialMode: "flashcards" | "practiceExams"; plan: PlanKey; program: string }) {
   const [studyMode, setStudyMode] = useState<"flashcards" | "practiceExams">(initialMode);
   const flashcards = [
+    { category: "Respiratory Therapist", difficulty: "Beginner", front: "Gas exchange", back: "Movement of oxygen and carbon dioxide between the lungs and blood." },
+    { category: "Respiratory Therapist", difficulty: "Beginner", front: "Respiratory assessment", back: "Gathering relevant observations and patient-reported information about breathing." },
+    { category: "Physical Therapist", difficulty: "Beginner", front: "Gait", back: "The pattern of walking, considered in relation to function and safety." },
+    { category: "Physical Therapist", difficulty: "Beginner", front: "Range of motion", back: "The extent of movement available at a joint, measured or observed in context." },
+    { category: "Occupational Therapist", difficulty: "Beginner", front: "Activity analysis", back: "Examining the steps and demands of an activity to support participation." },
+    { category: "Occupational Therapist", difficulty: "Beginner", front: "Client-centered goal", back: "A goal developed with the client around activities that matter to them." },
+    { category: "Paramedic", difficulty: "Beginner", front: "Scene safety", back: "Recognizing hazards and following local procedures before approaching a patient." },
+    { category: "Paramedic", difficulty: "Beginner", front: "Reassessment", back: "Repeatedly checking the patient and response to care as the situation changes." },
+    { category: "Medical Laboratory Technician", difficulty: "Beginner", front: "Specimen identification", back: "Connecting a specimen with the correct patient using the laboratory's required identifiers." },
+    { category: "Medical Laboratory Technician", difficulty: "Beginner", front: "Quality control", back: "Checks used to monitor whether a laboratory process is working within established limits." },
+    { category: "Dental Hygienist", difficulty: "Beginner", front: "Dental charting", back: "Recording oral findings using the notation and procedures required by the practice." },
+    { category: "Dental Hygienist", difficulty: "Beginner", front: "Patient education", back: "Discussing oral-care choices and techniques in a way the patient can understand and use." },
     {
       category: "Surgical Technology",
       difficulty: "Intermediate",
@@ -1926,6 +1938,12 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
     }
   ];
   const certificationCatalog: Record<string, string[]> = {
+  "Respiratory Therapist": ["NBRC Respiratory Therapy Examination"],
+  "Physical Therapist": ["NPTE-PT"],
+  "Occupational Therapist": ["NBCOT OTR"],
+  "Paramedic": ["NREMT Paramedic"],
+  "Medical Laboratory Technician": ["ASCP MLT"],
+  "Dental Hygienist": ["NBDHE"],
   "Surgical Technologist": [
     "NCCT TS-C",
     "NBSTSA CST"
@@ -2020,6 +2038,7 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
   const isSurgicalPath = normalizedProgram.includes("surgical") || normalizedProgram.includes("surgery");
   const isMedicalAssistantPath = normalizedProgram.includes("medical assistant") || normalizedProgram.includes("medical assisting");
   const isSterileProcessingPath = normalizedProgram.includes("sterile processing");
+  const newPathwayCategory = ["Respiratory Therapist", "Physical Therapist", "Occupational Therapist", "Paramedic", "Medical Laboratory Technician", "Dental Hygienist"].find(name => name.toLowerCase() === normalizedProgram);
   const allowedExamIds = practiceExamIds(program);
   const matchingExams = practiceExams.filter(exam => allowedExamIds.includes(exam.id));
   const [selectedExamId, setSelectedExamId] = useState(practiceExams[0].id);
@@ -2077,7 +2096,7 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
     "Medical Terminology",
     "Infection Control"
   ];
-  const relevantCategories = isSurgicalPath
+  const relevantCategories = newPathwayCategory ? [newPathwayCategory] : isSurgicalPath
     ? ["Surgical Technology"]
     : isMedicalAssistantPath
       ? ["Medical Assisting"]
