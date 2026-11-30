@@ -1,0 +1,264 @@
+{
+  "status": "draft-awaiting-qualified-review",
+  "notice": "Independently drafted practice questions for review, not official examination material. These drafts are not enabled for learners.",
+  "banks": [
+    {
+      "pathway": "Respiratory Therapist",
+      "source": "https://www.bls.gov/ooh/healthcare/respiratory-therapists.htm",
+      "source_checked": "2026-11-30",
+      "questions": [
+        {
+          "topic": "Equipment safety",
+          "question": "A respiratory therapist finds that a device fails its pre-use check. What is the appropriate response?",
+          "choices": [
+            "Remove it from use and follow the equipment reporting procedure",
+            "Use it if the alarm can be silenced",
+            "Skip the check and start treatment",
+            "Ask the patient to decide if it is safe"
+          ],
+          "answer": "Remove it from use and follow the equipment reporting procedure",
+          "explanation": "A failed safety check needs investigation and a working alternative before use."
+        },
+        {
+          "topic": "Patient assessment",
+          "question": "A patient says breathing feels different from earlier. Which response best supports assessment?",
+          "choices": [
+            "Ask about the change and promptly reassess according to the care setting",
+            "Assume the change is anxiety without assessment",
+            "Wait until the end of the shift",
+            "Change the documented finding without reassessing"
+          ],
+          "answer": "Ask about the change and promptly reassess according to the care setting",
+          "explanation": "A reported change should be assessed and communicated according to the patient’s condition and local process."
+        },
+        {
+          "topic": "Communication",
+          "question": "A therapist transfers responsibility for a patient receiving respiratory support. What should the handoff include?",
+          "choices": [
+            "Current support, relevant findings, recent changes, and concerns",
+            "Only the patient’s room number",
+            "Only the therapist’s schedule",
+            "No information if the equipment is running"
+          ],
+          "answer": "Current support, relevant findings, recent changes, and concerns",
+          "explanation": "A useful handoff communicates the current support and patient response to the receiving team."
+        }
+      ]
+    },
+    {
+      "pathway": "Physical Therapist",
+      "source": "https://www.fsbpt.org/Free-Resources/NPTE-Development/NPTE-Content",
+      "source_checked": "2026-11-30",
+      "questions": [
+        {
+          "topic": "Patient goals",
+          "question": "A patient wants to return to climbing stairs at home. How should this goal inform the therapy plan?",
+          "choices": [
+            "Consider the patient’s goal alongside the examination and safety findings",
+            "Replace the assessment with the goal alone",
+            "Ignore the goal because it is not a diagnosis",
+            "Promise a specific recovery date"
+          ],
+          "answer": "Consider the patient’s goal alongside the examination and safety findings",
+          "explanation": "Patient goals help direct individualized planning alongside clinical evaluation."
+        },
+        {
+          "topic": "Mobility safety",
+          "question": "A patient becomes lightheaded when standing during a supervised mobility session. What is the best immediate general response?",
+          "choices": [
+            "Assist the patient to a safe position and assess the response",
+            "Continue walking to improve tolerance",
+            "Leave the patient standing while finding paperwork",
+            "Document the event without responding"
+          ],
+          "answer": "Assist the patient to a safe position and assess the response",
+          "explanation": "Preventing a fall and reassessing are immediate priorities; follow local procedures and escalate as indicated."
+        },
+        {
+          "topic": "Functional assessment",
+          "question": "Which observation is most directly relevant to a patient’s goal of using stairs?",
+          "choices": [
+            "How the patient manages a step with appropriate support",
+            "The color of the patient’s shoes alone",
+            "The patient’s preferred appointment time",
+            "The size of the clinic waiting room"
+          ],
+          "answer": "How the patient manages a step with appropriate support",
+          "explanation": "Observing a relevant functional task can help identify strengths and barriers to the patient’s goal."
+        }
+      ]
+    },
+    {
+      "pathway": "Occupational Therapist",
+      "source": "https://www.nbcot.org/get-certified/prepare",
+      "source_checked": "2026-11-30",
+      "questions": [
+        {
+          "topic": "Activity analysis",
+          "question": "A client has difficulty fastening clothing after a hand injury. What information is most useful for planning?",
+          "choices": [
+            "Observe the task and identify the steps the client finds difficult",
+            "Assume all dressing tasks are equally difficult",
+            "Choose equipment without speaking with the client",
+            "Focus only on the clinic’s schedule"
+          ],
+          "answer": "Observe the task and identify the steps the client finds difficult",
+          "explanation": "Observing the activity and listening to the client helps identify specific barriers to participation."
+        },
+        {
+          "topic": "Person-centered goals",
+          "question": "A client identifies cooking a simple meal as a priority. How should the therapist use this information?",
+          "choices": [
+            "Include the client’s priority when developing achievable intervention goals",
+            "Substitute a goal the therapist prefers without discussion",
+            "Guarantee independent cooking after one visit",
+            "Avoid discussing the home environment"
+          ],
+          "answer": "Include the client’s priority when developing achievable intervention goals",
+          "explanation": "Collaborative goals connect therapy to activities the client values."
+        },
+        {
+          "topic": "Environmental factors",
+          "question": "A client can transfer safely in the clinic but reports difficulty in a narrow bathroom. What should the therapist consider?",
+          "choices": [
+            "Assess the home environment and the task demands",
+            "Assume clinic performance proves the home is accessible",
+            "Tell the client to stop all daily activities",
+            "Ignore the report until discharge"
+          ],
+          "answer": "Assess the home environment and the task demands",
+          "explanation": "The setting and available space can change task demands and should inform the plan."
+        }
+      ]
+    },
+    {
+      "pathway": "Paramedic",
+      "source": "https://nremt.org/Handbooks/Paramedic/About-The-Examination",
+      "source_checked": "2026-11-30",
+      "questions": [
+        {
+          "topic": "Scene safety",
+          "question": "A responder arrives at a scene with an unknown chemical odor. What should guide the initial approach?",
+          "choices": [
+            "Stay out of the suspected hazard and request appropriate specialized resources",
+            "Enter immediately without protective assessment",
+            "Ask bystanders to investigate the source",
+            "Move the container to identify the substance"
+          ],
+          "answer": "Stay out of the suspected hazard and request appropriate specialized resources",
+          "explanation": "Responders should avoid entering an unsafe environment and follow local hazardous-material procedures."
+        },
+        {
+          "topic": "Medication safety",
+          "question": "Before administering a medication, a paramedic notices the label does not match the intended medication. What is the safest response?",
+          "choices": [
+            "Stop and resolve the discrepancy according to protocol",
+            "Administer it because the package looks familiar",
+            "Change the patient record to match the label",
+            "Ask a bystander to select the medication"
+          ],
+          "answer": "Stop and resolve the discrepancy according to protocol",
+          "explanation": "An unresolved medication discrepancy should be checked before administration using approved safeguards."
+        },
+        {
+          "topic": "Handoff",
+          "question": "A patient’s condition changes during transport. Which handoff best supports continuity?",
+          "choices": [
+            "Describe the original findings, interventions, response, and changes",
+            "Report only the original complaint",
+            "Omit changes that improved before arrival",
+            "Share the destination but not the patient’s condition"
+          ],
+          "answer": "Describe the original findings, interventions, response, and changes",
+          "explanation": "The receiving team needs the trend and response to care, not just a single observation."
+        }
+      ]
+    },
+    {
+      "pathway": "Medical Laboratory Technician",
+      "source": "https://www.ascp.org/boc/explore-credentials/view-all-credentials/MLT",
+      "source_checked": "2026-11-30",
+      "questions": [
+        {
+          "topic": "Specimen identification",
+          "question": "A specimen arrives without the required patient identifiers. What should the technician do?",
+          "choices": [
+            "Follow the laboratory’s specimen rejection or clarification procedure",
+            "Guess the patient from the time of collection",
+            "Add a name based on a nearby requisition",
+            "Test it and assign the result later"
+          ],
+          "answer": "Follow the laboratory’s specimen rejection or clarification procedure",
+          "explanation": "Unlabeled or inadequately labeled specimens require resolution under laboratory policy to prevent patient identification errors."
+        },
+        {
+          "topic": "Quality control",
+          "question": "A control result falls outside the laboratory’s acceptable range. What is the appropriate general response?",
+          "choices": [
+            "Follow the laboratory’s procedure for investigating the failure before reporting affected results",
+            "Change the control result to the expected value",
+            "Ignore it if the analyzer displays no alarm",
+            "Release all results without review"
+          ],
+          "answer": "Follow the laboratory’s procedure for investigating the failure before reporting affected results",
+          "explanation": "Out-of-range quality control requires investigation and resolution according to the laboratory’s established procedures."
+        },
+        {
+          "topic": "Result communication",
+          "question": "A verified result meets the laboratory’s critical-value criteria. What should happen next?",
+          "choices": [
+            "Communicate it promptly using the laboratory’s established process",
+            "Wait for the next routine report without checking policy",
+            "Post it in a public area",
+            "Discard the result"
+          ],
+          "answer": "Communicate it promptly using the laboratory’s established process",
+          "explanation": "Critical-result communication should follow the laboratory’s procedures for notification, verification, and documentation."
+        }
+      ]
+    },
+    {
+      "pathway": "Dental Hygienist",
+      "source": "https://jcnde.ada.org/nbdhe",
+      "source_checked": "2026-11-30",
+      "questions": [
+        {
+          "topic": "Patient history",
+          "question": "A patient reports a new medication before a hygiene appointment. What is the appropriate general response?",
+          "choices": [
+            "Update the history and follow the office’s review process",
+            "Ignore it because it was not listed previously",
+            "Tell the patient to stop it without consultation",
+            "Erase the previous history"
+          ],
+          "answer": "Update the history and follow the office’s review process",
+          "explanation": "An updated medication history can affect care planning and should be reviewed according to practice policy."
+        },
+        {
+          "topic": "Infection prevention",
+          "question": "A reusable instrument has not completed the required reprocessing cycle. What should the hygienist do?",
+          "choices": [
+            "Do not use it; follow the office’s instrument processing procedure",
+            "Use it if it appears clean",
+            "Wipe it with a dry towel and proceed",
+            "Ask the patient whether to use it"
+          ],
+          "answer": "Do not use it; follow the office’s instrument processing procedure",
+          "explanation": "Visible cleanliness alone does not establish that a reusable instrument has completed required processing."
+        },
+        {
+          "topic": "Patient education",
+          "question": "A patient has trouble using the recommended oral-care tool. What is the most helpful next step?",
+          "choices": [
+            "Ask the patient to demonstrate and discuss an approach they can use",
+            "Repeat the same instruction louder",
+            "Assume the patient is unwilling to participate",
+            "End the discussion without exploring barriers"
+          ],
+          "answer": "Ask the patient to demonstrate and discuss an approach they can use",
+          "explanation": "Observing the technique and discussing barriers supports an individualized education plan."
+        }
+      ]
+    }
+  ]
+}

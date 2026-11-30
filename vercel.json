@@ -1,7 +1,8 @@
 {
   "git": {
     "deploymentEnabled": {
-      "feature/smart-learning-group-1": false
+      "feature/smart-learning-group-1": false,
+      "feature/pathway-expansion-25": false
     }
   }
 }
