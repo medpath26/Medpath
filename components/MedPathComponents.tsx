@@ -3,6 +3,7 @@ import { buildPathwayLessons } from "@/lib/pathway-lessons";
 import { supabase } from "@/lib/supabase-client";
 import { calculateTopicResults } from "@/lib/exam-results";
 import { practiceExamIds } from "@/lib/practice-exam-access";
+import { contentFeedbackLink } from "@/lib/content-feedback";
 import { TeachMeDifferently } from "@/components/TeachMeDifferently";
 
 import Image from "next/image";
@@ -2295,6 +2296,7 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
                   <span style={{ width: `${examProgress}%` }} />
                 </div>
                 <h3>{activeExamQuestion.question}</h3>
+                <p><a href={contentFeedbackLink(program, selectedExam.title, activeExamQuestion.question)}>Report a problem with this question by email</a></p>
                 <div className="exam-answer-grid">
                   {activeExamQuestion.choices.map((choice) => (
                     <button
@@ -2398,6 +2400,7 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
               {availableExamQuestions.map((item, index) => (
                 <article className="exam-review-card" key={item.question}>
                   <strong>Question {index + 1}: {item.question}</strong>
+                  <p><a href={contentFeedbackLink(program, selectedExam.title, item.question)}>Report a problem with this question by email</a></p>
                   <p>Your answer: {examAnswers[index] ?? "Unanswered"}</p>
                   <p>Correct Answer: {item.answer}</p>
                   <div className={examAnswers[index] === item.answer ? "explanation success" : "explanation"}>
