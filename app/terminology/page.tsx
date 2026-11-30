@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { supabase } from "@/lib/supabase-client";
 import { getHealthcarePathway } from "@/lib/healthcare-pathways";
 import { pathwayTermSelections } from "@/lib/terminology-pathways";
+import { learningFeedbackLink } from "@/lib/content-feedback";
 
 type Term = { term: string; prefix: string; root: string; suffix: string; meaning: string; example: string };
 const TERMS: Term[] = [
@@ -69,6 +70,7 @@ export default function TerminologyPage() {
     <input id="term-search" className="mt-2 w-full rounded-lg border border-slate-400 bg-transparent p-3" value={search} onChange={e => { setSearch(e.target.value); setIndex(0); setCorrect(0); setRevealed(false); setAnswered(false); }} placeholder="Search a term, meaning, prefix, root, or suffix" />
     <div className="mt-5 grid gap-4 md:grid-cols-2">{filtered.map(t => <article key={t.term} className="rounded-xl border border-slate-300 p-5">
       <h2 className="text-xl font-semibold">{t.term}</h2>
+      <p className="mt-2 text-sm"><a className="underline" href={learningFeedbackLink('Terminology Decoder', selectedPathway?.label, t.term)}>Report an issue with this term by email</a></p>
       <button type="button" className="mt-2 rounded-lg border border-slate-400 px-3 py-2 text-sm" onClick={() => speak(t.term)} aria-label={`Hear ${t.term} pronounced`}>Hear pronunciation</button>
       <dl className="mt-3 grid gap-2 text-sm"><div><dt className="font-semibold">Prefix</dt><dd>{t.prefix}</dd></div><div><dt className="font-semibold">Root</dt><dd>{t.root}</dd></div><div><dt className="font-semibold">Suffix</dt><dd>{t.suffix}</dd></div></dl>
       <p className="mt-3">{t.meaning}</p><p className="mt-2 text-sm italic opacity-75">{t.example}</p>

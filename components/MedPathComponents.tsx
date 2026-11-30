@@ -3,7 +3,7 @@ import { buildPathwayLessons } from "@/lib/pathway-lessons";
 import { supabase } from "@/lib/supabase-client";
 import { calculateTopicResults, practiceDurationSeconds } from "@/lib/exam-results";
 import { practiceExamIds } from "@/lib/practice-exam-access";
-import { contentFeedbackLink } from "@/lib/content-feedback";
+import { contentFeedbackLink, learningFeedbackLink } from "@/lib/content-feedback";
 import { TeachMeDifferently } from "@/components/TeachMeDifferently";
 
 import Image from "next/image";
@@ -2516,6 +2516,7 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
               <small>{isFlipped ? "Back" : "Front"}</small>
               <span>{isFlipped ? currentCard.back : currentCard.front}</span>
             </button>
+            <p><a href={learningFeedbackLink("Flashcard", program, currentCard.front)}>Report an issue with this flashcard by email</a></p>
             <div className="flashcard-navigation">
               <button className="secondary" onClick={() => setIsFlipped((value) => !value)}>
                 Flip
@@ -3572,6 +3573,7 @@ export function StudyPlan({
             <p className="eyebrow">MedPath Course</p>
             <h2>{selectedModule.title}</h2>
             <h3>{selectedLesson.title}</h3>
+            <p><a href={learningFeedbackLink("Study Hub lesson", program, selectedLesson.title)}>Report an issue with this lesson by email</a></p>
             <div className="course-meta-row">
               <span>{selectedLesson.time}</span>
               <span className="difficulty-badge">{selectedLesson.difficulty}</span>

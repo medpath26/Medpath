@@ -5,6 +5,7 @@ import { supabase } from "@/lib/supabase-client";
 import { daysBetween, makeStudyBlocks } from "@/lib/exam-plan";
 import { pathwayStudyTopics } from "@/lib/pathway-lessons";
 import { examOptionsForPathway, getExamResource, getPathwayResource } from "@/lib/exam-resources";
+import { learningFeedbackLink } from "@/lib/content-feedback";
 
 type Attempt = { topic: string; score: number };
 type Block = { start: string; topic: string };
@@ -122,5 +123,6 @@ export default function ExamCoachPage() {
       </> : <p className="mt-5">Create a plan to see your weekly study outline.</p>}
     </section>}
     <p className="mt-8 text-xs opacity-70">Verify exam topics with the official exam provider. This planner does not verify eligibility, registration, or certification requirements.</p>
+    <p className="mt-3 text-sm"><a className="underline" href={learningFeedbackLink('Exam Coach', pathway)}>Report an issue with this planner by email</a></p>
   </main>;
 }

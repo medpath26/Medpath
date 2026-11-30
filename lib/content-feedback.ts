@@ -6,3 +6,12 @@ export function contentFeedbackLink(pathway: string, exam: string, question: str
   });
   return `mailto:Medpath.space@gmail.com?${params.toString()}`;
 }
+
+/** Report a learning area without including notes, answers, or user identifiers. */
+export function learningFeedbackLink(section: string, pathway = '', topic = '') {
+  const params = new URLSearchParams({
+    subject: 'MedPath learning content feedback',
+    body: `Learning area: ${section}\n${pathway ? `Pathway: ${pathway}\n` : ''}${topic ? `Topic: ${topic}\n` : ''}\nPlease describe the issue and any suggested correction. Do not include patient or sensitive personal information.`
+  });
+  return `mailto:Medpath.space@gmail.com?${params.toString()}`;
+}
