@@ -1,7 +1,7 @@
 "use client";
 import { buildPathwayLessons } from "@/lib/pathway-lessons";
 import { supabase } from "@/lib/supabase-client";
-import { calculateTopicResults } from "@/lib/exam-results";
+import { calculateTopicResults, practiceDurationSeconds } from "@/lib/exam-results";
 import { practiceExamIds } from "@/lib/practice-exam-access";
 import { contentFeedbackLink } from "@/lib/content-feedback";
 import { TeachMeDifferently } from "@/components/TeachMeDifferently";
@@ -2030,6 +2030,7 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
   const [examAnswers, setExamAnswers] = useState<Record<number, string>>({});
   const [flaggedQuestions, setFlaggedQuestions] = useState<number[]>([]);
   const [secondsRemaining, setSecondsRemaining] = useState(20 * 60);
+  const [examDuration, setExamDuration] = useState(20 * 60);
   const [timeTakenSeconds, setTimeTakenSeconds] = useState(0);
   const selectedExam = matchingExams.find((exam) => exam.id === selectedExamId) ?? matchingExams[0] ?? practiceExams[0];
   const availableExamQuestions = isFree ? selectedExam.items.slice(0, 10) : selectedExam.items;
@@ -2057,7 +2058,7 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
         if (seconds <= 1) {
           window.clearInterval(timer);
           setExamStatus("results");
-          setTimeTakenSeconds(20 * 60);
+          setTimeTakenSeconds(examDuration);
           return 0;
         }
         return seconds - 1;
@@ -2065,7 +2066,7 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
     }, 1000);
 
     return () => window.clearInterval(timer);
-  }, [examStatus]);
+  }, [examStatus, examDuration]);
 
   const categories = [
     "All",
@@ -2148,7 +2149,11 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
   }
 
   function startExam(examId: string) {
-    if (!matchingExams.some((exam) => exam.id === examId)) return;
+    const exam = matchingExams.find((item) => item.id === examId);
+    if (!exam) return;
+    const count = isFree ? Math.min(10, exam.items.length) : exam.items.length;
+    const duration = practiceDurationSeconds(count);
+    if (!duration) return;
     setSelectedExamId(examId);
     setExamSessionId(crypto.randomUUID());
     setSaveStatus("idle");
@@ -2156,12 +2161,13 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
     setExamQuestionIndex(0);
     setExamAnswers({});
     setFlaggedQuestions([]);
-    setSecondsRemaining(20 * 60);
+    setExamDuration(duration);
+    setSecondsRemaining(duration);
     setTimeTakenSeconds(0);
   }
 
   function submitExam() {
-    setTimeTakenSeconds(20 * 60 - secondsRemaining);
+    setTimeTakenSeconds(examDuration - secondsRemaining);
     setExamStatus("results");
   }
 
@@ -2268,7 +2274,7 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
                     </div>
                     <div>
                       <dt>Estimated Time</dt>
-                      <dd>20 min</dd>
+                      <dd>{practiceDurationSeconds(isFree ? Math.min(10, exam.items.length) : exam.items.length) / 60} min</dd>
                     </div>
                     <div>
                       <dt>Difficulty</dt>

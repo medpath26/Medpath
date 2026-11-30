@@ -1,6 +1,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { calculateTopicResults } from '../lib/exam-results.ts';
+import { calculateTopicResults, practiceDurationSeconds } from '../lib/exam-results.ts';
+
+test('practice time accommodates longer question banks and preserves the current preview', () => {
+  assert.equal(practiceDurationSeconds(10), 20 * 60);
+  assert.equal(practiceDurationSeconds(100), 200 * 60);
+  assert.equal(practiceDurationSeconds(0), 0);
+  assert.equal(practiceDurationSeconds(NaN), 0);
+});
 
 test('counts only presented questions and treats unanswered questions as incorrect', () => {
   const questions = [{topic:'Safety',answer:'A'}, {topic:'Safety',answer:'B'}, {topic:'Anatomy',answer:'C'}];
