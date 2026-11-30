@@ -2,6 +2,13 @@ import type { HealthcarePathwayId } from "./healthcare-pathways";
 
 /** Introductory glossary selections, not an exam blueprint or complete curriculum. */
 export const pathwayTermSelections: Record<HealthcarePathwayId, readonly string[]> = {
+  "respiratory-therapist": ["Tachycardia", "Bradycardia", "Hypoglycemia", "Hematology"],
+  "physical-therapist": ["Arthroscopy", "Tachycardia", "Bradycardia", "Dermatitis"],
+  "occupational-therapist": ["Arthroscopy", "Dermatitis", "Tachycardia", "Hypoglycemia"],
+  "paramedic": ["Tachycardia", "Bradycardia", "Hypoglycemia", "Hyperglycemia"],
+  "medical-laboratory-technician": ["Hematology", "Hypoglycemia", "Hyperglycemia", "Nephrology"],
+  "dental-hygienist": ["Dermatitis", "Tachycardia", "Bradycardia", "Hyperglycemia"],
+
   "certified-nursing-assistant": ["Tachycardia", "Bradycardia", "Hypoglycemia", "Dermatitis"],
   "dental-assistant": ["Tachycardia", "Bradycardia", "Hyperglycemia", "Dermatitis"],
   "diagnostic-medical-sonographer": ["Tachycardia", "Bradycardia", "Nephrology", "Hematology"],
