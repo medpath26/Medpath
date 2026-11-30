@@ -37,7 +37,7 @@ const resources: Record<string, { pathways: readonly string[]; aliases: readonly
     name: 'ARDMS SPI', url: 'https://www.ardms.org/wp-content/uploads/pdf/SPI-Examination-Content-Outline.pdf', topics: []
   } },
   pharmacy: { pathways: ['Pharmacy Technician'], aliases: ['ptcb ptce', 'ptce'], resource: {
-    name: 'PTCB PTCE', url: 'https://ptcb.org/wp-content/uploads/2025/07/PTCE-Content-Outline.pdf', topics: []
+    name: 'PTCB PTCE', url: 'https://ptcb.org/wp-content/uploads/2025/07/PTCE-Content-Outline.pdf', topics: ['Medications', 'Federal requirements', 'Patient safety and quality assurance', 'Order entry and processing']
   } },
   phlebotomy: { pathways: ['Phlebotomy Technician'], aliases: ['nha cpt'], resource: {
     name: 'NHA CPT', url: 'https://info.nhanow.com/hubfs/Test%20Plans/nha-2025-cpt-test-plan.pdf', topics: []

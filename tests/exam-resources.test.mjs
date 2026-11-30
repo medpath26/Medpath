@@ -13,6 +13,7 @@ test('recognized credentials are matched only to their relevant pathway', () => 
   assert.ok(getExamResource('Physician Assistant / Associate (PA)', 'PANCE')?.topics.includes('Clinical diagnosis'));
   assert.ok(getExamResource('Emergency Medical Technician', 'NREMT EMT cognitive exam')?.topics.includes('Primary assessment'));
   assert.equal(getExamResource('Pharmacy Technician', 'PTCE')?.name, 'PTCB PTCE');
+  assert.ok(getExamResource('Pharmacy Technician', 'PTCE')?.topics.includes('Order entry and processing'));
   assert.equal(getExamResource('Radiologic Technologist', 'ARRT Radiography')?.name, 'ARRT Radiography');
   assert.equal(getExamResource('Medical Assistant', 'some other exam'), null);
 });
