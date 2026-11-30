@@ -421,6 +421,12 @@ export const pathwayLessonTopics: Record<string, string[]> = {
   ]
 };
 
+/** Introductory pathway review topics, not an official exam blueprint. */
+export function pathwayStudyTopics(pathway: string): string[] {
+  const key = Object.keys(pathwayLessonTopics).find(name => name.toLowerCase() === pathway.trim().toLowerCase());
+  return key ? [...pathwayLessonTopics[key]] : [];
+}
+
 export function buildPathwayLessons(program: string) {
   const key = Object.keys(pathwayLessonTopics).find(name => name.toLowerCase() === program.trim().toLowerCase());
   if (!key) return null;

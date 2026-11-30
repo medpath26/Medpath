@@ -3,9 +3,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { supabase } from "@/lib/supabase-client";
 import { daysBetween, makeStudyBlocks } from "@/lib/exam-plan";
+import { pathwayStudyTopics } from "@/lib/pathway-lessons";
 import { examOptionsForPathway, getExamResource, getPathwayResource } from "@/lib/exam-resources";
 
-const DEFAULT_TOPICS = ["Foundations and terminology", "Anatomy and physiology", "Patient safety and infection prevention", "Pathway-specific clinical knowledge", "Practice questions and explanations", "Timed exam review"];
 type Attempt = { topic: string; score: number };
 type Block = { start: string; topic: string };
 type Plan = { exam_date: string; exam_name: string; weekly_hours: number; blocks: Block[]; completed_weeks: number[] };
@@ -60,13 +60,13 @@ export default function ExamCoachPage() {
       scores.set(a.topic, [...(scores.get(a.topic) ?? []), a.score]);
     }
     const ranked = [...scores].map(([topic, values]) => ({ topic, score: values.reduce((a,b)=>a+b,0)/values.length })).sort((a,b)=>a.score-b.score).map(x=>x.topic);
-    const starter = examResource?.topics.length ? examResource.topics : DEFAULT_TOPICS;
+    const starter = examResource?.topics.length ? examResource.topics : pathwayStudyTopics(pathway);
     return [...ranked, ...starter.filter(topic => !ranked.includes(topic))];
-  }, [attempts, examResource]);
+  }, [attempts, examResource, pathway]);
   async function savePlan() {
     const today = localToday();
     const days = daysBetween(today, examDate);
-    if (!supabase || !userId || !pathway || !goal.trim() || goal.trim().length > 200 || !Number.isFinite(days) || days <= 0 || days > 3650) {
+    if (!supabase || !userId || !pathway || !topics.length || !goal.trim() || goal.trim().length > 200 || !Number.isFinite(days) || days <= 0 || days > 3650) {
       setMessage("Choose a pathway, name your exam, and enter a future exam date within 10 years."); return;
     }
     const blocks = makeStudyBlocks(today, examDate, topics);
@@ -104,7 +104,7 @@ export default function ExamCoachPage() {
         <input id="exam-date" type="date" value={examDate} onChange={e=>setExamDate(e.target.value)} className="mt-2 rounded-lg border border-slate-400 bg-transparent p-2" />
         <label htmlFor="weekly-hours" className="mt-4 block text-sm font-semibold">Study hours per week: {hours}</label>
         <input id="weekly-hours" type="range" min="1" max="30" value={hours} onChange={e=>setHours(Number(e.target.value))} className="mt-2 w-full" />
-        {examResource ? <p className="mt-3 text-sm">Recognized {examResource.name}. <a className="underline" href={examResource.url} target="_blank" rel="noopener noreferrer">Open the organization’s resource</a>. {examResource.topics.length ? "The plan can include introductory topics based on that resource." : "This plan uses general study topics; check the organization and applicable state or specialty for exam-specific guidance."}</p> : <p className="mt-3 text-sm">This plan uses general topics. Verify exam-specific topics with your credentialing organization.</p>}
+        {examResource ? <p className="mt-3 text-sm">Recognized {examResource.name}. <a className="underline" href={examResource.url} target="_blank" rel="noopener noreferrer">Open the organization’s resource</a>. {examResource.topics.length ? "The plan can include introductory topics based on that resource." : "The plan uses introductory topics for your pathway, not an exam-specific blueprint. Check the organization and applicable state or specialty for current exam guidance."}</p> : <p className="mt-3 text-sm">This plan uses introductory topics for your pathway, not an exam-specific blueprint. Verify exam topics with your credentialing organization.</p>}
         {pathwayResource && <p className="mt-3 text-sm">Board certification depends on specialty and certifying organization. The <a className="underline" href={pathwayResource.url} target="_blank" rel="noopener noreferrer">{pathwayResource.name}</a> lists ABMS boards; other certifying organizations may also apply.</p>}
         <p className="mt-3 text-sm opacity-75">Saving a new plan replaces this pathway’s previous plan and resets its completed weeks. It does not change your exam tracker.</p>
         <button type="button" disabled={saving || !pathway} onClick={() => void savePlan()} className="mt-4 rounded-lg bg-teal-700 px-4 py-2 text-white disabled:opacity-50">{plan ? "Replace plan" : "Create plan"}</button>

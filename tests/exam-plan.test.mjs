@@ -1,6 +1,17 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { daysBetween, makeStudyBlocks } from '../lib/exam-plan.ts';
+import { pathwayStudyTopics } from '../lib/pathway-lessons.ts';
+import { healthcarePathways } from '../lib/healthcare-pathways.ts';
+
+test('each pathway has its own introductory study topics', () => {
+  for (const pathway of healthcarePathways) {
+    assert.ok(pathwayStudyTopics(pathway.label).length >= 10, pathway.label);
+  }
+  assert.ok(pathwayStudyTopics('Dental Assistant').includes('Tooth Numbering'));
+  assert.ok(!pathwayStudyTopics('Pharmacy Technician').includes('Tooth Numbering'));
+  assert.deepEqual(pathwayStudyTopics('unknown'), []);
+});
 
 test('calendar days and weekly blocks remain stable across daylight-saving changes', () => {
   assert.equal(daysBetween('2027-03-07', '2027-03-21'), 14);
