@@ -78,6 +78,30 @@
           ],
           "answer": "Record the refusal and relevant communication according to policy",
           "explanation": "Accurate documentation and communication allow the care team to respond to the patient’s decision."
+        },
+        {
+          "topic": "Pulmonary function",
+          "question": "What does spirometry generally measure?",
+          "choices": [
+            "The electrical activity of the heart",
+            "Blood cell types directly",
+            "The acidity of a specimen directly",
+            "Air movement during breathing maneuvers"
+          ],
+          "answer": "Air movement during breathing maneuvers",
+          "explanation": "Spirometry measures aspects of airflow and lung volumes during instructed breathing maneuvers."
+        },
+        {
+          "topic": "Oxygen monitoring",
+          "question": "What does a pulse oximeter estimate?",
+          "choices": [
+            "Arterial carbon dioxide pressure directly",
+            "Peripheral oxygen saturation",
+            "The exact cause of breathlessness",
+            "The patient’s blood glucose"
+          ],
+          "answer": "Peripheral oxygen saturation",
+          "explanation": "Pulse oximetry estimates peripheral oxygen saturation; readings need interpretation alongside the patient and device limitations."
         }
       ]
     },
@@ -157,6 +181,30 @@
           ],
           "answer": "Distance or duration walked under a consistent, appropriate assessment",
           "explanation": "A measurement related to the patient’s walking goal can help monitor change over time."
+        },
+        {
+          "topic": "Range of motion",
+          "question": "When comparing joint movement over time, what helps make findings meaningful?",
+          "choices": [
+            "Estimate with a different method each visit without recording it",
+            "Record only whether the patient arrived on time",
+            "Assume the opposite side is always normal",
+            "Use a consistent measurement method and document the position"
+          ],
+          "answer": "Use a consistent measurement method and document the position",
+          "explanation": "Consistent positioning and measurement improve the usefulness of comparisons while clinical context remains important."
+        },
+        {
+          "topic": "Patient education",
+          "question": "A patient is learning a home exercise. What helps check the instructions were understood?",
+          "choices": [
+            "Provide a handout without discussion and assume understanding",
+            "Ask the patient to demonstrate and explain the exercise",
+            "Increase repetitions before checking technique",
+            "Tell the patient not to ask questions"
+          ],
+          "answer": "Ask the patient to demonstrate and explain the exercise",
+          "explanation": "A demonstration and explanation allow the clinician to identify misunderstandings and tailor instruction."
         }
       ]
     },
@@ -236,6 +284,30 @@
           ],
           "answer": "Discuss and assess the storage arrangement and the client’s access",
           "explanation": "Understanding the person, activity, and environment helps identify practical adjustments."
+        },
+        {
+          "topic": "Activity analysis",
+          "question": "Which factor is part of evaluating a task in its everyday setting?",
+          "choices": [
+            "The therapist’s favorite activity alone",
+            "The day of the week without the task context",
+            "Only the diagnosis without the client’s goals",
+            "The steps, tools, and environment needed to perform the task"
+          ],
+          "answer": "The steps, tools, and environment needed to perform the task",
+          "explanation": "Activity analysis considers the demands of an activity and the context in which a person performs it."
+        },
+        {
+          "topic": "Adaptive equipment",
+          "question": "When considering an adaptive device, what should be checked?",
+          "choices": [
+            "Whether it is the most expensive option",
+            "Whether the person can use it safely for their goal in the relevant setting",
+            "Whether it matches the clinic’s furniture",
+            "Whether another client used it once"
+          ],
+          "answer": "Whether the person can use it safely for their goal in the relevant setting",
+          "explanation": "A device should be considered in relation to the person, the task, safety, and the environment."
         }
       ]
     },
@@ -315,6 +387,30 @@
           ],
           "answer": "Accurately record the attempt, outcome, and relevant communication under policy",
           "explanation": "Accurate records distinguish attempted interventions from completed care."
+        },
+        {
+          "topic": "Scene communication",
+          "question": "Why should responders communicate a newly recognized scene hazard to the team?",
+          "choices": [
+            "It replaces the need for scene assessment",
+            "It automatically makes the scene safe",
+            "It is only relevant after the call ends",
+            "The team may need to change its approach to protect everyone"
+          ],
+          "answer": "The team may need to change its approach to protect everyone",
+          "explanation": "A changing hazard can affect responder and patient safety and should be communicated through local procedures."
+        },
+        {
+          "topic": "Patient assessment",
+          "question": "A patient gives a history that conflicts with an earlier report. What is the best general response?",
+          "choices": [
+            "Choose the earlier report without asking",
+            "Clarify the discrepancy and communicate relevant uncertainty",
+            "Remove both accounts from documentation",
+            "Assume the patient is intentionally misleading the crew"
+          ],
+          "answer": "Clarify the discrepancy and communicate relevant uncertainty",
+          "explanation": "Clarification and accurate documentation help the receiving team understand what is known and uncertain."
         }
       ]
     },
@@ -394,6 +490,30 @@
           ],
           "answer": "Follow the laboratory’s access and disclosure policy",
           "explanation": "Laboratory results should be disclosed only through authorized channels and applicable policy."
+        },
+        {
+          "topic": "Microscopy",
+          "question": "Why should microscope setup and focus be checked before interpreting a specimen?",
+          "choices": [
+            "It guarantees the result is clinically normal",
+            "It eliminates the need for quality control",
+            "It changes the patient’s identity",
+            "Poor setup can make structures difficult to distinguish"
+          ],
+          "answer": "Poor setup can make structures difficult to distinguish",
+          "explanation": "Proper setup supports visualization; interpretation still depends on training and laboratory procedures."
+        },
+        {
+          "topic": "Specimen handling",
+          "question": "Why should collection time be documented when required?",
+          "choices": [
+            "It replaces patient identifiers",
+            "It can affect assessment of specimen handling and result interpretation",
+            "It guarantees the specimen was stored correctly",
+            "It makes the test immune to delays"
+          ],
+          "answer": "It can affect assessment of specimen handling and result interpretation",
+          "explanation": "Collection timing can matter for specimen stability and interpretation, depending on the test and laboratory policy."
         }
       ]
     },
@@ -473,6 +593,30 @@
           ],
           "answer": "Document the reported change accurately and communicate it under practice policy",
           "explanation": "Accurate documentation and communication help the dental team evaluate changes appropriately."
+        },
+        {
+          "topic": "Charting",
+          "question": "Why should oral findings be charted clearly?",
+          "choices": [
+            "Charting replaces all patient communication",
+            "A chart makes infection control unnecessary",
+            "Findings should be recorded from memory weeks later",
+            "The dental team needs an accurate record for ongoing care"
+          ],
+          "answer": "The dental team needs an accurate record for ongoing care",
+          "explanation": "Accurate, timely charting supports continuity and communication according to practice policy."
+        },
+        {
+          "topic": "Radiation protection",
+          "question": "Before an imaging procedure, what should a learner do?",
+          "choices": [
+            "Take extra images routinely without a reason",
+            "Verify the order and follow current practice and supervising clinician instructions",
+            "Use equipment without training",
+            "Ignore the patient’s identification"
+          ],
+          "answer": "Verify the order and follow current practice and supervising clinician instructions",
+          "explanation": "Imaging requires appropriate authorization, training, and compliance with current safety procedures."
         }
       ]
     }
