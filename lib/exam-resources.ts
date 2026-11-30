@@ -16,7 +16,7 @@ const resources: Record<string, { pathways: readonly string[]; aliases: readonly
     name: 'NCLEX-RN', url: 'https://www.ncsbn.org/publications/2026-nclex-rn-test-plan', topics: []
   } },
   pance: { pathways: ['Physician Assistant / Associate (PA)'], aliases: ['nccpa pance', 'pance'], resource: {
-    name: 'NCCPA PANCE', url: 'https://www.nccpa.net/become-certified/pance-blueprint/', topics: []
+    name: 'NCCPA PANCE', url: 'https://www.nccpa.net/become-certified/pance-blueprint/', topics: ['History taking and physical examination', 'Diagnostic and laboratory studies', 'Clinical diagnosis', 'Patient management and preventive care', 'Pharmaceutical therapeutics', 'Basic science and professional practice']
   } },
   usmle1: { pathways: ['Doctor of Medicine (MD)'], aliases: ['usmle step 1'], resource: {
     name: 'USMLE Step 1', url: 'https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications', topics: []
@@ -49,7 +49,7 @@ const resources: Record<string, { pathways: readonly string[]; aliases: readonly
     name: 'DANB CDA', url: 'https://www.danb.org/exams/exam/cda-exam', topics: []
   } },
   emt: { pathways: ['Emergency Medical Technician'], aliases: ['nremt emt cognitive exam'], resource: {
-    name: 'NREMT EMT cognitive exam', url: 'https://nremt.org/Handbooks/EMT/Cognitive-Exam', topics: []
+    name: 'NREMT EMT cognitive exam', url: 'https://nremt.org/Handbooks/EMT/Cognitive-Exam', topics: ['Scene size-up and safety', 'Primary assessment', 'Secondary assessment', 'Patient treatment and transport', 'Operations']
   } },
   ekg: { pathways: ['EKG Technician'], aliases: ['nha cet'], resource: {
     name: 'NHA CET', url: 'https://info.nhanow.com/hubfs/Test%20Plans/nha_2017-cet-test-plan.pdf', topics: []

@@ -10,6 +10,8 @@ test('recognized credentials are matched only to their relevant pathway', () => 
   assert.deepEqual(examOptionsForPathway('Medical Assistant'), ['NHA CCMA']);
   assert.deepEqual(examOptionsForPathway('Registered Nurse (RN)'), ['NCLEX-RN']);
   assert.equal(getExamResource('Physician Assistant / Associate (PA)', 'PANCE')?.name, 'NCCPA PANCE');
+  assert.ok(getExamResource('Physician Assistant / Associate (PA)', 'PANCE')?.topics.includes('Clinical diagnosis'));
+  assert.ok(getExamResource('Emergency Medical Technician', 'NREMT EMT cognitive exam')?.topics.includes('Primary assessment'));
   assert.equal(getExamResource('Pharmacy Technician', 'PTCE')?.name, 'PTCB PTCE');
   assert.equal(getExamResource('Radiologic Technologist', 'ARRT Radiography')?.name, 'ARRT Radiography');
   assert.equal(getExamResource('Medical Assistant', 'some other exam'), null);

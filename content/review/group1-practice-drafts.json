@@ -1,0 +1,28 @@
+{
+  "status": "draft-awaiting-qualified-review",
+  "notice": "Original educational questions. Not official exam questions. Do not expose to learners until a qualified reviewer verifies accuracy, scope, and the current outline.",
+  "banks": [
+    {
+      "pathway": "Emergency Medical Technician",
+      "credential": "NREMT EMT cognitive exam",
+      "outline": "https://www.nremt.org/Handbooks/EMT/Cognitive-Exam",
+      "outline_checked": "2026-11-30",
+      "questions": [
+        {"topic": "Scene Size-Up and Safety", "question": "An EMT arrives at a collision and sees an energized power line across the vehicle. What is the safest initial action?", "choices": ["Stay clear and request the appropriate utility response", "Move the wire with a dry object", "Enter the vehicle immediately", "Ask a bystander to move the wire"], "answer": "Stay clear and request the appropriate utility response", "explanation": "An energized line creates a hazard to rescuers and patients. Keep people clear and request the appropriate response before approaching, following local procedures."},
+        {"topic": "Primary Assessment", "question": "During the initial assessment, a patient is unable to speak and appears to have severe breathing difficulty. What should the EMT prioritize?", "choices": ["Assess and support airway and breathing within training and local protocol", "Complete a detailed past medical history first", "Delay assessment until transport is finished", "Obtain a full list of medications before assessing breathing"], "answer": "Assess and support airway and breathing within training and local protocol", "explanation": "Primary assessment addresses immediate threats to airway and breathing before a detailed history. Interventions depend on training and local protocol."},
+        {"topic": "Operations", "question": "When giving a patient handoff to the receiving team, which approach best supports continuity?", "choices": ["Communicate assessment findings, care provided, and changes during transport", "Omit reassessment findings to save time", "Share only the patient's name", "Leave without identifying a receiving clinician"], "answer": "Communicate assessment findings, care provided, and changes during transport", "explanation": "A structured handoff communicates the patient's condition, relevant findings, interventions, and response to the receiving team."}
+      ]
+    },
+    {
+      "pathway": "Physician Assistant / Associate (PA)",
+      "credential": "NCCPA PANCE",
+      "outline": "https://www.nccpa.net/become-certified/pance-blueprint/",
+      "outline_checked": "2026-11-30",
+      "questions": [
+        {"topic": "History Taking and Performing Physical Examination", "question": "A patient describes intermittent dizziness. Which history detail most helps characterize the symptom?", "choices": ["Whether it feels like spinning, faintness, or imbalance", "The patient's preferred pharmacy", "The color of the examination room", "The brand of the blood pressure cuff"], "answer": "Whether it feels like spinning, faintness, or imbalance", "explanation": "Clarifying what the patient means by dizziness helps direct the history and examination; the term can describe different sensations with different causes."},
+        {"topic": "Using Diagnostic and Laboratory Studies", "question": "A laboratory result is unexpected and does not fit the patient's presentation. What is the most appropriate general next step?", "choices": ["Assess the result in clinical context and consider verification", "Ignore the result without documentation", "Treat the number without assessing the patient", "Assume the specimen cannot be affected by collection or handling"], "answer": "Assess the result in clinical context and consider verification", "explanation": "Unexpected results should be interpreted alongside the clinical picture, with attention to possible collection, handling, or analytic problems and repeat testing when appropriate."},
+        {"topic": "Professional Practice", "question": "A patient asks about a proposed procedure. What supports informed decision-making?", "choices": ["Discuss expected benefits, material risks, alternatives, and the patient's questions", "Describe benefits only", "Ask the patient to sign without discussion", "Assume consent because the patient attended the appointment"], "answer": "Discuss expected benefits, material risks, alternatives, and the patient's questions", "explanation": "An informed consent discussion supports a patient's understanding and voluntary decision; applicable legal and institutional requirements also apply."}
+      ]
+    }
+  ]
+}
