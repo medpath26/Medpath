@@ -2251,6 +2251,7 @@ export function Practice({ initialMode, plan, program }: { initialMode: "flashca
               ) : <p>Select a supported healthcare pathway to view its certification options.</p>}
             </section>
             <h3>Available PathPrep practice exams</h3>
+            <p>These independent study questions are not official exam questions and are not endorsed by the credentialing organizations. Verify current requirements with the exam provider.</p>
             {matchingExams.length === 0 && <p>There is no dedicated practice question bank for this pathway yet. You can still use Study Hub, flashcards, terminology, and the study planner.</p>}
             <section className="exam-home-grid">
               {matchingExams.map((exam) => (

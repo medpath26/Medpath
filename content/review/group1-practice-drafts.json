@@ -9,7 +9,7 @@
       "outline_checked": "2026-11-30",
       "questions": [
         {
-          "topic": "Scene Size-Up and Safety",
+          "topic": "Recognizing hazards before patient contact",
           "question": "An EMT arrives at a collision and sees an energized power line across the vehicle. What is the safest initial action?",
           "choices": [
             "Stay clear and request the appropriate utility response",
@@ -21,7 +21,7 @@
           "explanation": "An energized line creates a hazard to rescuers and patients. Keep people clear and request the appropriate response before approaching, following local procedures."
         },
         {
-          "topic": "Primary Assessment",
+          "topic": "Identifying immediate threats to life",
           "question": "During the initial assessment, a patient is unable to speak and appears to have severe breathing difficulty. What should the EMT prioritize?",
           "choices": [
             "Assess and support airway and breathing within training and local protocol",
@@ -33,7 +33,7 @@
           "explanation": "Primary assessment addresses immediate threats to airway and breathing before a detailed history. Interventions depend on training and local protocol."
         },
         {
-          "topic": "Operations",
+          "topic": "Communication and field operations",
           "question": "When giving a patient handoff to the receiving team, which approach best supports continuity?",
           "choices": [
             "Communicate assessment findings, care provided, and changes during transport",
@@ -53,7 +53,7 @@
       "outline_checked": "2026-11-30",
       "questions": [
         {
-          "topic": "History Taking and Performing Physical Examination",
+          "topic": "Gathering a patient history and examining findings",
           "question": "A patient describes intermittent dizziness. Which history detail most helps characterize the symptom?",
           "choices": [
             "Whether it feels like spinning, faintness, or imbalance",
@@ -65,7 +65,7 @@
           "explanation": "Clarifying what the patient means by dizziness helps direct the history and examination; the term can describe different sensations with different causes."
         },
         {
-          "topic": "Using Diagnostic and Laboratory Studies",
+          "topic": "Choosing and interpreting diagnostic tests",
           "question": "A laboratory result is unexpected and does not fit the patient's presentation. What is the most appropriate general next step?",
           "choices": [
             "Assess the result in clinical context and consider verification",
@@ -77,7 +77,7 @@
           "explanation": "Unexpected results should be interpreted alongside the clinical picture, with attention to possible collection, handling, or analytic problems and repeat testing when appropriate."
         },
         {
-          "topic": "Professional Practice",
+          "topic": "Professional responsibilities",
           "question": "A patient asks about a proposed procedure. What supports informed decision-making?",
           "choices": [
             "Discuss expected benefits, material risks, alternatives, and the patient's questions",
@@ -97,7 +97,7 @@
       "outline_checked": "2026-11-30",
       "questions": [
         {
-          "topic": "Patient safety and quality assurance",
+          "topic": "Preventing and reporting medication errors",
           "question": "A patient asks a pharmacy technician whether a newly prescribed medication is safe to take with their other medicines. What should the technician do?",
           "choices": [
             "Refer the clinical question to the pharmacist",
@@ -109,7 +109,7 @@
           "explanation": "Questions about interactions and medication safety require pharmacist assessment rather than a technician guessing or recommending a change."
         },
         {
-          "topic": "Order entry and processing",
+          "topic": "Prescription processing and calculations",
           "question": "A prescription calls for 30 tablets, with directions to take one tablet twice daily. What is the intended days supply?",
           "choices": [
             "15 days",
@@ -121,7 +121,7 @@
           "explanation": "At two tablets per day, 30 tablets supply 15 days. Check the complete order and applicable pharmacy procedures."
         },
         {
-          "topic": "Patient safety and quality assurance",
+          "topic": "Preventing and reporting medication errors",
           "question": "A technician notices that two products with similar names are stored together. What is the appropriate action?",
           "choices": [
             "Alert the pharmacist and follow the pharmacy’s error-prevention procedure",

@@ -16,7 +16,7 @@ const resources: Record<string, { pathways: readonly string[]; aliases: readonly
     name: 'NCLEX-RN', url: 'https://www.ncsbn.org/publications/2026-nclex-rn-test-plan', topics: []
   } },
   pance: { pathways: ['Physician Assistant / Associate (PA)'], aliases: ['nccpa pance', 'pance'], resource: {
-    name: 'NCCPA PANCE', url: 'https://www.nccpa.net/become-certified/pance-blueprint/', topics: ['History taking and physical examination', 'Diagnostic and laboratory studies', 'Clinical diagnosis', 'Patient management and preventive care', 'Pharmaceutical therapeutics', 'Basic science and professional practice']
+    name: 'NCCPA PANCE', url: 'https://www.nccpa.net/become-certified/pance-blueprint/', topics: ['Gathering a patient history and examining findings', 'Choosing and interpreting diagnostic tests', 'Developing a clinical assessment', 'Care planning and prevention', 'Medication decisions', 'Scientific foundations and professional responsibilities']
   } },
   usmle1: { pathways: ['Doctor of Medicine (MD)'], aliases: ['usmle step 1'], resource: {
     name: 'USMLE Step 1', url: 'https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications', topics: []
@@ -37,7 +37,7 @@ const resources: Record<string, { pathways: readonly string[]; aliases: readonly
     name: 'ARDMS SPI', url: 'https://www.ardms.org/wp-content/uploads/pdf/SPI-Examination-Content-Outline.pdf', topics: []
   } },
   pharmacy: { pathways: ['Pharmacy Technician'], aliases: ['ptcb ptce', 'ptce'], resource: {
-    name: 'PTCB PTCE', url: 'https://ptcb.org/wp-content/uploads/2025/07/PTCE-Content-Outline.pdf', topics: ['Medications', 'Federal requirements', 'Patient safety and quality assurance', 'Order entry and processing']
+    name: 'PTCB PTCE', url: 'https://ptcb.org/wp-content/uploads/2025/07/PTCE-Content-Outline.pdf', topics: ['Medication names, forms, and handling', 'Federal rules in pharmacy practice', 'Preventing and reporting medication errors', 'Prescription processing and calculations']
   } },
   phlebotomy: { pathways: ['Phlebotomy Technician'], aliases: ['nha cpt'], resource: {
     name: 'NHA CPT', url: 'https://info.nhanow.com/hubfs/Test%20Plans/nha-2025-cpt-test-plan.pdf', topics: []
@@ -49,7 +49,7 @@ const resources: Record<string, { pathways: readonly string[]; aliases: readonly
     name: 'DANB CDA', url: 'https://www.danb.org/exams/exam/cda-exam', topics: []
   } },
   emt: { pathways: ['Emergency Medical Technician'], aliases: ['nremt emt cognitive exam'], resource: {
-    name: 'NREMT EMT cognitive exam', url: 'https://nremt.org/Handbooks/EMT/Cognitive-Exam', topics: ['Scene size-up and safety', 'Primary assessment', 'Secondary assessment', 'Patient treatment and transport', 'Operations']
+    name: 'NREMT EMT cognitive exam', url: 'https://nremt.org/Handbooks/EMT/Cognitive-Exam', topics: ['Recognizing hazards before patient contact', 'Identifying immediate threats to life', 'Gathering further assessment findings', 'Care during transport', 'Communication and field operations']
   } },
   ekg: { pathways: ['EKG Technician'], aliases: ['nha cet'], resource: {
     name: 'NHA CET', url: 'https://info.nhanow.com/hubfs/Test%20Plans/nha_2017-cet-test-plan.pdf', topics: []
