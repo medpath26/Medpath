@@ -42,6 +42,42 @@
           ],
           "answer": "Current support, relevant findings, recent changes, and concerns",
           "explanation": "A useful handoff communicates the current support and patient response to the receiving team."
+        },
+        {
+          "topic": "Patient communication",
+          "question": "A patient appears worried about a breathing treatment. Which response supports informed participation?",
+          "choices": [
+            "Begin without acknowledging the concern",
+            "Ask what concerns the patient has and explain the treatment within your role",
+            "Tell the patient questions are not allowed",
+            "Ask another patient to explain it"
+          ],
+          "answer": "Ask what concerns the patient has and explain the treatment within your role",
+          "explanation": "Listening and explaining within the clinician’s role supports communication and allows concerns to be addressed."
+        },
+        {
+          "topic": "Infection prevention",
+          "question": "A reusable respiratory device is due for use but its cleaning status is unclear. What should the therapist do?",
+          "choices": [
+            "Use it if no visible soil is present",
+            "Assume the previous user cleaned it",
+            "Verify its processing status under facility policy before use",
+            "Cover it with a clean towel and proceed"
+          ],
+          "answer": "Verify its processing status under facility policy before use",
+          "explanation": "A device should meet the facility’s applicable processing requirements before it is used for another patient."
+        },
+        {
+          "topic": "Documentation",
+          "question": "A patient declines a scheduled treatment. What is the appropriate general documentation approach?",
+          "choices": [
+            "Document the treatment as completed",
+            "Record the refusal and relevant communication according to policy",
+            "Delete the order without informing anyone",
+            "Ask a coworker to record an event they did not observe"
+          ],
+          "answer": "Record the refusal and relevant communication according to policy",
+          "explanation": "Accurate documentation and communication allow the care team to respond to the patient’s decision."
         }
       ]
     },
@@ -85,6 +121,42 @@
           ],
           "answer": "How the patient manages a step with appropriate support",
           "explanation": "Observing a relevant functional task can help identify strengths and barriers to the patient’s goal."
+        },
+        {
+          "topic": "Exercise response",
+          "question": "During supervised exercise a patient reports new chest discomfort. What is the safest general response?",
+          "choices": [
+            "Increase exercise intensity",
+            "Stop the activity, assess the situation, and follow the facility escalation process",
+            "Tell the patient to finish the set before mentioning it",
+            "Ignore the symptom if the patient is motivated"
+          ],
+          "answer": "Stop the activity, assess the situation, and follow the facility escalation process",
+          "explanation": "New chest discomfort during activity warrants stopping and responding according to the patient’s condition and local procedures."
+        },
+        {
+          "topic": "Assistive devices",
+          "question": "Before a patient practices with a walker, what should the clinician check?",
+          "choices": [
+            "Only the walker’s color",
+            "Whether another patient likes the device",
+            "That the device is appropriate, correctly adjusted, and safe for the patient",
+            "Whether the device fits in a storage closet"
+          ],
+          "answer": "That the device is appropriate, correctly adjusted, and safe for the patient",
+          "explanation": "Appropriate selection, adjustment, and inspection support safe device use."
+        },
+        {
+          "topic": "Progress measurement",
+          "question": "A patient wants to walk farther in the community. Which measure is most relevant to tracking that goal?",
+          "choices": [
+            "The number of clinic windows",
+            "Distance or duration walked under a consistent, appropriate assessment",
+            "The therapist’s commute time",
+            "The patient’s preferred music"
+          ],
+          "answer": "Distance or duration walked under a consistent, appropriate assessment",
+          "explanation": "A measurement related to the patient’s walking goal can help monitor change over time."
         }
       ]
     },
@@ -128,6 +200,42 @@
           ],
           "answer": "Assess the home environment and the task demands",
           "explanation": "The setting and available space can change task demands and should inform the plan."
+        },
+        {
+          "topic": "Task adaptation",
+          "question": "A client fatigues while preparing a meal. What should guide an adaptation?",
+          "choices": [
+            "Require the client to complete the task without a break",
+            "Discuss the client’s priorities and observe where fatigue affects the task",
+            "Select an adaptation without considering the home setup",
+            "Remove all meaningful activities from the plan"
+          ],
+          "answer": "Discuss the client’s priorities and observe where fatigue affects the task",
+          "explanation": "Understanding the client’s goals, environment, and task demands helps tailor an approach."
+        },
+        {
+          "topic": "Consent",
+          "question": "A client declines an activity during a session. What should the therapist do?",
+          "choices": [
+            "Perform the activity without the client’s agreement",
+            "Record that the client completed it",
+            "Discuss the concern, respect the decision, and consider alternatives",
+            "Threaten to end all services immediately"
+          ],
+          "answer": "Discuss the concern, respect the decision, and consider alternatives",
+          "explanation": "Respectful discussion and accurate documentation support shared decisions."
+        },
+        {
+          "topic": "Home environment",
+          "question": "A client reports difficulty reaching frequently used items in the kitchen. What is a useful next step?",
+          "choices": [
+            "Assume the client has no difficulty at home",
+            "Discuss and assess the storage arrangement and the client’s access",
+            "Move items without asking the client",
+            "Recommend replacing every kitchen appliance"
+          ],
+          "answer": "Discuss and assess the storage arrangement and the client’s access",
+          "explanation": "Understanding the person, activity, and environment helps identify practical adjustments."
         }
       ]
     },
@@ -171,6 +279,42 @@
           ],
           "answer": "Describe the original findings, interventions, response, and changes",
           "explanation": "The receiving team needs the trend and response to care, not just a single observation."
+        },
+        {
+          "topic": "Patient identification",
+          "question": "A conscious patient’s stated name differs from information on the dispatch screen. What should the crew do?",
+          "choices": [
+            "Assume dispatch is always correct",
+            "Follow local identification procedures and resolve the discrepancy",
+            "Change the patient’s answer to match the screen",
+            "Skip identification because transport is short"
+          ],
+          "answer": "Follow local identification procedures and resolve the discrepancy",
+          "explanation": "A discrepancy should be resolved using approved identification and documentation procedures."
+        },
+        {
+          "topic": "Reassessment",
+          "question": "After an intervention during transport, why should the crew reassess?",
+          "choices": [
+            "To avoid communicating with the receiving team",
+            "To replace all initial assessment findings",
+            "To identify the patient’s response and changes needing further action",
+            "To guarantee that the intervention worked"
+          ],
+          "answer": "To identify the patient’s response and changes needing further action",
+          "explanation": "Reassessment helps the team detect response and changing needs within local protocols."
+        },
+        {
+          "topic": "Documentation",
+          "question": "An intervention was attempted but could not be completed. How should it be documented?",
+          "choices": [
+            "Record it as successful",
+            "Accurately record the attempt, outcome, and relevant communication under policy",
+            "Omit the attempt from the record",
+            "Ask the receiving team to guess what occurred"
+          ],
+          "answer": "Accurately record the attempt, outcome, and relevant communication under policy",
+          "explanation": "Accurate records distinguish attempted interventions from completed care."
         }
       ]
     },
@@ -214,6 +358,42 @@
           ],
           "answer": "Communicate it promptly using the laboratory’s established process",
           "explanation": "Critical-result communication should follow the laboratory’s procedures for notification, verification, and documentation."
+        },
+        {
+          "topic": "Specimen handling",
+          "question": "A sample arrives outside its required transport conditions. What should the technician do?",
+          "choices": [
+            "Change the collection time to make it appear acceptable",
+            "Follow laboratory policy for assessing suitability and notifying the appropriate staff",
+            "Test it without considering the transport issue",
+            "Discard all samples from the same location automatically"
+          ],
+          "answer": "Follow laboratory policy for assessing suitability and notifying the appropriate staff",
+          "explanation": "Specimen suitability and next steps depend on the laboratory’s approved handling and rejection procedures."
+        },
+        {
+          "topic": "Analyzer maintenance",
+          "question": "An instrument displays a maintenance alert before testing begins. What is the appropriate action?",
+          "choices": [
+            "Clear the alert without checking it",
+            "Continue testing and omit the alert from records",
+            "Follow the laboratory’s documented maintenance and escalation procedure",
+            "Ask the patient to repair the instrument"
+          ],
+          "answer": "Follow the laboratory’s documented maintenance and escalation procedure",
+          "explanation": "Equipment alerts should be addressed using established procedures before affected testing continues."
+        },
+        {
+          "topic": "Privacy",
+          "question": "A person without an authorized reason asks for a patient’s laboratory result. What should the technician do?",
+          "choices": [
+            "Share the result if the person sounds familiar",
+            "Follow the laboratory’s access and disclosure policy",
+            "Post the result where staff and visitors can see it",
+            "Send the result to a personal email account"
+          ],
+          "answer": "Follow the laboratory’s access and disclosure policy",
+          "explanation": "Laboratory results should be disclosed only through authorized channels and applicable policy."
         }
       ]
     },
@@ -257,6 +437,42 @@
           ],
           "answer": "Ask the patient to demonstrate and discuss an approach they can use",
           "explanation": "Observing the technique and discussing barriers supports an individualized education plan."
+        },
+        {
+          "topic": "Patient communication",
+          "question": "A patient says a proposed preventive procedure makes them anxious. What should the hygienist do?",
+          "choices": [
+            "Proceed without addressing the concern",
+            "Listen, explain within their scope, and discuss the concern before proceeding",
+            "Promise the patient will feel nothing",
+            "Ask another patient to persuade them"
+          ],
+          "answer": "Listen, explain within their scope, and discuss the concern before proceeding",
+          "explanation": "Listening and clear communication support an informed, patient-centered discussion."
+        },
+        {
+          "topic": "Instrument safety",
+          "question": "An instrument package is wet after processing. What is the appropriate general response?",
+          "choices": [
+            "Use it because the instruments are inside the package",
+            "Dry the wrapper with a towel and use it",
+            "Keep it out of use and follow the practice’s reprocessing procedure",
+            "Store it with sterile supplies without reporting it"
+          ],
+          "answer": "Keep it out of use and follow the practice’s reprocessing procedure",
+          "explanation": "A wet package may compromise the barrier and should be handled under the facility’s approved process."
+        },
+        {
+          "topic": "Documentation",
+          "question": "A patient describes a change in oral symptoms since the last appointment. What should the hygienist do?",
+          "choices": [
+            "Change the report to match the prior chart",
+            "Document the reported change accurately and communicate it under practice policy",
+            "Ignore the change if the schedule is busy",
+            "Diagnose without the assessment or authority required"
+          ],
+          "answer": "Document the reported change accurately and communicate it under practice policy",
+          "explanation": "Accurate documentation and communication help the dental team evaluate changes appropriately."
         }
       ]
     }
