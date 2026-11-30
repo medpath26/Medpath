@@ -32,7 +32,9 @@ export default function ContactPage() {
         <h2>Safety and accuracy feedback</h2>
         <p>
           If you notice educational content that may be inaccurate or unclear, tell us which page or
-          lesson you were viewing. We appreciate feedback that helps make MedPath safer and more useful.
+          lesson you were viewing. Practice questions also include an email link that identifies the question.
+          Please do not include patient information or other sensitive personal details. We appreciate
+          feedback that helps make MedPath safer and more useful.
         </p>
       </section>
     </PublicInfoPage>
