@@ -4,7 +4,7 @@ The exam provider links in `lib/exam-resources.ts` are references for identifyin
 
 ## Review status
 
-- The EMT, PANCE, and PTCE questions in `content/review/group1-practice-drafts.json` were newly drafted in this project from general concepts; they are not connected to learner-facing practice. Their source links identify the outline consulted for topic selection, not a source for question text. Qualified clinical and intellectual-property review is still required. Similarity checks cannot establish originality with certainty.
+- The EMT, PANCE, PTCE, and NCLEX-RN questions in `content/review/group1-practice-drafts.json` were newly drafted in this project from general concepts; they are not connected to learner-facing practice. Their source links identify the outline consulted for topic selection, not a source for question text. Qualified clinical and intellectual-property review is still required. Similarity checks cannot establish originality with certainty.
 - The existing TS-C, CST, Medical Assistant, and Sterile Processing banks in `components/MedPathComponents.tsx` predate this review. Their authorship and source history have not been established. Do not describe those banks as verified original until a question-by-question provenance and similarity review is complete. Some commonplace safety scenarios resemble material found elsewhere; that alone does not establish copying.
 - The existing pathway lessons, flashcards, terminology, and other learning material also require a separate provenance and accuracy audit before any claim that all MedPath content is original. This document does not certify them.
 

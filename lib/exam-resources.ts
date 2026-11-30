@@ -13,7 +13,7 @@ const resources: Record<string, { pathways: readonly string[]; aliases: readonly
     topics: ['Basic science and medical terminology', 'Anatomy and body systems', 'Clinical care and safety', 'Administrative care, communication, and ethics']
   } },
   nclex: { pathways: ['Registered Nurse (RN)'], aliases: ['nclex-rn'], resource: {
-    name: 'NCLEX-RN', url: 'https://www.ncsbn.org/publications/2026-nclex-rn-test-plan', topics: []
+    name: 'NCLEX-RN', url: 'https://www.ncsbn.org/publications/2026-nclex-rn-test-plan', topics: ['Coordinating patient care', 'Preventing infection and injury', 'Supporting wellness across the lifespan', 'Mental and social health needs', 'Comfort and daily care', 'Medication and infusion safety', 'Recognizing and responding to changes in condition']
   } },
   pance: { pathways: ['Physician Assistant / Associate (PA)'], aliases: ['nccpa pance', 'pance'], resource: {
     name: 'NCCPA PANCE', url: 'https://www.nccpa.net/become-certified/pance-blueprint/', topics: ['Gathering a patient history and examining findings', 'Choosing and interpreting diagnostic tests', 'Developing a clinical assessment', 'Care planning and prevention', 'Medication decisions', 'Scientific foundations and professional responsibilities']

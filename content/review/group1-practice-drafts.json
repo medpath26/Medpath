@@ -133,6 +133,50 @@
           "explanation": "Look-alike and sound-alike products can cause selection errors; staff should follow their pharmacy’s procedures for identifying and reducing the risk."
         }
       ]
+    },
+    {
+      "pathway": "Registered Nurse (RN)",
+      "credential": "NCLEX-RN",
+      "outline": "https://www.ncsbn.org/publications/2026-nclex-rn-test-plan",
+      "outline_checked": "2026-11-30",
+      "questions": [
+        {
+          "topic": "Coordinating care",
+          "question": "A nurse is preparing to transfer a patient to another unit. Which information should be included in the handoff?",
+          "choices": [
+            "The current assessment, recent changes, and care still needed",
+            "Only the patient’s room number",
+            "Only routine tasks already completed",
+            "A diagnosis without any recent assessment"
+          ],
+          "answer": "The current assessment, recent changes, and care still needed",
+          "explanation": "A handoff should communicate the patient’s current condition and outstanding needs so the receiving team can continue care safely."
+        },
+        {
+          "topic": "Preventing infection",
+          "question": "A nurse has removed gloves after patient care. What should the nurse do before touching a clean supply cart?",
+          "choices": [
+            "Perform hand hygiene using the method indicated by facility policy",
+            "Assume gloves eliminated the need for hand hygiene",
+            "Wipe the gloves and continue wearing them",
+            "Touch only the top of the cart"
+          ],
+          "answer": "Perform hand hygiene using the method indicated by facility policy",
+          "explanation": "Gloves do not replace hand hygiene. Clean hands after removing gloves and before touching clean supplies, following applicable infection-prevention guidance."
+        },
+        {
+          "topic": "Patient teaching",
+          "question": "After explaining a new home-care routine, how can the nurse check whether the explanation was clear?",
+          "choices": [
+            "Ask the patient to describe the routine in their own words",
+            "Ask only whether the patient has any questions",
+            "Provide a handout and end the conversation",
+            "Ask a family member to sign without involving the patient"
+          ],
+          "answer": "Ask the patient to describe the routine in their own words",
+          "explanation": "Teach-back lets the nurse check how clearly information was communicated and address misunderstandings without testing or blaming the patient."
+        }
+      ]
     }
   ]
 }
