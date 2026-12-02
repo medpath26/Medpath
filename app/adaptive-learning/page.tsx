@@ -48,8 +48,8 @@ export default function AdaptiveLearningPage() {
         <h2 className="mt-2 text-xl font-semibold">{item.topic}</h2>
         <p className="mt-2 text-sm">Average score: {item.averageScore}% · Latest: {item.latestScore}% · {item.attempts} attempt{item.attempts === 1 ? "" : "s"}</p>
         <p className="mt-3 text-sm opacity-80">{item.reason}</p>
-        <a className="mt-4 inline-block underline" href="/?view=practice">Practice this subject in PathPrep →</a>
       </article>)}
+      <a className="inline-block underline md:col-span-2" href="/?view=practice">Open PathPrep practice →</a>
     </section>}
     <p className="mt-8 text-xs opacity-70">Based on up to 250 most recent recorded attempts. Scores are descriptive and may not reflect full subject mastery.</p>
   </main>;

@@ -9,7 +9,18 @@ globalThis.fetch = async (input, options) => {
       if (!ids[token]) return json({msg:'invalid'},401);
       return json({id:ids[token],aud:'authenticated',app_metadata:{},user_metadata:{}});
     }
-    if (url.pathname === '/rest/v1/profiles') return json({healthcare_program:'Medical Assistant'});
+    if (url.pathname === '/rest/v1/profiles') {
+      const role = req.headers.get('authorization') === 'Bearer valid-test-token' ? 'pro_student' : 'explorer';
+      return json({role,healthcare_program:'Medical Assistant'});
+    }
+    if (url.pathname === '/rest/v1/quiz_attempts') {
+      if (req.headers.get('authorization') !== 'Bearer valid-test-token' ||
+          url.searchParams.get('user_id') !== 'eq.00000000-0000-0000-0000-000000000001' ||
+          url.searchParams.get('pathway') !== 'eq.Medical Assistant') {
+        return json({message:'Quiz history must be scoped to the learner and pathway'},400);
+      }
+      return json([{topic:'Synthetic topic',score:50,total_questions:2,correct_answers:1,created_at:'2026-11-30T00:00:00Z'}]);
+    }
     if (url.pathname === '/rest/v1/rpc/reserve_atlas_generation' || url.pathname === '/rest/v1/rpc/reserve_atlas_tutor_question') {
       const body = await req.json();
       const allowed = url.pathname.endsWith('reserve_atlas_generation') ? ['p_user_id', 'p_paid_daily_limit'] : ['p_user_id'];
