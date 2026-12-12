@@ -3,7 +3,8 @@
     "deploymentEnabled": {
       "feature/smart-learning-group-1": false,
       "feature/pathway-expansion-25": false,
-      "feature/six-pathway-foundations": false
+      "feature/six-pathway-foundations": false,
+      "fix/group1-verification": false
     }
   }
 }

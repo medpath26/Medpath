@@ -19,7 +19,7 @@ function run(cmd, args, options = {}) {
 }
 await run('pnpm', ['exec','next','build']);
 const server = spawn('pnpm', ['exec','next','start','-H','127.0.0.1','-p',String(port)], {
-  env: { ...env, NODE_OPTIONS:`--require=${resolve('tests/support/mock-atlas-services.cjs')}` }, stdio:'ignore'
+  env: { ...env, NODE_OPTIONS:`--require=${resolve('tests/support/mock-atlas-services.cjs')}` }, stdio:['ignore','inherit','inherit']
 });
 try {
   let ready = false;
@@ -28,11 +28,37 @@ try {
     try { await fetch(base); ready = true; break; } catch { await delay(250); }
   }
   if (!ready) throw new Error('Test server did not start');
+  const learningPages = ['/adaptive-learning', '/notes', '/terminology', '/exam-coach'];
+  for (const path of learningPages) {
+    const locked = await fetch(`${base}${path}`, {redirect:'manual'});
+    assert.equal(locked.status, 404, `${path} must require preview access`);
+    assert.match(locked.headers.get('cache-control') ?? '', /no-store/);
+  }
+  const lockedGeneration = await fetch(`${base}/api/atlas/study-materials`, {
+    method:'POST', headers:{authorization:'Bearer valid-test-token'},
+  });
+  assert.equal(lockedGeneration.status, 404, 'An app token alone must not unlock generation');
+
   const auth = await fetch(`${base}/api/prelaunch/session`, {method:'POST',redirect:'manual',
     headers:{'Origin':`https://127.0.0.1:${port}`,'Content-Type':'application/x-www-form-urlencoded'},body:`token=${fakeToken}`});
   assert.equal(auth.status,303);
   const cookie = auth.headers.get('set-cookie')?.split(';')[0];
   assert.ok(cookie);
+  for (const path of learningPages) {
+    const unlocked = await fetch(`${base}${path}`, {headers:{cookie},redirect:'manual'});
+    assert.equal(unlocked.status, 200, `${path} must load with preview access`);
+    assert.match(unlocked.headers.get('cache-control') ?? '', /no-store/);
+  }
+  const adaptiveUrl = `${base}/api/adaptive-learning`;
+  assert.equal((await fetch(adaptiveUrl, {headers:{cookie}})).status, 401);
+  const freeHistory = await fetch(adaptiveUrl, {headers:{cookie,authorization:'Bearer failure-test-token'}});
+  assert.equal(freeHistory.status, 403);
+  const paidHistory = await fetch(adaptiveUrl, {headers:{cookie,authorization:'Bearer valid-test-token'}});
+  assert.equal(paidHistory.status, 200);
+  assert.match(paidHistory.headers.get('cache-control') ?? '', /no-store/);
+  assert.deepEqual((await paidHistory.json()).attempts.map(({topic,score}) => ({topic,score})), [
+    {topic:'Synthetic topic',score:50},
+  ]);
   async function post(payload, authorized = true, token = 'valid-test-token') {
     return fetch(`${base}/api/atlas/study-materials`, {method:'POST',headers:{cookie,'content-type':'application/json',...(authorized ? {authorization:`Bearer ${token}`} : {})},body:JSON.stringify(payload)});
   }
