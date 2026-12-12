@@ -1,0 +1,1216 @@
+{
+  "pathway": "Phlebotomy Technician",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://info.nhanow.com/hubfs/Test%20Plans/nha-2025-cpt-test-plan.pdf"
+  ],
+  "questions": [
+    {
+      "topic": "Communication about delay",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: notify the lab and establish whether handling or recollection is needed?",
+      "choices": [
+        "A difficult draw reaches the number-of-attempts limit in policy.",
+        "A labeled tube leaks en route to the lab.",
+        "A caregiver answers for a child and multiple similar records appear.",
+        "Courier pickup is missed for a time-sensitive sample."
+      ],
+      "answer": "Courier pickup is missed for a time-sensitive sample.",
+      "explanation": "Processing delays can affect certain test results. Notify the lab and establish whether handling or recollection is needed."
+    },
+    {
+      "topic": "Transport temperature",
+      "question": "In Phlebotomy Technician practice, a request includes a specified transport temperature. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transport temperature",
+        "Hemolysis prevention",
+        "Collection labeling",
+        "Light-sensitive specimen"
+      ],
+      "answer": "Transport temperature",
+      "explanation": "Temperature can affect stability of selected samples. Use the laboratory's validated transport conditions."
+    },
+    {
+      "topic": "Communication about delay",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “Sending a delayed sample without comment preserves its suitability.” Which principle corrects that conclusion?",
+      "choices": [
+        "An intact label makes a leaking tube suitable.",
+        "The same collector should always continue until successful.",
+        "A caregiver's presence makes identity verification unnecessary.",
+        "Processing delays can affect certain test results."
+      ],
+      "answer": "Processing delays can affect certain test results.",
+      "explanation": "Processing delays can affect certain test results. Notify the lab and establish whether handling or recollection is needed."
+    },
+    {
+      "topic": "Fainting response",
+      "question": "In Phlebotomy Technician practice, a patient says they feel faint during a collection. Which response best addresses the issue?",
+      "choices": [
+        "Activate the safety feature and dispose according to the device procedure.",
+        "Record the time at which the sample was obtained.",
+        "Follow the patient safety response and summon help as needed.",
+        "Choose or arrange an approved alternative according to procedure."
+      ],
+      "answer": "Follow the patient safety response and summon help as needed.",
+      "explanation": "Prompt action reduces risk of collapse or injury. Follow the patient safety response and summon help as needed."
+    },
+    {
+      "topic": "Collection labeling",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “Tube position is sufficient to identify an unlabeled specimen.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every specimen should be transported at room temperature.",
+        "Reliable labeling links a specimen to its collection and patient.",
+        "Light protection is required only when the tube is transparent.",
+        "Hemolysis has the same effect on every test."
+      ],
+      "answer": "Reliable labeling links a specimen to its collection and patient.",
+      "explanation": "Reliable labeling links a specimen to its collection and patient. Follow the identity and recollection procedure rather than guess."
+    },
+    {
+      "topic": "Pediatric identification",
+      "question": "In Phlebotomy Technician practice, a caregiver answers for a child and multiple similar records appear. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen leakage",
+        "Consent and refusal",
+        "Failed collection",
+        "Pediatric identification"
+      ],
+      "answer": "Pediatric identification",
+      "explanation": "Caregiver input needs to be matched to the correct patient record. Use the designated pediatric identification procedure."
+    },
+    {
+      "topic": "Consent and refusal",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: stop and report or document the refusal under policy?",
+      "choices": [
+        "A labeled tube leaks en route to the lab.",
+        "A patient withdraws permission after the materials are opened.",
+        "A caregiver answers for a child and multiple similar records appear.",
+        "Courier pickup is missed for a time-sensitive sample."
+      ],
+      "answer": "A patient withdraws permission after the materials are opened.",
+      "explanation": "Preparing supplies does not override the patient's decision. Stop and report or document the refusal under policy."
+    },
+    {
+      "topic": "Patient identification",
+      "question": "In Phlebotomy Technician practice, a wristband differs from the name on a collection request. The planned response is to stop and resolve identification under the facility procedure. What supports that decision?",
+      "choices": [
+        "Order helps reduce additive carryover.",
+        "Collection timing can affect usefulness of particular tests.",
+        "The specimen must be attributed to the correct individual.",
+        "An incorrect sample-to-additive ratio can affect results."
+      ],
+      "answer": "The specimen must be attributed to the correct individual.",
+      "explanation": "The specimen must be attributed to the correct individual. Stop and resolve identification under the facility procedure."
+    },
+    {
+      "topic": "Order of draw",
+      "question": "In Phlebotomy Technician practice, several requested tubes require different additives. Which response best addresses the issue?",
+      "choices": [
+        "Use the validated order of draw for the collection type.",
+        "Clarify the timing requirement before collection.",
+        "Stop and resolve identification under the facility procedure.",
+        "Check acceptance and recollection requirements."
+      ],
+      "answer": "Use the validated order of draw for the collection type.",
+      "explanation": "Order helps reduce additive carryover. Use the validated order of draw for the collection type."
+    },
+    {
+      "topic": "Communication about delay",
+      "question": "In Phlebotomy Technician practice, courier pickup is missed for a time-sensitive sample. The planned response is to notify the lab and establish whether handling or recollection is needed. What supports that decision?",
+      "choices": [
+        "Attempt limits help protect the patient and guide escalation.",
+        "Processing delays can affect certain test results.",
+        "Leakage can affect specimen safety and suitability.",
+        "Caregiver input needs to be matched to the correct patient record."
+      ],
+      "answer": "Processing delays can affect certain test results.",
+      "explanation": "Processing delays can affect certain test results. Notify the lab and establish whether handling or recollection is needed."
+    },
+    {
+      "topic": "Failed collection",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “The same collector should always continue until successful.” Which principle corrects that conclusion?",
+      "choices": [
+        "Opening sterile materials commits the patient to collection.",
+        "A caregiver's presence makes identity verification unnecessary.",
+        "Sending a delayed sample without comment preserves its suitability.",
+        "Attempt limits help protect the patient and guide escalation."
+      ],
+      "answer": "Attempt limits help protect the patient and guide escalation.",
+      "explanation": "Attempt limits help protect the patient and guide escalation. Stop and arrange appropriate assistance or follow-up."
+    },
+    {
+      "topic": "Transport temperature",
+      "question": "In Phlebotomy Technician practice, a request includes a specified transport temperature. The planned response is to use the laboratory's validated transport conditions. What supports that decision?",
+      "choices": [
+        "Hemolysis can alter some measured analyte concentrations.",
+        "Light exposure can alter some analytes.",
+        "Reliable labeling links a specimen to its collection and patient.",
+        "Temperature can affect stability of selected samples."
+      ],
+      "answer": "Temperature can affect stability of selected samples.",
+      "explanation": "Temperature can affect stability of selected samples. Use the laboratory's validated transport conditions."
+    },
+    {
+      "topic": "Order of draw",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: use the validated order of draw for the collection type?",
+      "choices": [
+        "Several requested tubes require different additives.",
+        "A wristband differs from the name on a collection request.",
+        "An anticoagulant tube is well below its specified fill.",
+        "The order is unclear about a timed collection."
+      ],
+      "answer": "Several requested tubes require different additives.",
+      "explanation": "Order helps reduce additive carryover. Use the validated order of draw for the collection type."
+    },
+    {
+      "topic": "Failed collection",
+      "question": "In Phlebotomy Technician practice, a difficult draw reaches the number-of-attempts limit in policy. Which response best addresses the issue?",
+      "choices": [
+        "Stop and arrange appropriate assistance or follow-up.",
+        "Use the designated pediatric identification procedure.",
+        "Stop and report or document the refusal under policy.",
+        "Notify the lab and establish whether handling or recollection is needed."
+      ],
+      "answer": "Stop and arrange appropriate assistance or follow-up.",
+      "explanation": "Attempt limits help protect the patient and guide escalation. Stop and arrange appropriate assistance or follow-up."
+    },
+    {
+      "topic": "Failed collection",
+      "question": "In Phlebotomy Technician practice, a difficult draw reaches the number-of-attempts limit in policy. The planned response is to stop and arrange appropriate assistance or follow-up. What supports that decision?",
+      "choices": [
+        "Processing delays can affect certain test results.",
+        "Caregiver input needs to be matched to the correct patient record.",
+        "Preparing supplies does not override the patient's decision.",
+        "Attempt limits help protect the patient and guide escalation."
+      ],
+      "answer": "Attempt limits help protect the patient and guide escalation.",
+      "explanation": "Attempt limits help protect the patient and guide escalation. Stop and arrange appropriate assistance or follow-up."
+    },
+    {
+      "topic": "Light-sensitive specimen",
+      "question": "In Phlebotomy Technician practice, the test directory specifies light protection. Which topic is most directly tested by this case?",
+      "choices": [
+        "Tube mixing",
+        "Collection labeling",
+        "Light-sensitive specimen",
+        "Hemolysis prevention"
+      ],
+      "answer": "Light-sensitive specimen",
+      "explanation": "Light exposure can alter some analytes. Protect the sample under the laboratory's instructions."
+    },
+    {
+      "topic": "Venipuncture site assessment",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “An easily seen vein is always a suitable site.” Which principle corrects that conclusion?",
+      "choices": [
+        "Site selection can affect patient safety and sample integrity.",
+        "A glove change always substitutes for hand hygiene.",
+        "A used needle may be left at the bedside until later.",
+        "A nearly filled tube has priority over new faintness."
+      ],
+      "answer": "Site selection can affect patient safety and sample integrity.",
+      "explanation": "Site selection can affect patient safety and sample integrity. Choose or arrange an approved alternative according to procedure."
+    },
+    {
+      "topic": "Sharps disposal",
+      "question": "In Phlebotomy Technician practice, a used collection needle must be discarded. The planned response is to activate the safety feature and dispose according to the device procedure. What supports that decision?",
+      "choices": [
+        "Safe disposal reduces exposure to used sharps.",
+        "Site selection can affect patient safety and sample integrity.",
+        "Gloves can become contaminated and removal can transfer material.",
+        "Prompt action reduces risk of collapse or injury."
+      ],
+      "answer": "Safe disposal reduces exposure to used sharps.",
+      "explanation": "Safe disposal reduces exposure to used sharps. Activate the safety feature and dispose according to the device procedure."
+    },
+    {
+      "topic": "Tube mixing",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: follow the sample integrity and handling procedure?",
+      "choices": [
+        "One of several unlabeled tubes is left beside another patient's supplies.",
+        "A tube with an additive was left upright without required mixing.",
+        "A sample will be tested for analytes affected by red-cell rupture.",
+        "A request includes a specified transport temperature."
+      ],
+      "answer": "A tube with an additive was left upright without required mixing.",
+      "explanation": "Validated mixing helps distribute the additive. Follow the sample integrity and handling procedure."
+    },
+    {
+      "topic": "Specimen leakage",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: use the approved exposure and rejection workflow?",
+      "choices": [
+        "A labeled tube leaks en route to the lab.",
+        "Courier pickup is missed for a time-sensitive sample.",
+        "A caregiver answers for a child and multiple similar records appear.",
+        "A patient withdraws permission after the materials are opened."
+      ],
+      "answer": "A labeled tube leaks en route to the lab.",
+      "explanation": "Leakage can affect specimen safety and suitability. Use the approved exposure and rejection workflow."
+    },
+    {
+      "topic": "Light-sensitive specimen",
+      "question": "In Phlebotomy Technician practice, the test directory specifies light protection. Which response best addresses the issue?",
+      "choices": [
+        "Use the validated collection and handling technique.",
+        "Follow the identity and recollection procedure rather than guess.",
+        "Protect the sample under the laboratory's instructions.",
+        "Follow the sample integrity and handling procedure."
+      ],
+      "answer": "Protect the sample under the laboratory's instructions.",
+      "explanation": "Light exposure can alter some analytes. Protect the sample under the laboratory's instructions."
+    },
+    {
+      "topic": "Light-sensitive specimen",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “Light protection is required only when the tube is transparent.” Which principle corrects that conclusion?",
+      "choices": [
+        "Light exposure can alter some analytes.",
+        "Tube position is sufficient to identify an unlabeled specimen.",
+        "Vigorous shaking is always the proper substitute for missed mixing.",
+        "Hemolysis has the same effect on every test."
+      ],
+      "answer": "Light exposure can alter some analytes.",
+      "explanation": "Light exposure can alter some analytes. Protect the sample under the laboratory's instructions."
+    },
+    {
+      "topic": "Order of draw",
+      "question": "In Phlebotomy Technician practice, several requested tubes require different additives. Which topic is most directly tested by this case?",
+      "choices": [
+        "Patient identification",
+        "Order of draw",
+        "Fill requirement",
+        "Request clarification"
+      ],
+      "answer": "Order of draw",
+      "explanation": "Order helps reduce additive carryover. Use the validated order of draw for the collection type."
+    },
+    {
+      "topic": "Fill requirement",
+      "question": "In Phlebotomy Technician practice, an anticoagulant tube is well below its specified fill. Which topic is most directly tested by this case?",
+      "choices": [
+        "Order of draw",
+        "Fill requirement",
+        "Request clarification",
+        "Patient identification"
+      ],
+      "answer": "Fill requirement",
+      "explanation": "An incorrect sample-to-additive ratio can affect results. Check acceptance and recollection requirements."
+    },
+    {
+      "topic": "Hemolysis prevention",
+      "question": "In Phlebotomy Technician practice, a sample will be tested for analytes affected by red-cell rupture. The planned response is to use the validated collection and handling technique. What supports that decision?",
+      "choices": [
+        "Temperature can affect stability of selected samples.",
+        "Validated mixing helps distribute the additive.",
+        "Light exposure can alter some analytes.",
+        "Hemolysis can alter some measured analyte concentrations."
+      ],
+      "answer": "Hemolysis can alter some measured analyte concentrations.",
+      "explanation": "Hemolysis can alter some measured analyte concentrations. Use the validated collection and handling technique."
+    },
+    {
+      "topic": "Patient identification",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “A patient room number resolves a wristband discrepancy.” Which principle corrects that conclusion?",
+      "choices": [
+        "The specimen must be attributed to the correct individual.",
+        "A timed test can always be collected at any convenient time.",
+        "A visible amount of blood means every tube is sufficiently filled.",
+        "Order of draw is based only on which tube is closest."
+      ],
+      "answer": "The specimen must be attributed to the correct individual.",
+      "explanation": "The specimen must be attributed to the correct individual. Stop and resolve identification under the facility procedure."
+    },
+    {
+      "topic": "Tube additive",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: select the validated container for the ordered test?",
+      "choices": [
+        "An anticoagulant tube is well below its specified fill.",
+        "Two containers look similar but their labeled additives differ.",
+        "A wristband differs from the name on a collection request.",
+        "Several requested tubes require different additives."
+      ],
+      "answer": "Two containers look similar but their labeled additives differ.",
+      "explanation": "Additives affect specimen preparation and assay suitability. Select the validated container for the ordered test."
+    },
+    {
+      "topic": "Order of draw",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “Order of draw is based only on which tube is closest.” Which principle corrects that conclusion?",
+      "choices": [
+        "Order helps reduce additive carryover.",
+        "A visible amount of blood means every tube is sufficiently filled.",
+        "A timed test can always be collected at any convenient time.",
+        "A patient room number resolves a wristband discrepancy."
+      ],
+      "answer": "Order helps reduce additive carryover.",
+      "explanation": "Order helps reduce additive carryover. Use the validated order of draw for the collection type."
+    },
+    {
+      "topic": "Collection labeling",
+      "question": "In Phlebotomy Technician practice, one of several unlabeled tubes is left beside another patient's supplies. Which topic is most directly tested by this case?",
+      "choices": [
+        "Light-sensitive specimen",
+        "Hemolysis prevention",
+        "Collection labeling",
+        "Transport temperature"
+      ],
+      "answer": "Collection labeling",
+      "explanation": "Reliable labeling links a specimen to its collection and patient. Follow the identity and recollection procedure rather than guess."
+    },
+    {
+      "topic": "Pediatric identification",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: use the designated pediatric identification procedure?",
+      "choices": [
+        "A patient withdraws permission after the materials are opened.",
+        "A caregiver answers for a child and multiple similar records appear.",
+        "A labeled tube leaks en route to the lab.",
+        "A difficult draw reaches the number-of-attempts limit in policy."
+      ],
+      "answer": "A caregiver answers for a child and multiple similar records appear.",
+      "explanation": "Caregiver input needs to be matched to the correct patient record. Use the designated pediatric identification procedure."
+    },
+    {
+      "topic": "Hand hygiene",
+      "question": "In Phlebotomy Technician practice, gloves are removed after a collection. The planned response is to perform hand hygiene and prepare safely for the next patient. What supports that decision?",
+      "choices": [
+        "Site selection can affect patient safety and sample integrity.",
+        "Prompt action reduces risk of collapse or injury.",
+        "Gloves can become contaminated and removal can transfer material.",
+        "The order timestamp and collection time serve different purposes."
+      ],
+      "answer": "Gloves can become contaminated and removal can transfer material.",
+      "explanation": "Gloves can become contaminated and removal can transfer material. Perform hand hygiene and prepare safely for the next patient."
+    },
+    {
+      "topic": "Specimen leakage",
+      "question": "In Phlebotomy Technician practice, a labeled tube leaks en route to the lab. Which topic is most directly tested by this case?",
+      "choices": [
+        "Communication about delay",
+        "Consent and refusal",
+        "Pediatric identification",
+        "Specimen leakage"
+      ],
+      "answer": "Specimen leakage",
+      "explanation": "Leakage can affect specimen safety and suitability. Use the approved exposure and rejection workflow."
+    },
+    {
+      "topic": "Hand hygiene",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: perform hand hygiene and prepare safely for the next patient?",
+      "choices": [
+        "The planned collection site is unsuitable under facility criteria.",
+        "A patient says they feel faint during a collection.",
+        "The lab needs the actual collection time for a timed assay.",
+        "Gloves are removed after a collection."
+      ],
+      "answer": "Gloves are removed after a collection.",
+      "explanation": "Gloves can become contaminated and removal can transfer material. Perform hand hygiene and prepare safely for the next patient."
+    },
+    {
+      "topic": "Collection documentation",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “The order time should be copied as the collection time.” Which principle corrects that conclusion?",
+      "choices": [
+        "An easily seen vein is always a suitable site.",
+        "A used needle may be left at the bedside until later.",
+        "The order timestamp and collection time serve different purposes.",
+        "A glove change always substitutes for hand hygiene."
+      ],
+      "answer": "The order timestamp and collection time serve different purposes.",
+      "explanation": "The order timestamp and collection time serve different purposes. Record the time at which the sample was obtained."
+    },
+    {
+      "topic": "Sharps disposal",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: activate the safety feature and dispose according to the device procedure?",
+      "choices": [
+        "A patient says they feel faint during a collection.",
+        "The planned collection site is unsuitable under facility criteria.",
+        "Gloves are removed after a collection.",
+        "A used collection needle must be discarded."
+      ],
+      "answer": "A used collection needle must be discarded.",
+      "explanation": "Safe disposal reduces exposure to used sharps. Activate the safety feature and dispose according to the device procedure."
+    },
+    {
+      "topic": "Tube additive",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “Tube appearance alone ensures the correct additive.” Which principle corrects that conclusion?",
+      "choices": [
+        "Additives affect specimen preparation and assay suitability.",
+        "A patient room number resolves a wristband discrepancy.",
+        "Order of draw is based only on which tube is closest.",
+        "A visible amount of blood means every tube is sufficiently filled."
+      ],
+      "answer": "Additives affect specimen preparation and assay suitability.",
+      "explanation": "Additives affect specimen preparation and assay suitability. Select the validated container for the ordered test."
+    },
+    {
+      "topic": "Light-sensitive specimen",
+      "question": "In Phlebotomy Technician practice, the test directory specifies light protection. The planned response is to protect the sample under the laboratory's instructions. What supports that decision?",
+      "choices": [
+        "Reliable labeling links a specimen to its collection and patient.",
+        "Validated mixing helps distribute the additive.",
+        "Hemolysis can alter some measured analyte concentrations.",
+        "Light exposure can alter some analytes."
+      ],
+      "answer": "Light exposure can alter some analytes.",
+      "explanation": "Light exposure can alter some analytes. Protect the sample under the laboratory's instructions."
+    },
+    {
+      "topic": "Collection documentation",
+      "question": "In Phlebotomy Technician practice, the lab needs the actual collection time for a timed assay. The planned response is to record the time at which the sample was obtained. What supports that decision?",
+      "choices": [
+        "Site selection can affect patient safety and sample integrity.",
+        "The order timestamp and collection time serve different purposes.",
+        "Gloves can become contaminated and removal can transfer material.",
+        "Safe disposal reduces exposure to used sharps."
+      ],
+      "answer": "The order timestamp and collection time serve different purposes.",
+      "explanation": "The order timestamp and collection time serve different purposes. Record the time at which the sample was obtained."
+    },
+    {
+      "topic": "Failed collection",
+      "question": "In Phlebotomy Technician practice, a difficult draw reaches the number-of-attempts limit in policy. Which topic is most directly tested by this case?",
+      "choices": [
+        "Communication about delay",
+        "Failed collection",
+        "Consent and refusal",
+        "Pediatric identification"
+      ],
+      "answer": "Failed collection",
+      "explanation": "Attempt limits help protect the patient and guide escalation. Stop and arrange appropriate assistance or follow-up."
+    },
+    {
+      "topic": "Tube mixing",
+      "question": "In Phlebotomy Technician practice, a tube with an additive was left upright without required mixing. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transport temperature",
+        "Collection labeling",
+        "Tube mixing",
+        "Hemolysis prevention"
+      ],
+      "answer": "Tube mixing",
+      "explanation": "Validated mixing helps distribute the additive. Follow the sample integrity and handling procedure."
+    },
+    {
+      "topic": "Pediatric identification",
+      "question": "In Phlebotomy Technician practice, a caregiver answers for a child and multiple similar records appear. Which response best addresses the issue?",
+      "choices": [
+        "Stop and arrange appropriate assistance or follow-up.",
+        "Use the designated pediatric identification procedure.",
+        "Use the approved exposure and rejection workflow.",
+        "Stop and report or document the refusal under policy."
+      ],
+      "answer": "Use the designated pediatric identification procedure.",
+      "explanation": "Caregiver input needs to be matched to the correct patient record. Use the designated pediatric identification procedure."
+    },
+    {
+      "topic": "Fainting response",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “A nearly filled tube has priority over new faintness.” Which principle corrects that conclusion?",
+      "choices": [
+        "Prompt action reduces risk of collapse or injury.",
+        "A used needle may be left at the bedside until later.",
+        "The order time should be copied as the collection time.",
+        "An easily seen vein is always a suitable site."
+      ],
+      "answer": "Prompt action reduces risk of collapse or injury.",
+      "explanation": "Prompt action reduces risk of collapse or injury. Follow the patient safety response and summon help as needed."
+    },
+    {
+      "topic": "Pediatric identification",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “A caregiver's presence makes identity verification unnecessary.” Which principle corrects that conclusion?",
+      "choices": [
+        "Caregiver input needs to be matched to the correct patient record.",
+        "Opening sterile materials commits the patient to collection.",
+        "The same collector should always continue until successful.",
+        "An intact label makes a leaking tube suitable."
+      ],
+      "answer": "Caregiver input needs to be matched to the correct patient record.",
+      "explanation": "Caregiver input needs to be matched to the correct patient record. Use the designated pediatric identification procedure."
+    },
+    {
+      "topic": "Light-sensitive specimen",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: protect the sample under the laboratory's instructions?",
+      "choices": [
+        "One of several unlabeled tubes is left beside another patient's supplies.",
+        "A sample will be tested for analytes affected by red-cell rupture.",
+        "The test directory specifies light protection.",
+        "A tube with an additive was left upright without required mixing."
+      ],
+      "answer": "The test directory specifies light protection.",
+      "explanation": "Light exposure can alter some analytes. Protect the sample under the laboratory's instructions."
+    },
+    {
+      "topic": "Specimen leakage",
+      "question": "In Phlebotomy Technician practice, a labeled tube leaks en route to the lab. The planned response is to use the approved exposure and rejection workflow. What supports that decision?",
+      "choices": [
+        "Caregiver input needs to be matched to the correct patient record.",
+        "Preparing supplies does not override the patient's decision.",
+        "Processing delays can affect certain test results.",
+        "Leakage can affect specimen safety and suitability."
+      ],
+      "answer": "Leakage can affect specimen safety and suitability.",
+      "explanation": "Leakage can affect specimen safety and suitability. Use the approved exposure and rejection workflow."
+    },
+    {
+      "topic": "Consent and refusal",
+      "question": "In Phlebotomy Technician practice, a patient withdraws permission after the materials are opened. The planned response is to stop and report or document the refusal under policy. What supports that decision?",
+      "choices": [
+        "Leakage can affect specimen safety and suitability.",
+        "Caregiver input needs to be matched to the correct patient record.",
+        "Preparing supplies does not override the patient's decision.",
+        "Processing delays can affect certain test results."
+      ],
+      "answer": "Preparing supplies does not override the patient's decision.",
+      "explanation": "Preparing supplies does not override the patient's decision. Stop and report or document the refusal under policy."
+    },
+    {
+      "topic": "Fill requirement",
+      "question": "In Phlebotomy Technician practice, an anticoagulant tube is well below its specified fill. The planned response is to check acceptance and recollection requirements. What supports that decision?",
+      "choices": [
+        "Order helps reduce additive carryover.",
+        "The specimen must be attributed to the correct individual.",
+        "Collection timing can affect usefulness of particular tests.",
+        "An incorrect sample-to-additive ratio can affect results."
+      ],
+      "answer": "An incorrect sample-to-additive ratio can affect results.",
+      "explanation": "An incorrect sample-to-additive ratio can affect results. Check acceptance and recollection requirements."
+    },
+    {
+      "topic": "Collection documentation",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: record the time at which the sample was obtained?",
+      "choices": [
+        "Gloves are removed after a collection.",
+        "The planned collection site is unsuitable under facility criteria.",
+        "A used collection needle must be discarded.",
+        "The lab needs the actual collection time for a timed assay."
+      ],
+      "answer": "The lab needs the actual collection time for a timed assay.",
+      "explanation": "The order timestamp and collection time serve different purposes. Record the time at which the sample was obtained."
+    },
+    {
+      "topic": "Fainting response",
+      "question": "In Phlebotomy Technician practice, a patient says they feel faint during a collection. Which topic is most directly tested by this case?",
+      "choices": [
+        "Collection documentation",
+        "Venipuncture site assessment",
+        "Sharps disposal",
+        "Fainting response"
+      ],
+      "answer": "Fainting response",
+      "explanation": "Prompt action reduces risk of collapse or injury. Follow the patient safety response and summon help as needed."
+    },
+    {
+      "topic": "Collection labeling",
+      "question": "In Phlebotomy Technician practice, one of several unlabeled tubes is left beside another patient's supplies. The planned response is to follow the identity and recollection procedure rather than guess. What supports that decision?",
+      "choices": [
+        "Hemolysis can alter some measured analyte concentrations.",
+        "Temperature can affect stability of selected samples.",
+        "Reliable labeling links a specimen to its collection and patient.",
+        "Light exposure can alter some analytes."
+      ],
+      "answer": "Reliable labeling links a specimen to its collection and patient.",
+      "explanation": "Reliable labeling links a specimen to its collection and patient. Follow the identity and recollection procedure rather than guess."
+    },
+    {
+      "topic": "Request clarification",
+      "question": "In Phlebotomy Technician practice, the order is unclear about a timed collection. The planned response is to clarify the timing requirement before collection. What supports that decision?",
+      "choices": [
+        "Additives affect specimen preparation and assay suitability.",
+        "The specimen must be attributed to the correct individual.",
+        "Order helps reduce additive carryover.",
+        "Collection timing can affect usefulness of particular tests."
+      ],
+      "answer": "Collection timing can affect usefulness of particular tests.",
+      "explanation": "Collection timing can affect usefulness of particular tests. Clarify the timing requirement before collection."
+    },
+    {
+      "topic": "Request clarification",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: clarify the timing requirement before collection?",
+      "choices": [
+        "Several requested tubes require different additives.",
+        "Two containers look similar but their labeled additives differ.",
+        "A wristband differs from the name on a collection request.",
+        "The order is unclear about a timed collection."
+      ],
+      "answer": "The order is unclear about a timed collection.",
+      "explanation": "Collection timing can affect usefulness of particular tests. Clarify the timing requirement before collection."
+    },
+    {
+      "topic": "Hemolysis prevention",
+      "question": "In Phlebotomy Technician practice, a sample will be tested for analytes affected by red-cell rupture. Which response best addresses the issue?",
+      "choices": [
+        "Follow the sample integrity and handling procedure.",
+        "Use the laboratory's validated transport conditions.",
+        "Protect the sample under the laboratory's instructions.",
+        "Use the validated collection and handling technique."
+      ],
+      "answer": "Use the validated collection and handling technique.",
+      "explanation": "Hemolysis can alter some measured analyte concentrations. Use the validated collection and handling technique."
+    },
+    {
+      "topic": "Request clarification",
+      "question": "In Phlebotomy Technician practice, the order is unclear about a timed collection. Which response best addresses the issue?",
+      "choices": [
+        "Stop and resolve identification under the facility procedure.",
+        "Select the validated container for the ordered test.",
+        "Use the validated order of draw for the collection type.",
+        "Clarify the timing requirement before collection."
+      ],
+      "answer": "Clarify the timing requirement before collection.",
+      "explanation": "Collection timing can affect usefulness of particular tests. Clarify the timing requirement before collection."
+    },
+    {
+      "topic": "Tube additive",
+      "question": "In Phlebotomy Technician practice, two containers look similar but their labeled additives differ. The planned response is to select the validated container for the ordered test. What supports that decision?",
+      "choices": [
+        "Additives affect specimen preparation and assay suitability.",
+        "Order helps reduce additive carryover.",
+        "An incorrect sample-to-additive ratio can affect results.",
+        "The specimen must be attributed to the correct individual."
+      ],
+      "answer": "Additives affect specimen preparation and assay suitability.",
+      "explanation": "Additives affect specimen preparation and assay suitability. Select the validated container for the ordered test."
+    },
+    {
+      "topic": "Sharps disposal",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “A used needle may be left at the bedside until later.” Which principle corrects that conclusion?",
+      "choices": [
+        "An easily seen vein is always a suitable site.",
+        "Safe disposal reduces exposure to used sharps.",
+        "A nearly filled tube has priority over new faintness.",
+        "A glove change always substitutes for hand hygiene."
+      ],
+      "answer": "Safe disposal reduces exposure to used sharps.",
+      "explanation": "Safe disposal reduces exposure to used sharps. Activate the safety feature and dispose according to the device procedure."
+    },
+    {
+      "topic": "Consent and refusal",
+      "question": "In Phlebotomy Technician practice, a patient withdraws permission after the materials are opened. Which response best addresses the issue?",
+      "choices": [
+        "Notify the lab and establish whether handling or recollection is needed.",
+        "Stop and report or document the refusal under policy.",
+        "Use the approved exposure and rejection workflow.",
+        "Use the designated pediatric identification procedure."
+      ],
+      "answer": "Stop and report or document the refusal under policy.",
+      "explanation": "Preparing supplies does not override the patient's decision. Stop and report or document the refusal under policy."
+    },
+    {
+      "topic": "Patient identification",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: stop and resolve identification under the facility procedure?",
+      "choices": [
+        "The order is unclear about a timed collection.",
+        "Several requested tubes require different additives.",
+        "An anticoagulant tube is well below its specified fill.",
+        "A wristband differs from the name on a collection request."
+      ],
+      "answer": "A wristband differs from the name on a collection request.",
+      "explanation": "The specimen must be attributed to the correct individual. Stop and resolve identification under the facility procedure."
+    },
+    {
+      "topic": "Tube mixing",
+      "question": "In Phlebotomy Technician practice, a tube with an additive was left upright without required mixing. The planned response is to follow the sample integrity and handling procedure. What supports that decision?",
+      "choices": [
+        "Reliable labeling links a specimen to its collection and patient.",
+        "Validated mixing helps distribute the additive.",
+        "Temperature can affect stability of selected samples.",
+        "Hemolysis can alter some measured analyte concentrations."
+      ],
+      "answer": "Validated mixing helps distribute the additive.",
+      "explanation": "Validated mixing helps distribute the additive. Follow the sample integrity and handling procedure."
+    },
+    {
+      "topic": "Specimen leakage",
+      "question": "In Phlebotomy Technician practice, a labeled tube leaks en route to the lab. Which response best addresses the issue?",
+      "choices": [
+        "Use the designated pediatric identification procedure.",
+        "Notify the lab and establish whether handling or recollection is needed.",
+        "Stop and report or document the refusal under policy.",
+        "Use the approved exposure and rejection workflow."
+      ],
+      "answer": "Use the approved exposure and rejection workflow.",
+      "explanation": "Leakage can affect specimen safety and suitability. Use the approved exposure and rejection workflow."
+    },
+    {
+      "topic": "Communication about delay",
+      "question": "In Phlebotomy Technician practice, courier pickup is missed for a time-sensitive sample. Which topic is most directly tested by this case?",
+      "choices": [
+        "Pediatric identification",
+        "Specimen leakage",
+        "Communication about delay",
+        "Failed collection"
+      ],
+      "answer": "Communication about delay",
+      "explanation": "Processing delays can affect certain test results. Notify the lab and establish whether handling or recollection is needed."
+    },
+    {
+      "topic": "Venipuncture site assessment",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: choose or arrange an approved alternative according to procedure?",
+      "choices": [
+        "A patient says they feel faint during a collection.",
+        "A used collection needle must be discarded.",
+        "Gloves are removed after a collection.",
+        "The planned collection site is unsuitable under facility criteria."
+      ],
+      "answer": "The planned collection site is unsuitable under facility criteria.",
+      "explanation": "Site selection can affect patient safety and sample integrity. Choose or arrange an approved alternative according to procedure."
+    },
+    {
+      "topic": "Fill requirement",
+      "question": "In Phlebotomy Technician practice, an anticoagulant tube is well below its specified fill. Which response best addresses the issue?",
+      "choices": [
+        "Stop and resolve identification under the facility procedure.",
+        "Check acceptance and recollection requirements.",
+        "Clarify the timing requirement before collection.",
+        "Use the validated order of draw for the collection type."
+      ],
+      "answer": "Check acceptance and recollection requirements.",
+      "explanation": "An incorrect sample-to-additive ratio can affect results. Check acceptance and recollection requirements."
+    },
+    {
+      "topic": "Hemolysis prevention",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: use the validated collection and handling technique?",
+      "choices": [
+        "The test directory specifies light protection.",
+        "A tube with an additive was left upright without required mixing.",
+        "A sample will be tested for analytes affected by red-cell rupture.",
+        "A request includes a specified transport temperature."
+      ],
+      "answer": "A sample will be tested for analytes affected by red-cell rupture.",
+      "explanation": "Hemolysis can alter some measured analyte concentrations. Use the validated collection and handling technique."
+    },
+    {
+      "topic": "Patient identification",
+      "question": "In Phlebotomy Technician practice, a wristband differs from the name on a collection request. Which response best addresses the issue?",
+      "choices": [
+        "Use the validated order of draw for the collection type.",
+        "Check acceptance and recollection requirements.",
+        "Clarify the timing requirement before collection.",
+        "Stop and resolve identification under the facility procedure."
+      ],
+      "answer": "Stop and resolve identification under the facility procedure.",
+      "explanation": "The specimen must be attributed to the correct individual. Stop and resolve identification under the facility procedure."
+    },
+    {
+      "topic": "Sharps disposal",
+      "question": "In Phlebotomy Technician practice, a used collection needle must be discarded. Which topic is most directly tested by this case?",
+      "choices": [
+        "Venipuncture site assessment",
+        "Sharps disposal",
+        "Fainting response",
+        "Hand hygiene"
+      ],
+      "answer": "Sharps disposal",
+      "explanation": "Safe disposal reduces exposure to used sharps. Activate the safety feature and dispose according to the device procedure."
+    },
+    {
+      "topic": "Fill requirement",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: check acceptance and recollection requirements?",
+      "choices": [
+        "Several requested tubes require different additives.",
+        "A wristband differs from the name on a collection request.",
+        "An anticoagulant tube is well below its specified fill.",
+        "The order is unclear about a timed collection."
+      ],
+      "answer": "An anticoagulant tube is well below its specified fill.",
+      "explanation": "An incorrect sample-to-additive ratio can affect results. Check acceptance and recollection requirements."
+    },
+    {
+      "topic": "Patient identification",
+      "question": "In Phlebotomy Technician practice, a wristband differs from the name on a collection request. Which topic is most directly tested by this case?",
+      "choices": [
+        "Fill requirement",
+        "Patient identification",
+        "Order of draw",
+        "Request clarification"
+      ],
+      "answer": "Patient identification",
+      "explanation": "The specimen must be attributed to the correct individual. Stop and resolve identification under the facility procedure."
+    },
+    {
+      "topic": "Sharps disposal",
+      "question": "In Phlebotomy Technician practice, a used collection needle must be discarded. Which response best addresses the issue?",
+      "choices": [
+        "Follow the patient safety response and summon help as needed.",
+        "Activate the safety feature and dispose according to the device procedure.",
+        "Choose or arrange an approved alternative according to procedure.",
+        "Perform hand hygiene and prepare safely for the next patient."
+      ],
+      "answer": "Activate the safety feature and dispose according to the device procedure.",
+      "explanation": "Safe disposal reduces exposure to used sharps. Activate the safety feature and dispose according to the device procedure."
+    },
+    {
+      "topic": "Transport temperature",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: use the laboratory's validated transport conditions?",
+      "choices": [
+        "A request includes a specified transport temperature.",
+        "One of several unlabeled tubes is left beside another patient's supplies.",
+        "A sample will be tested for analytes affected by red-cell rupture.",
+        "The test directory specifies light protection."
+      ],
+      "answer": "A request includes a specified transport temperature.",
+      "explanation": "Temperature can affect stability of selected samples. Use the laboratory's validated transport conditions."
+    },
+    {
+      "topic": "Tube mixing",
+      "question": "In Phlebotomy Technician practice, a tube with an additive was left upright without required mixing. Which response best addresses the issue?",
+      "choices": [
+        "Follow the sample integrity and handling procedure.",
+        "Use the laboratory's validated transport conditions.",
+        "Use the validated collection and handling technique.",
+        "Follow the identity and recollection procedure rather than guess."
+      ],
+      "answer": "Follow the sample integrity and handling procedure.",
+      "explanation": "Validated mixing helps distribute the additive. Follow the sample integrity and handling procedure."
+    },
+    {
+      "topic": "Fainting response",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: follow the patient safety response and summon help as needed?",
+      "choices": [
+        "The planned collection site is unsuitable under facility criteria.",
+        "A used collection needle must be discarded.",
+        "The lab needs the actual collection time for a timed assay.",
+        "A patient says they feel faint during a collection."
+      ],
+      "answer": "A patient says they feel faint during a collection.",
+      "explanation": "Prompt action reduces risk of collapse or injury. Follow the patient safety response and summon help as needed."
+    },
+    {
+      "topic": "Fill requirement",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “A visible amount of blood means every tube is sufficiently filled.” Which principle corrects that conclusion?",
+      "choices": [
+        "Order of draw is based only on which tube is closest.",
+        "A patient room number resolves a wristband discrepancy.",
+        "An incorrect sample-to-additive ratio can affect results.",
+        "A timed test can always be collected at any convenient time."
+      ],
+      "answer": "An incorrect sample-to-additive ratio can affect results.",
+      "explanation": "An incorrect sample-to-additive ratio can affect results. Check acceptance and recollection requirements."
+    },
+    {
+      "topic": "Venipuncture site assessment",
+      "question": "In Phlebotomy Technician practice, the planned collection site is unsuitable under facility criteria. Which topic is most directly tested by this case?",
+      "choices": [
+        "Hand hygiene",
+        "Venipuncture site assessment",
+        "Fainting response",
+        "Sharps disposal"
+      ],
+      "answer": "Venipuncture site assessment",
+      "explanation": "Site selection can affect patient safety and sample integrity. Choose or arrange an approved alternative according to procedure."
+    },
+    {
+      "topic": "Hemolysis prevention",
+      "question": "In Phlebotomy Technician practice, a sample will be tested for analytes affected by red-cell rupture. Which topic is most directly tested by this case?",
+      "choices": [
+        "Light-sensitive specimen",
+        "Tube mixing",
+        "Hemolysis prevention",
+        "Transport temperature"
+      ],
+      "answer": "Hemolysis prevention",
+      "explanation": "Hemolysis can alter some measured analyte concentrations. Use the validated collection and handling technique."
+    },
+    {
+      "topic": "Collection documentation",
+      "question": "In Phlebotomy Technician practice, the lab needs the actual collection time for a timed assay. Which response best addresses the issue?",
+      "choices": [
+        "Activate the safety feature and dispose according to the device procedure.",
+        "Choose or arrange an approved alternative according to procedure.",
+        "Record the time at which the sample was obtained.",
+        "Perform hand hygiene and prepare safely for the next patient."
+      ],
+      "answer": "Record the time at which the sample was obtained.",
+      "explanation": "The order timestamp and collection time serve different purposes. Record the time at which the sample was obtained."
+    },
+    {
+      "topic": "Collection labeling",
+      "question": "In Phlebotomy Technician practice, one of several unlabeled tubes is left beside another patient's supplies. Which response best addresses the issue?",
+      "choices": [
+        "Protect the sample under the laboratory's instructions.",
+        "Follow the identity and recollection procedure rather than guess.",
+        "Use the laboratory's validated transport conditions.",
+        "Use the validated collection and handling technique."
+      ],
+      "answer": "Follow the identity and recollection procedure rather than guess.",
+      "explanation": "Reliable labeling links a specimen to its collection and patient. Follow the identity and recollection procedure rather than guess."
+    },
+    {
+      "topic": "Fainting response",
+      "question": "In Phlebotomy Technician practice, a patient says they feel faint during a collection. The planned response is to follow the patient safety response and summon help as needed. What supports that decision?",
+      "choices": [
+        "The order timestamp and collection time serve different purposes.",
+        "Prompt action reduces risk of collapse or injury.",
+        "Site selection can affect patient safety and sample integrity.",
+        "Safe disposal reduces exposure to used sharps."
+      ],
+      "answer": "Prompt action reduces risk of collapse or injury.",
+      "explanation": "Prompt action reduces risk of collapse or injury. Follow the patient safety response and summon help as needed."
+    },
+    {
+      "topic": "Hand hygiene",
+      "question": "In Phlebotomy Technician practice, gloves are removed after a collection. Which response best addresses the issue?",
+      "choices": [
+        "Perform hand hygiene and prepare safely for the next patient.",
+        "Choose or arrange an approved alternative according to procedure.",
+        "Record the time at which the sample was obtained.",
+        "Follow the patient safety response and summon help as needed."
+      ],
+      "answer": "Perform hand hygiene and prepare safely for the next patient.",
+      "explanation": "Gloves can become contaminated and removal can transfer material. Perform hand hygiene and prepare safely for the next patient."
+    },
+    {
+      "topic": "Communication about delay",
+      "question": "In Phlebotomy Technician practice, courier pickup is missed for a time-sensitive sample. Which response best addresses the issue?",
+      "choices": [
+        "Notify the lab and establish whether handling or recollection is needed.",
+        "Use the designated pediatric identification procedure.",
+        "Stop and arrange appropriate assistance or follow-up.",
+        "Use the approved exposure and rejection workflow."
+      ],
+      "answer": "Notify the lab and establish whether handling or recollection is needed.",
+      "explanation": "Processing delays can affect certain test results. Notify the lab and establish whether handling or recollection is needed."
+    },
+    {
+      "topic": "Collection labeling",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: follow the identity and recollection procedure rather than guess?",
+      "choices": [
+        "A sample will be tested for analytes affected by red-cell rupture.",
+        "One of several unlabeled tubes is left beside another patient's supplies.",
+        "A request includes a specified transport temperature.",
+        "The test directory specifies light protection."
+      ],
+      "answer": "One of several unlabeled tubes is left beside another patient's supplies.",
+      "explanation": "Reliable labeling links a specimen to its collection and patient. Follow the identity and recollection procedure rather than guess."
+    },
+    {
+      "topic": "Hand hygiene",
+      "question": "In Phlebotomy Technician practice, gloves are removed after a collection. Which topic is most directly tested by this case?",
+      "choices": [
+        "Hand hygiene",
+        "Collection documentation",
+        "Venipuncture site assessment",
+        "Fainting response"
+      ],
+      "answer": "Hand hygiene",
+      "explanation": "Gloves can become contaminated and removal can transfer material. Perform hand hygiene and prepare safely for the next patient."
+    },
+    {
+      "topic": "Tube additive",
+      "question": "In Phlebotomy Technician practice, two containers look similar but their labeled additives differ. Which response best addresses the issue?",
+      "choices": [
+        "Select the validated container for the ordered test.",
+        "Stop and resolve identification under the facility procedure.",
+        "Check acceptance and recollection requirements.",
+        "Use the validated order of draw for the collection type."
+      ],
+      "answer": "Select the validated container for the ordered test.",
+      "explanation": "Additives affect specimen preparation and assay suitability. Select the validated container for the ordered test."
+    },
+    {
+      "topic": "Request clarification",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “A timed test can always be collected at any convenient time.” Which principle corrects that conclusion?",
+      "choices": [
+        "Order of draw is based only on which tube is closest.",
+        "A patient room number resolves a wristband discrepancy.",
+        "Tube appearance alone ensures the correct additive.",
+        "Collection timing can affect usefulness of particular tests."
+      ],
+      "answer": "Collection timing can affect usefulness of particular tests.",
+      "explanation": "Collection timing can affect usefulness of particular tests. Clarify the timing requirement before collection."
+    },
+    {
+      "topic": "Hemolysis prevention",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “Hemolysis has the same effect on every test.” Which principle corrects that conclusion?",
+      "choices": [
+        "Light protection is required only when the tube is transparent.",
+        "Hemolysis can alter some measured analyte concentrations.",
+        "Vigorous shaking is always the proper substitute for missed mixing.",
+        "Every specimen should be transported at room temperature."
+      ],
+      "answer": "Hemolysis can alter some measured analyte concentrations.",
+      "explanation": "Hemolysis can alter some measured analyte concentrations. Use the validated collection and handling technique."
+    },
+    {
+      "topic": "Failed collection",
+      "question": "Which observation most directly supports this follow-up in Phlebotomy Technician practice: stop and arrange appropriate assistance or follow-up?",
+      "choices": [
+        "A patient withdraws permission after the materials are opened.",
+        "Courier pickup is missed for a time-sensitive sample.",
+        "A caregiver answers for a child and multiple similar records appear.",
+        "A difficult draw reaches the number-of-attempts limit in policy."
+      ],
+      "answer": "A difficult draw reaches the number-of-attempts limit in policy.",
+      "explanation": "Attempt limits help protect the patient and guide escalation. Stop and arrange appropriate assistance or follow-up."
+    },
+    {
+      "topic": "Tube mixing",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “Vigorous shaking is always the proper substitute for missed mixing.” Which principle corrects that conclusion?",
+      "choices": [
+        "Hemolysis has the same effect on every test.",
+        "Every specimen should be transported at room temperature.",
+        "Validated mixing helps distribute the additive.",
+        "Tube position is sufficient to identify an unlabeled specimen."
+      ],
+      "answer": "Validated mixing helps distribute the additive.",
+      "explanation": "Validated mixing helps distribute the additive. Follow the sample integrity and handling procedure."
+    },
+    {
+      "topic": "Transport temperature",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “Every specimen should be transported at room temperature.” Which principle corrects that conclusion?",
+      "choices": [
+        "Temperature can affect stability of selected samples.",
+        "Tube position is sufficient to identify an unlabeled specimen.",
+        "Light protection is required only when the tube is transparent.",
+        "Hemolysis has the same effect on every test."
+      ],
+      "answer": "Temperature can affect stability of selected samples.",
+      "explanation": "Temperature can affect stability of selected samples. Use the laboratory's validated transport conditions."
+    },
+    {
+      "topic": "Order of draw",
+      "question": "In Phlebotomy Technician practice, several requested tubes require different additives. The planned response is to use the validated order of draw for the collection type. What supports that decision?",
+      "choices": [
+        "Collection timing can affect usefulness of particular tests.",
+        "An incorrect sample-to-additive ratio can affect results.",
+        "Order helps reduce additive carryover.",
+        "The specimen must be attributed to the correct individual."
+      ],
+      "answer": "Order helps reduce additive carryover.",
+      "explanation": "Order helps reduce additive carryover. Use the validated order of draw for the collection type."
+    },
+    {
+      "topic": "Tube additive",
+      "question": "In Phlebotomy Technician practice, two containers look similar but their labeled additives differ. Which topic is most directly tested by this case?",
+      "choices": [
+        "Order of draw",
+        "Fill requirement",
+        "Tube additive",
+        "Patient identification"
+      ],
+      "answer": "Tube additive",
+      "explanation": "Additives affect specimen preparation and assay suitability. Select the validated container for the ordered test."
+    },
+    {
+      "topic": "Specimen leakage",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “An intact label makes a leaking tube suitable.” Which principle corrects that conclusion?",
+      "choices": [
+        "A caregiver's presence makes identity verification unnecessary.",
+        "Opening sterile materials commits the patient to collection.",
+        "Sending a delayed sample without comment preserves its suitability.",
+        "Leakage can affect specimen safety and suitability."
+      ],
+      "answer": "Leakage can affect specimen safety and suitability.",
+      "explanation": "Leakage can affect specimen safety and suitability. Use the approved exposure and rejection workflow."
+    },
+    {
+      "topic": "Transport temperature",
+      "question": "In Phlebotomy Technician practice, a request includes a specified transport temperature. Which response best addresses the issue?",
+      "choices": [
+        "Follow the identity and recollection procedure rather than guess.",
+        "Use the validated collection and handling technique.",
+        "Protect the sample under the laboratory's instructions.",
+        "Use the laboratory's validated transport conditions."
+      ],
+      "answer": "Use the laboratory's validated transport conditions.",
+      "explanation": "Temperature can affect stability of selected samples. Use the laboratory's validated transport conditions."
+    },
+    {
+      "topic": "Request clarification",
+      "question": "In Phlebotomy Technician practice, the order is unclear about a timed collection. Which topic is most directly tested by this case?",
+      "choices": [
+        "Order of draw",
+        "Patient identification",
+        "Tube additive",
+        "Request clarification"
+      ],
+      "answer": "Request clarification",
+      "explanation": "Collection timing can affect usefulness of particular tests. Clarify the timing requirement before collection."
+    },
+    {
+      "topic": "Venipuncture site assessment",
+      "question": "In Phlebotomy Technician practice, the planned collection site is unsuitable under facility criteria. The planned response is to choose or arrange an approved alternative according to procedure. What supports that decision?",
+      "choices": [
+        "Prompt action reduces risk of collapse or injury.",
+        "Gloves can become contaminated and removal can transfer material.",
+        "Safe disposal reduces exposure to used sharps.",
+        "Site selection can affect patient safety and sample integrity."
+      ],
+      "answer": "Site selection can affect patient safety and sample integrity.",
+      "explanation": "Site selection can affect patient safety and sample integrity. Choose or arrange an approved alternative according to procedure."
+    },
+    {
+      "topic": "Consent and refusal",
+      "question": "In Phlebotomy Technician practice, a patient withdraws permission after the materials are opened. Which topic is most directly tested by this case?",
+      "choices": [
+        "Pediatric identification",
+        "Communication about delay",
+        "Consent and refusal",
+        "Specimen leakage"
+      ],
+      "answer": "Consent and refusal",
+      "explanation": "Preparing supplies does not override the patient's decision. Stop and report or document the refusal under policy."
+    },
+    {
+      "topic": "Venipuncture site assessment",
+      "question": "In Phlebotomy Technician practice, the planned collection site is unsuitable under facility criteria. Which response best addresses the issue?",
+      "choices": [
+        "Choose or arrange an approved alternative according to procedure.",
+        "Follow the patient safety response and summon help as needed.",
+        "Perform hand hygiene and prepare safely for the next patient.",
+        "Activate the safety feature and dispose according to the device procedure."
+      ],
+      "answer": "Choose or arrange an approved alternative according to procedure.",
+      "explanation": "Site selection can affect patient safety and sample integrity. Choose or arrange an approved alternative according to procedure."
+    },
+    {
+      "topic": "Hand hygiene",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “A glove change always substitutes for hand hygiene.” Which principle corrects that conclusion?",
+      "choices": [
+        "A nearly filled tube has priority over new faintness.",
+        "An easily seen vein is always a suitable site.",
+        "The order time should be copied as the collection time.",
+        "Gloves can become contaminated and removal can transfer material."
+      ],
+      "answer": "Gloves can become contaminated and removal can transfer material.",
+      "explanation": "Gloves can become contaminated and removal can transfer material. Perform hand hygiene and prepare safely for the next patient."
+    },
+    {
+      "topic": "Collection documentation",
+      "question": "In Phlebotomy Technician practice, the lab needs the actual collection time for a timed assay. Which topic is most directly tested by this case?",
+      "choices": [
+        "Venipuncture site assessment",
+        "Collection documentation",
+        "Hand hygiene",
+        "Sharps disposal"
+      ],
+      "answer": "Collection documentation",
+      "explanation": "The order timestamp and collection time serve different purposes. Record the time at which the sample was obtained."
+    },
+    {
+      "topic": "Consent and refusal",
+      "question": "A learner reviewing Phlebotomy Technician practice concludes, “Opening sterile materials commits the patient to collection.” Which principle corrects that conclusion?",
+      "choices": [
+        "Sending a delayed sample without comment preserves its suitability.",
+        "An intact label makes a leaking tube suitable.",
+        "A caregiver's presence makes identity verification unnecessary.",
+        "Preparing supplies does not override the patient's decision."
+      ],
+      "answer": "Preparing supplies does not override the patient's decision.",
+      "explanation": "Preparing supplies does not override the patient's decision. Stop and report or document the refusal under policy."
+    },
+    {
+      "topic": "Pediatric identification",
+      "question": "In Phlebotomy Technician practice, a caregiver answers for a child and multiple similar records appear. The planned response is to use the designated pediatric identification procedure. What supports that decision?",
+      "choices": [
+        "Caregiver input needs to be matched to the correct patient record.",
+        "Leakage can affect specimen safety and suitability.",
+        "Preparing supplies does not override the patient's decision.",
+        "Attempt limits help protect the patient and guide escalation."
+      ],
+      "answer": "Caregiver input needs to be matched to the correct patient record.",
+      "explanation": "Caregiver input needs to be matched to the correct patient record. Use the designated pediatric identification procedure."
+    }
+  ]
+}

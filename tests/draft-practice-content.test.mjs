@@ -1,24 +1,31 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import { healthcarePathways } from '../lib/healthcare-pathways.ts';
+import { validatePracticeBank } from '../lib/practice-bank-validation.ts';
 
-test('review-only question drafts have valid pathways, sources, and unambiguous answers', async () => {
-  const content = JSON.parse(await readFile(new URL('../content/review/group1-practice-drafts.json', import.meta.url), 'utf8'));
-  assert.equal(content.status, 'draft-awaiting-qualified-review');
-  const seen = new Set();
-  for (const bank of content.banks) {
-    assert.ok(healthcarePathways.some(path => path.label === bank.pathway), bank.pathway);
-    assert.equal(new URL(bank.outline).protocol, 'https:');
-    assert.match(bank.outline_checked, /^\d{4}-\d{2}-\d{2}$/);
-    assert.ok(bank.questions.length > 0);
-    for (const item of bank.questions) {
-      assert.ok(item.topic && item.question && item.explanation);
-      assert.equal(new Set(item.choices).size, item.choices.length);
-      assert.equal(item.choices.length, 4);
-      assert.equal(item.choices.filter(choice => choice === item.answer).length, 1);
-      assert.ok(!seen.has(item.question), item.question);
-      seen.add(item.question);
+test('every registered pathway has one complete review-only practice bank', async () => {
+  const directory = new URL('../content/review/practice-banks/', import.meta.url);
+  const files = await readdir(directory);
+  assert.deepEqual(files.sort(), healthcarePathways.map(({ id }) => `${id}.json`).sort());
+  const stems = new Set();
+  for (const { id, label } of healthcarePathways) {
+    const bank = JSON.parse(await readFile(new URL(`${id}.json`, directory), 'utf8'));
+    assert.equal(bank.pathway, label);
+    assert.equal(bank.status, 'draft-awaiting-qualified-review');
+    assert.ok(bank.references.length > 0, label);
+    for (const reference of bank.references) {
+      assert.equal(new URL(reference).protocol, 'https:', label);
+    }
+    assert.match(bank.authoring.prepared_on, /^\d{4}-\d{2}-\d{2}$/);
+    assert.deepEqual(validatePracticeBank(bank.questions), [], label);
+    const topics = new Set(bank.questions.map(({ topic }) => topic));
+    assert.ok(topics.size >= 20, `${label} needs at least 20 case topics`);
+    for (const { question } of bank.questions) {
+      const stem = question.trim().replace(/\s+/g, ' ').toLowerCase();
+      assert.ok(!stems.has(stem), `Repeated question stem: ${question}`);
+      stems.add(stem);
     }
   }
+  assert.equal(stems.size, 2500);
 });

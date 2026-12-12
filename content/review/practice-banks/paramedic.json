@@ -1,0 +1,1217 @@
+{
+  "pathway": "Paramedic",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 8,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://nremt.org/Handbooks/Paramedic/About-The-Examination"
+  ],
+  "questions": [
+    {
+      "topic": "Scene safety",
+      "question": "A responder arrives at a scene with an unknown chemical odor. What should guide the initial approach?",
+      "choices": [
+        "Stay out of the suspected hazard and request appropriate specialized resources",
+        "Enter immediately without protective assessment",
+        "Ask bystanders to investigate the source",
+        "Move the container to identify the substance"
+      ],
+      "answer": "Stay out of the suspected hazard and request appropriate specialized resources",
+      "explanation": "Responders should avoid entering an unsafe environment and follow local hazardous-material procedures."
+    },
+    {
+      "topic": "Medication safety",
+      "question": "Before administering a medication, a paramedic notices the label does not match the intended medication. What is the safest response?",
+      "choices": [
+        "Stop and resolve the discrepancy according to protocol",
+        "Administer it because the package looks familiar",
+        "Change the patient record to match the label",
+        "Ask a bystander to select the medication"
+      ],
+      "answer": "Stop and resolve the discrepancy according to protocol",
+      "explanation": "An unresolved medication discrepancy should be checked before administration using approved safeguards."
+    },
+    {
+      "topic": "Handoff",
+      "question": "A patient’s condition changes during transport. Which handoff best supports continuity?",
+      "choices": [
+        "Describe the original findings, interventions, response, and changes",
+        "Report only the original complaint",
+        "Omit changes that improved before arrival",
+        "Share the destination but not the patient’s condition"
+      ],
+      "answer": "Describe the original findings, interventions, response, and changes",
+      "explanation": "The receiving team needs the trend and response to care, not just a single observation."
+    },
+    {
+      "topic": "Patient identification",
+      "question": "A conscious patient’s stated name differs from information on the dispatch screen. What should the crew do?",
+      "choices": [
+        "Assume dispatch is always correct",
+        "Follow local identification procedures and resolve the discrepancy",
+        "Change the patient’s answer to match the screen",
+        "Skip identification because transport is short"
+      ],
+      "answer": "Follow local identification procedures and resolve the discrepancy",
+      "explanation": "A discrepancy should be resolved using approved identification and documentation procedures."
+    },
+    {
+      "topic": "Reassessment",
+      "question": "After an intervention during transport, why should the crew reassess?",
+      "choices": [
+        "To avoid communicating with the receiving team",
+        "To replace all initial assessment findings",
+        "To identify the patient’s response and changes needing further action",
+        "To guarantee that the intervention worked"
+      ],
+      "answer": "To identify the patient’s response and changes needing further action",
+      "explanation": "Reassessment helps the team detect response and changing needs within local protocols."
+    },
+    {
+      "topic": "Documentation",
+      "question": "An intervention was attempted but could not be completed. How should it be documented?",
+      "choices": [
+        "Record it as successful",
+        "Accurately record the attempt, outcome, and relevant communication under policy",
+        "Omit the attempt from the record",
+        "Ask the receiving team to guess what occurred"
+      ],
+      "answer": "Accurately record the attempt, outcome, and relevant communication under policy",
+      "explanation": "Accurate records distinguish attempted interventions from completed care."
+    },
+    {
+      "topic": "Scene communication",
+      "question": "Why should responders communicate a newly recognized scene hazard to the team?",
+      "choices": [
+        "It replaces the need for scene assessment",
+        "It automatically makes the scene safe",
+        "It is only relevant after the call ends",
+        "The team may need to change its approach to protect everyone"
+      ],
+      "answer": "The team may need to change its approach to protect everyone",
+      "explanation": "A changing hazard can affect responder and patient safety and should be communicated through local procedures."
+    },
+    {
+      "topic": "Patient assessment",
+      "question": "A patient gives a history that conflicts with an earlier report. What is the best general response?",
+      "choices": [
+        "Choose the earlier report without asking",
+        "Clarify the discrepancy and communicate relevant uncertainty",
+        "Remove both accounts from documentation",
+        "Assume the patient is intentionally misleading the crew"
+      ],
+      "answer": "Clarify the discrepancy and communicate relevant uncertainty",
+      "explanation": "Clarification and accurate documentation help the receiving team understand what is known and uncertain."
+    },
+    {
+      "topic": "Agitated patient communication",
+      "question": "In Paramedic practice, several responders give conflicting instructions to a distressed patient. Which response best addresses the issue?",
+      "choices": [
+        "Reassess destination and communicate through the regional protocol.",
+        "Separate the item and follow the approved reprocessing procedure.",
+        "Coordinate a calm lead communicator when safe.",
+        "Reconcile the discrepancy with the care teams and document the verified plan."
+      ],
+      "answer": "Coordinate a calm lead communicator when safe.",
+      "explanation": "Clear consistent communication can reduce confusion during assessment. Coordinate a calm lead communicator when safe."
+    },
+    {
+      "topic": "Destination decision",
+      "question": "In Paramedic practice, patient needs change during transport and the initial destination may lack a required capability. Which topic is most directly tested by this case?",
+      "choices": [
+        "Contamination control",
+        "Equipment check",
+        "Interfacility handoff",
+        "Destination decision"
+      ],
+      "answer": "Destination decision",
+      "explanation": "Patient needs and destination capability both affect transport decisions. Reassess destination and communicate through the regional protocol."
+    },
+    {
+      "topic": "Contamination control",
+      "question": "In Paramedic practice, a reusable item goes back onto a clean shelf after patient use before processing. Which response best addresses the issue?",
+      "choices": [
+        "Coordinate a calm lead communicator when safe.",
+        "Reassess destination and communicate through the regional protocol.",
+        "Separate the item and follow the approved reprocessing procedure.",
+        "Check readiness and compatibility before relying on the backup."
+      ],
+      "answer": "Separate the item and follow the approved reprocessing procedure.",
+      "explanation": "Mixing used and clean supplies creates a cross-contamination risk. Separate the item and follow the approved reprocessing procedure."
+    },
+    {
+      "topic": "Trauma handoff",
+      "question": "In Paramedic practice, the receiving team needs a concise account of injuries and response during transport. Which response best addresses the issue?",
+      "choices": [
+        "Check electrode placement and repeat acquisition when appropriate.",
+        "Assess the patient and check electrodes and signal quality.",
+        "Confirm the concentration and intended dose under protocol before administration.",
+        "Give a structured report including findings, interventions, and changes."
+      ],
+      "answer": "Give a structured report including findings, interventions, and changes.",
+      "explanation": "A structured handoff supports continuity during transfer of responsibility. Give a structured report including findings, interventions, and changes."
+    },
+    {
+      "topic": "Stroke timeline",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: clarify both times and relay last known well distinctly?",
+      "choices": [
+        "A witness describes when a patient was found but another knows when they last appeared well.",
+        "A small child is distressed by repeated attempts to obtain observations.",
+        "A longer transport is expected and the current cylinder has limited supply.",
+        "A patient with altered behavior has a reading inconsistent with the clinical picture."
+      ],
+      "answer": "A witness describes when a patient was found but another knows when they last appeared well.",
+      "explanation": "Discovery time and last known well describe different points in the timeline. Clarify both times and relay last known well distinctly."
+    },
+    {
+      "topic": "Oxygen supply",
+      "question": "In Paramedic practice, a longer transport is expected and the current cylinder has limited supply. Which topic is most directly tested by this case?",
+      "choices": [
+        "Pediatric assessment",
+        "Oxygen supply",
+        "Stroke timeline",
+        "Communicating refusal"
+      ],
+      "answer": "Oxygen supply",
+      "explanation": "Expected transport demand can exceed what the cylinder provides. Confirm the available supply and backup before departure."
+    },
+    {
+      "topic": "Equipment check",
+      "question": "A learner reviewing Paramedic practice concludes, “A device inventory count establishes operational readiness.” Which principle corrects that conclusion?",
+      "choices": [
+        "The transport team should silently follow whichever note was printed last.",
+        "An item is ready to use whenever no soil is visible.",
+        "Availability of a device does not establish that it can be used.",
+        "More simultaneous instructions always improve comprehension."
+      ],
+      "answer": "Availability of a device does not establish that it can be used.",
+      "explanation": "Availability of a device does not establish that it can be used. Check readiness and compatibility before relying on the backup."
+    },
+    {
+      "topic": "Communicating refusal",
+      "question": "A learner reviewing Paramedic practice concludes, “A signature alone establishes understanding and capacity.” Which principle corrects that conclusion?",
+      "choices": [
+        "An unempty gauge confirms an adequate supply for every transport.",
+        "An isolated reading resolves all causes of altered behavior.",
+        "Patient decisions and related communication need context in the record.",
+        "Adult communication techniques always give the most reliable pediatric findings."
+      ],
+      "answer": "Patient decisions and related communication need context in the record.",
+      "explanation": "Patient decisions and related communication need context in the record. Follow refusal procedures and document the assessment and discussion."
+    },
+    {
+      "topic": "Interfacility handoff",
+      "question": "In Paramedic practice, the transport record and sending team give different details about ongoing support. Which topic is most directly tested by this case?",
+      "choices": [
+        "Equipment check",
+        "Destination decision",
+        "Agitated patient communication",
+        "Interfacility handoff"
+      ],
+      "answer": "Interfacility handoff",
+      "explanation": "Accurate continuity information matters when responsibility changes. Reconcile the discrepancy with the care teams and document the verified plan."
+    },
+    {
+      "topic": "Waveform capnography",
+      "question": "A learner reviewing Paramedic practice concludes, “A waveform change can safely be attributed to equipment alone.” Which principle corrects that conclusion?",
+      "choices": [
+        "The original dispatch description determines that the scene remains safe.",
+        "Documented insertion establishes ongoing ventilation.",
+        "A complete narrative must be collected before reassessing threats.",
+        "A waveform change may reflect a patient, airway, or equipment change."
+      ],
+      "answer": "A waveform change may reflect a patient, airway, or equipment change.",
+      "explanation": "A waveform change may reflect a patient, airway, or equipment change. Evaluate the patient and the monitoring setup."
+    },
+    {
+      "topic": "Scene size-up",
+      "question": "In Paramedic practice, the crew notices a new hazard on the planned approach route after dispatch. Which topic is most directly tested by this case?",
+      "choices": [
+        "Scene size-up",
+        "Perfusion trends",
+        "Waveform capnography",
+        "Ventilation assessment"
+      ],
+      "answer": "Scene size-up",
+      "explanation": "Scene safety can change between dispatch and patient contact. Reassess the approach and communicate the hazard before continuing."
+    },
+    {
+      "topic": "ECG artifact",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: assess the patient and check electrodes and signal quality?",
+      "choices": [
+        "A label concentration is unfamiliar compared with the usual stock.",
+        "Two comparable ECGs differ after an electrode shifts position.",
+        "A tracing becomes noisy while the vehicle is moving and the patient status is unchanged.",
+        "The receiving team needs a concise account of injuries and response during transport."
+      ],
+      "answer": "A tracing becomes noisy while the vehicle is moving and the patient status is unchanged.",
+      "explanation": "Motion and electrode issues can distort an ECG tracing. Assess the patient and check electrodes and signal quality."
+    },
+    {
+      "topic": "Twelve-lead acquisition",
+      "question": "In Paramedic practice, two comparable ECGs differ after an electrode shifts position. Which response best addresses the issue?",
+      "choices": [
+        "Confirm the concentration and intended dose under protocol before administration.",
+        "Clarify the record and document the actual known events.",
+        "Check electrode placement and repeat acquisition when appropriate.",
+        "Assess the patient and check electrodes and signal quality."
+      ],
+      "answer": "Check electrode placement and repeat acquisition when appropriate.",
+      "explanation": "Placement differences can change waveform appearance. Check electrode placement and repeat acquisition when appropriate."
+    },
+    {
+      "topic": "Scene size-up",
+      "question": "In Paramedic practice, the crew notices a new hazard on the planned approach route after dispatch. Which response best addresses the issue?",
+      "choices": [
+        "Assess ventilation and verify equipment under protocol.",
+        "Reassess the approach and communicate the hazard before continuing.",
+        "Evaluate the patient and the monitoring setup.",
+        "Compare serial findings and communicate the trend."
+      ],
+      "answer": "Reassess the approach and communicate the hazard before continuing.",
+      "explanation": "Scene safety can change between dispatch and patient contact. Reassess the approach and communicate the hazard before continuing."
+    },
+    {
+      "topic": "Contamination control",
+      "question": "In Paramedic practice, a reusable item goes back onto a clean shelf after patient use before processing. The planned response is to separate the item and follow the approved reprocessing procedure. What supports that decision?",
+      "choices": [
+        "Availability of a device does not establish that it can be used.",
+        "Clear consistent communication can reduce confusion during assessment.",
+        "Mixing used and clean supplies creates a cross-contamination risk.",
+        "Patient needs and destination capability both affect transport decisions."
+      ],
+      "answer": "Mixing used and clean supplies creates a cross-contamination risk.",
+      "explanation": "Mixing used and clean supplies creates a cross-contamination risk. Separate the item and follow the approved reprocessing procedure."
+    },
+    {
+      "topic": "Trauma handoff",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: give a structured report including findings, interventions, and changes?",
+      "choices": [
+        "A label concentration is unfamiliar compared with the usual stock.",
+        "The receiving team needs a concise account of injuries and response during transport.",
+        "Two comparable ECGs differ after an electrode shifts position.",
+        "A tracing becomes noisy while the vehicle is moving and the patient status is unchanged."
+      ],
+      "answer": "The receiving team needs a concise account of injuries and response during transport.",
+      "explanation": "A structured handoff supports continuity during transfer of responsibility. Give a structured report including findings, interventions, and changes."
+    },
+    {
+      "topic": "Perfusion trends",
+      "question": "In Paramedic practice, repeated observations change after the patient is moved to the ambulance. Which topic is most directly tested by this case?",
+      "choices": [
+        "Waveform capnography",
+        "Primary survey",
+        "Ventilation assessment",
+        "Perfusion trends"
+      ],
+      "answer": "Perfusion trends",
+      "explanation": "Perfusion can change over time and across phases of care. Compare serial findings and communicate the trend."
+    },
+    {
+      "topic": "Ventilation assessment",
+      "question": "In Paramedic practice, the airway device remains in place but breath movement suddenly becomes difficult to observe. The planned response is to assess ventilation and verify equipment under protocol. What supports that decision?",
+      "choices": [
+        "An airway device in position does not guarantee ventilation.",
+        "A waveform change may reflect a patient, airway, or equipment change.",
+        "Scene safety can change between dispatch and patient contact.",
+        "Perfusion can change over time and across phases of care."
+      ],
+      "answer": "An airway device in position does not guarantee ventilation.",
+      "explanation": "An airway device in position does not guarantee ventilation. Assess ventilation and verify equipment under protocol."
+    },
+    {
+      "topic": "Destination decision",
+      "question": "A learner reviewing Paramedic practice concludes, “A selected destination can never be reconsidered.” Which principle corrects that conclusion?",
+      "choices": [
+        "Patient needs and destination capability both affect transport decisions.",
+        "An item is ready to use whenever no soil is visible.",
+        "A device inventory count establishes operational readiness.",
+        "The transport team should silently follow whichever note was printed last."
+      ],
+      "answer": "Patient needs and destination capability both affect transport decisions.",
+      "explanation": "Patient needs and destination capability both affect transport decisions. Reassess destination and communicate through the regional protocol."
+    },
+    {
+      "topic": "Primary survey",
+      "question": "In Paramedic practice, a new immediate threat is observed while a detailed history is underway. Which topic is most directly tested by this case?",
+      "choices": [
+        "Primary survey",
+        "Waveform capnography",
+        "Ventilation assessment",
+        "Perfusion trends"
+      ],
+      "answer": "Primary survey",
+      "explanation": "New primary survey findings can change the order of care. Return attention to immediate threats and reassess priorities."
+    },
+    {
+      "topic": "Equipment check",
+      "question": "In Paramedic practice, the spare device is present but the team has not verified compatible supplies. Which response best addresses the issue?",
+      "choices": [
+        "Check readiness and compatibility before relying on the backup.",
+        "Coordinate a calm lead communicator when safe.",
+        "Reconcile the discrepancy with the care teams and document the verified plan.",
+        "Separate the item and follow the approved reprocessing procedure."
+      ],
+      "answer": "Check readiness and compatibility before relying on the backup.",
+      "explanation": "Availability of a device does not establish that it can be used. Check readiness and compatibility before relying on the backup."
+    },
+    {
+      "topic": "Primary survey",
+      "question": "A learner reviewing Paramedic practice concludes, “A complete narrative must be collected before reassessing threats.” Which principle corrects that conclusion?",
+      "choices": [
+        "The earliest set of observations overrides later findings.",
+        "New primary survey findings can change the order of care.",
+        "A waveform change can safely be attributed to equipment alone.",
+        "Documented insertion establishes ongoing ventilation."
+      ],
+      "answer": "New primary survey findings can change the order of care.",
+      "explanation": "New primary survey findings can change the order of care. Return attention to immediate threats and reassess priorities."
+    },
+    {
+      "topic": "Perfusion trends",
+      "question": "A learner reviewing Paramedic practice concludes, “The earliest set of observations overrides later findings.” Which principle corrects that conclusion?",
+      "choices": [
+        "Perfusion can change over time and across phases of care.",
+        "Documented insertion establishes ongoing ventilation.",
+        "A complete narrative must be collected before reassessing threats.",
+        "A waveform change can safely be attributed to equipment alone."
+      ],
+      "answer": "Perfusion can change over time and across phases of care.",
+      "explanation": "Perfusion can change over time and across phases of care. Compare serial findings and communicate the trend."
+    },
+    {
+      "topic": "Twelve-lead acquisition",
+      "question": "In Paramedic practice, two comparable ECGs differ after an electrode shifts position. Which topic is most directly tested by this case?",
+      "choices": [
+        "ECG artifact",
+        "Twelve-lead acquisition",
+        "Medication documentation",
+        "Medication verification"
+      ],
+      "answer": "Twelve-lead acquisition",
+      "explanation": "Placement differences can change waveform appearance. Check electrode placement and repeat acquisition when appropriate."
+    },
+    {
+      "topic": "Scene size-up",
+      "question": "A learner reviewing Paramedic practice concludes, “The original dispatch description determines that the scene remains safe.” Which principle corrects that conclusion?",
+      "choices": [
+        "The earliest set of observations overrides later findings.",
+        "Scene safety can change between dispatch and patient contact.",
+        "Documented insertion establishes ongoing ventilation.",
+        "A waveform change can safely be attributed to equipment alone."
+      ],
+      "answer": "Scene safety can change between dispatch and patient contact.",
+      "explanation": "Scene safety can change between dispatch and patient contact. Reassess the approach and communicate the hazard before continuing."
+    },
+    {
+      "topic": "Medication documentation",
+      "question": "In Paramedic practice, a dose is prepared but administration is interrupted and uncertain. Which topic is most directly tested by this case?",
+      "choices": [
+        "Trauma handoff",
+        "Twelve-lead acquisition",
+        "Medication verification",
+        "Medication documentation"
+      ],
+      "answer": "Medication documentation",
+      "explanation": "An uncertain dose requires accurate communication to prevent repeat dosing errors. Clarify the record and document the actual known events."
+    },
+    {
+      "topic": "Trauma handoff",
+      "question": "A learner reviewing Paramedic practice concludes, “Listing only the suspected mechanism gives a complete clinical handoff.” Which principle corrects that conclusion?",
+      "choices": [
+        "A structured handoff supports continuity during transfer of responsibility.",
+        "Lead position is irrelevant to comparing serial tracings.",
+        "Existing familiarity with the medication name makes concentration checking optional.",
+        "Every new deflection during transport is a rhythm change."
+      ],
+      "answer": "A structured handoff supports continuity during transfer of responsibility.",
+      "explanation": "A structured handoff supports continuity during transfer of responsibility. Give a structured report including findings, interventions, and changes."
+    },
+    {
+      "topic": "ECG artifact",
+      "question": "In Paramedic practice, a tracing becomes noisy while the vehicle is moving and the patient status is unchanged. The planned response is to assess the patient and check electrodes and signal quality. What supports that decision?",
+      "choices": [
+        "Motion and electrode issues can distort an ECG tracing.",
+        "Placement differences can change waveform appearance.",
+        "A structured handoff supports continuity during transfer of responsibility.",
+        "Drug name alone does not determine the volume required."
+      ],
+      "answer": "Motion and electrode issues can distort an ECG tracing.",
+      "explanation": "Motion and electrode issues can distort an ECG tracing. Assess the patient and check electrodes and signal quality."
+    },
+    {
+      "topic": "Blood glucose context",
+      "question": "In Paramedic practice, a patient with altered behavior has a reading inconsistent with the clinical picture. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oxygen supply",
+        "Communicating refusal",
+        "Stroke timeline",
+        "Blood glucose context"
+      ],
+      "answer": "Blood glucose context",
+      "explanation": "A measurement can be affected by sampling or device issues and needs context. Reassess the patient and verify the result under the measurement protocol."
+    },
+    {
+      "topic": "Oxygen supply",
+      "question": "In Paramedic practice, a longer transport is expected and the current cylinder has limited supply. Which response best addresses the issue?",
+      "choices": [
+        "Use an age-appropriate approach while continuing necessary assessment.",
+        "Confirm the available supply and backup before departure.",
+        "Follow refusal procedures and document the assessment and discussion.",
+        "Clarify both times and relay last known well distinctly."
+      ],
+      "answer": "Confirm the available supply and backup before departure.",
+      "explanation": "Expected transport demand can exceed what the cylinder provides. Confirm the available supply and backup before departure."
+    },
+    {
+      "topic": "Twelve-lead acquisition",
+      "question": "A learner reviewing Paramedic practice concludes, “Lead position is irrelevant to comparing serial tracings.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every new deflection during transport is a rhythm change.",
+        "A prepared dose should be charted as administered automatically.",
+        "Placement differences can change waveform appearance.",
+        "Existing familiarity with the medication name makes concentration checking optional."
+      ],
+      "answer": "Placement differences can change waveform appearance.",
+      "explanation": "Placement differences can change waveform appearance. Check electrode placement and repeat acquisition when appropriate."
+    },
+    {
+      "topic": "ECG artifact",
+      "question": "A learner reviewing Paramedic practice concludes, “Every new deflection during transport is a rhythm change.” Which principle corrects that conclusion?",
+      "choices": [
+        "Lead position is irrelevant to comparing serial tracings.",
+        "Existing familiarity with the medication name makes concentration checking optional.",
+        "Motion and electrode issues can distort an ECG tracing.",
+        "Listing only the suspected mechanism gives a complete clinical handoff."
+      ],
+      "answer": "Motion and electrode issues can distort an ECG tracing.",
+      "explanation": "Motion and electrode issues can distort an ECG tracing. Assess the patient and check electrodes and signal quality."
+    },
+    {
+      "topic": "Equipment check",
+      "question": "In Paramedic practice, the spare device is present but the team has not verified compatible supplies. Which topic is most directly tested by this case?",
+      "choices": [
+        "Agitated patient communication",
+        "Interfacility handoff",
+        "Equipment check",
+        "Contamination control"
+      ],
+      "answer": "Equipment check",
+      "explanation": "Availability of a device does not establish that it can be used. Check readiness and compatibility before relying on the backup."
+    },
+    {
+      "topic": "Pediatric assessment",
+      "question": "A learner reviewing Paramedic practice concludes, “Adult communication techniques always give the most reliable pediatric findings.” Which principle corrects that conclusion?",
+      "choices": [
+        "Development and distress affect how pediatric assessment can be performed.",
+        "Discovery time always equals symptom onset.",
+        "An unempty gauge confirms an adequate supply for every transport.",
+        "An isolated reading resolves all causes of altered behavior."
+      ],
+      "answer": "Development and distress affect how pediatric assessment can be performed.",
+      "explanation": "Development and distress affect how pediatric assessment can be performed. Use an age-appropriate approach while continuing necessary assessment."
+    },
+    {
+      "topic": "Agitated patient communication",
+      "question": "In Paramedic practice, several responders give conflicting instructions to a distressed patient. Which topic is most directly tested by this case?",
+      "choices": [
+        "Destination decision",
+        "Contamination control",
+        "Interfacility handoff",
+        "Agitated patient communication"
+      ],
+      "answer": "Agitated patient communication",
+      "explanation": "Clear consistent communication can reduce confusion during assessment. Coordinate a calm lead communicator when safe."
+    },
+    {
+      "topic": "Ventilation assessment",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: assess ventilation and verify equipment under protocol?",
+      "choices": [
+        "The continuous exhaled carbon dioxide waveform changes during movement.",
+        "Repeated observations change after the patient is moved to the ambulance.",
+        "The crew notices a new hazard on the planned approach route after dispatch.",
+        "The airway device remains in place but breath movement suddenly becomes difficult to observe."
+      ],
+      "answer": "The airway device remains in place but breath movement suddenly becomes difficult to observe.",
+      "explanation": "An airway device in position does not guarantee ventilation. Assess ventilation and verify equipment under protocol."
+    },
+    {
+      "topic": "Ventilation assessment",
+      "question": "In Paramedic practice, the airway device remains in place but breath movement suddenly becomes difficult to observe. Which response best addresses the issue?",
+      "choices": [
+        "Assess ventilation and verify equipment under protocol.",
+        "Reassess the approach and communicate the hazard before continuing.",
+        "Compare serial findings and communicate the trend.",
+        "Evaluate the patient and the monitoring setup."
+      ],
+      "answer": "Assess ventilation and verify equipment under protocol.",
+      "explanation": "An airway device in position does not guarantee ventilation. Assess ventilation and verify equipment under protocol."
+    },
+    {
+      "topic": "Waveform capnography",
+      "question": "In Paramedic practice, the continuous exhaled carbon dioxide waveform changes during movement. The planned response is to evaluate the patient and the monitoring setup. What supports that decision?",
+      "choices": [
+        "A waveform change may reflect a patient, airway, or equipment change.",
+        "Scene safety can change between dispatch and patient contact.",
+        "An airway device in position does not guarantee ventilation.",
+        "New primary survey findings can change the order of care."
+      ],
+      "answer": "A waveform change may reflect a patient, airway, or equipment change.",
+      "explanation": "A waveform change may reflect a patient, airway, or equipment change. Evaluate the patient and the monitoring setup."
+    },
+    {
+      "topic": "Stroke timeline",
+      "question": "In Paramedic practice, a witness describes when a patient was found but another knows when they last appeared well. Which response best addresses the issue?",
+      "choices": [
+        "Confirm the available supply and backup before departure.",
+        "Use an age-appropriate approach while continuing necessary assessment.",
+        "Clarify both times and relay last known well distinctly.",
+        "Reassess the patient and verify the result under the measurement protocol."
+      ],
+      "answer": "Clarify both times and relay last known well distinctly.",
+      "explanation": "Discovery time and last known well describe different points in the timeline. Clarify both times and relay last known well distinctly."
+    },
+    {
+      "topic": "Twelve-lead acquisition",
+      "question": "In Paramedic practice, two comparable ECGs differ after an electrode shifts position. The planned response is to check electrode placement and repeat acquisition when appropriate. What supports that decision?",
+      "choices": [
+        "Placement differences can change waveform appearance.",
+        "An uncertain dose requires accurate communication to prevent repeat dosing errors.",
+        "Drug name alone does not determine the volume required.",
+        "Motion and electrode issues can distort an ECG tracing."
+      ],
+      "answer": "Placement differences can change waveform appearance.",
+      "explanation": "Placement differences can change waveform appearance. Check electrode placement and repeat acquisition when appropriate."
+    },
+    {
+      "topic": "Ventilation assessment",
+      "question": "In Paramedic practice, the airway device remains in place but breath movement suddenly becomes difficult to observe. Which topic is most directly tested by this case?",
+      "choices": [
+        "Ventilation assessment",
+        "Waveform capnography",
+        "Perfusion trends",
+        "Scene size-up"
+      ],
+      "answer": "Ventilation assessment",
+      "explanation": "An airway device in position does not guarantee ventilation. Assess ventilation and verify equipment under protocol."
+    },
+    {
+      "topic": "Primary survey",
+      "question": "In Paramedic practice, a new immediate threat is observed while a detailed history is underway. Which response best addresses the issue?",
+      "choices": [
+        "Evaluate the patient and the monitoring setup.",
+        "Compare serial findings and communicate the trend.",
+        "Return attention to immediate threats and reassess priorities.",
+        "Assess ventilation and verify equipment under protocol."
+      ],
+      "answer": "Return attention to immediate threats and reassess priorities.",
+      "explanation": "New primary survey findings can change the order of care. Return attention to immediate threats and reassess priorities."
+    },
+    {
+      "topic": "ECG artifact",
+      "question": "In Paramedic practice, a tracing becomes noisy while the vehicle is moving and the patient status is unchanged. Which topic is most directly tested by this case?",
+      "choices": [
+        "Trauma handoff",
+        "Twelve-lead acquisition",
+        "Medication verification",
+        "ECG artifact"
+      ],
+      "answer": "ECG artifact",
+      "explanation": "Motion and electrode issues can distort an ECG tracing. Assess the patient and check electrodes and signal quality."
+    },
+    {
+      "topic": "Primary survey",
+      "question": "In Paramedic practice, a new immediate threat is observed while a detailed history is underway. The planned response is to return attention to immediate threats and reassess priorities. What supports that decision?",
+      "choices": [
+        "A waveform change may reflect a patient, airway, or equipment change.",
+        "New primary survey findings can change the order of care.",
+        "An airway device in position does not guarantee ventilation.",
+        "Perfusion can change over time and across phases of care."
+      ],
+      "answer": "New primary survey findings can change the order of care.",
+      "explanation": "New primary survey findings can change the order of care. Return attention to immediate threats and reassess priorities."
+    },
+    {
+      "topic": "Pediatric assessment",
+      "question": "In Paramedic practice, a small child is distressed by repeated attempts to obtain observations. The planned response is to use an age-appropriate approach while continuing necessary assessment. What supports that decision?",
+      "choices": [
+        "Expected transport demand can exceed what the cylinder provides.",
+        "Discovery time and last known well describe different points in the timeline.",
+        "A measurement can be affected by sampling or device issues and needs context.",
+        "Development and distress affect how pediatric assessment can be performed."
+      ],
+      "answer": "Development and distress affect how pediatric assessment can be performed.",
+      "explanation": "Development and distress affect how pediatric assessment can be performed. Use an age-appropriate approach while continuing necessary assessment."
+    },
+    {
+      "topic": "Pediatric assessment",
+      "question": "In Paramedic practice, a small child is distressed by repeated attempts to obtain observations. Which topic is most directly tested by this case?",
+      "choices": [
+        "Blood glucose context",
+        "Stroke timeline",
+        "Oxygen supply",
+        "Pediatric assessment"
+      ],
+      "answer": "Pediatric assessment",
+      "explanation": "Development and distress affect how pediatric assessment can be performed. Use an age-appropriate approach while continuing necessary assessment."
+    },
+    {
+      "topic": "Perfusion trends",
+      "question": "In Paramedic practice, repeated observations change after the patient is moved to the ambulance. The planned response is to compare serial findings and communicate the trend. What supports that decision?",
+      "choices": [
+        "A waveform change may reflect a patient, airway, or equipment change.",
+        "An airway device in position does not guarantee ventilation.",
+        "New primary survey findings can change the order of care.",
+        "Perfusion can change over time and across phases of care."
+      ],
+      "answer": "Perfusion can change over time and across phases of care.",
+      "explanation": "Perfusion can change over time and across phases of care. Compare serial findings and communicate the trend."
+    },
+    {
+      "topic": "Oxygen supply",
+      "question": "In Paramedic practice, a longer transport is expected and the current cylinder has limited supply. The planned response is to confirm the available supply and backup before departure. What supports that decision?",
+      "choices": [
+        "Development and distress affect how pediatric assessment can be performed.",
+        "Patient decisions and related communication need context in the record.",
+        "Discovery time and last known well describe different points in the timeline.",
+        "Expected transport demand can exceed what the cylinder provides."
+      ],
+      "answer": "Expected transport demand can exceed what the cylinder provides.",
+      "explanation": "Expected transport demand can exceed what the cylinder provides. Confirm the available supply and backup before departure."
+    },
+    {
+      "topic": "Communicating refusal",
+      "question": "In Paramedic practice, an adult declines transport and important risks are still unclear to the crew. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oxygen supply",
+        "Communicating refusal",
+        "Blood glucose context",
+        "Pediatric assessment"
+      ],
+      "answer": "Communicating refusal",
+      "explanation": "Patient decisions and related communication need context in the record. Follow refusal procedures and document the assessment and discussion."
+    },
+    {
+      "topic": "Perfusion trends",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: compare serial findings and communicate the trend?",
+      "choices": [
+        "A new immediate threat is observed while a detailed history is underway.",
+        "The airway device remains in place but breath movement suddenly becomes difficult to observe.",
+        "The continuous exhaled carbon dioxide waveform changes during movement.",
+        "Repeated observations change after the patient is moved to the ambulance."
+      ],
+      "answer": "Repeated observations change after the patient is moved to the ambulance.",
+      "explanation": "Perfusion can change over time and across phases of care. Compare serial findings and communicate the trend."
+    },
+    {
+      "topic": "Medication documentation",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: clarify the record and document the actual known events?",
+      "choices": [
+        "A dose is prepared but administration is interrupted and uncertain.",
+        "A label concentration is unfamiliar compared with the usual stock.",
+        "The receiving team needs a concise account of injuries and response during transport.",
+        "Two comparable ECGs differ after an electrode shifts position."
+      ],
+      "answer": "A dose is prepared but administration is interrupted and uncertain.",
+      "explanation": "An uncertain dose requires accurate communication to prevent repeat dosing errors. Clarify the record and document the actual known events."
+    },
+    {
+      "topic": "Waveform capnography",
+      "question": "In Paramedic practice, the continuous exhaled carbon dioxide waveform changes during movement. Which topic is most directly tested by this case?",
+      "choices": [
+        "Ventilation assessment",
+        "Scene size-up",
+        "Waveform capnography",
+        "Primary survey"
+      ],
+      "answer": "Waveform capnography",
+      "explanation": "A waveform change may reflect a patient, airway, or equipment change. Evaluate the patient and the monitoring setup."
+    },
+    {
+      "topic": "Blood glucose context",
+      "question": "In Paramedic practice, a patient with altered behavior has a reading inconsistent with the clinical picture. Which response best addresses the issue?",
+      "choices": [
+        "Confirm the available supply and backup before departure.",
+        "Clarify both times and relay last known well distinctly.",
+        "Reassess the patient and verify the result under the measurement protocol.",
+        "Follow refusal procedures and document the assessment and discussion."
+      ],
+      "answer": "Reassess the patient and verify the result under the measurement protocol.",
+      "explanation": "A measurement can be affected by sampling or device issues and needs context. Reassess the patient and verify the result under the measurement protocol."
+    },
+    {
+      "topic": "Medication documentation",
+      "question": "In Paramedic practice, a dose is prepared but administration is interrupted and uncertain. Which response best addresses the issue?",
+      "choices": [
+        "Confirm the concentration and intended dose under protocol before administration.",
+        "Check electrode placement and repeat acquisition when appropriate.",
+        "Give a structured report including findings, interventions, and changes.",
+        "Clarify the record and document the actual known events."
+      ],
+      "answer": "Clarify the record and document the actual known events.",
+      "explanation": "An uncertain dose requires accurate communication to prevent repeat dosing errors. Clarify the record and document the actual known events."
+    },
+    {
+      "topic": "Oxygen supply",
+      "question": "A learner reviewing Paramedic practice concludes, “An unempty gauge confirms an adequate supply for every transport.” Which principle corrects that conclusion?",
+      "choices": [
+        "A signature alone establishes understanding and capacity.",
+        "Expected transport demand can exceed what the cylinder provides.",
+        "Discovery time always equals symptom onset.",
+        "Adult communication techniques always give the most reliable pediatric findings."
+      ],
+      "answer": "Expected transport demand can exceed what the cylinder provides.",
+      "explanation": "Expected transport demand can exceed what the cylinder provides. Confirm the available supply and backup before departure."
+    },
+    {
+      "topic": "Stroke timeline",
+      "question": "A learner reviewing Paramedic practice concludes, “Discovery time always equals symptom onset.” Which principle corrects that conclusion?",
+      "choices": [
+        "Discovery time and last known well describe different points in the timeline.",
+        "An unempty gauge confirms an adequate supply for every transport.",
+        "Adult communication techniques always give the most reliable pediatric findings.",
+        "An isolated reading resolves all causes of altered behavior."
+      ],
+      "answer": "Discovery time and last known well describe different points in the timeline.",
+      "explanation": "Discovery time and last known well describe different points in the timeline. Clarify both times and relay last known well distinctly."
+    },
+    {
+      "topic": "Interfacility handoff",
+      "question": "In Paramedic practice, the transport record and sending team give different details about ongoing support. Which response best addresses the issue?",
+      "choices": [
+        "Reassess destination and communicate through the regional protocol.",
+        "Coordinate a calm lead communicator when safe.",
+        "Check readiness and compatibility before relying on the backup.",
+        "Reconcile the discrepancy with the care teams and document the verified plan."
+      ],
+      "answer": "Reconcile the discrepancy with the care teams and document the verified plan.",
+      "explanation": "Accurate continuity information matters when responsibility changes. Reconcile the discrepancy with the care teams and document the verified plan."
+    },
+    {
+      "topic": "Medication documentation",
+      "question": "A learner reviewing Paramedic practice concludes, “A prepared dose should be charted as administered automatically.” Which principle corrects that conclusion?",
+      "choices": [
+        "Existing familiarity with the medication name makes concentration checking optional.",
+        "Listing only the suspected mechanism gives a complete clinical handoff.",
+        "Lead position is irrelevant to comparing serial tracings.",
+        "An uncertain dose requires accurate communication to prevent repeat dosing errors."
+      ],
+      "answer": "An uncertain dose requires accurate communication to prevent repeat dosing errors.",
+      "explanation": "An uncertain dose requires accurate communication to prevent repeat dosing errors. Clarify the record and document the actual known events."
+    },
+    {
+      "topic": "Agitated patient communication",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: coordinate a calm lead communicator when safe?",
+      "choices": [
+        "Several responders give conflicting instructions to a distressed patient.",
+        "Patient needs change during transport and the initial destination may lack a required capability.",
+        "The transport record and sending team give different details about ongoing support.",
+        "A reusable item goes back onto a clean shelf after patient use before processing."
+      ],
+      "answer": "Several responders give conflicting instructions to a distressed patient.",
+      "explanation": "Clear consistent communication can reduce confusion during assessment. Coordinate a calm lead communicator when safe."
+    },
+    {
+      "topic": "Trauma handoff",
+      "question": "In Paramedic practice, the receiving team needs a concise account of injuries and response during transport. Which topic is most directly tested by this case?",
+      "choices": [
+        "Twelve-lead acquisition",
+        "Medication verification",
+        "Trauma handoff",
+        "ECG artifact"
+      ],
+      "answer": "Trauma handoff",
+      "explanation": "A structured handoff supports continuity during transfer of responsibility. Give a structured report including findings, interventions, and changes."
+    },
+    {
+      "topic": "Destination decision",
+      "question": "In Paramedic practice, patient needs change during transport and the initial destination may lack a required capability. The planned response is to reassess destination and communicate through the regional protocol. What supports that decision?",
+      "choices": [
+        "Patient needs and destination capability both affect transport decisions.",
+        "Mixing used and clean supplies creates a cross-contamination risk.",
+        "Accurate continuity information matters when responsibility changes.",
+        "Availability of a device does not establish that it can be used."
+      ],
+      "answer": "Patient needs and destination capability both affect transport decisions.",
+      "explanation": "Patient needs and destination capability both affect transport decisions. Reassess destination and communicate through the regional protocol."
+    },
+    {
+      "topic": "Medication verification",
+      "question": "In Paramedic practice, a label concentration is unfamiliar compared with the usual stock. Which topic is most directly tested by this case?",
+      "choices": [
+        "Medication verification",
+        "ECG artifact",
+        "Trauma handoff",
+        "Medication documentation"
+      ],
+      "answer": "Medication verification",
+      "explanation": "Drug name alone does not determine the volume required. Confirm the concentration and intended dose under protocol before administration."
+    },
+    {
+      "topic": "Primary survey",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: return attention to immediate threats and reassess priorities?",
+      "choices": [
+        "The airway device remains in place but breath movement suddenly becomes difficult to observe.",
+        "A new immediate threat is observed while a detailed history is underway.",
+        "The continuous exhaled carbon dioxide waveform changes during movement.",
+        "Repeated observations change after the patient is moved to the ambulance."
+      ],
+      "answer": "A new immediate threat is observed while a detailed history is underway.",
+      "explanation": "New primary survey findings can change the order of care. Return attention to immediate threats and reassess priorities."
+    },
+    {
+      "topic": "Interfacility handoff",
+      "question": "In Paramedic practice, the transport record and sending team give different details about ongoing support. The planned response is to reconcile the discrepancy with the care teams and document the verified plan. What supports that decision?",
+      "choices": [
+        "Accurate continuity information matters when responsibility changes.",
+        "Patient needs and destination capability both affect transport decisions.",
+        "Clear consistent communication can reduce confusion during assessment.",
+        "Availability of a device does not establish that it can be used."
+      ],
+      "answer": "Accurate continuity information matters when responsibility changes.",
+      "explanation": "Accurate continuity information matters when responsibility changes. Reconcile the discrepancy with the care teams and document the verified plan."
+    },
+    {
+      "topic": "Blood glucose context",
+      "question": "In Paramedic practice, a patient with altered behavior has a reading inconsistent with the clinical picture. The planned response is to reassess the patient and verify the result under the measurement protocol. What supports that decision?",
+      "choices": [
+        "Discovery time and last known well describe different points in the timeline.",
+        "A measurement can be affected by sampling or device issues and needs context.",
+        "Patient decisions and related communication need context in the record.",
+        "Expected transport demand can exceed what the cylinder provides."
+      ],
+      "answer": "A measurement can be affected by sampling or device issues and needs context.",
+      "explanation": "A measurement can be affected by sampling or device issues and needs context. Reassess the patient and verify the result under the measurement protocol."
+    },
+    {
+      "topic": "Stroke timeline",
+      "question": "In Paramedic practice, a witness describes when a patient was found but another knows when they last appeared well. The planned response is to clarify both times and relay last known well distinctly. What supports that decision?",
+      "choices": [
+        "Development and distress affect how pediatric assessment can be performed.",
+        "Expected transport demand can exceed what the cylinder provides.",
+        "A measurement can be affected by sampling or device issues and needs context.",
+        "Discovery time and last known well describe different points in the timeline."
+      ],
+      "answer": "Discovery time and last known well describe different points in the timeline.",
+      "explanation": "Discovery time and last known well describe different points in the timeline. Clarify both times and relay last known well distinctly."
+    },
+    {
+      "topic": "Oxygen supply",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: confirm the available supply and backup before departure?",
+      "choices": [
+        "A witness describes when a patient was found but another knows when they last appeared well.",
+        "An adult declines transport and important risks are still unclear to the crew.",
+        "A small child is distressed by repeated attempts to obtain observations.",
+        "A longer transport is expected and the current cylinder has limited supply."
+      ],
+      "answer": "A longer transport is expected and the current cylinder has limited supply.",
+      "explanation": "Expected transport demand can exceed what the cylinder provides. Confirm the available supply and backup before departure."
+    },
+    {
+      "topic": "Ventilation assessment",
+      "question": "A learner reviewing Paramedic practice concludes, “Documented insertion establishes ongoing ventilation.” Which principle corrects that conclusion?",
+      "choices": [
+        "The original dispatch description determines that the scene remains safe.",
+        "An airway device in position does not guarantee ventilation.",
+        "A waveform change can safely be attributed to equipment alone.",
+        "The earliest set of observations overrides later findings."
+      ],
+      "answer": "An airway device in position does not guarantee ventilation.",
+      "explanation": "An airway device in position does not guarantee ventilation. Assess ventilation and verify equipment under protocol."
+    },
+    {
+      "topic": "Waveform capnography",
+      "question": "In Paramedic practice, the continuous exhaled carbon dioxide waveform changes during movement. Which response best addresses the issue?",
+      "choices": [
+        "Return attention to immediate threats and reassess priorities.",
+        "Reassess the approach and communicate the hazard before continuing.",
+        "Evaluate the patient and the monitoring setup.",
+        "Assess ventilation and verify equipment under protocol."
+      ],
+      "answer": "Evaluate the patient and the monitoring setup.",
+      "explanation": "A waveform change may reflect a patient, airway, or equipment change. Evaluate the patient and the monitoring setup."
+    },
+    {
+      "topic": "Scene size-up",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: reassess the approach and communicate the hazard before continuing?",
+      "choices": [
+        "The airway device remains in place but breath movement suddenly becomes difficult to observe.",
+        "Repeated observations change after the patient is moved to the ambulance.",
+        "The crew notices a new hazard on the planned approach route after dispatch.",
+        "The continuous exhaled carbon dioxide waveform changes during movement."
+      ],
+      "answer": "The crew notices a new hazard on the planned approach route after dispatch.",
+      "explanation": "Scene safety can change between dispatch and patient contact. Reassess the approach and communicate the hazard before continuing."
+    },
+    {
+      "topic": "Communicating refusal",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: follow refusal procedures and document the assessment and discussion?",
+      "choices": [
+        "A patient with altered behavior has a reading inconsistent with the clinical picture.",
+        "An adult declines transport and important risks are still unclear to the crew.",
+        "A small child is distressed by repeated attempts to obtain observations.",
+        "A longer transport is expected and the current cylinder has limited supply."
+      ],
+      "answer": "An adult declines transport and important risks are still unclear to the crew.",
+      "explanation": "Patient decisions and related communication need context in the record. Follow refusal procedures and document the assessment and discussion."
+    },
+    {
+      "topic": "Pediatric assessment",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: use an age-appropriate approach while continuing necessary assessment?",
+      "choices": [
+        "A longer transport is expected and the current cylinder has limited supply.",
+        "A small child is distressed by repeated attempts to obtain observations.",
+        "A patient with altered behavior has a reading inconsistent with the clinical picture.",
+        "A witness describes when a patient was found but another knows when they last appeared well."
+      ],
+      "answer": "A small child is distressed by repeated attempts to obtain observations.",
+      "explanation": "Development and distress affect how pediatric assessment can be performed. Use an age-appropriate approach while continuing necessary assessment."
+    },
+    {
+      "topic": "Contamination control",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: separate the item and follow the approved reprocessing procedure?",
+      "choices": [
+        "The spare device is present but the team has not verified compatible supplies.",
+        "A reusable item goes back onto a clean shelf after patient use before processing.",
+        "Several responders give conflicting instructions to a distressed patient.",
+        "Patient needs change during transport and the initial destination may lack a required capability."
+      ],
+      "answer": "A reusable item goes back onto a clean shelf after patient use before processing.",
+      "explanation": "Mixing used and clean supplies creates a cross-contamination risk. Separate the item and follow the approved reprocessing procedure."
+    },
+    {
+      "topic": "Blood glucose context",
+      "question": "A learner reviewing Paramedic practice concludes, “An isolated reading resolves all causes of altered behavior.” Which principle corrects that conclusion?",
+      "choices": [
+        "A signature alone establishes understanding and capacity.",
+        "An unempty gauge confirms an adequate supply for every transport.",
+        "Discovery time always equals symptom onset.",
+        "A measurement can be affected by sampling or device issues and needs context."
+      ],
+      "answer": "A measurement can be affected by sampling or device issues and needs context.",
+      "explanation": "A measurement can be affected by sampling or device issues and needs context. Reassess the patient and verify the result under the measurement protocol."
+    },
+    {
+      "topic": "Trauma handoff",
+      "question": "In Paramedic practice, the receiving team needs a concise account of injuries and response during transport. The planned response is to give a structured report including findings, interventions, and changes. What supports that decision?",
+      "choices": [
+        "A structured handoff supports continuity during transfer of responsibility.",
+        "Placement differences can change waveform appearance.",
+        "Drug name alone does not determine the volume required.",
+        "Motion and electrode issues can distort an ECG tracing."
+      ],
+      "answer": "A structured handoff supports continuity during transfer of responsibility.",
+      "explanation": "A structured handoff supports continuity during transfer of responsibility. Give a structured report including findings, interventions, and changes."
+    },
+    {
+      "topic": "Agitated patient communication",
+      "question": "In Paramedic practice, several responders give conflicting instructions to a distressed patient. The planned response is to coordinate a calm lead communicator when safe. What supports that decision?",
+      "choices": [
+        "Clear consistent communication can reduce confusion during assessment.",
+        "Patient needs and destination capability both affect transport decisions.",
+        "Accurate continuity information matters when responsibility changes.",
+        "Mixing used and clean supplies creates a cross-contamination risk."
+      ],
+      "answer": "Clear consistent communication can reduce confusion during assessment.",
+      "explanation": "Clear consistent communication can reduce confusion during assessment. Coordinate a calm lead communicator when safe."
+    },
+    {
+      "topic": "Waveform capnography",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: evaluate the patient and the monitoring setup?",
+      "choices": [
+        "The airway device remains in place but breath movement suddenly becomes difficult to observe.",
+        "A new immediate threat is observed while a detailed history is underway.",
+        "The continuous exhaled carbon dioxide waveform changes during movement.",
+        "The crew notices a new hazard on the planned approach route after dispatch."
+      ],
+      "answer": "The continuous exhaled carbon dioxide waveform changes during movement.",
+      "explanation": "A waveform change may reflect a patient, airway, or equipment change. Evaluate the patient and the monitoring setup."
+    },
+    {
+      "topic": "Medication verification",
+      "question": "In Paramedic practice, a label concentration is unfamiliar compared with the usual stock. Which response best addresses the issue?",
+      "choices": [
+        "Give a structured report including findings, interventions, and changes.",
+        "Assess the patient and check electrodes and signal quality.",
+        "Clarify the record and document the actual known events.",
+        "Confirm the concentration and intended dose under protocol before administration."
+      ],
+      "answer": "Confirm the concentration and intended dose under protocol before administration.",
+      "explanation": "Drug name alone does not determine the volume required. Confirm the concentration and intended dose under protocol before administration."
+    },
+    {
+      "topic": "Perfusion trends",
+      "question": "In Paramedic practice, repeated observations change after the patient is moved to the ambulance. Which response best addresses the issue?",
+      "choices": [
+        "Evaluate the patient and the monitoring setup.",
+        "Assess ventilation and verify equipment under protocol.",
+        "Return attention to immediate threats and reassess priorities.",
+        "Compare serial findings and communicate the trend."
+      ],
+      "answer": "Compare serial findings and communicate the trend.",
+      "explanation": "Perfusion can change over time and across phases of care. Compare serial findings and communicate the trend."
+    },
+    {
+      "topic": "Destination decision",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: reassess destination and communicate through the regional protocol?",
+      "choices": [
+        "A reusable item goes back onto a clean shelf after patient use before processing.",
+        "The transport record and sending team give different details about ongoing support.",
+        "The spare device is present but the team has not verified compatible supplies.",
+        "Patient needs change during transport and the initial destination may lack a required capability."
+      ],
+      "answer": "Patient needs change during transport and the initial destination may lack a required capability.",
+      "explanation": "Patient needs and destination capability both affect transport decisions. Reassess destination and communicate through the regional protocol."
+    },
+    {
+      "topic": "Medication verification",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: confirm the concentration and intended dose under protocol before administration?",
+      "choices": [
+        "A dose is prepared but administration is interrupted and uncertain.",
+        "A label concentration is unfamiliar compared with the usual stock.",
+        "The receiving team needs a concise account of injuries and response during transport.",
+        "A tracing becomes noisy while the vehicle is moving and the patient status is unchanged."
+      ],
+      "answer": "A label concentration is unfamiliar compared with the usual stock.",
+      "explanation": "Drug name alone does not determine the volume required. Confirm the concentration and intended dose under protocol before administration."
+    },
+    {
+      "topic": "Twelve-lead acquisition",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: check electrode placement and repeat acquisition when appropriate?",
+      "choices": [
+        "A label concentration is unfamiliar compared with the usual stock.",
+        "A dose is prepared but administration is interrupted and uncertain.",
+        "A tracing becomes noisy while the vehicle is moving and the patient status is unchanged.",
+        "Two comparable ECGs differ after an electrode shifts position."
+      ],
+      "answer": "Two comparable ECGs differ after an electrode shifts position.",
+      "explanation": "Placement differences can change waveform appearance. Check electrode placement and repeat acquisition when appropriate."
+    },
+    {
+      "topic": "Pediatric assessment",
+      "question": "In Paramedic practice, a small child is distressed by repeated attempts to obtain observations. Which response best addresses the issue?",
+      "choices": [
+        "Use an age-appropriate approach while continuing necessary assessment.",
+        "Confirm the available supply and backup before departure.",
+        "Reassess the patient and verify the result under the measurement protocol.",
+        "Clarify both times and relay last known well distinctly."
+      ],
+      "answer": "Use an age-appropriate approach while continuing necessary assessment.",
+      "explanation": "Development and distress affect how pediatric assessment can be performed. Use an age-appropriate approach while continuing necessary assessment."
+    },
+    {
+      "topic": "ECG artifact",
+      "question": "In Paramedic practice, a tracing becomes noisy while the vehicle is moving and the patient status is unchanged. Which response best addresses the issue?",
+      "choices": [
+        "Confirm the concentration and intended dose under protocol before administration.",
+        "Check electrode placement and repeat acquisition when appropriate.",
+        "Assess the patient and check electrodes and signal quality.",
+        "Give a structured report including findings, interventions, and changes."
+      ],
+      "answer": "Assess the patient and check electrodes and signal quality.",
+      "explanation": "Motion and electrode issues can distort an ECG tracing. Assess the patient and check electrodes and signal quality."
+    },
+    {
+      "topic": "Medication verification",
+      "question": "A learner reviewing Paramedic practice concludes, “Existing familiarity with the medication name makes concentration checking optional.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every new deflection during transport is a rhythm change.",
+        "Drug name alone does not determine the volume required.",
+        "A prepared dose should be charted as administered automatically.",
+        "Listing only the suspected mechanism gives a complete clinical handoff."
+      ],
+      "answer": "Drug name alone does not determine the volume required.",
+      "explanation": "Drug name alone does not determine the volume required. Confirm the concentration and intended dose under protocol before administration."
+    },
+    {
+      "topic": "Medication verification",
+      "question": "In Paramedic practice, a label concentration is unfamiliar compared with the usual stock. The planned response is to confirm the concentration and intended dose under protocol before administration. What supports that decision?",
+      "choices": [
+        "An uncertain dose requires accurate communication to prevent repeat dosing errors.",
+        "Drug name alone does not determine the volume required.",
+        "A structured handoff supports continuity during transfer of responsibility.",
+        "Motion and electrode issues can distort an ECG tracing."
+      ],
+      "answer": "Drug name alone does not determine the volume required.",
+      "explanation": "Drug name alone does not determine the volume required. Confirm the concentration and intended dose under protocol before administration."
+    },
+    {
+      "topic": "Scene size-up",
+      "question": "In Paramedic practice, the crew notices a new hazard on the planned approach route after dispatch. The planned response is to reassess the approach and communicate the hazard before continuing. What supports that decision?",
+      "choices": [
+        "An airway device in position does not guarantee ventilation.",
+        "Perfusion can change over time and across phases of care.",
+        "Scene safety can change between dispatch and patient contact.",
+        "A waveform change may reflect a patient, airway, or equipment change."
+      ],
+      "answer": "Scene safety can change between dispatch and patient contact.",
+      "explanation": "Scene safety can change between dispatch and patient contact. Reassess the approach and communicate the hazard before continuing."
+    },
+    {
+      "topic": "Communicating refusal",
+      "question": "In Paramedic practice, an adult declines transport and important risks are still unclear to the crew. Which response best addresses the issue?",
+      "choices": [
+        "Reassess the patient and verify the result under the measurement protocol.",
+        "Follow refusal procedures and document the assessment and discussion.",
+        "Confirm the available supply and backup before departure.",
+        "Use an age-appropriate approach while continuing necessary assessment."
+      ],
+      "answer": "Follow refusal procedures and document the assessment and discussion.",
+      "explanation": "Patient decisions and related communication need context in the record. Follow refusal procedures and document the assessment and discussion."
+    },
+    {
+      "topic": "Medication documentation",
+      "question": "In Paramedic practice, a dose is prepared but administration is interrupted and uncertain. The planned response is to clarify the record and document the actual known events. What supports that decision?",
+      "choices": [
+        "A structured handoff supports continuity during transfer of responsibility.",
+        "An uncertain dose requires accurate communication to prevent repeat dosing errors.",
+        "Placement differences can change waveform appearance.",
+        "Drug name alone does not determine the volume required."
+      ],
+      "answer": "An uncertain dose requires accurate communication to prevent repeat dosing errors.",
+      "explanation": "An uncertain dose requires accurate communication to prevent repeat dosing errors. Clarify the record and document the actual known events."
+    },
+    {
+      "topic": "Interfacility handoff",
+      "question": "A learner reviewing Paramedic practice concludes, “The transport team should silently follow whichever note was printed last.” Which principle corrects that conclusion?",
+      "choices": [
+        "A selected destination can never be reconsidered.",
+        "More simultaneous instructions always improve comprehension.",
+        "A device inventory count establishes operational readiness.",
+        "Accurate continuity information matters when responsibility changes."
+      ],
+      "answer": "Accurate continuity information matters when responsibility changes.",
+      "explanation": "Accurate continuity information matters when responsibility changes. Reconcile the discrepancy with the care teams and document the verified plan."
+    },
+    {
+      "topic": "Equipment check",
+      "question": "Which observation most directly supports this follow-up in Paramedic practice: check readiness and compatibility before relying on the backup?",
+      "choices": [
+        "The spare device is present but the team has not verified compatible supplies.",
+        "Several responders give conflicting instructions to a distressed patient.",
+        "A reusable item goes back onto a clean shelf after patient use before processing.",
+        "The transport record and sending team give different details about ongoing support."
+      ],
+      "answer": "The spare device is present but the team has not verified compatible supplies.",
+      "explanation": "Availability of a device does not establish that it can be used. Check readiness and compatibility before relying on the backup."
+    },
+    {
+      "topic": "Contamination control",
+      "question": "A learner reviewing Paramedic practice concludes, “An item is ready to use whenever no soil is visible.” Which principle corrects that conclusion?",
+      "choices": [
+        "A selected destination can never be reconsidered.",
+        "A device inventory count establishes operational readiness.",
+        "More simultaneous instructions always improve comprehension.",
+        "Mixing used and clean supplies creates a cross-contamination risk."
+      ],
+      "answer": "Mixing used and clean supplies creates a cross-contamination risk.",
+      "explanation": "Mixing used and clean supplies creates a cross-contamination risk. Separate the item and follow the approved reprocessing procedure."
+    }
+  ],
+  "source_checked": "2026-11-30"
+}

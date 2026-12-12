@@ -1,0 +1,1216 @@
+{
+  "pathway": "Patient Care Technician",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://info.nhanow.com/hubfs/Products/Certified%20Patient%20Care%20Technician%20%28CPCT%29/Test%20Plan/2025/NHA%202025%20CPCT%20Test%20Plan.pdf"
+  ],
+  "questions": [
+    {
+      "topic": "Oxygen equipment observation",
+      "question": "In Patient Care Technician practice, the nasal tubing is dislodged during personal care. The planned response is to restore or report according to the assigned oxygen-care procedure. What supports that decision?",
+      "choices": [
+        "Alarms must be considered alongside patient observations.",
+        "Equipment displacement can interrupt ordered oxygen delivery.",
+        "Environmental setup can reduce unsafe reaching.",
+        "Refusal may require follow-up and should be recorded accurately."
+      ],
+      "answer": "Equipment displacement can interrupt ordered oxygen delivery.",
+      "explanation": "Equipment displacement can interrupt ordered oxygen delivery. Restore or report according to the assigned oxygen-care procedure."
+    },
+    {
+      "topic": "Skin change",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: document the observation and report it promptly?",
+      "choices": [
+        "A collection bag is found above the level specified by the care plan.",
+        "A new nonblanching-appearing area is observed over a bony prominence.",
+        "A patient reports a support device is pressing against an area after repositioning.",
+        "A patient consumes part of a container of known volume."
+      ],
+      "answer": "A new nonblanching-appearing area is observed over a bony prominence.",
+      "explanation": "Early assessment can inform skin protection and care. Document the observation and report it promptly."
+    },
+    {
+      "topic": "Fall precautions",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: place needed items within safe reach and follow precautions?",
+      "choices": [
+        "A patient declines a planned hygiene task.",
+        "The nasal tubing is dislodged during personal care.",
+        "A patient at risk keeps reaching beyond the bed for belongings.",
+        "A tracing is obtained while the patient moves an arm continuously."
+      ],
+      "answer": "A patient at risk keeps reaching beyond the bed for belongings.",
+      "explanation": "Environmental setup can reduce unsafe reaching. Place needed items within safe reach and follow precautions."
+    },
+    {
+      "topic": "Isolation signage",
+      "question": "In Patient Care Technician practice, the precautions for a room differ from standard room entry. Which response best addresses the issue?",
+      "choices": [
+        "Identify the pending recheck and communicate it explicitly.",
+        "Check posted or assigned precautions before entering.",
+        "Protect patient privacy and avoid disclosing the information.",
+        "Coordinate the transfer and communicate current support needs."
+      ],
+      "answer": "Check posted or assigned precautions before entering.",
+      "explanation": "Additional precautions can apply to specific exposures. Check posted or assigned precautions before entering."
+    },
+    {
+      "topic": "Handoff details",
+      "question": "In Patient Care Technician practice, a measured value is pending verification when the shift changes. Which response best addresses the issue?",
+      "choices": [
+        "Coordinate the transfer and communicate current support needs.",
+        "Identify the pending recheck and communicate it explicitly.",
+        "Report the change promptly and follow escalation procedure.",
+        "Check posted or assigned precautions before entering."
+      ],
+      "answer": "Identify the pending recheck and communicate it explicitly.",
+      "explanation": "Clear handoff supports completion of outstanding care tasks. Identify the pending recheck and communicate it explicitly."
+    },
+    {
+      "topic": "Urinary drainage positioning",
+      "question": "In Patient Care Technician practice, a collection bag is found above the level specified by the care plan. The planned response is to reposition it according to procedure and report any concerns. What supports that decision?",
+      "choices": [
+        "Intake reflects consumption.",
+        "A positioning device can itself create pressure.",
+        "Early assessment can inform skin protection and care.",
+        "Proper positioning supports drainage and limits backflow risk."
+      ],
+      "answer": "Proper positioning supports drainage and limits backflow risk.",
+      "explanation": "Proper positioning supports drainage and limits backflow risk. Reposition it according to procedure and report any concerns."
+    },
+    {
+      "topic": "Skin change",
+      "question": "In Patient Care Technician practice, a new nonblanching-appearing area is observed over a bony prominence. Which response best addresses the issue?",
+      "choices": [
+        "Reposition it according to procedure and report any concerns.",
+        "Check the position and notify the clinician as indicated.",
+        "Document the observation and report it promptly.",
+        "Record the amount consumed rather than the amount delivered."
+      ],
+      "answer": "Document the observation and report it promptly.",
+      "explanation": "Early assessment can inform skin protection and care. Document the observation and report it promptly."
+    },
+    {
+      "topic": "ECG acquisition support",
+      "question": "In Patient Care Technician practice, a tracing is obtained while the patient moves an arm continuously. Which response best addresses the issue?",
+      "choices": [
+        "Assess within scope and alert responsible clinical staff.",
+        "Restore or report according to the assigned oxygen-care procedure.",
+        "Respect the decision and communicate it according to the care plan.",
+        "Address motion and repeat acquisition if appropriate."
+      ],
+      "answer": "Address motion and repeat acquisition if appropriate.",
+      "explanation": "Skeletal movement can distort waveform quality. Address motion and repeat acquisition if appropriate."
+    },
+    {
+      "topic": "Output observation",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: report the change and relevant time to the clinical team?",
+      "choices": [
+        "An unexpected output change appears relative to prior documented observations.",
+        "A collection bag is found above the level specified by the care plan.",
+        "A new nonblanching-appearing area is observed over a bony prominence.",
+        "A patient consumes part of a container of known volume."
+      ],
+      "answer": "An unexpected output change appears relative to prior documented observations.",
+      "explanation": "Observed output trends can support timely assessment. Report the change and relevant time to the clinical team."
+    },
+    {
+      "topic": "Isolation signage",
+      "question": "In Patient Care Technician practice, the precautions for a room differ from standard room entry. Which topic is most directly tested by this case?",
+      "choices": [
+        "Patient transport",
+        "Bedside privacy",
+        "Handoff details",
+        "Isolation signage"
+      ],
+      "answer": "Isolation signage",
+      "explanation": "Additional precautions can apply to specific exposures. Check posted or assigned precautions before entering."
+    },
+    {
+      "topic": "Changed mental status",
+      "question": "In Patient Care Technician practice, a normally alert patient is newly hard to keep awake. Which topic is most directly tested by this case?",
+      "choices": [
+        "Handoff details",
+        "Patient transport",
+        "Changed mental status",
+        "Bedside privacy"
+      ],
+      "answer": "Changed mental status",
+      "explanation": "An acute change from baseline may require urgent assessment. Report the change promptly and follow escalation procedure."
+    },
+    {
+      "topic": "Patient transport",
+      "question": "In Patient Care Technician practice, the receiving area has not confirmed readiness for a transport. The planned response is to coordinate the transfer and communicate current support needs. What supports that decision?",
+      "choices": [
+        "The patient's information is limited to authorized communication.",
+        "An acute change from baseline may require urgent assessment.",
+        "Clear handoff supports completion of outstanding care tasks.",
+        "Transport safety includes continuity of required care."
+      ],
+      "answer": "Transport safety includes continuity of required care.",
+      "explanation": "Transport safety includes continuity of required care. Coordinate the transfer and communicate current support needs."
+    },
+    {
+      "topic": "Glucose quality check",
+      "question": "In Patient Care Technician practice, a bedside glucose meter displays a failed control. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen attribution",
+        "Glucose quality check",
+        "Mobility level",
+        "Blood pressure cuff"
+      ],
+      "answer": "Glucose quality check",
+      "explanation": "A failed control puts affected results in question. Follow the quality procedure and use an approved alternative if available."
+    },
+    {
+      "topic": "Mobility level",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: verify the current care plan and arrange required support?",
+      "choices": [
+        "The specimen label prints with an identifier from another patient.",
+        "A newly updated chart requires greater assistance than yesterday.",
+        "A bedside glucose meter displays a failed control.",
+        "A cuff is outside its labeled fit range for the patient's upper arm."
+      ],
+      "answer": "A newly updated chart requires greater assistance than yesterday.",
+      "explanation": "Assistance needs can change with clinical status. Verify the current care plan and arrange required support."
+    },
+    {
+      "topic": "Intake measurement",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “A delivered full container counts as full intake.” Which principle corrects that conclusion?",
+      "choices": [
+        "Support devices are exempt from skin checks.",
+        "Bag height does not affect drainage.",
+        "An intact surface makes unusual redness unimportant.",
+        "Intake reflects consumption."
+      ],
+      "answer": "Intake reflects consumption.",
+      "explanation": "Intake reflects consumption. Record the amount consumed rather than the amount delivered."
+    },
+    {
+      "topic": "Pulse oximeter signal",
+      "question": "In Patient Care Technician practice, a patient has a low reading with a visibly unstable signal. The planned response is to check the signal and report findings under procedure. What supports that decision?",
+      "choices": [
+        "A failed control puts affected results in question.",
+        "Cuff sizing can change the measured pressure.",
+        "Poor signal can distort a saturation reading.",
+        "Assistance needs can change with clinical status."
+      ],
+      "answer": "Poor signal can distort a saturation reading.",
+      "explanation": "Poor signal can distort a saturation reading. Check the signal and report findings under procedure."
+    },
+    {
+      "topic": "Mobility level",
+      "question": "In Patient Care Technician practice, a newly updated chart requires greater assistance than yesterday. Which topic is most directly tested by this case?",
+      "choices": [
+        "Blood pressure cuff",
+        "Glucose quality check",
+        "Mobility level",
+        "Specimen attribution"
+      ],
+      "answer": "Mobility level",
+      "explanation": "Assistance needs can change with clinical status. Verify the current care plan and arrange required support."
+    },
+    {
+      "topic": "Skin change",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “An intact surface makes unusual redness unimportant.” Which principle corrects that conclusion?",
+      "choices": [
+        "A delivered full container counts as full intake.",
+        "Support devices are exempt from skin checks.",
+        "Early assessment can inform skin protection and care.",
+        "Bag height does not affect drainage."
+      ],
+      "answer": "Early assessment can inform skin protection and care.",
+      "explanation": "Early assessment can inform skin protection and care. Document the observation and report it promptly."
+    },
+    {
+      "topic": "Intake measurement",
+      "question": "In Patient Care Technician practice, a patient consumes part of a container of known volume. Which topic is most directly tested by this case?",
+      "choices": [
+        "Skin change",
+        "Repositioning plan",
+        "Intake measurement",
+        "Urinary drainage positioning"
+      ],
+      "answer": "Intake measurement",
+      "explanation": "Intake reflects consumption. Record the amount consumed rather than the amount delivered."
+    },
+    {
+      "topic": "Glucose quality check",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “A patient value can be trusted whenever the meter displays digits.” Which principle corrects that conclusion?",
+      "choices": [
+        "A failed control puts affected results in question.",
+        "Yesterday's assistance level authorizes today's transfer.",
+        "A correct room number resolves a wrong patient identifier.",
+        "Changing cuff size affects comfort but never measurement."
+      ],
+      "answer": "A failed control puts affected results in question.",
+      "explanation": "A failed control puts affected results in question. Follow the quality procedure and use an approved alternative if available."
+    },
+    {
+      "topic": "Specimen attribution",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: follow the mismatch procedure before submitting the specimen?",
+      "choices": [
+        "The specimen label prints with an identifier from another patient.",
+        "A newly updated chart requires greater assistance than yesterday.",
+        "A patient has a low reading with a visibly unstable signal.",
+        "A bedside glucose meter displays a failed control."
+      ],
+      "answer": "The specimen label prints with an identifier from another patient.",
+      "explanation": "Incorrect identification can assign a result to the wrong patient. Follow the mismatch procedure before submitting the specimen."
+    },
+    {
+      "topic": "Urinary drainage positioning",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: reposition it according to procedure and report any concerns?",
+      "choices": [
+        "A patient consumes part of a container of known volume.",
+        "A collection bag is found above the level specified by the care plan.",
+        "A patient reports a support device is pressing against an area after repositioning.",
+        "A new nonblanching-appearing area is observed over a bony prominence."
+      ],
+      "answer": "A collection bag is found above the level specified by the care plan.",
+      "explanation": "Proper positioning supports drainage and limits backflow risk. Reposition it according to procedure and report any concerns."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “Care must proceed whenever it was scheduled.” Which principle corrects that conclusion?",
+      "choices": [
+        "Silencing an alarm resolves the clinical issue.",
+        "Flow shown at the source confirms delivery to the patient.",
+        "Refusal may require follow-up and should be recorded accurately.",
+        "All deflections seen during motion represent heart activity."
+      ],
+      "answer": "Refusal may require follow-up and should be recorded accurately.",
+      "explanation": "Refusal may require follow-up and should be recorded accurately. Respect the decision and communicate it according to the care plan."
+    },
+    {
+      "topic": "Alarm escalation",
+      "question": "In Patient Care Technician practice, a monitor alarm recurs after silence and the patient looks different. Which response best addresses the issue?",
+      "choices": [
+        "Assess within scope and alert responsible clinical staff.",
+        "Respect the decision and communicate it according to the care plan.",
+        "Restore or report according to the assigned oxygen-care procedure.",
+        "Place needed items within safe reach and follow precautions."
+      ],
+      "answer": "Assess within scope and alert responsible clinical staff.",
+      "explanation": "Alarms must be considered alongside patient observations. Assess within scope and alert responsible clinical staff."
+    },
+    {
+      "topic": "Isolation signage",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: check posted or assigned precautions before entering?",
+      "choices": [
+        "The receiving area has not confirmed readiness for a transport.",
+        "A measured value is pending verification when the shift changes.",
+        "The precautions for a room differ from standard room entry.",
+        "A visitor asks about a roommate's care."
+      ],
+      "answer": "The precautions for a room differ from standard room entry.",
+      "explanation": "Additional precautions can apply to specific exposures. Check posted or assigned precautions before entering."
+    },
+    {
+      "topic": "Intake measurement",
+      "question": "In Patient Care Technician practice, a patient consumes part of a container of known volume. The planned response is to record the amount consumed rather than the amount delivered. What supports that decision?",
+      "choices": [
+        "Intake reflects consumption.",
+        "Proper positioning supports drainage and limits backflow risk.",
+        "Early assessment can inform skin protection and care.",
+        "A positioning device can itself create pressure."
+      ],
+      "answer": "Intake reflects consumption.",
+      "explanation": "Intake reflects consumption. Record the amount consumed rather than the amount delivered."
+    },
+    {
+      "topic": "Pulse oximeter signal",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: check the signal and report findings under procedure?",
+      "choices": [
+        "A patient has a low reading with a visibly unstable signal.",
+        "A bedside glucose meter displays a failed control.",
+        "A newly updated chart requires greater assistance than yesterday.",
+        "A cuff is outside its labeled fit range for the patient's upper arm."
+      ],
+      "answer": "A patient has a low reading with a visibly unstable signal.",
+      "explanation": "Poor signal can distort a saturation reading. Check the signal and report findings under procedure."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "In Patient Care Technician practice, a patient declines a planned hygiene task. Which response best addresses the issue?",
+      "choices": [
+        "Restore or report according to the assigned oxygen-care procedure.",
+        "Address motion and repeat acquisition if appropriate.",
+        "Respect the decision and communicate it according to the care plan.",
+        "Assess within scope and alert responsible clinical staff."
+      ],
+      "answer": "Respect the decision and communicate it according to the care plan.",
+      "explanation": "Refusal may require follow-up and should be recorded accurately. Respect the decision and communicate it according to the care plan."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "In Patient Care Technician practice, a patient declines a planned hygiene task. The planned response is to respect the decision and communicate it according to the care plan. What supports that decision?",
+      "choices": [
+        "Refusal may require follow-up and should be recorded accurately.",
+        "Skeletal movement can distort waveform quality.",
+        "Alarms must be considered alongside patient observations.",
+        "Equipment displacement can interrupt ordered oxygen delivery."
+      ],
+      "answer": "Refusal may require follow-up and should be recorded accurately.",
+      "explanation": "Refusal may require follow-up and should be recorded accurately. Respect the decision and communicate it according to the care plan."
+    },
+    {
+      "topic": "Isolation signage",
+      "question": "In Patient Care Technician practice, the precautions for a room differ from standard room entry. The planned response is to check posted or assigned precautions before entering. What supports that decision?",
+      "choices": [
+        "Clear handoff supports completion of outstanding care tasks.",
+        "The patient's information is limited to authorized communication.",
+        "Transport safety includes continuity of required care.",
+        "Additional precautions can apply to specific exposures."
+      ],
+      "answer": "Additional precautions can apply to specific exposures.",
+      "explanation": "Additional precautions can apply to specific exposures. Check posted or assigned precautions before entering."
+    },
+    {
+      "topic": "Mobility level",
+      "question": "In Patient Care Technician practice, a newly updated chart requires greater assistance than yesterday. Which response best addresses the issue?",
+      "choices": [
+        "Verify the current care plan and arrange required support.",
+        "Select a suitable cuff and use the approved measurement technique.",
+        "Follow the quality procedure and use an approved alternative if available.",
+        "Follow the mismatch procedure before submitting the specimen."
+      ],
+      "answer": "Verify the current care plan and arrange required support.",
+      "explanation": "Assistance needs can change with clinical status. Verify the current care plan and arrange required support."
+    },
+    {
+      "topic": "Glucose quality check",
+      "question": "In Patient Care Technician practice, a bedside glucose meter displays a failed control. Which response best addresses the issue?",
+      "choices": [
+        "Follow the quality procedure and use an approved alternative if available.",
+        "Follow the mismatch procedure before submitting the specimen.",
+        "Select a suitable cuff and use the approved measurement technique.",
+        "Verify the current care plan and arrange required support."
+      ],
+      "answer": "Follow the quality procedure and use an approved alternative if available.",
+      "explanation": "A failed control puts affected results in question. Follow the quality procedure and use an approved alternative if available."
+    },
+    {
+      "topic": "Handoff details",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “A verbal shift greeting automatically transfers pending tasks.” Which principle corrects that conclusion?",
+      "choices": [
+        "Arrival alone transfers all responsibility for support.",
+        "A brief room entry is exempt from required precautions.",
+        "Normal alertness earlier rules out a later clinically significant change.",
+        "Clear handoff supports completion of outstanding care tasks."
+      ],
+      "answer": "Clear handoff supports completion of outstanding care tasks.",
+      "explanation": "Clear handoff supports completion of outstanding care tasks. Identify the pending recheck and communicate it explicitly."
+    },
+    {
+      "topic": "Changed mental status",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “Normal alertness earlier rules out a later clinically significant change.” Which principle corrects that conclusion?",
+      "choices": [
+        "Arrival alone transfers all responsibility for support.",
+        "A verbal shift greeting automatically transfers pending tasks.",
+        "An acute change from baseline may require urgent assessment.",
+        "Hospital visitors can ask for any room occupant's care details."
+      ],
+      "answer": "An acute change from baseline may require urgent assessment.",
+      "explanation": "An acute change from baseline may require urgent assessment. Report the change promptly and follow escalation procedure."
+    },
+    {
+      "topic": "Output observation",
+      "question": "In Patient Care Technician practice, an unexpected output change appears relative to prior documented observations. Which topic is most directly tested by this case?",
+      "choices": [
+        "Skin change",
+        "Output observation",
+        "Intake measurement",
+        "Urinary drainage positioning"
+      ],
+      "answer": "Output observation",
+      "explanation": "Observed output trends can support timely assessment. Report the change and relevant time to the clinical team."
+    },
+    {
+      "topic": "Oxygen equipment observation",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: restore or report according to the assigned oxygen-care procedure?",
+      "choices": [
+        "A patient at risk keeps reaching beyond the bed for belongings.",
+        "A patient declines a planned hygiene task.",
+        "A monitor alarm recurs after silence and the patient looks different.",
+        "The nasal tubing is dislodged during personal care."
+      ],
+      "answer": "The nasal tubing is dislodged during personal care.",
+      "explanation": "Equipment displacement can interrupt ordered oxygen delivery. Restore or report according to the assigned oxygen-care procedure."
+    },
+    {
+      "topic": "Repositioning plan",
+      "question": "In Patient Care Technician practice, a patient reports a support device is pressing against an area after repositioning. Which topic is most directly tested by this case?",
+      "choices": [
+        "Skin change",
+        "Urinary drainage positioning",
+        "Repositioning plan",
+        "Output observation"
+      ],
+      "answer": "Repositioning plan",
+      "explanation": "A positioning device can itself create pressure. Check the position and notify the clinician as indicated."
+    },
+    {
+      "topic": "Alarm escalation",
+      "question": "In Patient Care Technician practice, a monitor alarm recurs after silence and the patient looks different. Which topic is most directly tested by this case?",
+      "choices": [
+        "Fall precautions",
+        "Alarm escalation",
+        "Care refusal",
+        "Oxygen equipment observation"
+      ],
+      "answer": "Alarm escalation",
+      "explanation": "Alarms must be considered alongside patient observations. Assess within scope and alert responsible clinical staff."
+    },
+    {
+      "topic": "Bedside privacy",
+      "question": "In Patient Care Technician practice, a visitor asks about a roommate's care. Which response best addresses the issue?",
+      "choices": [
+        "Check posted or assigned precautions before entering.",
+        "Coordinate the transfer and communicate current support needs.",
+        "Protect patient privacy and avoid disclosing the information.",
+        "Report the change promptly and follow escalation procedure."
+      ],
+      "answer": "Protect patient privacy and avoid disclosing the information.",
+      "explanation": "The patient's information is limited to authorized communication. Protect patient privacy and avoid disclosing the information."
+    },
+    {
+      "topic": "Bedside privacy",
+      "question": "In Patient Care Technician practice, a visitor asks about a roommate's care. The planned response is to protect patient privacy and avoid disclosing the information. What supports that decision?",
+      "choices": [
+        "The patient's information is limited to authorized communication.",
+        "An acute change from baseline may require urgent assessment.",
+        "Additional precautions can apply to specific exposures.",
+        "Transport safety includes continuity of required care."
+      ],
+      "answer": "The patient's information is limited to authorized communication.",
+      "explanation": "The patient's information is limited to authorized communication. Protect patient privacy and avoid disclosing the information."
+    },
+    {
+      "topic": "Alarm escalation",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “Silencing an alarm resolves the clinical issue.” Which principle corrects that conclusion?",
+      "choices": [
+        "Alarms must be considered alongside patient observations.",
+        "Flow shown at the source confirms delivery to the patient.",
+        "A fall-risk sign makes bedside setup unnecessary.",
+        "Care must proceed whenever it was scheduled."
+      ],
+      "answer": "Alarms must be considered alongside patient observations.",
+      "explanation": "Alarms must be considered alongside patient observations. Assess within scope and alert responsible clinical staff."
+    },
+    {
+      "topic": "Patient transport",
+      "question": "In Patient Care Technician practice, the receiving area has not confirmed readiness for a transport. Which topic is most directly tested by this case?",
+      "choices": [
+        "Patient transport",
+        "Bedside privacy",
+        "Changed mental status",
+        "Handoff details"
+      ],
+      "answer": "Patient transport",
+      "explanation": "Transport safety includes continuity of required care. Coordinate the transfer and communicate current support needs."
+    },
+    {
+      "topic": "Urinary drainage positioning",
+      "question": "In Patient Care Technician practice, a collection bag is found above the level specified by the care plan. Which response best addresses the issue?",
+      "choices": [
+        "Check the position and notify the clinician as indicated.",
+        "Reposition it according to procedure and report any concerns.",
+        "Document the observation and report it promptly.",
+        "Record the amount consumed rather than the amount delivered."
+      ],
+      "answer": "Reposition it according to procedure and report any concerns.",
+      "explanation": "Proper positioning supports drainage and limits backflow risk. Reposition it according to procedure and report any concerns."
+    },
+    {
+      "topic": "ECG acquisition support",
+      "question": "In Patient Care Technician practice, a tracing is obtained while the patient moves an arm continuously. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oxygen equipment observation",
+        "Alarm escalation",
+        "ECG acquisition support",
+        "Care refusal"
+      ],
+      "answer": "ECG acquisition support",
+      "explanation": "Skeletal movement can distort waveform quality. Address motion and repeat acquisition if appropriate."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: respect the decision and communicate it according to the care plan?",
+      "choices": [
+        "A patient declines a planned hygiene task.",
+        "A tracing is obtained while the patient moves an arm continuously.",
+        "A monitor alarm recurs after silence and the patient looks different.",
+        "The nasal tubing is dislodged during personal care."
+      ],
+      "answer": "A patient declines a planned hygiene task.",
+      "explanation": "Refusal may require follow-up and should be recorded accurately. Respect the decision and communicate it according to the care plan."
+    },
+    {
+      "topic": "Handoff details",
+      "question": "In Patient Care Technician practice, a measured value is pending verification when the shift changes. Which topic is most directly tested by this case?",
+      "choices": [
+        "Handoff details",
+        "Isolation signage",
+        "Changed mental status",
+        "Patient transport"
+      ],
+      "answer": "Handoff details",
+      "explanation": "Clear handoff supports completion of outstanding care tasks. Identify the pending recheck and communicate it explicitly."
+    },
+    {
+      "topic": "Repositioning plan",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “Support devices are exempt from skin checks.” Which principle corrects that conclusion?",
+      "choices": [
+        "Bag height does not affect drainage.",
+        "Output values should be reported only at the end of the day.",
+        "An intact surface makes unusual redness unimportant.",
+        "A positioning device can itself create pressure."
+      ],
+      "answer": "A positioning device can itself create pressure.",
+      "explanation": "A positioning device can itself create pressure. Check the position and notify the clinician as indicated."
+    },
+    {
+      "topic": "Output observation",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “Output values should be reported only at the end of the day.” Which principle corrects that conclusion?",
+      "choices": [
+        "Bag height does not affect drainage.",
+        "An intact surface makes unusual redness unimportant.",
+        "Observed output trends can support timely assessment.",
+        "A delivered full container counts as full intake."
+      ],
+      "answer": "Observed output trends can support timely assessment.",
+      "explanation": "Observed output trends can support timely assessment. Report the change and relevant time to the clinical team."
+    },
+    {
+      "topic": "Bedside privacy",
+      "question": "In Patient Care Technician practice, a visitor asks about a roommate's care. Which topic is most directly tested by this case?",
+      "choices": [
+        "Changed mental status",
+        "Patient transport",
+        "Isolation signage",
+        "Bedside privacy"
+      ],
+      "answer": "Bedside privacy",
+      "explanation": "The patient's information is limited to authorized communication. Protect patient privacy and avoid disclosing the information."
+    },
+    {
+      "topic": "Repositioning plan",
+      "question": "In Patient Care Technician practice, a patient reports a support device is pressing against an area after repositioning. The planned response is to check the position and notify the clinician as indicated. What supports that decision?",
+      "choices": [
+        "Observed output trends can support timely assessment.",
+        "Proper positioning supports drainage and limits backflow risk.",
+        "Early assessment can inform skin protection and care.",
+        "A positioning device can itself create pressure."
+      ],
+      "answer": "A positioning device can itself create pressure.",
+      "explanation": "A positioning device can itself create pressure. Check the position and notify the clinician as indicated."
+    },
+    {
+      "topic": "Alarm escalation",
+      "question": "In Patient Care Technician practice, a monitor alarm recurs after silence and the patient looks different. The planned response is to assess within scope and alert responsible clinical staff. What supports that decision?",
+      "choices": [
+        "Alarms must be considered alongside patient observations.",
+        "Equipment displacement can interrupt ordered oxygen delivery.",
+        "Refusal may require follow-up and should be recorded accurately.",
+        "Environmental setup can reduce unsafe reaching."
+      ],
+      "answer": "Alarms must be considered alongside patient observations.",
+      "explanation": "Alarms must be considered alongside patient observations. Assess within scope and alert responsible clinical staff."
+    },
+    {
+      "topic": "ECG acquisition support",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: address motion and repeat acquisition if appropriate?",
+      "choices": [
+        "The nasal tubing is dislodged during personal care.",
+        "A monitor alarm recurs after silence and the patient looks different.",
+        "A patient declines a planned hygiene task.",
+        "A tracing is obtained while the patient moves an arm continuously."
+      ],
+      "answer": "A tracing is obtained while the patient moves an arm continuously.",
+      "explanation": "Skeletal movement can distort waveform quality. Address motion and repeat acquisition if appropriate."
+    },
+    {
+      "topic": "Blood pressure cuff",
+      "question": "In Patient Care Technician practice, a cuff is outside its labeled fit range for the patient's upper arm. Which response best addresses the issue?",
+      "choices": [
+        "Check the signal and report findings under procedure.",
+        "Follow the quality procedure and use an approved alternative if available.",
+        "Follow the mismatch procedure before submitting the specimen.",
+        "Select a suitable cuff and use the approved measurement technique."
+      ],
+      "answer": "Select a suitable cuff and use the approved measurement technique.",
+      "explanation": "Cuff sizing can change the measured pressure. Select a suitable cuff and use the approved measurement technique."
+    },
+    {
+      "topic": "ECG acquisition support",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “All deflections seen during motion represent heart activity.” Which principle corrects that conclusion?",
+      "choices": [
+        "Care must proceed whenever it was scheduled.",
+        "Skeletal movement can distort waveform quality.",
+        "Silencing an alarm resolves the clinical issue.",
+        "Flow shown at the source confirms delivery to the patient."
+      ],
+      "answer": "Skeletal movement can distort waveform quality.",
+      "explanation": "Skeletal movement can distort waveform quality. Address motion and repeat acquisition if appropriate."
+    },
+    {
+      "topic": "Changed mental status",
+      "question": "In Patient Care Technician practice, a normally alert patient is newly hard to keep awake. The planned response is to report the change promptly and follow escalation procedure. What supports that decision?",
+      "choices": [
+        "Transport safety includes continuity of required care.",
+        "Clear handoff supports completion of outstanding care tasks.",
+        "An acute change from baseline may require urgent assessment.",
+        "The patient's information is limited to authorized communication."
+      ],
+      "answer": "An acute change from baseline may require urgent assessment.",
+      "explanation": "An acute change from baseline may require urgent assessment. Report the change promptly and follow escalation procedure."
+    },
+    {
+      "topic": "Skin change",
+      "question": "In Patient Care Technician practice, a new nonblanching-appearing area is observed over a bony prominence. The planned response is to document the observation and report it promptly. What supports that decision?",
+      "choices": [
+        "Proper positioning supports drainage and limits backflow risk.",
+        "Early assessment can inform skin protection and care.",
+        "A positioning device can itself create pressure.",
+        "Intake reflects consumption."
+      ],
+      "answer": "Early assessment can inform skin protection and care.",
+      "explanation": "Early assessment can inform skin protection and care. Document the observation and report it promptly."
+    },
+    {
+      "topic": "Handoff details",
+      "question": "In Patient Care Technician practice, a measured value is pending verification when the shift changes. The planned response is to identify the pending recheck and communicate it explicitly. What supports that decision?",
+      "choices": [
+        "Clear handoff supports completion of outstanding care tasks.",
+        "Transport safety includes continuity of required care.",
+        "An acute change from baseline may require urgent assessment.",
+        "Additional precautions can apply to specific exposures."
+      ],
+      "answer": "Clear handoff supports completion of outstanding care tasks.",
+      "explanation": "Clear handoff supports completion of outstanding care tasks. Identify the pending recheck and communicate it explicitly."
+    },
+    {
+      "topic": "Isolation signage",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “A brief room entry is exempt from required precautions.” Which principle corrects that conclusion?",
+      "choices": [
+        "Additional precautions can apply to specific exposures.",
+        "Hospital visitors can ask for any room occupant's care details.",
+        "Arrival alone transfers all responsibility for support.",
+        "A verbal shift greeting automatically transfers pending tasks."
+      ],
+      "answer": "Additional precautions can apply to specific exposures.",
+      "explanation": "Additional precautions can apply to specific exposures. Check posted or assigned precautions before entering."
+    },
+    {
+      "topic": "Changed mental status",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: report the change promptly and follow escalation procedure?",
+      "choices": [
+        "A visitor asks about a roommate's care.",
+        "A measured value is pending verification when the shift changes.",
+        "The receiving area has not confirmed readiness for a transport.",
+        "A normally alert patient is newly hard to keep awake."
+      ],
+      "answer": "A normally alert patient is newly hard to keep awake.",
+      "explanation": "An acute change from baseline may require urgent assessment. Report the change promptly and follow escalation procedure."
+    },
+    {
+      "topic": "Skin change",
+      "question": "In Patient Care Technician practice, a new nonblanching-appearing area is observed over a bony prominence. Which topic is most directly tested by this case?",
+      "choices": [
+        "Skin change",
+        "Intake measurement",
+        "Urinary drainage positioning",
+        "Repositioning plan"
+      ],
+      "answer": "Skin change",
+      "explanation": "Early assessment can inform skin protection and care. Document the observation and report it promptly."
+    },
+    {
+      "topic": "Glucose quality check",
+      "question": "In Patient Care Technician practice, a bedside glucose meter displays a failed control. The planned response is to follow the quality procedure and use an approved alternative if available. What supports that decision?",
+      "choices": [
+        "Cuff sizing can change the measured pressure.",
+        "Assistance needs can change with clinical status.",
+        "A failed control puts affected results in question.",
+        "Incorrect identification can assign a result to the wrong patient."
+      ],
+      "answer": "A failed control puts affected results in question.",
+      "explanation": "A failed control puts affected results in question. Follow the quality procedure and use an approved alternative if available."
+    },
+    {
+      "topic": "Specimen attribution",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “A correct room number resolves a wrong patient identifier.” Which principle corrects that conclusion?",
+      "choices": [
+        "Incorrect identification can assign a result to the wrong patient.",
+        "A patient value can be trusted whenever the meter displays digits.",
+        "Signal quality has no bearing on saturation results.",
+        "Yesterday's assistance level authorizes today's transfer."
+      ],
+      "answer": "Incorrect identification can assign a result to the wrong patient.",
+      "explanation": "Incorrect identification can assign a result to the wrong patient. Follow the mismatch procedure before submitting the specimen."
+    },
+    {
+      "topic": "Fall precautions",
+      "question": "In Patient Care Technician practice, a patient at risk keeps reaching beyond the bed for belongings. Which topic is most directly tested by this case?",
+      "choices": [
+        "Care refusal",
+        "Oxygen equipment observation",
+        "Fall precautions",
+        "ECG acquisition support"
+      ],
+      "answer": "Fall precautions",
+      "explanation": "Environmental setup can reduce unsafe reaching. Place needed items within safe reach and follow precautions."
+    },
+    {
+      "topic": "Pulse oximeter signal",
+      "question": "In Patient Care Technician practice, a patient has a low reading with a visibly unstable signal. Which response best addresses the issue?",
+      "choices": [
+        "Verify the current care plan and arrange required support.",
+        "Follow the quality procedure and use an approved alternative if available.",
+        "Select a suitable cuff and use the approved measurement technique.",
+        "Check the signal and report findings under procedure."
+      ],
+      "answer": "Check the signal and report findings under procedure.",
+      "explanation": "Poor signal can distort a saturation reading. Check the signal and report findings under procedure."
+    },
+    {
+      "topic": "Oxygen equipment observation",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “Flow shown at the source confirms delivery to the patient.” Which principle corrects that conclusion?",
+      "choices": [
+        "A fall-risk sign makes bedside setup unnecessary.",
+        "Care must proceed whenever it was scheduled.",
+        "Equipment displacement can interrupt ordered oxygen delivery.",
+        "Silencing an alarm resolves the clinical issue."
+      ],
+      "answer": "Equipment displacement can interrupt ordered oxygen delivery.",
+      "explanation": "Equipment displacement can interrupt ordered oxygen delivery. Restore or report according to the assigned oxygen-care procedure."
+    },
+    {
+      "topic": "Mobility level",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “Yesterday's assistance level authorizes today's transfer.” Which principle corrects that conclusion?",
+      "choices": [
+        "A patient value can be trusted whenever the meter displays digits.",
+        "A correct room number resolves a wrong patient identifier.",
+        "Assistance needs can change with clinical status.",
+        "Changing cuff size affects comfort but never measurement."
+      ],
+      "answer": "Assistance needs can change with clinical status.",
+      "explanation": "Assistance needs can change with clinical status. Verify the current care plan and arrange required support."
+    },
+    {
+      "topic": "Pulse oximeter signal",
+      "question": "In Patient Care Technician practice, a patient has a low reading with a visibly unstable signal. Which topic is most directly tested by this case?",
+      "choices": [
+        "Blood pressure cuff",
+        "Pulse oximeter signal",
+        "Glucose quality check",
+        "Mobility level"
+      ],
+      "answer": "Pulse oximeter signal",
+      "explanation": "Poor signal can distort a saturation reading. Check the signal and report findings under procedure."
+    },
+    {
+      "topic": "Output observation",
+      "question": "In Patient Care Technician practice, an unexpected output change appears relative to prior documented observations. The planned response is to report the change and relevant time to the clinical team. What supports that decision?",
+      "choices": [
+        "Observed output trends can support timely assessment.",
+        "Proper positioning supports drainage and limits backflow risk.",
+        "Early assessment can inform skin protection and care.",
+        "Intake reflects consumption."
+      ],
+      "answer": "Observed output trends can support timely assessment.",
+      "explanation": "Observed output trends can support timely assessment. Report the change and relevant time to the clinical team."
+    },
+    {
+      "topic": "Output observation",
+      "question": "In Patient Care Technician practice, an unexpected output change appears relative to prior documented observations. Which response best addresses the issue?",
+      "choices": [
+        "Document the observation and report it promptly.",
+        "Report the change and relevant time to the clinical team.",
+        "Record the amount consumed rather than the amount delivered.",
+        "Reposition it according to procedure and report any concerns."
+      ],
+      "answer": "Report the change and relevant time to the clinical team.",
+      "explanation": "Observed output trends can support timely assessment. Report the change and relevant time to the clinical team."
+    },
+    {
+      "topic": "Repositioning plan",
+      "question": "In Patient Care Technician practice, a patient reports a support device is pressing against an area after repositioning. Which response best addresses the issue?",
+      "choices": [
+        "Report the change and relevant time to the clinical team.",
+        "Reposition it according to procedure and report any concerns.",
+        "Document the observation and report it promptly.",
+        "Check the position and notify the clinician as indicated."
+      ],
+      "answer": "Check the position and notify the clinician as indicated.",
+      "explanation": "A positioning device can itself create pressure. Check the position and notify the clinician as indicated."
+    },
+    {
+      "topic": "Repositioning plan",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: check the position and notify the clinician as indicated?",
+      "choices": [
+        "An unexpected output change appears relative to prior documented observations.",
+        "A collection bag is found above the level specified by the care plan.",
+        "A new nonblanching-appearing area is observed over a bony prominence.",
+        "A patient reports a support device is pressing against an area after repositioning."
+      ],
+      "answer": "A patient reports a support device is pressing against an area after repositioning.",
+      "explanation": "A positioning device can itself create pressure. Check the position and notify the clinician as indicated."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "In Patient Care Technician practice, a patient declines a planned hygiene task. Which topic is most directly tested by this case?",
+      "choices": [
+        "ECG acquisition support",
+        "Alarm escalation",
+        "Oxygen equipment observation",
+        "Care refusal"
+      ],
+      "answer": "Care refusal",
+      "explanation": "Refusal may require follow-up and should be recorded accurately. Respect the decision and communicate it according to the care plan."
+    },
+    {
+      "topic": "Bedside privacy",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: protect patient privacy and avoid disclosing the information?",
+      "choices": [
+        "A normally alert patient is newly hard to keep awake.",
+        "The receiving area has not confirmed readiness for a transport.",
+        "The precautions for a room differ from standard room entry.",
+        "A visitor asks about a roommate's care."
+      ],
+      "answer": "A visitor asks about a roommate's care.",
+      "explanation": "The patient's information is limited to authorized communication. Protect patient privacy and avoid disclosing the information."
+    },
+    {
+      "topic": "Oxygen equipment observation",
+      "question": "In Patient Care Technician practice, the nasal tubing is dislodged during personal care. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oxygen equipment observation",
+        "Care refusal",
+        "Fall precautions",
+        "Alarm escalation"
+      ],
+      "answer": "Oxygen equipment observation",
+      "explanation": "Equipment displacement can interrupt ordered oxygen delivery. Restore or report according to the assigned oxygen-care procedure."
+    },
+    {
+      "topic": "ECG acquisition support",
+      "question": "In Patient Care Technician practice, a tracing is obtained while the patient moves an arm continuously. The planned response is to address motion and repeat acquisition if appropriate. What supports that decision?",
+      "choices": [
+        "Equipment displacement can interrupt ordered oxygen delivery.",
+        "Refusal may require follow-up and should be recorded accurately.",
+        "Skeletal movement can distort waveform quality.",
+        "Alarms must be considered alongside patient observations."
+      ],
+      "answer": "Skeletal movement can distort waveform quality.",
+      "explanation": "Skeletal movement can distort waveform quality. Address motion and repeat acquisition if appropriate."
+    },
+    {
+      "topic": "Handoff details",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: identify the pending recheck and communicate it explicitly?",
+      "choices": [
+        "A normally alert patient is newly hard to keep awake.",
+        "A measured value is pending verification when the shift changes.",
+        "The precautions for a room differ from standard room entry.",
+        "The receiving area has not confirmed readiness for a transport."
+      ],
+      "answer": "A measured value is pending verification when the shift changes.",
+      "explanation": "Clear handoff supports completion of outstanding care tasks. Identify the pending recheck and communicate it explicitly."
+    },
+    {
+      "topic": "Specimen attribution",
+      "question": "In Patient Care Technician practice, the specimen label prints with an identifier from another patient. Which topic is most directly tested by this case?",
+      "choices": [
+        "Pulse oximeter signal",
+        "Mobility level",
+        "Specimen attribution",
+        "Glucose quality check"
+      ],
+      "answer": "Specimen attribution",
+      "explanation": "Incorrect identification can assign a result to the wrong patient. Follow the mismatch procedure before submitting the specimen."
+    },
+    {
+      "topic": "Pulse oximeter signal",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “Signal quality has no bearing on saturation results.” Which principle corrects that conclusion?",
+      "choices": [
+        "Changing cuff size affects comfort but never measurement.",
+        "Yesterday's assistance level authorizes today's transfer.",
+        "A patient value can be trusted whenever the meter displays digits.",
+        "Poor signal can distort a saturation reading."
+      ],
+      "answer": "Poor signal can distort a saturation reading.",
+      "explanation": "Poor signal can distort a saturation reading. Check the signal and report findings under procedure."
+    },
+    {
+      "topic": "Blood pressure cuff",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “Changing cuff size affects comfort but never measurement.” Which principle corrects that conclusion?",
+      "choices": [
+        "A correct room number resolves a wrong patient identifier.",
+        "Cuff sizing can change the measured pressure.",
+        "Signal quality has no bearing on saturation results.",
+        "A patient value can be trusted whenever the meter displays digits."
+      ],
+      "answer": "Cuff sizing can change the measured pressure.",
+      "explanation": "Cuff sizing can change the measured pressure. Select a suitable cuff and use the approved measurement technique."
+    },
+    {
+      "topic": "Urinary drainage positioning",
+      "question": "In Patient Care Technician practice, a collection bag is found above the level specified by the care plan. Which topic is most directly tested by this case?",
+      "choices": [
+        "Intake measurement",
+        "Urinary drainage positioning",
+        "Skin change",
+        "Repositioning plan"
+      ],
+      "answer": "Urinary drainage positioning",
+      "explanation": "Proper positioning supports drainage and limits backflow risk. Reposition it according to procedure and report any concerns."
+    },
+    {
+      "topic": "Fall precautions",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “A fall-risk sign makes bedside setup unnecessary.” Which principle corrects that conclusion?",
+      "choices": [
+        "Care must proceed whenever it was scheduled.",
+        "All deflections seen during motion represent heart activity.",
+        "Environmental setup can reduce unsafe reaching.",
+        "Flow shown at the source confirms delivery to the patient."
+      ],
+      "answer": "Environmental setup can reduce unsafe reaching.",
+      "explanation": "Environmental setup can reduce unsafe reaching. Place needed items within safe reach and follow precautions."
+    },
+    {
+      "topic": "Blood pressure cuff",
+      "question": "In Patient Care Technician practice, a cuff is outside its labeled fit range for the patient's upper arm. The planned response is to select a suitable cuff and use the approved measurement technique. What supports that decision?",
+      "choices": [
+        "Poor signal can distort a saturation reading.",
+        "Cuff sizing can change the measured pressure.",
+        "Incorrect identification can assign a result to the wrong patient.",
+        "A failed control puts affected results in question."
+      ],
+      "answer": "Cuff sizing can change the measured pressure.",
+      "explanation": "Cuff sizing can change the measured pressure. Select a suitable cuff and use the approved measurement technique."
+    },
+    {
+      "topic": "Alarm escalation",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: assess within scope and alert responsible clinical staff?",
+      "choices": [
+        "A patient at risk keeps reaching beyond the bed for belongings.",
+        "A monitor alarm recurs after silence and the patient looks different.",
+        "A patient declines a planned hygiene task.",
+        "The nasal tubing is dislodged during personal care."
+      ],
+      "answer": "A monitor alarm recurs after silence and the patient looks different.",
+      "explanation": "Alarms must be considered alongside patient observations. Assess within scope and alert responsible clinical staff."
+    },
+    {
+      "topic": "Mobility level",
+      "question": "In Patient Care Technician practice, a newly updated chart requires greater assistance than yesterday. The planned response is to verify the current care plan and arrange required support. What supports that decision?",
+      "choices": [
+        "Incorrect identification can assign a result to the wrong patient.",
+        "Cuff sizing can change the measured pressure.",
+        "Assistance needs can change with clinical status.",
+        "A failed control puts affected results in question."
+      ],
+      "answer": "Assistance needs can change with clinical status.",
+      "explanation": "Assistance needs can change with clinical status. Verify the current care plan and arrange required support."
+    },
+    {
+      "topic": "Specimen attribution",
+      "question": "In Patient Care Technician practice, the specimen label prints with an identifier from another patient. Which response best addresses the issue?",
+      "choices": [
+        "Follow the quality procedure and use an approved alternative if available.",
+        "Follow the mismatch procedure before submitting the specimen.",
+        "Check the signal and report findings under procedure.",
+        "Verify the current care plan and arrange required support."
+      ],
+      "answer": "Follow the mismatch procedure before submitting the specimen.",
+      "explanation": "Incorrect identification can assign a result to the wrong patient. Follow the mismatch procedure before submitting the specimen."
+    },
+    {
+      "topic": "Fall precautions",
+      "question": "In Patient Care Technician practice, a patient at risk keeps reaching beyond the bed for belongings. The planned response is to place needed items within safe reach and follow precautions. What supports that decision?",
+      "choices": [
+        "Skeletal movement can distort waveform quality.",
+        "Environmental setup can reduce unsafe reaching.",
+        "Refusal may require follow-up and should be recorded accurately.",
+        "Equipment displacement can interrupt ordered oxygen delivery."
+      ],
+      "answer": "Environmental setup can reduce unsafe reaching.",
+      "explanation": "Environmental setup can reduce unsafe reaching. Place needed items within safe reach and follow precautions."
+    },
+    {
+      "topic": "Blood pressure cuff",
+      "question": "In Patient Care Technician practice, a cuff is outside its labeled fit range for the patient's upper arm. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen attribution",
+        "Pulse oximeter signal",
+        "Glucose quality check",
+        "Blood pressure cuff"
+      ],
+      "answer": "Blood pressure cuff",
+      "explanation": "Cuff sizing can change the measured pressure. Select a suitable cuff and use the approved measurement technique."
+    },
+    {
+      "topic": "Patient transport",
+      "question": "In Patient Care Technician practice, the receiving area has not confirmed readiness for a transport. Which response best addresses the issue?",
+      "choices": [
+        "Protect patient privacy and avoid disclosing the information.",
+        "Identify the pending recheck and communicate it explicitly.",
+        "Coordinate the transfer and communicate current support needs.",
+        "Report the change promptly and follow escalation procedure."
+      ],
+      "answer": "Coordinate the transfer and communicate current support needs.",
+      "explanation": "Transport safety includes continuity of required care. Coordinate the transfer and communicate current support needs."
+    },
+    {
+      "topic": "Changed mental status",
+      "question": "In Patient Care Technician practice, a normally alert patient is newly hard to keep awake. Which response best addresses the issue?",
+      "choices": [
+        "Coordinate the transfer and communicate current support needs.",
+        "Report the change promptly and follow escalation procedure.",
+        "Protect patient privacy and avoid disclosing the information.",
+        "Identify the pending recheck and communicate it explicitly."
+      ],
+      "answer": "Report the change promptly and follow escalation procedure.",
+      "explanation": "An acute change from baseline may require urgent assessment. Report the change promptly and follow escalation procedure."
+    },
+    {
+      "topic": "Glucose quality check",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: follow the quality procedure and use an approved alternative if available?",
+      "choices": [
+        "A newly updated chart requires greater assistance than yesterday.",
+        "The specimen label prints with an identifier from another patient.",
+        "A bedside glucose meter displays a failed control.",
+        "A cuff is outside its labeled fit range for the patient's upper arm."
+      ],
+      "answer": "A bedside glucose meter displays a failed control.",
+      "explanation": "A failed control puts affected results in question. Follow the quality procedure and use an approved alternative if available."
+    },
+    {
+      "topic": "Oxygen equipment observation",
+      "question": "In Patient Care Technician practice, the nasal tubing is dislodged during personal care. Which response best addresses the issue?",
+      "choices": [
+        "Place needed items within safe reach and follow precautions.",
+        "Restore or report according to the assigned oxygen-care procedure.",
+        "Respect the decision and communicate it according to the care plan.",
+        "Assess within scope and alert responsible clinical staff."
+      ],
+      "answer": "Restore or report according to the assigned oxygen-care procedure.",
+      "explanation": "Equipment displacement can interrupt ordered oxygen delivery. Restore or report according to the assigned oxygen-care procedure."
+    },
+    {
+      "topic": "Patient transport",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “Arrival alone transfers all responsibility for support.” Which principle corrects that conclusion?",
+      "choices": [
+        "Normal alertness earlier rules out a later clinically significant change.",
+        "Transport safety includes continuity of required care.",
+        "A verbal shift greeting automatically transfers pending tasks.",
+        "Hospital visitors can ask for any room occupant's care details."
+      ],
+      "answer": "Transport safety includes continuity of required care.",
+      "explanation": "Transport safety includes continuity of required care. Coordinate the transfer and communicate current support needs."
+    },
+    {
+      "topic": "Fall precautions",
+      "question": "In Patient Care Technician practice, a patient at risk keeps reaching beyond the bed for belongings. Which response best addresses the issue?",
+      "choices": [
+        "Restore or report according to the assigned oxygen-care procedure.",
+        "Address motion and repeat acquisition if appropriate.",
+        "Respect the decision and communicate it according to the care plan.",
+        "Place needed items within safe reach and follow precautions."
+      ],
+      "answer": "Place needed items within safe reach and follow precautions.",
+      "explanation": "Environmental setup can reduce unsafe reaching. Place needed items within safe reach and follow precautions."
+    },
+    {
+      "topic": "Urinary drainage positioning",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “Bag height does not affect drainage.” Which principle corrects that conclusion?",
+      "choices": [
+        "Support devices are exempt from skin checks.",
+        "An intact surface makes unusual redness unimportant.",
+        "A delivered full container counts as full intake.",
+        "Proper positioning supports drainage and limits backflow risk."
+      ],
+      "answer": "Proper positioning supports drainage and limits backflow risk.",
+      "explanation": "Proper positioning supports drainage and limits backflow risk. Reposition it according to procedure and report any concerns."
+    },
+    {
+      "topic": "Specimen attribution",
+      "question": "In Patient Care Technician practice, the specimen label prints with an identifier from another patient. The planned response is to follow the mismatch procedure before submitting the specimen. What supports that decision?",
+      "choices": [
+        "Assistance needs can change with clinical status.",
+        "A failed control puts affected results in question.",
+        "Poor signal can distort a saturation reading.",
+        "Incorrect identification can assign a result to the wrong patient."
+      ],
+      "answer": "Incorrect identification can assign a result to the wrong patient.",
+      "explanation": "Incorrect identification can assign a result to the wrong patient. Follow the mismatch procedure before submitting the specimen."
+    },
+    {
+      "topic": "Intake measurement",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: record the amount consumed rather than the amount delivered?",
+      "choices": [
+        "A collection bag is found above the level specified by the care plan.",
+        "A patient consumes part of a container of known volume.",
+        "A new nonblanching-appearing area is observed over a bony prominence.",
+        "A patient reports a support device is pressing against an area after repositioning."
+      ],
+      "answer": "A patient consumes part of a container of known volume.",
+      "explanation": "Intake reflects consumption. Record the amount consumed rather than the amount delivered."
+    },
+    {
+      "topic": "Patient transport",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: coordinate the transfer and communicate current support needs?",
+      "choices": [
+        "The receiving area has not confirmed readiness for a transport.",
+        "A measured value is pending verification when the shift changes.",
+        "A visitor asks about a roommate's care.",
+        "A normally alert patient is newly hard to keep awake."
+      ],
+      "answer": "The receiving area has not confirmed readiness for a transport.",
+      "explanation": "Transport safety includes continuity of required care. Coordinate the transfer and communicate current support needs."
+    },
+    {
+      "topic": "Bedside privacy",
+      "question": "A learner reviewing Patient Care Technician practice concludes, “Hospital visitors can ask for any room occupant's care details.” Which principle corrects that conclusion?",
+      "choices": [
+        "The patient's information is limited to authorized communication.",
+        "Normal alertness earlier rules out a later clinically significant change.",
+        "Arrival alone transfers all responsibility for support.",
+        "A brief room entry is exempt from required precautions."
+      ],
+      "answer": "The patient's information is limited to authorized communication.",
+      "explanation": "The patient's information is limited to authorized communication. Protect patient privacy and avoid disclosing the information."
+    },
+    {
+      "topic": "Blood pressure cuff",
+      "question": "Which observation most directly supports this follow-up in Patient Care Technician practice: select a suitable cuff and use the approved measurement technique?",
+      "choices": [
+        "A patient has a low reading with a visibly unstable signal.",
+        "The specimen label prints with an identifier from another patient.",
+        "A cuff is outside its labeled fit range for the patient's upper arm.",
+        "A bedside glucose meter displays a failed control."
+      ],
+      "answer": "A cuff is outside its labeled fit range for the patient's upper arm.",
+      "explanation": "Cuff sizing can change the measured pressure. Select a suitable cuff and use the approved measurement technique."
+    },
+    {
+      "topic": "Intake measurement",
+      "question": "In Patient Care Technician practice, a patient consumes part of a container of known volume. Which response best addresses the issue?",
+      "choices": [
+        "Check the position and notify the clinician as indicated.",
+        "Record the amount consumed rather than the amount delivered.",
+        "Document the observation and report it promptly.",
+        "Reposition it according to procedure and report any concerns."
+      ],
+      "answer": "Record the amount consumed rather than the amount delivered.",
+      "explanation": "Intake reflects consumption. Record the amount consumed rather than the amount delivered."
+    }
+  ]
+}

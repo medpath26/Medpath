@@ -1,0 +1,1217 @@
+{
+  "pathway": "Occupational Therapist",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 8,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.nbcot.org/get-certified/prepare"
+  ],
+  "questions": [
+    {
+      "topic": "Activity analysis",
+      "question": "A client has difficulty fastening clothing after a hand injury. What information is most useful for planning?",
+      "choices": [
+        "Observe the task and identify the steps the client finds difficult",
+        "Assume all dressing tasks are equally difficult",
+        "Choose equipment without speaking with the client",
+        "Focus only on the clinic’s schedule"
+      ],
+      "answer": "Observe the task and identify the steps the client finds difficult",
+      "explanation": "Observing the activity and listening to the client helps identify specific barriers to participation."
+    },
+    {
+      "topic": "Person-centered goals",
+      "question": "A client identifies cooking a simple meal as a priority. How should the therapist use this information?",
+      "choices": [
+        "Include the client’s priority when developing achievable intervention goals",
+        "Substitute a goal the therapist prefers without discussion",
+        "Guarantee independent cooking after one visit",
+        "Avoid discussing the home environment"
+      ],
+      "answer": "Include the client’s priority when developing achievable intervention goals",
+      "explanation": "Collaborative goals connect therapy to activities the client values."
+    },
+    {
+      "topic": "Environmental factors",
+      "question": "A client can transfer safely in the clinic but reports difficulty in a narrow bathroom. What should the therapist consider?",
+      "choices": [
+        "Assess the home environment and the task demands",
+        "Assume clinic performance proves the home is accessible",
+        "Tell the client to stop all daily activities",
+        "Ignore the report until discharge"
+      ],
+      "answer": "Assess the home environment and the task demands",
+      "explanation": "The setting and available space can change task demands and should inform the plan."
+    },
+    {
+      "topic": "Task adaptation",
+      "question": "A client fatigues while preparing a meal. What should guide an adaptation?",
+      "choices": [
+        "Require the client to complete the task without a break",
+        "Discuss the client’s priorities and observe where fatigue affects the task",
+        "Select an adaptation without considering the home setup",
+        "Remove all meaningful activities from the plan"
+      ],
+      "answer": "Discuss the client’s priorities and observe where fatigue affects the task",
+      "explanation": "Understanding the client’s goals, environment, and task demands helps tailor an approach."
+    },
+    {
+      "topic": "Consent",
+      "question": "A client declines an activity during a session. What should the therapist do?",
+      "choices": [
+        "Perform the activity without the client’s agreement",
+        "Record that the client completed it",
+        "Discuss the concern, respect the decision, and consider alternatives",
+        "Threaten to end all services immediately"
+      ],
+      "answer": "Discuss the concern, respect the decision, and consider alternatives",
+      "explanation": "Respectful discussion and accurate documentation support shared decisions."
+    },
+    {
+      "topic": "Home environment",
+      "question": "A client reports difficulty reaching frequently used items in the kitchen. What is a useful next step?",
+      "choices": [
+        "Assume the client has no difficulty at home",
+        "Discuss and assess the storage arrangement and the client’s access",
+        "Move items without asking the client",
+        "Recommend replacing every kitchen appliance"
+      ],
+      "answer": "Discuss and assess the storage arrangement and the client’s access",
+      "explanation": "Understanding the person, activity, and environment helps identify practical adjustments."
+    },
+    {
+      "topic": "Activity analysis",
+      "question": "Which factor is part of evaluating a task in its everyday setting?",
+      "choices": [
+        "The therapist’s favorite activity alone",
+        "The day of the week without the task context",
+        "Only the diagnosis without the client’s goals",
+        "The steps, tools, and environment needed to perform the task"
+      ],
+      "answer": "The steps, tools, and environment needed to perform the task",
+      "explanation": "Activity analysis considers the demands of an activity and the context in which a person performs it."
+    },
+    {
+      "topic": "Adaptive equipment",
+      "question": "When considering an adaptive device, what should be checked?",
+      "choices": [
+        "Whether it is the most expensive option",
+        "Whether the person can use it safely for their goal in the relevant setting",
+        "Whether it matches the clinic’s furniture",
+        "Whether another client used it once"
+      ],
+      "answer": "Whether the person can use it safely for their goal in the relevant setting",
+      "explanation": "A device should be considered in relation to the person, the task, safety, and the environment."
+    },
+    {
+      "topic": "Participation outcomes",
+      "question": "In Occupational Therapist practice, a person gains finger strength but still misses a valued weekly craft group. Which response best addresses the issue?",
+      "choices": [
+        "Explore how those materials support participation in the target activity.",
+        "Trial an external cue and observe whether it improves task completion.",
+        "Record the actual cueing and its effect.",
+        "Assess remaining participation barriers with the client."
+      ],
+      "answer": "Assess remaining participation barriers with the client.",
+      "explanation": "Improved capacity does not necessarily remove social or environmental barriers. Assess remaining participation barriers with the client."
+    },
+    {
+      "topic": "Cognitive strategy training",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: trial an external cue and observe whether it improves task completion?",
+      "choices": [
+        "A child shows more sustained engagement when an activity uses familiar play materials.",
+        "A person gains finger strength but still misses a valued weekly craft group.",
+        "A client forgets a step when no visual checklist is present.",
+        "A toilet transfer succeeds with a clinic grab bar placed on the opposite side from home."
+      ],
+      "answer": "A client forgets a step when no visual checklist is present.",
+      "explanation": "Environmental prompts can support consistent sequencing. Trial an external cue and observe whether it improves task completion."
+    },
+    {
+      "topic": "Transfer assessment",
+      "question": "In Occupational Therapist practice, a toilet transfer succeeds with a clinic grab bar placed on the opposite side from home. The planned response is to check the setup and performance under home-relevant conditions. What supports that decision?",
+      "choices": [
+        "Meaningful context can affect engagement and performance.",
+        "Improved capacity does not necessarily remove social or environmental barriers.",
+        "Available supports and their orientation influence transfer demands.",
+        "Cueing level helps others understand performance and support needs."
+      ],
+      "answer": "Available supports and their orientation influence transfer demands.",
+      "explanation": "Available supports and their orientation influence transfer demands. Check the setup and performance under home-relevant conditions."
+    },
+    {
+      "topic": "Home accessibility",
+      "question": "In Occupational Therapist practice, a shower seat fits in the clinic but the client's shower has a narrow opening. Which topic is most directly tested by this case?",
+      "choices": [
+        "Home accessibility",
+        "Sensory accommodations",
+        "Executive function",
+        "Hand orthosis monitoring"
+      ],
+      "answer": "Home accessibility",
+      "explanation": "Fit depends on the actual environment and approach. Check home dimensions and transfer setup before recommending equipment."
+    },
+    {
+      "topic": "Fine-motor assessment",
+      "question": "In Occupational Therapist practice, a client manages large objects but struggles to manipulate small fasteners. The planned response is to observe dexterity in the relevant fine-motor activity. What supports that decision?",
+      "choices": [
+        "Rearranging frequently used equipment can reduce repeated reach demands.",
+        "Variable real-world demands can challenge a rehearsed routine.",
+        "Gross grasp and precise manipulation place different demands on the hand.",
+        "Demonstration gives more information about performance than confidence alone."
+      ],
+      "answer": "Gross grasp and precise manipulation place different demands on the hand.",
+      "explanation": "Gross grasp and precise manipulation place different demands on the hand. Observe dexterity in the relevant fine-motor activity."
+    },
+    {
+      "topic": "Workstation ergonomics",
+      "question": "In Occupational Therapist practice, a worker must reach beyond a comfortable range repeatedly for high-use tools. Which response best addresses the issue?",
+      "choices": [
+        "Practice handling route variations using relevant supports.",
+        "Trial enhanced contrast at the point of use.",
+        "Assess tool placement in relation to the work task.",
+        "Observe the caregiver performing the setup and address errors."
+      ],
+      "answer": "Assess tool placement in relation to the work task.",
+      "explanation": "Rearranging frequently used equipment can reduce repeated reach demands. Assess tool placement in relation to the work task."
+    },
+    {
+      "topic": "Executive function",
+      "question": "In Occupational Therapist practice, a simulated bill payment breaks down when the client must select and sequence steps. Which response best addresses the issue?",
+      "choices": [
+        "Link a measurable outcome to the client's cooking task.",
+        "Observe planning, sequencing, and error correction.",
+        "Discuss feasible ways to modify noise and support task participation.",
+        "Check home dimensions and transfer setup before recommending equipment."
+      ],
+      "answer": "Observe planning, sequencing, and error correction.",
+      "explanation": "Instrumental daily tasks can reveal executive-function demands. Observe planning, sequencing, and error correction."
+    },
+    {
+      "topic": "Participation outcomes",
+      "question": "In Occupational Therapist practice, a person gains finger strength but still misses a valued weekly craft group. The planned response is to assess remaining participation barriers with the client. What supports that decision?",
+      "choices": [
+        "Improved capacity does not necessarily remove social or environmental barriers.",
+        "Environmental prompts can support consistent sequencing.",
+        "Cueing level helps others understand performance and support needs.",
+        "Meaningful context can affect engagement and performance."
+      ],
+      "answer": "Improved capacity does not necessarily remove social or environmental barriers.",
+      "explanation": "Improved capacity does not necessarily remove social or environmental barriers. Assess remaining participation barriers with the client."
+    },
+    {
+      "topic": "Low-vision adaptation",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Making the panel darker always makes the control easier to locate.” Which principle corrects that conclusion?",
+      "choices": [
+        "Handling a large object demonstrates independence with all fasteners.",
+        "Greater visual contrast can improve discrimination of a control.",
+        "Agreement with written directions confirms hands-on competence.",
+        "Equipment changes should be based solely on a seated posture photo."
+      ],
+      "answer": "Greater visual contrast can improve discrimination of a control.",
+      "explanation": "Greater visual contrast can improve discrimination of a control. Trial enhanced contrast at the point of use."
+    },
+    {
+      "topic": "Energy conservation",
+      "question": "In Occupational Therapist practice, a client spends all available energy on early shower steps and cannot finish. Which response best addresses the issue?",
+      "choices": [
+        "Ask about meaningful occupations, roles, and routines.",
+        "Observe the task using relevant clothing and fasteners.",
+        "Discuss pacing and rest options in the client's routine.",
+        "Adjust the number of steps while preserving the target skill."
+      ],
+      "answer": "Discuss pacing and rest options in the client's routine.",
+      "explanation": "Pacing distributes effort across the entire occupation. Discuss pacing and rest options in the client's routine."
+    },
+    {
+      "topic": "Fine-motor assessment",
+      "question": "In Occupational Therapist practice, a client manages large objects but struggles to manipulate small fasteners. Which topic is most directly tested by this case?",
+      "choices": [
+        "Community mobility",
+        "Caregiver training",
+        "Workstation ergonomics",
+        "Fine-motor assessment"
+      ],
+      "answer": "Fine-motor assessment",
+      "explanation": "Gross grasp and precise manipulation place different demands on the hand. Observe dexterity in the relevant fine-motor activity."
+    },
+    {
+      "topic": "Participation outcomes",
+      "question": "In Occupational Therapist practice, a person gains finger strength but still misses a valued weekly craft group. Which topic is most directly tested by this case?",
+      "choices": [
+        "Documentation",
+        "Cognitive strategy training",
+        "Meaningful play",
+        "Participation outcomes"
+      ],
+      "answer": "Participation outcomes",
+      "explanation": "Improved capacity does not necessarily remove social or environmental barriers. Assess remaining participation barriers with the client."
+    },
+    {
+      "topic": "Low-vision adaptation",
+      "question": "In Occupational Therapist practice, a client cannot distinguish dark controls against a dark panel. The planned response is to trial enhanced contrast at the point of use. What supports that decision?",
+      "choices": [
+        "Rearranging frequently used equipment can reduce repeated reach demands.",
+        "Demonstration gives more information about performance than confidence alone.",
+        "Gross grasp and precise manipulation place different demands on the hand.",
+        "Greater visual contrast can improve discrimination of a control."
+      ],
+      "answer": "Greater visual contrast can improve discrimination of a control.",
+      "explanation": "Greater visual contrast can improve discrimination of a control. Trial enhanced contrast at the point of use."
+    },
+    {
+      "topic": "Energy conservation",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Rushing all early steps always preserves more energy.” Which principle corrects that conclusion?",
+      "choices": [
+        "The medical diagnosis fully defines the client's occupational priorities.",
+        "Pacing distributes effort across the entire occupation.",
+        "Grading always means replacing a goal with an unrelated activity.",
+        "Any dressing observation generalizes to every garment."
+      ],
+      "answer": "Pacing distributes effort across the entire occupation.",
+      "explanation": "Pacing distributes effort across the entire occupation. Discuss pacing and rest options in the client's routine."
+    },
+    {
+      "topic": "Activity demands",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Any dressing observation generalizes to every garment.” Which principle corrects that conclusion?",
+      "choices": [
+        "Rushing all early steps always preserves more energy.",
+        "Uneaten food on one side confirms lack of appetite.",
+        "Materials and task steps can change the performance demands.",
+        "The medical diagnosis fully defines the client's occupational priorities."
+      ],
+      "answer": "Materials and task steps can change the performance demands.",
+      "explanation": "Materials and task steps can change the performance demands. Observe the task using relevant clothing and fasteners."
+    },
+    {
+      "topic": "Caregiver training",
+      "question": "In Occupational Therapist practice, a caregiver reports confidence after watching a complicated equipment setup only once. Which topic is most directly tested by this case?",
+      "choices": [
+        "Workstation ergonomics",
+        "Low-vision adaptation",
+        "Caregiver training",
+        "Community mobility"
+      ],
+      "answer": "Caregiver training",
+      "explanation": "Demonstration gives more information about performance than confidence alone. Observe the caregiver performing the setup and address errors."
+    },
+    {
+      "topic": "Low-vision adaptation",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: trial enhanced contrast at the point of use?",
+      "choices": [
+        "A client cannot distinguish dark controls against a dark panel.",
+        "A worker must reach beyond a comfortable range repeatedly for high-use tools.",
+        "A client manages large objects but struggles to manipulate small fasteners.",
+        "A caregiver reports confidence after watching a complicated equipment setup only once."
+      ],
+      "answer": "A client cannot distinguish dark controls against a dark panel.",
+      "explanation": "Greater visual contrast can improve discrimination of a control. Trial enhanced contrast at the point of use."
+    },
+    {
+      "topic": "Home accessibility",
+      "question": "In Occupational Therapist practice, a shower seat fits in the clinic but the client's shower has a narrow opening. The planned response is to check home dimensions and transfer setup before recommending equipment. What supports that decision?",
+      "choices": [
+        "Environmental demands can alter performance without a change in underlying skill.",
+        "Edge pressure can cause local skin injury if unaddressed.",
+        "Instrumental daily tasks can reveal executive-function demands.",
+        "Fit depends on the actual environment and approach."
+      ],
+      "answer": "Fit depends on the actual environment and approach.",
+      "explanation": "Fit depends on the actual environment and approach. Check home dimensions and transfer setup before recommending equipment."
+    },
+    {
+      "topic": "Transfer assessment",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Grab bars have identical functional effect regardless of location.” Which principle corrects that conclusion?",
+      "choices": [
+        "Playing with familiar materials invalidates an observation of skill.",
+        "Independence is demonstrated whenever no physical assistance is given.",
+        "A strength gain demonstrates successful return to the group.",
+        "Available supports and their orientation influence transfer demands."
+      ],
+      "answer": "Available supports and their orientation influence transfer demands.",
+      "explanation": "Available supports and their orientation influence transfer demands. Check the setup and performance under home-relevant conditions."
+    },
+    {
+      "topic": "Executive function",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Finishing a single prompted step demonstrates independent task organization.” Which principle corrects that conclusion?",
+      "choices": [
+        "The successful quiet trial rules out an accommodation need at work.",
+        "The clinic trial establishes home fit without measurements.",
+        "Instrumental daily tasks can reveal executive-function demands.",
+        "An impairment score alone establishes the client's occupational priorities."
+      ],
+      "answer": "Instrumental daily tasks can reveal executive-function demands.",
+      "explanation": "Instrumental daily tasks can reveal executive-function demands. Observe planning, sequencing, and error correction."
+    },
+    {
+      "topic": "Occupational profile",
+      "question": "In Occupational Therapist practice, a referral lists a diagnosis but omits what the client wants to resume at home. The planned response is to ask about meaningful occupations, roles, and routines. What supports that decision?",
+      "choices": [
+        "Unilateral inattention can affect how a person scans the task environment.",
+        "The occupational profile guides assessment and client-centered goals.",
+        "Pacing distributes effort across the entire occupation.",
+        "Grading modifies task demands to match current ability."
+      ],
+      "answer": "The occupational profile guides assessment and client-centered goals.",
+      "explanation": "The occupational profile guides assessment and client-centered goals. Ask about meaningful occupations, roles, and routines."
+    },
+    {
+      "topic": "Energy conservation",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: discuss pacing and rest options in the client's routine?",
+      "choices": [
+        "A referral lists a diagnosis but omits what the client wants to resume at home.",
+        "A new activity is too complex when several steps must be recalled at once.",
+        "A client spends all available energy on early shower steps and cannot finish.",
+        "A client dresses independently in a clinic gown but struggles with work clothes."
+      ],
+      "answer": "A client spends all available energy on early shower steps and cannot finish.",
+      "explanation": "Pacing distributes effort across the entire occupation. Discuss pacing and rest options in the client's routine."
+    },
+    {
+      "topic": "Community mobility",
+      "question": "In Occupational Therapist practice, a client can plan an outing in the clinic but has trouble when bus schedules change. Which response best addresses the issue?",
+      "choices": [
+        "Trial enhanced contrast at the point of use.",
+        "Assess tool placement in relation to the work task.",
+        "Observe the caregiver performing the setup and address errors.",
+        "Practice handling route variations using relevant supports."
+      ],
+      "answer": "Practice handling route variations using relevant supports.",
+      "explanation": "Variable real-world demands can challenge a rehearsed routine. Practice handling route variations using relevant supports."
+    },
+    {
+      "topic": "Sensory accommodations",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “The successful quiet trial rules out an accommodation need at work.” Which principle corrects that conclusion?",
+      "choices": [
+        "Persistent redness indicates the orthosis is fitting properly.",
+        "Environmental demands can alter performance without a change in underlying skill.",
+        "The clinic trial establishes home fit without measurements.",
+        "Finishing a single prompted step demonstrates independent task organization."
+      ],
+      "answer": "Environmental demands can alter performance without a change in underlying skill.",
+      "explanation": "Environmental demands can alter performance without a change in underlying skill. Discuss feasible ways to modify noise and support task participation."
+    },
+    {
+      "topic": "Client-centered goals",
+      "question": "In Occupational Therapist practice, the client prioritizes cooking while the therapist's initial goal focuses on grip strength. The planned response is to link a measurable outcome to the client's cooking task. What supports that decision?",
+      "choices": [
+        "Instrumental daily tasks can reveal executive-function demands.",
+        "Edge pressure can cause local skin injury if unaddressed.",
+        "Performance in a valued occupation is a meaningful therapy outcome.",
+        "Environmental demands can alter performance without a change in underlying skill."
+      ],
+      "answer": "Performance in a valued occupation is a meaningful therapy outcome.",
+      "explanation": "Performance in a valued occupation is a meaningful therapy outcome. Link a measurable outcome to the client's cooking task."
+    },
+    {
+      "topic": "Grading an activity",
+      "question": "In Occupational Therapist practice, a new activity is too complex when several steps must be recalled at once. The planned response is to adjust the number of steps while preserving the target skill. What supports that decision?",
+      "choices": [
+        "Grading modifies task demands to match current ability.",
+        "Materials and task steps can change the performance demands.",
+        "Pacing distributes effort across the entire occupation.",
+        "Unilateral inattention can affect how a person scans the task environment."
+      ],
+      "answer": "Grading modifies task demands to match current ability.",
+      "explanation": "Grading modifies task demands to match current ability. Adjust the number of steps while preserving the target skill."
+    },
+    {
+      "topic": "Low-vision adaptation",
+      "question": "In Occupational Therapist practice, a client cannot distinguish dark controls against a dark panel. Which response best addresses the issue?",
+      "choices": [
+        "Trial enhanced contrast at the point of use.",
+        "Observe the caregiver performing the setup and address errors.",
+        "Observe dexterity in the relevant fine-motor activity.",
+        "Assess tool placement in relation to the work task."
+      ],
+      "answer": "Trial enhanced contrast at the point of use.",
+      "explanation": "Greater visual contrast can improve discrimination of a control. Trial enhanced contrast at the point of use."
+    },
+    {
+      "topic": "Hand orthosis monitoring",
+      "question": "In Occupational Therapist practice, pressure at an orthosis edge leaves a persistent red mark. Which response best addresses the issue?",
+      "choices": [
+        "Link a measurable outcome to the client's cooking task.",
+        "Inspect the skin and assess fit under the orthosis plan.",
+        "Check home dimensions and transfer setup before recommending equipment.",
+        "Observe planning, sequencing, and error correction."
+      ],
+      "answer": "Inspect the skin and assess fit under the orthosis plan.",
+      "explanation": "Edge pressure can cause local skin injury if unaddressed. Inspect the skin and assess fit under the orthosis plan."
+    },
+    {
+      "topic": "Caregiver training",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: observe the caregiver performing the setup and address errors?",
+      "choices": [
+        "A client can plan an outing in the clinic but has trouble when bus schedules change.",
+        "A worker must reach beyond a comfortable range repeatedly for high-use tools.",
+        "A caregiver reports confidence after watching a complicated equipment setup only once.",
+        "A client cannot distinguish dark controls against a dark panel."
+      ],
+      "answer": "A caregiver reports confidence after watching a complicated equipment setup only once.",
+      "explanation": "Demonstration gives more information about performance than confidence alone. Observe the caregiver performing the setup and address errors."
+    },
+    {
+      "topic": "Caregiver training",
+      "question": "In Occupational Therapist practice, a caregiver reports confidence after watching a complicated equipment setup only once. Which response best addresses the issue?",
+      "choices": [
+        "Observe the caregiver performing the setup and address errors.",
+        "Trial enhanced contrast at the point of use.",
+        "Practice handling route variations using relevant supports.",
+        "Assess tool placement in relation to the work task."
+      ],
+      "answer": "Observe the caregiver performing the setup and address errors.",
+      "explanation": "Demonstration gives more information about performance than confidence alone. Observe the caregiver performing the setup and address errors."
+    },
+    {
+      "topic": "Cognitive strategy training",
+      "question": "In Occupational Therapist practice, a client forgets a step when no visual checklist is present. Which topic is most directly tested by this case?",
+      "choices": [
+        "Meaningful play",
+        "Cognitive strategy training",
+        "Participation outcomes",
+        "Transfer assessment"
+      ],
+      "answer": "Cognitive strategy training",
+      "explanation": "Environmental prompts can support consistent sequencing. Trial an external cue and observe whether it improves task completion."
+    },
+    {
+      "topic": "Hand orthosis monitoring",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: inspect the skin and assess fit under the orthosis plan?",
+      "choices": [
+        "A simulated bill payment breaks down when the client must select and sequence steps.",
+        "Pressure at an orthosis edge leaves a persistent red mark.",
+        "A shower seat fits in the clinic but the client's shower has a narrow opening.",
+        "The client prioritizes cooking while the therapist's initial goal focuses on grip strength."
+      ],
+      "answer": "Pressure at an orthosis edge leaves a persistent red mark.",
+      "explanation": "Edge pressure can cause local skin injury if unaddressed. Inspect the skin and assess fit under the orthosis plan."
+    },
+    {
+      "topic": "Hand orthosis monitoring",
+      "question": "In Occupational Therapist practice, pressure at an orthosis edge leaves a persistent red mark. The planned response is to inspect the skin and assess fit under the orthosis plan. What supports that decision?",
+      "choices": [
+        "Edge pressure can cause local skin injury if unaddressed.",
+        "Fit depends on the actual environment and approach.",
+        "Instrumental daily tasks can reveal executive-function demands.",
+        "Performance in a valued occupation is a meaningful therapy outcome."
+      ],
+      "answer": "Edge pressure can cause local skin injury if unaddressed.",
+      "explanation": "Edge pressure can cause local skin injury if unaddressed. Inspect the skin and assess fit under the orthosis plan."
+    },
+    {
+      "topic": "Meaningful play",
+      "question": "In Occupational Therapist practice, a child shows more sustained engagement when an activity uses familiar play materials. Which response best addresses the issue?",
+      "choices": [
+        "Assess remaining participation barriers with the client.",
+        "Explore how those materials support participation in the target activity.",
+        "Record the actual cueing and its effect.",
+        "Check the setup and performance under home-relevant conditions."
+      ],
+      "answer": "Explore how those materials support participation in the target activity.",
+      "explanation": "Meaningful context can affect engagement and performance. Explore how those materials support participation in the target activity."
+    },
+    {
+      "topic": "Visual neglect",
+      "question": "In Occupational Therapist practice, a client repeatedly leaves food untouched on one side of the plate. Which response best addresses the issue?",
+      "choices": [
+        "Assess how spatial attention affects eating performance.",
+        "Ask about meaningful occupations, roles, and routines.",
+        "Observe the task using relevant clothing and fasteners.",
+        "Discuss pacing and rest options in the client's routine."
+      ],
+      "answer": "Assess how spatial attention affects eating performance.",
+      "explanation": "Unilateral inattention can affect how a person scans the task environment. Assess how spatial attention affects eating performance."
+    },
+    {
+      "topic": "Sensory accommodations",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: discuss feasible ways to modify noise and support task participation?",
+      "choices": [
+        "A simulated bill payment breaks down when the client must select and sequence steps.",
+        "Pressure at an orthosis edge leaves a persistent red mark.",
+        "A shower seat fits in the clinic but the client's shower has a narrow opening.",
+        "A client cannot complete a work task amid unpredictable noise but succeeds in a quieter setup."
+      ],
+      "answer": "A client cannot complete a work task amid unpredictable noise but succeeds in a quieter setup.",
+      "explanation": "Environmental demands can alter performance without a change in underlying skill. Discuss feasible ways to modify noise and support task participation."
+    },
+    {
+      "topic": "Grading an activity",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Grading always means replacing a goal with an unrelated activity.” Which principle corrects that conclusion?",
+      "choices": [
+        "Rushing all early steps always preserves more energy.",
+        "Grading modifies task demands to match current ability.",
+        "Uneaten food on one side confirms lack of appetite.",
+        "Any dressing observation generalizes to every garment."
+      ],
+      "answer": "Grading modifies task demands to match current ability.",
+      "explanation": "Grading modifies task demands to match current ability. Adjust the number of steps while preserving the target skill."
+    },
+    {
+      "topic": "Occupational profile",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “The medical diagnosis fully defines the client's occupational priorities.” Which principle corrects that conclusion?",
+      "choices": [
+        "Grading always means replacing a goal with an unrelated activity.",
+        "The occupational profile guides assessment and client-centered goals.",
+        "Uneaten food on one side confirms lack of appetite.",
+        "Rushing all early steps always preserves more energy."
+      ],
+      "answer": "The occupational profile guides assessment and client-centered goals.",
+      "explanation": "The occupational profile guides assessment and client-centered goals. Ask about meaningful occupations, roles, and routines."
+    },
+    {
+      "topic": "Executive function",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: observe planning, sequencing, and error correction?",
+      "choices": [
+        "A shower seat fits in the clinic but the client's shower has a narrow opening.",
+        "A simulated bill payment breaks down when the client must select and sequence steps.",
+        "A client cannot complete a work task amid unpredictable noise but succeeds in a quieter setup.",
+        "The client prioritizes cooking while the therapist's initial goal focuses on grip strength."
+      ],
+      "answer": "A simulated bill payment breaks down when the client must select and sequence steps.",
+      "explanation": "Instrumental daily tasks can reveal executive-function demands. Observe planning, sequencing, and error correction."
+    },
+    {
+      "topic": "Sensory accommodations",
+      "question": "In Occupational Therapist practice, a client cannot complete a work task amid unpredictable noise but succeeds in a quieter setup. Which response best addresses the issue?",
+      "choices": [
+        "Observe planning, sequencing, and error correction.",
+        "Inspect the skin and assess fit under the orthosis plan.",
+        "Discuss feasible ways to modify noise and support task participation.",
+        "Check home dimensions and transfer setup before recommending equipment."
+      ],
+      "answer": "Discuss feasible ways to modify noise and support task participation.",
+      "explanation": "Environmental demands can alter performance without a change in underlying skill. Discuss feasible ways to modify noise and support task participation."
+    },
+    {
+      "topic": "Transfer assessment",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: check the setup and performance under home-relevant conditions?",
+      "choices": [
+        "A note says independent even though verbal cues were required for every step.",
+        "A toilet transfer succeeds with a clinic grab bar placed on the opposite side from home.",
+        "A person gains finger strength but still misses a valued weekly craft group.",
+        "A child shows more sustained engagement when an activity uses familiar play materials."
+      ],
+      "answer": "A toilet transfer succeeds with a clinic grab bar placed on the opposite side from home.",
+      "explanation": "Available supports and their orientation influence transfer demands. Check the setup and performance under home-relevant conditions."
+    },
+    {
+      "topic": "Activity demands",
+      "question": "In Occupational Therapist practice, a client dresses independently in a clinic gown but struggles with work clothes. Which topic is most directly tested by this case?",
+      "choices": [
+        "Visual neglect",
+        "Activity demands",
+        "Energy conservation",
+        "Occupational profile"
+      ],
+      "answer": "Activity demands",
+      "explanation": "Materials and task steps can change the performance demands. Observe the task using relevant clothing and fasteners."
+    },
+    {
+      "topic": "Meaningful play",
+      "question": "In Occupational Therapist practice, a child shows more sustained engagement when an activity uses familiar play materials. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transfer assessment",
+        "Participation outcomes",
+        "Meaningful play",
+        "Documentation"
+      ],
+      "answer": "Meaningful play",
+      "explanation": "Meaningful context can affect engagement and performance. Explore how those materials support participation in the target activity."
+    },
+    {
+      "topic": "Fine-motor assessment",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Handling a large object demonstrates independence with all fasteners.” Which principle corrects that conclusion?",
+      "choices": [
+        "Equipment changes should be based solely on a seated posture photo.",
+        "Gross grasp and precise manipulation place different demands on the hand.",
+        "Agreement with written directions confirms hands-on competence.",
+        "A single successful rehearsal establishes flexible community navigation."
+      ],
+      "answer": "Gross grasp and precise manipulation place different demands on the hand.",
+      "explanation": "Gross grasp and precise manipulation place different demands on the hand. Observe dexterity in the relevant fine-motor activity."
+    },
+    {
+      "topic": "Grading an activity",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: adjust the number of steps while preserving the target skill?",
+      "choices": [
+        "A client spends all available energy on early shower steps and cannot finish.",
+        "A client repeatedly leaves food untouched on one side of the plate.",
+        "A new activity is too complex when several steps must be recalled at once.",
+        "A client dresses independently in a clinic gown but struggles with work clothes."
+      ],
+      "answer": "A new activity is too complex when several steps must be recalled at once.",
+      "explanation": "Grading modifies task demands to match current ability. Adjust the number of steps while preserving the target skill."
+    },
+    {
+      "topic": "Sensory accommodations",
+      "question": "In Occupational Therapist practice, a client cannot complete a work task amid unpredictable noise but succeeds in a quieter setup. Which topic is most directly tested by this case?",
+      "choices": [
+        "Home accessibility",
+        "Sensory accommodations",
+        "Hand orthosis monitoring",
+        "Executive function"
+      ],
+      "answer": "Sensory accommodations",
+      "explanation": "Environmental demands can alter performance without a change in underlying skill. Discuss feasible ways to modify noise and support task participation."
+    },
+    {
+      "topic": "Community mobility",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “A single successful rehearsal establishes flexible community navigation.” Which principle corrects that conclusion?",
+      "choices": [
+        "Equipment changes should be based solely on a seated posture photo.",
+        "Variable real-world demands can challenge a rehearsed routine.",
+        "Making the panel darker always makes the control easier to locate.",
+        "Agreement with written directions confirms hands-on competence."
+      ],
+      "answer": "Variable real-world demands can challenge a rehearsed routine.",
+      "explanation": "Variable real-world demands can challenge a rehearsed routine. Practice handling route variations using relevant supports."
+    },
+    {
+      "topic": "Home accessibility",
+      "question": "In Occupational Therapist practice, a shower seat fits in the clinic but the client's shower has a narrow opening. Which response best addresses the issue?",
+      "choices": [
+        "Observe planning, sequencing, and error correction.",
+        "Inspect the skin and assess fit under the orthosis plan.",
+        "Discuss feasible ways to modify noise and support task participation.",
+        "Check home dimensions and transfer setup before recommending equipment."
+      ],
+      "answer": "Check home dimensions and transfer setup before recommending equipment.",
+      "explanation": "Fit depends on the actual environment and approach. Check home dimensions and transfer setup before recommending equipment."
+    },
+    {
+      "topic": "Client-centered goals",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “An impairment score alone establishes the client's occupational priorities.” Which principle corrects that conclusion?",
+      "choices": [
+        "Persistent redness indicates the orthosis is fitting properly.",
+        "Performance in a valued occupation is a meaningful therapy outcome.",
+        "The successful quiet trial rules out an accommodation need at work.",
+        "Finishing a single prompted step demonstrates independent task organization."
+      ],
+      "answer": "Performance in a valued occupation is a meaningful therapy outcome.",
+      "explanation": "Performance in a valued occupation is a meaningful therapy outcome. Link a measurable outcome to the client's cooking task."
+    },
+    {
+      "topic": "Community mobility",
+      "question": "In Occupational Therapist practice, a client can plan an outing in the clinic but has trouble when bus schedules change. Which topic is most directly tested by this case?",
+      "choices": [
+        "Workstation ergonomics",
+        "Low-vision adaptation",
+        "Community mobility",
+        "Caregiver training"
+      ],
+      "answer": "Community mobility",
+      "explanation": "Variable real-world demands can challenge a rehearsed routine. Practice handling route variations using relevant supports."
+    },
+    {
+      "topic": "Client-centered goals",
+      "question": "In Occupational Therapist practice, the client prioritizes cooking while the therapist's initial goal focuses on grip strength. Which response best addresses the issue?",
+      "choices": [
+        "Inspect the skin and assess fit under the orthosis plan.",
+        "Discuss feasible ways to modify noise and support task participation.",
+        "Observe planning, sequencing, and error correction.",
+        "Link a measurable outcome to the client's cooking task."
+      ],
+      "answer": "Link a measurable outcome to the client's cooking task.",
+      "explanation": "Performance in a valued occupation is a meaningful therapy outcome. Link a measurable outcome to the client's cooking task."
+    },
+    {
+      "topic": "Home accessibility",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “The clinic trial establishes home fit without measurements.” Which principle corrects that conclusion?",
+      "choices": [
+        "Finishing a single prompted step demonstrates independent task organization.",
+        "Fit depends on the actual environment and approach.",
+        "Persistent redness indicates the orthosis is fitting properly.",
+        "The successful quiet trial rules out an accommodation need at work."
+      ],
+      "answer": "Fit depends on the actual environment and approach.",
+      "explanation": "Fit depends on the actual environment and approach. Check home dimensions and transfer setup before recommending equipment."
+    },
+    {
+      "topic": "Client-centered goals",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: link a measurable outcome to the client's cooking task?",
+      "choices": [
+        "Pressure at an orthosis edge leaves a persistent red mark.",
+        "A client cannot complete a work task amid unpredictable noise but succeeds in a quieter setup.",
+        "The client prioritizes cooking while the therapist's initial goal focuses on grip strength.",
+        "A simulated bill payment breaks down when the client must select and sequence steps."
+      ],
+      "answer": "The client prioritizes cooking while the therapist's initial goal focuses on grip strength.",
+      "explanation": "Performance in a valued occupation is a meaningful therapy outcome. Link a measurable outcome to the client's cooking task."
+    },
+    {
+      "topic": "Grading an activity",
+      "question": "In Occupational Therapist practice, a new activity is too complex when several steps must be recalled at once. Which response best addresses the issue?",
+      "choices": [
+        "Assess how spatial attention affects eating performance.",
+        "Observe the task using relevant clothing and fasteners.",
+        "Discuss pacing and rest options in the client's routine.",
+        "Adjust the number of steps while preserving the target skill."
+      ],
+      "answer": "Adjust the number of steps while preserving the target skill.",
+      "explanation": "Grading modifies task demands to match current ability. Adjust the number of steps while preserving the target skill."
+    },
+    {
+      "topic": "Documentation",
+      "question": "In Occupational Therapist practice, a note says independent even though verbal cues were required for every step. The planned response is to record the actual cueing and its effect. What supports that decision?",
+      "choices": [
+        "Environmental prompts can support consistent sequencing.",
+        "Improved capacity does not necessarily remove social or environmental barriers.",
+        "Available supports and their orientation influence transfer demands.",
+        "Cueing level helps others understand performance and support needs."
+      ],
+      "answer": "Cueing level helps others understand performance and support needs.",
+      "explanation": "Cueing level helps others understand performance and support needs. Record the actual cueing and its effect."
+    },
+    {
+      "topic": "Documentation",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: record the actual cueing and its effect?",
+      "choices": [
+        "A person gains finger strength but still misses a valued weekly craft group.",
+        "A note says independent even though verbal cues were required for every step.",
+        "A toilet transfer succeeds with a clinic grab bar placed on the opposite side from home.",
+        "A client forgets a step when no visual checklist is present."
+      ],
+      "answer": "A note says independent even though verbal cues were required for every step.",
+      "explanation": "Cueing level helps others understand performance and support needs. Record the actual cueing and its effect."
+    },
+    {
+      "topic": "Community mobility",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: practice handling route variations using relevant supports?",
+      "choices": [
+        "A caregiver reports confidence after watching a complicated equipment setup only once.",
+        "A client cannot distinguish dark controls against a dark panel.",
+        "A client can plan an outing in the clinic but has trouble when bus schedules change.",
+        "A worker must reach beyond a comfortable range repeatedly for high-use tools."
+      ],
+      "answer": "A client can plan an outing in the clinic but has trouble when bus schedules change.",
+      "explanation": "Variable real-world demands can challenge a rehearsed routine. Practice handling route variations using relevant supports."
+    },
+    {
+      "topic": "Meaningful play",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Playing with familiar materials invalidates an observation of skill.” Which principle corrects that conclusion?",
+      "choices": [
+        "Independence is demonstrated whenever no physical assistance is given.",
+        "Grab bars have identical functional effect regardless of location.",
+        "A strength gain demonstrates successful return to the group.",
+        "Meaningful context can affect engagement and performance."
+      ],
+      "answer": "Meaningful context can affect engagement and performance.",
+      "explanation": "Meaningful context can affect engagement and performance. Explore how those materials support participation in the target activity."
+    },
+    {
+      "topic": "Sensory accommodations",
+      "question": "In Occupational Therapist practice, a client cannot complete a work task amid unpredictable noise but succeeds in a quieter setup. The planned response is to discuss feasible ways to modify noise and support task participation. What supports that decision?",
+      "choices": [
+        "Instrumental daily tasks can reveal executive-function demands.",
+        "Edge pressure can cause local skin injury if unaddressed.",
+        "Fit depends on the actual environment and approach.",
+        "Environmental demands can alter performance without a change in underlying skill."
+      ],
+      "answer": "Environmental demands can alter performance without a change in underlying skill.",
+      "explanation": "Environmental demands can alter performance without a change in underlying skill. Discuss feasible ways to modify noise and support task participation."
+    },
+    {
+      "topic": "Cognitive strategy training",
+      "question": "In Occupational Therapist practice, a client forgets a step when no visual checklist is present. The planned response is to trial an external cue and observe whether it improves task completion. What supports that decision?",
+      "choices": [
+        "Meaningful context can affect engagement and performance.",
+        "Available supports and their orientation influence transfer demands.",
+        "Environmental prompts can support consistent sequencing.",
+        "Improved capacity does not necessarily remove social or environmental barriers."
+      ],
+      "answer": "Environmental prompts can support consistent sequencing.",
+      "explanation": "Environmental prompts can support consistent sequencing. Trial an external cue and observe whether it improves task completion."
+    },
+    {
+      "topic": "Occupational profile",
+      "question": "In Occupational Therapist practice, a referral lists a diagnosis but omits what the client wants to resume at home. Which topic is most directly tested by this case?",
+      "choices": [
+        "Occupational profile",
+        "Energy conservation",
+        "Grading an activity",
+        "Visual neglect"
+      ],
+      "answer": "Occupational profile",
+      "explanation": "The occupational profile guides assessment and client-centered goals. Ask about meaningful occupations, roles, and routines."
+    },
+    {
+      "topic": "Hand orthosis monitoring",
+      "question": "In Occupational Therapist practice, pressure at an orthosis edge leaves a persistent red mark. Which topic is most directly tested by this case?",
+      "choices": [
+        "Home accessibility",
+        "Executive function",
+        "Client-centered goals",
+        "Hand orthosis monitoring"
+      ],
+      "answer": "Hand orthosis monitoring",
+      "explanation": "Edge pressure can cause local skin injury if unaddressed. Inspect the skin and assess fit under the orthosis plan."
+    },
+    {
+      "topic": "Activity demands",
+      "question": "In Occupational Therapist practice, a client dresses independently in a clinic gown but struggles with work clothes. The planned response is to observe the task using relevant clothing and fasteners. What supports that decision?",
+      "choices": [
+        "Materials and task steps can change the performance demands.",
+        "Unilateral inattention can affect how a person scans the task environment.",
+        "The occupational profile guides assessment and client-centered goals.",
+        "Pacing distributes effort across the entire occupation."
+      ],
+      "answer": "Materials and task steps can change the performance demands.",
+      "explanation": "Materials and task steps can change the performance demands. Observe the task using relevant clothing and fasteners."
+    },
+    {
+      "topic": "Occupational profile",
+      "question": "In Occupational Therapist practice, a referral lists a diagnosis but omits what the client wants to resume at home. Which response best addresses the issue?",
+      "choices": [
+        "Assess how spatial attention affects eating performance.",
+        "Ask about meaningful occupations, roles, and routines.",
+        "Adjust the number of steps while preserving the target skill.",
+        "Discuss pacing and rest options in the client's routine."
+      ],
+      "answer": "Ask about meaningful occupations, roles, and routines.",
+      "explanation": "The occupational profile guides assessment and client-centered goals. Ask about meaningful occupations, roles, and routines."
+    },
+    {
+      "topic": "Caregiver training",
+      "question": "In Occupational Therapist practice, a caregiver reports confidence after watching a complicated equipment setup only once. The planned response is to observe the caregiver performing the setup and address errors. What supports that decision?",
+      "choices": [
+        "Greater visual contrast can improve discrimination of a control.",
+        "Rearranging frequently used equipment can reduce repeated reach demands.",
+        "Demonstration gives more information about performance than confidence alone.",
+        "Variable real-world demands can challenge a rehearsed routine."
+      ],
+      "answer": "Demonstration gives more information about performance than confidence alone.",
+      "explanation": "Demonstration gives more information about performance than confidence alone. Observe the caregiver performing the setup and address errors."
+    },
+    {
+      "topic": "Workstation ergonomics",
+      "question": "In Occupational Therapist practice, a worker must reach beyond a comfortable range repeatedly for high-use tools. Which topic is most directly tested by this case?",
+      "choices": [
+        "Community mobility",
+        "Caregiver training",
+        "Workstation ergonomics",
+        "Low-vision adaptation"
+      ],
+      "answer": "Workstation ergonomics",
+      "explanation": "Rearranging frequently used equipment can reduce repeated reach demands. Assess tool placement in relation to the work task."
+    },
+    {
+      "topic": "Occupational profile",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: ask about meaningful occupations, roles, and routines?",
+      "choices": [
+        "A referral lists a diagnosis but omits what the client wants to resume at home.",
+        "A new activity is too complex when several steps must be recalled at once.",
+        "A client repeatedly leaves food untouched on one side of the plate.",
+        "A client spends all available energy on early shower steps and cannot finish."
+      ],
+      "answer": "A referral lists a diagnosis but omits what the client wants to resume at home.",
+      "explanation": "The occupational profile guides assessment and client-centered goals. Ask about meaningful occupations, roles, and routines."
+    },
+    {
+      "topic": "Cognitive strategy training",
+      "question": "In Occupational Therapist practice, a client forgets a step when no visual checklist is present. Which response best addresses the issue?",
+      "choices": [
+        "Explore how those materials support participation in the target activity.",
+        "Check the setup and performance under home-relevant conditions.",
+        "Assess remaining participation barriers with the client.",
+        "Trial an external cue and observe whether it improves task completion."
+      ],
+      "answer": "Trial an external cue and observe whether it improves task completion.",
+      "explanation": "Environmental prompts can support consistent sequencing. Trial an external cue and observe whether it improves task completion."
+    },
+    {
+      "topic": "Executive function",
+      "question": "In Occupational Therapist practice, a simulated bill payment breaks down when the client must select and sequence steps. The planned response is to observe planning, sequencing, and error correction. What supports that decision?",
+      "choices": [
+        "Environmental demands can alter performance without a change in underlying skill.",
+        "Fit depends on the actual environment and approach.",
+        "Performance in a valued occupation is a meaningful therapy outcome.",
+        "Instrumental daily tasks can reveal executive-function demands."
+      ],
+      "answer": "Instrumental daily tasks can reveal executive-function demands.",
+      "explanation": "Instrumental daily tasks can reveal executive-function demands. Observe planning, sequencing, and error correction."
+    },
+    {
+      "topic": "Documentation",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Independence is demonstrated whenever no physical assistance is given.” Which principle corrects that conclusion?",
+      "choices": [
+        "Cueing level helps others understand performance and support needs.",
+        "A strength gain demonstrates successful return to the group.",
+        "Grab bars have identical functional effect regardless of location.",
+        "A visible cue prevents the need to evaluate actual task performance."
+      ],
+      "answer": "Cueing level helps others understand performance and support needs.",
+      "explanation": "Cueing level helps others understand performance and support needs. Record the actual cueing and its effect."
+    },
+    {
+      "topic": "Grading an activity",
+      "question": "In Occupational Therapist practice, a new activity is too complex when several steps must be recalled at once. Which topic is most directly tested by this case?",
+      "choices": [
+        "Visual neglect",
+        "Energy conservation",
+        "Grading an activity",
+        "Activity demands"
+      ],
+      "answer": "Grading an activity",
+      "explanation": "Grading modifies task demands to match current ability. Adjust the number of steps while preserving the target skill."
+    },
+    {
+      "topic": "Visual neglect",
+      "question": "In Occupational Therapist practice, a client repeatedly leaves food untouched on one side of the plate. The planned response is to assess how spatial attention affects eating performance. What supports that decision?",
+      "choices": [
+        "Unilateral inattention can affect how a person scans the task environment.",
+        "The occupational profile guides assessment and client-centered goals.",
+        "Pacing distributes effort across the entire occupation.",
+        "Materials and task steps can change the performance demands."
+      ],
+      "answer": "Unilateral inattention can affect how a person scans the task environment.",
+      "explanation": "Unilateral inattention can affect how a person scans the task environment. Assess how spatial attention affects eating performance."
+    },
+    {
+      "topic": "Caregiver training",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Agreement with written directions confirms hands-on competence.” Which principle corrects that conclusion?",
+      "choices": [
+        "Demonstration gives more information about performance than confidence alone.",
+        "Making the panel darker always makes the control easier to locate.",
+        "A single successful rehearsal establishes flexible community navigation.",
+        "Equipment changes should be based solely on a seated posture photo."
+      ],
+      "answer": "Demonstration gives more information about performance than confidence alone.",
+      "explanation": "Demonstration gives more information about performance than confidence alone. Observe the caregiver performing the setup and address errors."
+    },
+    {
+      "topic": "Participation outcomes",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “A strength gain demonstrates successful return to the group.” Which principle corrects that conclusion?",
+      "choices": [
+        "Independence is demonstrated whenever no physical assistance is given.",
+        "Playing with familiar materials invalidates an observation of skill.",
+        "Improved capacity does not necessarily remove social or environmental barriers.",
+        "A visible cue prevents the need to evaluate actual task performance."
+      ],
+      "answer": "Improved capacity does not necessarily remove social or environmental barriers.",
+      "explanation": "Improved capacity does not necessarily remove social or environmental barriers. Assess remaining participation barriers with the client."
+    },
+    {
+      "topic": "Activity demands",
+      "question": "In Occupational Therapist practice, a client dresses independently in a clinic gown but struggles with work clothes. Which response best addresses the issue?",
+      "choices": [
+        "Assess how spatial attention affects eating performance.",
+        "Discuss pacing and rest options in the client's routine.",
+        "Ask about meaningful occupations, roles, and routines.",
+        "Observe the task using relevant clothing and fasteners."
+      ],
+      "answer": "Observe the task using relevant clothing and fasteners.",
+      "explanation": "Materials and task steps can change the performance demands. Observe the task using relevant clothing and fasteners."
+    },
+    {
+      "topic": "Community mobility",
+      "question": "In Occupational Therapist practice, a client can plan an outing in the clinic but has trouble when bus schedules change. The planned response is to practice handling route variations using relevant supports. What supports that decision?",
+      "choices": [
+        "Greater visual contrast can improve discrimination of a control.",
+        "Demonstration gives more information about performance than confidence alone.",
+        "Variable real-world demands can challenge a rehearsed routine.",
+        "Rearranging frequently used equipment can reduce repeated reach demands."
+      ],
+      "answer": "Variable real-world demands can challenge a rehearsed routine.",
+      "explanation": "Variable real-world demands can challenge a rehearsed routine. Practice handling route variations using relevant supports."
+    },
+    {
+      "topic": "Workstation ergonomics",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: assess tool placement in relation to the work task?",
+      "choices": [
+        "A worker must reach beyond a comfortable range repeatedly for high-use tools.",
+        "A caregiver reports confidence after watching a complicated equipment setup only once.",
+        "A client cannot distinguish dark controls against a dark panel.",
+        "A client can plan an outing in the clinic but has trouble when bus schedules change."
+      ],
+      "answer": "A worker must reach beyond a comfortable range repeatedly for high-use tools.",
+      "explanation": "Rearranging frequently used equipment can reduce repeated reach demands. Assess tool placement in relation to the work task."
+    },
+    {
+      "topic": "Client-centered goals",
+      "question": "In Occupational Therapist practice, the client prioritizes cooking while the therapist's initial goal focuses on grip strength. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sensory accommodations",
+        "Hand orthosis monitoring",
+        "Executive function",
+        "Client-centered goals"
+      ],
+      "answer": "Client-centered goals",
+      "explanation": "Performance in a valued occupation is a meaningful therapy outcome. Link a measurable outcome to the client's cooking task."
+    },
+    {
+      "topic": "Meaningful play",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: explore how those materials support participation in the target activity?",
+      "choices": [
+        "A note says independent even though verbal cues were required for every step.",
+        "A person gains finger strength but still misses a valued weekly craft group.",
+        "A child shows more sustained engagement when an activity uses familiar play materials.",
+        "A toilet transfer succeeds with a clinic grab bar placed on the opposite side from home."
+      ],
+      "answer": "A child shows more sustained engagement when an activity uses familiar play materials.",
+      "explanation": "Meaningful context can affect engagement and performance. Explore how those materials support participation in the target activity."
+    },
+    {
+      "topic": "Home accessibility",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: check home dimensions and transfer setup before recommending equipment?",
+      "choices": [
+        "A shower seat fits in the clinic but the client's shower has a narrow opening.",
+        "Pressure at an orthosis edge leaves a persistent red mark.",
+        "A simulated bill payment breaks down when the client must select and sequence steps.",
+        "A client cannot complete a work task amid unpredictable noise but succeeds in a quieter setup."
+      ],
+      "answer": "A shower seat fits in the clinic but the client's shower has a narrow opening.",
+      "explanation": "Fit depends on the actual environment and approach. Check home dimensions and transfer setup before recommending equipment."
+    },
+    {
+      "topic": "Fine-motor assessment",
+      "question": "In Occupational Therapist practice, a client manages large objects but struggles to manipulate small fasteners. Which response best addresses the issue?",
+      "choices": [
+        "Practice handling route variations using relevant supports.",
+        "Observe dexterity in the relevant fine-motor activity.",
+        "Assess tool placement in relation to the work task.",
+        "Observe the caregiver performing the setup and address errors."
+      ],
+      "answer": "Observe dexterity in the relevant fine-motor activity.",
+      "explanation": "Gross grasp and precise manipulation place different demands on the hand. Observe dexterity in the relevant fine-motor activity."
+    },
+    {
+      "topic": "Documentation",
+      "question": "In Occupational Therapist practice, a note says independent even though verbal cues were required for every step. Which response best addresses the issue?",
+      "choices": [
+        "Trial an external cue and observe whether it improves task completion.",
+        "Assess remaining participation barriers with the client.",
+        "Record the actual cueing and its effect.",
+        "Check the setup and performance under home-relevant conditions."
+      ],
+      "answer": "Record the actual cueing and its effect.",
+      "explanation": "Cueing level helps others understand performance and support needs. Record the actual cueing and its effect."
+    },
+    {
+      "topic": "Executive function",
+      "question": "In Occupational Therapist practice, a simulated bill payment breaks down when the client must select and sequence steps. Which topic is most directly tested by this case?",
+      "choices": [
+        "Executive function",
+        "Client-centered goals",
+        "Sensory accommodations",
+        "Home accessibility"
+      ],
+      "answer": "Executive function",
+      "explanation": "Instrumental daily tasks can reveal executive-function demands. Observe planning, sequencing, and error correction."
+    },
+    {
+      "topic": "Visual neglect",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: assess how spatial attention affects eating performance?",
+      "choices": [
+        "A client dresses independently in a clinic gown but struggles with work clothes.",
+        "A client repeatedly leaves food untouched on one side of the plate.",
+        "A referral lists a diagnosis but omits what the client wants to resume at home.",
+        "A client spends all available energy on early shower steps and cannot finish."
+      ],
+      "answer": "A client repeatedly leaves food untouched on one side of the plate.",
+      "explanation": "Unilateral inattention can affect how a person scans the task environment. Assess how spatial attention affects eating performance."
+    },
+    {
+      "topic": "Energy conservation",
+      "question": "In Occupational Therapist practice, a client spends all available energy on early shower steps and cannot finish. Which topic is most directly tested by this case?",
+      "choices": [
+        "Occupational profile",
+        "Activity demands",
+        "Energy conservation",
+        "Grading an activity"
+      ],
+      "answer": "Energy conservation",
+      "explanation": "Pacing distributes effort across the entire occupation. Discuss pacing and rest options in the client's routine."
+    },
+    {
+      "topic": "Activity demands",
+      "question": "Which observation most directly supports this follow-up in Occupational Therapist practice: observe the task using relevant clothing and fasteners?",
+      "choices": [
+        "A client spends all available energy on early shower steps and cannot finish.",
+        "A referral lists a diagnosis but omits what the client wants to resume at home.",
+        "A client repeatedly leaves food untouched on one side of the plate.",
+        "A client dresses independently in a clinic gown but struggles with work clothes."
+      ],
+      "answer": "A client dresses independently in a clinic gown but struggles with work clothes.",
+      "explanation": "Materials and task steps can change the performance demands. Observe the task using relevant clothing and fasteners."
+    },
+    {
+      "topic": "Hand orthosis monitoring",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Persistent redness indicates the orthosis is fitting properly.” Which principle corrects that conclusion?",
+      "choices": [
+        "The clinic trial establishes home fit without measurements.",
+        "Finishing a single prompted step demonstrates independent task organization.",
+        "An impairment score alone establishes the client's occupational priorities.",
+        "Edge pressure can cause local skin injury if unaddressed."
+      ],
+      "answer": "Edge pressure can cause local skin injury if unaddressed.",
+      "explanation": "Edge pressure can cause local skin injury if unaddressed. Inspect the skin and assess fit under the orthosis plan."
+    },
+    {
+      "topic": "Energy conservation",
+      "question": "In Occupational Therapist practice, a client spends all available energy on early shower steps and cannot finish. The planned response is to discuss pacing and rest options in the client's routine. What supports that decision?",
+      "choices": [
+        "Pacing distributes effort across the entire occupation.",
+        "The occupational profile guides assessment and client-centered goals.",
+        "Grading modifies task demands to match current ability.",
+        "Materials and task steps can change the performance demands."
+      ],
+      "answer": "Pacing distributes effort across the entire occupation.",
+      "explanation": "Pacing distributes effort across the entire occupation. Discuss pacing and rest options in the client's routine."
+    },
+    {
+      "topic": "Workstation ergonomics",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Equipment changes should be based solely on a seated posture photo.” Which principle corrects that conclusion?",
+      "choices": [
+        "Rearranging frequently used equipment can reduce repeated reach demands.",
+        "Agreement with written directions confirms hands-on competence.",
+        "Making the panel darker always makes the control easier to locate.",
+        "A single successful rehearsal establishes flexible community navigation."
+      ],
+      "answer": "Rearranging frequently used equipment can reduce repeated reach demands.",
+      "explanation": "Rearranging frequently used equipment can reduce repeated reach demands. Assess tool placement in relation to the work task."
+    },
+    {
+      "topic": "Transfer assessment",
+      "question": "In Occupational Therapist practice, a toilet transfer succeeds with a clinic grab bar placed on the opposite side from home. Which topic is most directly tested by this case?",
+      "choices": [
+        "Documentation",
+        "Meaningful play",
+        "Participation outcomes",
+        "Transfer assessment"
+      ],
+      "answer": "Transfer assessment",
+      "explanation": "Available supports and their orientation influence transfer demands. Check the setup and performance under home-relevant conditions."
+    },
+    {
+      "topic": "Visual neglect",
+      "question": "In Occupational Therapist practice, a client repeatedly leaves food untouched on one side of the plate. Which topic is most directly tested by this case?",
+      "choices": [
+        "Visual neglect",
+        "Energy conservation",
+        "Activity demands",
+        "Occupational profile"
+      ],
+      "answer": "Visual neglect",
+      "explanation": "Unilateral inattention can affect how a person scans the task environment. Assess how spatial attention affects eating performance."
+    },
+    {
+      "topic": "Visual neglect",
+      "question": "A learner reviewing Occupational Therapist practice concludes, “Uneaten food on one side confirms lack of appetite.” Which principle corrects that conclusion?",
+      "choices": [
+        "Rushing all early steps always preserves more energy.",
+        "Unilateral inattention can affect how a person scans the task environment.",
+        "Any dressing observation generalizes to every garment.",
+        "The medical diagnosis fully defines the client's occupational priorities."
+      ],
+      "answer": "Unilateral inattention can affect how a person scans the task environment.",
+      "explanation": "Unilateral inattention can affect how a person scans the task environment. Assess how spatial attention affects eating performance."
+    }
+  ],
+  "source_checked": "2026-11-30"
+}

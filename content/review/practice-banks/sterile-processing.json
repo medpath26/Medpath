@@ -1,0 +1,1217 @@
+{
+  "pathway": "Sterile Processing Technician",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://myhspa.org/certification/certification-overview/certified-registered-central-service-technician-crcst/",
+    "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilizing-practices.html"
+  ],
+  "questions": [
+    {
+      "topic": "Instrument inspection",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: remove it from the set for appropriate evaluation?",
+      "choices": [
+        "A wrapper is incompatible with the intended sterilization method.",
+        "An instrument has a damaged working tip before assembly.",
+        "A packaged sterile item has a damaged seal after storage.",
+        "Inspection finds debris on a processed item before assembly."
+      ],
+      "answer": "An instrument has a damaged working tip before assembly.",
+      "explanation": "Defects can affect function and patient safety. Remove it from the set for appropriate evaluation."
+    },
+    {
+      "topic": "Loaner instruments",
+      "question": "In Sterile Processing Technician practice, a loaner set arrives without sufficient time or instructions for validated processing. Which response best addresses the issue?",
+      "choices": [
+        "Resolve the traceability discrepancy before release.",
+        "Stop relying on it and escalate under equipment procedures.",
+        "Inspect and handle it according to package integrity procedures.",
+        "Escalate the timing and documentation problem before use."
+      ],
+      "answer": "Escalate the timing and documentation problem before use.",
+      "explanation": "Loaner devices require the same validated safety processes. Escalate the timing and documentation problem before use."
+    },
+    {
+      "topic": "Device instructions",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “A method used for one instrument is automatically valid for all devices.” Which principle corrects that conclusion?",
+      "choices": [
+        "Drying soil onto instruments improves later cleaning.",
+        "An assembled device guarantees contact with cleaning solution throughout.",
+        "Extra detergent always improves cleaning.",
+        "Validated requirements can differ by item and method."
+      ],
+      "answer": "Validated requirements can differ by item and method.",
+      "explanation": "Validated requirements can differ by item and method. Check the validated manufacturer instructions before processing."
+    },
+    {
+      "topic": "Biological indicator",
+      "question": "In Sterile Processing Technician practice, a biological monitor produces an unexpected positive result. Which response best addresses the issue?",
+      "choices": [
+        "Hold disposition pending review under the monitoring procedure.",
+        "Follow the discrepancy and load disposition procedure.",
+        "Follow the documented escalation and load recall procedure.",
+        "Interpret the result alongside the required load checks."
+      ],
+      "answer": "Follow the documented escalation and load recall procedure.",
+      "explanation": "A positive result can indicate a failure requiring investigation. Follow the documented escalation and load recall procedure."
+    },
+    {
+      "topic": "Device instructions",
+      "question": "In Sterile Processing Technician practice, a complex reusable device has unclear processing compatibility. Which response best addresses the issue?",
+      "choices": [
+        "Follow the specified disassembly and cleaning sequence.",
+        "Prepare the solution according to the applicable instructions.",
+        "Check the validated manufacturer instructions before processing.",
+        "Follow the decontamination procedure and address the upstream handling problem."
+      ],
+      "answer": "Check the validated manufacturer instructions before processing.",
+      "explanation": "Validated requirements can differ by item and method. Check the validated manufacturer instructions before processing."
+    },
+    {
+      "topic": "Cleaning chemistry",
+      "question": "In Sterile Processing Technician practice, detergent is mixed at a concentration outside the specified range. Which topic is most directly tested by this case?",
+      "choices": [
+        "Disassembly",
+        "Cleaning chemistry",
+        "Device instructions",
+        "Point-of-use handling"
+      ],
+      "answer": "Cleaning chemistry",
+      "explanation": "Concentration can affect cleaning performance and compatibility. Prepare the solution according to the applicable instructions."
+    },
+    {
+      "topic": "Physical cycle records",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “Other indicators make physical cycle records unnecessary.” Which principle corrects that conclusion?",
+      "choices": [
+        "An acceptable external indicator overrides every internal result.",
+        "Documented physical parameters are part of process verification.",
+        "External color change proves every item in the load is sterile.",
+        "Physical cycle completion automatically invalidates a positive monitor."
+      ],
+      "answer": "Documented physical parameters are part of process verification.",
+      "explanation": "Documented physical parameters are part of process verification. Hold disposition pending review under the monitoring procedure."
+    },
+    {
+      "topic": "Contaminated item handling",
+      "question": "In Sterile Processing Technician practice, a worker is preparing to handle used devices in decontamination. Which response best addresses the issue?",
+      "choices": [
+        "Use the required task-specific protection and facility workflow.",
+        "Escalate the timing and documentation problem before use.",
+        "Stop relying on it and escalate under equipment procedures.",
+        "Inspect and handle it according to package integrity procedures."
+      ],
+      "answer": "Use the required task-specific protection and facility workflow.",
+      "explanation": "Contaminated devices can expose workers to hazardous material. Use the required task-specific protection and facility workflow."
+    },
+    {
+      "topic": "Device instructions",
+      "question": "In Sterile Processing Technician practice, a complex reusable device has unclear processing compatibility. The planned response is to check the validated manufacturer instructions before processing. What supports that decision?",
+      "choices": [
+        "Concentration can affect cleaning performance and compatibility.",
+        "Validated requirements can differ by item and method.",
+        "Delayed or improper point-of-use handling can make cleaning more difficult.",
+        "Hidden surfaces may not be exposed when a device remains assembled."
+      ],
+      "answer": "Validated requirements can differ by item and method.",
+      "explanation": "Validated requirements can differ by item and method. Check the validated manufacturer instructions before processing."
+    },
+    {
+      "topic": "Visible residual soil",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “A later indicator result makes retained debris acceptable.” Which principle corrects that conclusion?",
+      "choices": [
+        "Packaging and sterilization do not substitute for cleaning.",
+        "The tray can be labeled complete despite an unresolved count.",
+        "A damaged instrument is acceptable if there is no visible soil.",
+        "A changed external indicator restores sterile barrier integrity."
+      ],
+      "answer": "Packaging and sterilization do not substitute for cleaning.",
+      "explanation": "Packaging and sterilization do not substitute for cleaning. Return it to the appropriate cleaning step."
+    },
+    {
+      "topic": "Visible residual soil",
+      "question": "In Sterile Processing Technician practice, inspection finds debris on a processed item before assembly. Which topic is most directly tested by this case?",
+      "choices": [
+        "Instrument inspection",
+        "Visible residual soil",
+        "Set assembly",
+        "Package integrity"
+      ],
+      "answer": "Visible residual soil",
+      "explanation": "Packaging and sterilization do not substitute for cleaning. Return it to the appropriate cleaning step."
+    },
+    {
+      "topic": "Instrument inspection",
+      "question": "In Sterile Processing Technician practice, an instrument has a damaged working tip before assembly. Which topic is most directly tested by this case?",
+      "choices": [
+        "Package selection",
+        "Package integrity",
+        "Instrument inspection",
+        "Visible residual soil"
+      ],
+      "answer": "Instrument inspection",
+      "explanation": "Defects can affect function and patient safety. Remove it from the set for appropriate evaluation."
+    },
+    {
+      "topic": "Set assembly",
+      "question": "In Sterile Processing Technician practice, the count sheet and tray contents do not agree. Which topic is most directly tested by this case?",
+      "choices": [
+        "Package selection",
+        "Set assembly",
+        "Instrument inspection",
+        "Package integrity"
+      ],
+      "answer": "Set assembly",
+      "explanation": "An accurate count sheet supports reliable set preparation. Reconcile the discrepancy under the assembly procedure."
+    },
+    {
+      "topic": "Cleaning chemistry",
+      "question": "In Sterile Processing Technician practice, detergent is mixed at a concentration outside the specified range. Which response best addresses the issue?",
+      "choices": [
+        "Check the validated manufacturer instructions before processing.",
+        "Follow the specified disassembly and cleaning sequence.",
+        "Prepare the solution according to the applicable instructions.",
+        "Follow the decontamination procedure and address the upstream handling problem."
+      ],
+      "answer": "Prepare the solution according to the applicable instructions.",
+      "explanation": "Concentration can affect cleaning performance and compatibility. Prepare the solution according to the applicable instructions."
+    },
+    {
+      "topic": "Point-of-use handling",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “Drying soil onto instruments improves later cleaning.” Which principle corrects that conclusion?",
+      "choices": [
+        "A closed lid eliminates the need to separate workflows.",
+        "Extra detergent always improves cleaning.",
+        "A method used for one instrument is automatically valid for all devices.",
+        "Delayed or improper point-of-use handling can make cleaning more difficult."
+      ],
+      "answer": "Delayed or improper point-of-use handling can make cleaning more difficult.",
+      "explanation": "Delayed or improper point-of-use handling can make cleaning more difficult. Follow the decontamination procedure and address the upstream handling problem."
+    },
+    {
+      "topic": "Contaminated item handling",
+      "question": "In Sterile Processing Technician practice, a worker is preparing to handle used devices in decontamination. Which topic is most directly tested by this case?",
+      "choices": [
+        "Equipment maintenance",
+        "Loaner instruments",
+        "Sterile storage events",
+        "Contaminated item handling"
+      ],
+      "answer": "Contaminated item handling",
+      "explanation": "Contaminated devices can expose workers to hazardous material. Use the required task-specific protection and facility workflow."
+    },
+    {
+      "topic": "Disassembly",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “An assembled device guarantees contact with cleaning solution throughout.” Which principle corrects that conclusion?",
+      "choices": [
+        "Hidden surfaces may not be exposed when a device remains assembled.",
+        "Drying soil onto instruments improves later cleaning.",
+        "A method used for one instrument is automatically valid for all devices.",
+        "A closed lid eliminates the need to separate workflows."
+      ],
+      "answer": "Hidden surfaces may not be exposed when a device remains assembled.",
+      "explanation": "Hidden surfaces may not be exposed when a device remains assembled. Follow the specified disassembly and cleaning sequence."
+    },
+    {
+      "topic": "Wet package handling",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: handle it as compromised under the applicable release policy?",
+      "choices": [
+        "A packaged item is wet when it should be dry at release.",
+        "Time or temperature documentation is incomplete for a processed load.",
+        "A biological monitor produces an unexpected positive result.",
+        "An internal indicator result does not meet expectations."
+      ],
+      "answer": "A packaged item is wet when it should be dry at release.",
+      "explanation": "Moisture can compromise the package's ability to maintain a barrier. Handle it as compromised under the applicable release policy."
+    },
+    {
+      "topic": "Sterile storage events",
+      "question": "In Sterile Processing Technician practice, a package stored beyond a handling incident appears crushed. The planned response is to inspect and handle it according to package integrity procedures. What supports that decision?",
+      "choices": [
+        "Contaminated devices can expose workers to hazardous material.",
+        "Events during handling can compromise a sterile barrier.",
+        "Traceability supports recalls and accountability.",
+        "An unresolved fault can affect process performance."
+      ],
+      "answer": "Events during handling can compromise a sterile barrier.",
+      "explanation": "Events during handling can compromise a sterile barrier. Inspect and handle it according to package integrity procedures."
+    },
+    {
+      "topic": "Wet package handling",
+      "question": "In Sterile Processing Technician practice, a packaged item is wet when it should be dry at release. The planned response is to handle it as compromised under the applicable release policy. What supports that decision?",
+      "choices": [
+        "Documented physical parameters are part of process verification.",
+        "Moisture can compromise the package's ability to maintain a barrier.",
+        "A positive result can indicate a failure requiring investigation.",
+        "Internal monitoring provides information about conditions inside a package."
+      ],
+      "answer": "Moisture can compromise the package's ability to maintain a barrier.",
+      "explanation": "Moisture can compromise the package's ability to maintain a barrier. Handle it as compromised under the applicable release policy."
+    },
+    {
+      "topic": "Internal indicator",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: follow the discrepancy and load disposition procedure?",
+      "choices": [
+        "Time or temperature documentation is incomplete for a processed load.",
+        "An external process indicator has changed color.",
+        "A biological monitor produces an unexpected positive result.",
+        "An internal indicator result does not meet expectations."
+      ],
+      "answer": "An internal indicator result does not meet expectations.",
+      "explanation": "Internal monitoring provides information about conditions inside a package. Follow the discrepancy and load disposition procedure."
+    },
+    {
+      "topic": "Package selection",
+      "question": "In Sterile Processing Technician practice, a wrapper is incompatible with the intended sterilization method. Which topic is most directly tested by this case?",
+      "choices": [
+        "Set assembly",
+        "Package selection",
+        "Package integrity",
+        "Instrument inspection"
+      ],
+      "answer": "Package selection",
+      "explanation": "The system must allow processing and maintain the sterile barrier. Choose a validated compatible packaging system."
+    },
+    {
+      "topic": "Package integrity",
+      "question": "In Sterile Processing Technician practice, a packaged sterile item has a damaged seal after storage. The planned response is to remove the package from ready-to-use stock and reprocess as applicable. What supports that decision?",
+      "choices": [
+        "Packaging and sterilization do not substitute for cleaning.",
+        "A compromised barrier cannot reliably maintain sterility.",
+        "Defects can affect function and patient safety.",
+        "An accurate count sheet supports reliable set preparation."
+      ],
+      "answer": "A compromised barrier cannot reliably maintain sterility.",
+      "explanation": "A compromised barrier cannot reliably maintain sterility. Remove the package from ready-to-use stock and reprocess as applicable."
+    },
+    {
+      "topic": "Transport separation",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “A closed lid eliminates the need to separate workflows.” Which principle corrects that conclusion?",
+      "choices": [
+        "Extra detergent always improves cleaning.",
+        "Separating contaminated and clean items reduces cross-contamination.",
+        "An assembled device guarantees contact with cleaning solution throughout.",
+        "Drying soil onto instruments improves later cleaning."
+      ],
+      "answer": "Separating contaminated and clean items reduces cross-contamination.",
+      "explanation": "Separating contaminated and clean items reduces cross-contamination. Maintain the required separation and transport workflow."
+    },
+    {
+      "topic": "Transport separation",
+      "question": "In Sterile Processing Technician practice, sealed bins for contaminated devices are staged beside sterile stock. The planned response is to maintain the required separation and transport workflow. What supports that decision?",
+      "choices": [
+        "Separating contaminated and clean items reduces cross-contamination.",
+        "Delayed or improper point-of-use handling can make cleaning more difficult.",
+        "Hidden surfaces may not be exposed when a device remains assembled.",
+        "Concentration can affect cleaning performance and compatibility."
+      ],
+      "answer": "Separating contaminated and clean items reduces cross-contamination.",
+      "explanation": "Separating contaminated and clean items reduces cross-contamination. Maintain the required separation and transport workflow."
+    },
+    {
+      "topic": "Sterile storage events",
+      "question": "In Sterile Processing Technician practice, a package stored beyond a handling incident appears crushed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Equipment maintenance",
+        "Load traceability",
+        "Contaminated item handling",
+        "Sterile storage events"
+      ],
+      "answer": "Sterile storage events",
+      "explanation": "Events during handling can compromise a sterile barrier. Inspect and handle it according to package integrity procedures."
+    },
+    {
+      "topic": "Instrument inspection",
+      "question": "In Sterile Processing Technician practice, an instrument has a damaged working tip before assembly. The planned response is to remove it from the set for appropriate evaluation. What supports that decision?",
+      "choices": [
+        "The system must allow processing and maintain the sterile barrier.",
+        "A compromised barrier cannot reliably maintain sterility.",
+        "Defects can affect function and patient safety.",
+        "Packaging and sterilization do not substitute for cleaning."
+      ],
+      "answer": "Defects can affect function and patient safety.",
+      "explanation": "Defects can affect function and patient safety. Remove it from the set for appropriate evaluation."
+    },
+    {
+      "topic": "Wet package handling",
+      "question": "In Sterile Processing Technician practice, a packaged item is wet when it should be dry at release. Which topic is most directly tested by this case?",
+      "choices": [
+        "Physical cycle records",
+        "Biological indicator",
+        "Wet package handling",
+        "Internal indicator"
+      ],
+      "answer": "Wet package handling",
+      "explanation": "Moisture can compromise the package's ability to maintain a barrier. Handle it as compromised under the applicable release policy."
+    },
+    {
+      "topic": "Package selection",
+      "question": "In Sterile Processing Technician practice, a wrapper is incompatible with the intended sterilization method. The planned response is to choose a validated compatible packaging system. What supports that decision?",
+      "choices": [
+        "A compromised barrier cannot reliably maintain sterility.",
+        "Defects can affect function and patient safety.",
+        "An accurate count sheet supports reliable set preparation.",
+        "The system must allow processing and maintain the sterile barrier."
+      ],
+      "answer": "The system must allow processing and maintain the sterile barrier.",
+      "explanation": "The system must allow processing and maintain the sterile barrier. Choose a validated compatible packaging system."
+    },
+    {
+      "topic": "Transport separation",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: maintain the required separation and transport workflow?",
+      "choices": [
+        "Detergent is mixed at a concentration outside the specified range.",
+        "A multi-part device was cleaned fully assembled despite disassembly instructions.",
+        "Used instruments arrive with dried soil and incomplete transport documentation.",
+        "Sealed bins for contaminated devices are staged beside sterile stock."
+      ],
+      "answer": "Sealed bins for contaminated devices are staged beside sterile stock.",
+      "explanation": "Separating contaminated and clean items reduces cross-contamination. Maintain the required separation and transport workflow."
+    },
+    {
+      "topic": "Point-of-use handling",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: follow the decontamination procedure and address the upstream handling problem?",
+      "choices": [
+        "Sealed bins for contaminated devices are staged beside sterile stock.",
+        "Detergent is mixed at a concentration outside the specified range.",
+        "A complex reusable device has unclear processing compatibility.",
+        "Used instruments arrive with dried soil and incomplete transport documentation."
+      ],
+      "answer": "Used instruments arrive with dried soil and incomplete transport documentation.",
+      "explanation": "Delayed or improper point-of-use handling can make cleaning more difficult. Follow the decontamination procedure and address the upstream handling problem."
+    },
+    {
+      "topic": "Equipment maintenance",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “The same load can be released if the washer door unlocked.” Which principle corrects that conclusion?",
+      "choices": [
+        "Sterility depends only on the calendar date.",
+        "A vendor delivery label confirms the set may bypass processing.",
+        "An unresolved fault can affect process performance.",
+        "Knowing today's date is equivalent to identifying a specific load."
+      ],
+      "answer": "An unresolved fault can affect process performance.",
+      "explanation": "An unresolved fault can affect process performance. Stop relying on it and escalate under equipment procedures."
+    },
+    {
+      "topic": "Device instructions",
+      "question": "In Sterile Processing Technician practice, a complex reusable device has unclear processing compatibility. Which topic is most directly tested by this case?",
+      "choices": [
+        "Device instructions",
+        "Disassembly",
+        "Cleaning chemistry",
+        "Point-of-use handling"
+      ],
+      "answer": "Device instructions",
+      "explanation": "Validated requirements can differ by item and method. Check the validated manufacturer instructions before processing."
+    },
+    {
+      "topic": "External indicator",
+      "question": "In Sterile Processing Technician practice, an external process indicator has changed color. Which topic is most directly tested by this case?",
+      "choices": [
+        "Internal indicator",
+        "Biological indicator",
+        "Physical cycle records",
+        "External indicator"
+      ],
+      "answer": "External indicator",
+      "explanation": "An external process indicator signals exposure to a process condition. Interpret the result alongside the required load checks."
+    },
+    {
+      "topic": "Device instructions",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: check the validated manufacturer instructions before processing?",
+      "choices": [
+        "A complex reusable device has unclear processing compatibility.",
+        "Used instruments arrive with dried soil and incomplete transport documentation.",
+        "A multi-part device was cleaned fully assembled despite disassembly instructions.",
+        "Detergent is mixed at a concentration outside the specified range."
+      ],
+      "answer": "A complex reusable device has unclear processing compatibility.",
+      "explanation": "Validated requirements can differ by item and method. Check the validated manufacturer instructions before processing."
+    },
+    {
+      "topic": "Load traceability",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “Knowing today's date is equivalent to identifying a specific load.” Which principle corrects that conclusion?",
+      "choices": [
+        "Visual cleanliness removes the need for prescribed protection.",
+        "Traceability supports recalls and accountability.",
+        "Sterility depends only on the calendar date.",
+        "The same load can be released if the washer door unlocked."
+      ],
+      "answer": "Traceability supports recalls and accountability.",
+      "explanation": "Traceability supports recalls and accountability. Resolve the traceability discrepancy before release."
+    },
+    {
+      "topic": "Load traceability",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: resolve the traceability discrepancy before release?",
+      "choices": [
+        "A washer repeatedly reports an unresolved cycle fault.",
+        "An item cannot be linked to the record for its processing lot.",
+        "A package stored beyond a handling incident appears crushed.",
+        "A worker is preparing to handle used devices in decontamination."
+      ],
+      "answer": "An item cannot be linked to the record for its processing lot.",
+      "explanation": "Traceability supports recalls and accountability. Resolve the traceability discrepancy before release."
+    },
+    {
+      "topic": "Set assembly",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: reconcile the discrepancy under the assembly procedure?",
+      "choices": [
+        "An instrument has a damaged working tip before assembly.",
+        "The count sheet and tray contents do not agree.",
+        "A wrapper is incompatible with the intended sterilization method.",
+        "A packaged sterile item has a damaged seal after storage."
+      ],
+      "answer": "The count sheet and tray contents do not agree.",
+      "explanation": "An accurate count sheet supports reliable set preparation. Reconcile the discrepancy under the assembly procedure."
+    },
+    {
+      "topic": "Disassembly",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: follow the specified disassembly and cleaning sequence?",
+      "choices": [
+        "A multi-part device was cleaned fully assembled despite disassembly instructions.",
+        "Used instruments arrive with dried soil and incomplete transport documentation.",
+        "Sealed bins for contaminated devices are staged beside sterile stock.",
+        "A complex reusable device has unclear processing compatibility."
+      ],
+      "answer": "A multi-part device was cleaned fully assembled despite disassembly instructions.",
+      "explanation": "Hidden surfaces may not be exposed when a device remains assembled. Follow the specified disassembly and cleaning sequence."
+    },
+    {
+      "topic": "Physical cycle records",
+      "question": "In Sterile Processing Technician practice, time or temperature documentation is incomplete for a processed load. Which topic is most directly tested by this case?",
+      "choices": [
+        "Physical cycle records",
+        "External indicator",
+        "Biological indicator",
+        "Internal indicator"
+      ],
+      "answer": "Physical cycle records",
+      "explanation": "Documented physical parameters are part of process verification. Hold disposition pending review under the monitoring procedure."
+    },
+    {
+      "topic": "Wet package handling",
+      "question": "In Sterile Processing Technician practice, a packaged item is wet when it should be dry at release. Which response best addresses the issue?",
+      "choices": [
+        "Follow the documented escalation and load recall procedure.",
+        "Follow the discrepancy and load disposition procedure.",
+        "Handle it as compromised under the applicable release policy.",
+        "Hold disposition pending review under the monitoring procedure."
+      ],
+      "answer": "Handle it as compromised under the applicable release policy.",
+      "explanation": "Moisture can compromise the package's ability to maintain a barrier. Handle it as compromised under the applicable release policy."
+    },
+    {
+      "topic": "Loaner instruments",
+      "question": "In Sterile Processing Technician practice, a loaner set arrives without sufficient time or instructions for validated processing. The planned response is to escalate the timing and documentation problem before use. What supports that decision?",
+      "choices": [
+        "Traceability supports recalls and accountability.",
+        "Events during handling can compromise a sterile barrier.",
+        "Loaner devices require the same validated safety processes.",
+        "An unresolved fault can affect process performance."
+      ],
+      "answer": "Loaner devices require the same validated safety processes.",
+      "explanation": "Loaner devices require the same validated safety processes. Escalate the timing and documentation problem before use."
+    },
+    {
+      "topic": "Cleaning chemistry",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: prepare the solution according to the applicable instructions?",
+      "choices": [
+        "Detergent is mixed at a concentration outside the specified range.",
+        "A multi-part device was cleaned fully assembled despite disassembly instructions.",
+        "A complex reusable device has unclear processing compatibility.",
+        "Used instruments arrive with dried soil and incomplete transport documentation."
+      ],
+      "answer": "Detergent is mixed at a concentration outside the specified range.",
+      "explanation": "Concentration can affect cleaning performance and compatibility. Prepare the solution according to the applicable instructions."
+    },
+    {
+      "topic": "Wet package handling",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “Drying the outside on the shelf automatically makes the item acceptable.” Which principle corrects that conclusion?",
+      "choices": [
+        "An acceptable external indicator overrides every internal result.",
+        "Physical cycle completion automatically invalidates a positive monitor.",
+        "Moisture can compromise the package's ability to maintain a barrier.",
+        "Other indicators make physical cycle records unnecessary."
+      ],
+      "answer": "Moisture can compromise the package's ability to maintain a barrier.",
+      "explanation": "Moisture can compromise the package's ability to maintain a barrier. Handle it as compromised under the applicable release policy."
+    },
+    {
+      "topic": "Equipment maintenance",
+      "question": "In Sterile Processing Technician practice, a washer repeatedly reports an unresolved cycle fault. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sterile storage events",
+        "Load traceability",
+        "Equipment maintenance",
+        "Loaner instruments"
+      ],
+      "answer": "Equipment maintenance",
+      "explanation": "An unresolved fault can affect process performance. Stop relying on it and escalate under equipment procedures."
+    },
+    {
+      "topic": "Biological indicator",
+      "question": "In Sterile Processing Technician practice, a biological monitor produces an unexpected positive result. The planned response is to follow the documented escalation and load recall procedure. What supports that decision?",
+      "choices": [
+        "Internal monitoring provides information about conditions inside a package.",
+        "Documented physical parameters are part of process verification.",
+        "A positive result can indicate a failure requiring investigation.",
+        "An external process indicator signals exposure to a process condition."
+      ],
+      "answer": "A positive result can indicate a failure requiring investigation.",
+      "explanation": "A positive result can indicate a failure requiring investigation. Follow the documented escalation and load recall procedure."
+    },
+    {
+      "topic": "Visible residual soil",
+      "question": "In Sterile Processing Technician practice, inspection finds debris on a processed item before assembly. Which response best addresses the issue?",
+      "choices": [
+        "Remove the package from ready-to-use stock and reprocess as applicable.",
+        "Remove it from the set for appropriate evaluation.",
+        "Reconcile the discrepancy under the assembly procedure.",
+        "Return it to the appropriate cleaning step."
+      ],
+      "answer": "Return it to the appropriate cleaning step.",
+      "explanation": "Packaging and sterilization do not substitute for cleaning. Return it to the appropriate cleaning step."
+    },
+    {
+      "topic": "Contaminated item handling",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: use the required task-specific protection and facility workflow?",
+      "choices": [
+        "A package stored beyond a handling incident appears crushed.",
+        "A loaner set arrives without sufficient time or instructions for validated processing.",
+        "A worker is preparing to handle used devices in decontamination.",
+        "A washer repeatedly reports an unresolved cycle fault."
+      ],
+      "answer": "A worker is preparing to handle used devices in decontamination.",
+      "explanation": "Contaminated devices can expose workers to hazardous material. Use the required task-specific protection and facility workflow."
+    },
+    {
+      "topic": "Disassembly",
+      "question": "In Sterile Processing Technician practice, a multi-part device was cleaned fully assembled despite disassembly instructions. Which topic is most directly tested by this case?",
+      "choices": [
+        "Disassembly",
+        "Point-of-use handling",
+        "Device instructions",
+        "Transport separation"
+      ],
+      "answer": "Disassembly",
+      "explanation": "Hidden surfaces may not be exposed when a device remains assembled. Follow the specified disassembly and cleaning sequence."
+    },
+    {
+      "topic": "Sterile storage events",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: inspect and handle it according to package integrity procedures?",
+      "choices": [
+        "A washer repeatedly reports an unresolved cycle fault.",
+        "An item cannot be linked to the record for its processing lot.",
+        "A worker is preparing to handle used devices in decontamination.",
+        "A package stored beyond a handling incident appears crushed."
+      ],
+      "answer": "A package stored beyond a handling incident appears crushed.",
+      "explanation": "Events during handling can compromise a sterile barrier. Inspect and handle it according to package integrity procedures."
+    },
+    {
+      "topic": "Disassembly",
+      "question": "In Sterile Processing Technician practice, a multi-part device was cleaned fully assembled despite disassembly instructions. Which response best addresses the issue?",
+      "choices": [
+        "Follow the decontamination procedure and address the upstream handling problem.",
+        "Follow the specified disassembly and cleaning sequence.",
+        "Check the validated manufacturer instructions before processing.",
+        "Maintain the required separation and transport workflow."
+      ],
+      "answer": "Follow the specified disassembly and cleaning sequence.",
+      "explanation": "Hidden surfaces may not be exposed when a device remains assembled. Follow the specified disassembly and cleaning sequence."
+    },
+    {
+      "topic": "Transport separation",
+      "question": "In Sterile Processing Technician practice, sealed bins for contaminated devices are staged beside sterile stock. Which response best addresses the issue?",
+      "choices": [
+        "Maintain the required separation and transport workflow.",
+        "Follow the specified disassembly and cleaning sequence.",
+        "Follow the decontamination procedure and address the upstream handling problem.",
+        "Prepare the solution according to the applicable instructions."
+      ],
+      "answer": "Maintain the required separation and transport workflow.",
+      "explanation": "Separating contaminated and clean items reduces cross-contamination. Maintain the required separation and transport workflow."
+    },
+    {
+      "topic": "Visible residual soil",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: return it to the appropriate cleaning step?",
+      "choices": [
+        "A packaged sterile item has a damaged seal after storage.",
+        "An instrument has a damaged working tip before assembly.",
+        "The count sheet and tray contents do not agree.",
+        "Inspection finds debris on a processed item before assembly."
+      ],
+      "answer": "Inspection finds debris on a processed item before assembly.",
+      "explanation": "Packaging and sterilization do not substitute for cleaning. Return it to the appropriate cleaning step."
+    },
+    {
+      "topic": "Point-of-use handling",
+      "question": "In Sterile Processing Technician practice, used instruments arrive with dried soil and incomplete transport documentation. The planned response is to follow the decontamination procedure and address the upstream handling problem. What supports that decision?",
+      "choices": [
+        "Separating contaminated and clean items reduces cross-contamination.",
+        "Concentration can affect cleaning performance and compatibility.",
+        "Delayed or improper point-of-use handling can make cleaning more difficult.",
+        "Validated requirements can differ by item and method."
+      ],
+      "answer": "Delayed or improper point-of-use handling can make cleaning more difficult.",
+      "explanation": "Delayed or improper point-of-use handling can make cleaning more difficult. Follow the decontamination procedure and address the upstream handling problem."
+    },
+    {
+      "topic": "Biological indicator",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: follow the documented escalation and load recall procedure?",
+      "choices": [
+        "An internal indicator result does not meet expectations.",
+        "Time or temperature documentation is incomplete for a processed load.",
+        "An external process indicator has changed color.",
+        "A biological monitor produces an unexpected positive result."
+      ],
+      "answer": "A biological monitor produces an unexpected positive result.",
+      "explanation": "A positive result can indicate a failure requiring investigation. Follow the documented escalation and load recall procedure."
+    },
+    {
+      "topic": "Physical cycle records",
+      "question": "In Sterile Processing Technician practice, time or temperature documentation is incomplete for a processed load. The planned response is to hold disposition pending review under the monitoring procedure. What supports that decision?",
+      "choices": [
+        "Internal monitoring provides information about conditions inside a package.",
+        "Documented physical parameters are part of process verification.",
+        "An external process indicator signals exposure to a process condition.",
+        "A positive result can indicate a failure requiring investigation."
+      ],
+      "answer": "Documented physical parameters are part of process verification.",
+      "explanation": "Documented physical parameters are part of process verification. Hold disposition pending review under the monitoring procedure."
+    },
+    {
+      "topic": "External indicator",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “External color change proves every item in the load is sterile.” Which principle corrects that conclusion?",
+      "choices": [
+        "An external process indicator signals exposure to a process condition.",
+        "Other indicators make physical cycle records unnecessary.",
+        "An acceptable external indicator overrides every internal result.",
+        "Physical cycle completion automatically invalidates a positive monitor."
+      ],
+      "answer": "An external process indicator signals exposure to a process condition.",
+      "explanation": "An external process indicator signals exposure to a process condition. Interpret the result alongside the required load checks."
+    },
+    {
+      "topic": "Instrument inspection",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “A damaged instrument is acceptable if there is no visible soil.” Which principle corrects that conclusion?",
+      "choices": [
+        "Defects can affect function and patient safety.",
+        "A later indicator result makes retained debris acceptable.",
+        "Any wrapper can be used with any processing method.",
+        "A changed external indicator restores sterile barrier integrity."
+      ],
+      "answer": "Defects can affect function and patient safety.",
+      "explanation": "Defects can affect function and patient safety. Remove it from the set for appropriate evaluation."
+    },
+    {
+      "topic": "Physical cycle records",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: hold disposition pending review under the monitoring procedure?",
+      "choices": [
+        "Time or temperature documentation is incomplete for a processed load.",
+        "An internal indicator result does not meet expectations.",
+        "A biological monitor produces an unexpected positive result.",
+        "An external process indicator has changed color."
+      ],
+      "answer": "Time or temperature documentation is incomplete for a processed load.",
+      "explanation": "Documented physical parameters are part of process verification. Hold disposition pending review under the monitoring procedure."
+    },
+    {
+      "topic": "Set assembly",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “The tray can be labeled complete despite an unresolved count.” Which principle corrects that conclusion?",
+      "choices": [
+        "Any wrapper can be used with any processing method.",
+        "A damaged instrument is acceptable if there is no visible soil.",
+        "A changed external indicator restores sterile barrier integrity.",
+        "An accurate count sheet supports reliable set preparation."
+      ],
+      "answer": "An accurate count sheet supports reliable set preparation.",
+      "explanation": "An accurate count sheet supports reliable set preparation. Reconcile the discrepancy under the assembly procedure."
+    },
+    {
+      "topic": "Point-of-use handling",
+      "question": "In Sterile Processing Technician practice, used instruments arrive with dried soil and incomplete transport documentation. Which topic is most directly tested by this case?",
+      "choices": [
+        "Device instructions",
+        "Cleaning chemistry",
+        "Transport separation",
+        "Point-of-use handling"
+      ],
+      "answer": "Point-of-use handling",
+      "explanation": "Delayed or improper point-of-use handling can make cleaning more difficult. Follow the decontamination procedure and address the upstream handling problem."
+    },
+    {
+      "topic": "Package integrity",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: remove the package from ready-to-use stock and reprocess as applicable?",
+      "choices": [
+        "The count sheet and tray contents do not agree.",
+        "Inspection finds debris on a processed item before assembly.",
+        "An instrument has a damaged working tip before assembly.",
+        "A packaged sterile item has a damaged seal after storage."
+      ],
+      "answer": "A packaged sterile item has a damaged seal after storage.",
+      "explanation": "A compromised barrier cannot reliably maintain sterility. Remove the package from ready-to-use stock and reprocess as applicable."
+    },
+    {
+      "topic": "Contaminated item handling",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “Visual cleanliness removes the need for prescribed protection.” Which principle corrects that conclusion?",
+      "choices": [
+        "Sterility depends only on the calendar date.",
+        "Contaminated devices can expose workers to hazardous material.",
+        "A vendor delivery label confirms the set may bypass processing.",
+        "The same load can be released if the washer door unlocked."
+      ],
+      "answer": "Contaminated devices can expose workers to hazardous material.",
+      "explanation": "Contaminated devices can expose workers to hazardous material. Use the required task-specific protection and facility workflow."
+    },
+    {
+      "topic": "Biological indicator",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “Physical cycle completion automatically invalidates a positive monitor.” Which principle corrects that conclusion?",
+      "choices": [
+        "External color change proves every item in the load is sterile.",
+        "An acceptable external indicator overrides every internal result.",
+        "A positive result can indicate a failure requiring investigation.",
+        "Other indicators make physical cycle records unnecessary."
+      ],
+      "answer": "A positive result can indicate a failure requiring investigation.",
+      "explanation": "A positive result can indicate a failure requiring investigation. Follow the documented escalation and load recall procedure."
+    },
+    {
+      "topic": "Physical cycle records",
+      "question": "In Sterile Processing Technician practice, time or temperature documentation is incomplete for a processed load. Which response best addresses the issue?",
+      "choices": [
+        "Hold disposition pending review under the monitoring procedure.",
+        "Follow the documented escalation and load recall procedure.",
+        "Follow the discrepancy and load disposition procedure.",
+        "Interpret the result alongside the required load checks."
+      ],
+      "answer": "Hold disposition pending review under the monitoring procedure.",
+      "explanation": "Documented physical parameters are part of process verification. Hold disposition pending review under the monitoring procedure."
+    },
+    {
+      "topic": "External indicator",
+      "question": "In Sterile Processing Technician practice, an external process indicator has changed color. The planned response is to interpret the result alongside the required load checks. What supports that decision?",
+      "choices": [
+        "A positive result can indicate a failure requiring investigation.",
+        "Internal monitoring provides information about conditions inside a package.",
+        "Documented physical parameters are part of process verification.",
+        "An external process indicator signals exposure to a process condition."
+      ],
+      "answer": "An external process indicator signals exposure to a process condition.",
+      "explanation": "An external process indicator signals exposure to a process condition. Interpret the result alongside the required load checks."
+    },
+    {
+      "topic": "Equipment maintenance",
+      "question": "In Sterile Processing Technician practice, a washer repeatedly reports an unresolved cycle fault. Which response best addresses the issue?",
+      "choices": [
+        "Stop relying on it and escalate under equipment procedures.",
+        "Resolve the traceability discrepancy before release.",
+        "Escalate the timing and documentation problem before use.",
+        "Inspect and handle it according to package integrity procedures."
+      ],
+      "answer": "Stop relying on it and escalate under equipment procedures.",
+      "explanation": "An unresolved fault can affect process performance. Stop relying on it and escalate under equipment procedures."
+    },
+    {
+      "topic": "Sterile storage events",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “Sterility depends only on the calendar date.” Which principle corrects that conclusion?",
+      "choices": [
+        "Knowing today's date is equivalent to identifying a specific load.",
+        "Visual cleanliness removes the need for prescribed protection.",
+        "Events during handling can compromise a sterile barrier.",
+        "The same load can be released if the washer door unlocked."
+      ],
+      "answer": "Events during handling can compromise a sterile barrier.",
+      "explanation": "Events during handling can compromise a sterile barrier. Inspect and handle it according to package integrity procedures."
+    },
+    {
+      "topic": "Package integrity",
+      "question": "In Sterile Processing Technician practice, a packaged sterile item has a damaged seal after storage. Which response best addresses the issue?",
+      "choices": [
+        "Remove the package from ready-to-use stock and reprocess as applicable.",
+        "Return it to the appropriate cleaning step.",
+        "Remove it from the set for appropriate evaluation.",
+        "Reconcile the discrepancy under the assembly procedure."
+      ],
+      "answer": "Remove the package from ready-to-use stock and reprocess as applicable.",
+      "explanation": "A compromised barrier cannot reliably maintain sterility. Remove the package from ready-to-use stock and reprocess as applicable."
+    },
+    {
+      "topic": "Internal indicator",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “An acceptable external indicator overrides every internal result.” Which principle corrects that conclusion?",
+      "choices": [
+        "Physical cycle completion automatically invalidates a positive monitor.",
+        "Other indicators make physical cycle records unnecessary.",
+        "External color change proves every item in the load is sterile.",
+        "Internal monitoring provides information about conditions inside a package."
+      ],
+      "answer": "Internal monitoring provides information about conditions inside a package.",
+      "explanation": "Internal monitoring provides information about conditions inside a package. Follow the discrepancy and load disposition procedure."
+    },
+    {
+      "topic": "Point-of-use handling",
+      "question": "In Sterile Processing Technician practice, used instruments arrive with dried soil and incomplete transport documentation. Which response best addresses the issue?",
+      "choices": [
+        "Maintain the required separation and transport workflow.",
+        "Prepare the solution according to the applicable instructions.",
+        "Check the validated manufacturer instructions before processing.",
+        "Follow the decontamination procedure and address the upstream handling problem."
+      ],
+      "answer": "Follow the decontamination procedure and address the upstream handling problem.",
+      "explanation": "Delayed or improper point-of-use handling can make cleaning more difficult. Follow the decontamination procedure and address the upstream handling problem."
+    },
+    {
+      "topic": "Package integrity",
+      "question": "In Sterile Processing Technician practice, a packaged sterile item has a damaged seal after storage. Which topic is most directly tested by this case?",
+      "choices": [
+        "Package integrity",
+        "Instrument inspection",
+        "Set assembly",
+        "Visible residual soil"
+      ],
+      "answer": "Package integrity",
+      "explanation": "A compromised barrier cannot reliably maintain sterility. Remove the package from ready-to-use stock and reprocess as applicable."
+    },
+    {
+      "topic": "Loaner instruments",
+      "question": "In Sterile Processing Technician practice, a loaner set arrives without sufficient time or instructions for validated processing. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sterile storage events",
+        "Load traceability",
+        "Loaner instruments",
+        "Equipment maintenance"
+      ],
+      "answer": "Loaner instruments",
+      "explanation": "Loaner devices require the same validated safety processes. Escalate the timing and documentation problem before use."
+    },
+    {
+      "topic": "Load traceability",
+      "question": "In Sterile Processing Technician practice, an item cannot be linked to the record for its processing lot. Which response best addresses the issue?",
+      "choices": [
+        "Resolve the traceability discrepancy before release.",
+        "Inspect and handle it according to package integrity procedures.",
+        "Stop relying on it and escalate under equipment procedures.",
+        "Use the required task-specific protection and facility workflow."
+      ],
+      "answer": "Resolve the traceability discrepancy before release.",
+      "explanation": "Traceability supports recalls and accountability. Resolve the traceability discrepancy before release."
+    },
+    {
+      "topic": "Package selection",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: choose a validated compatible packaging system?",
+      "choices": [
+        "The count sheet and tray contents do not agree.",
+        "A wrapper is incompatible with the intended sterilization method.",
+        "An instrument has a damaged working tip before assembly.",
+        "A packaged sterile item has a damaged seal after storage."
+      ],
+      "answer": "A wrapper is incompatible with the intended sterilization method.",
+      "explanation": "The system must allow processing and maintain the sterile barrier. Choose a validated compatible packaging system."
+    },
+    {
+      "topic": "Package selection",
+      "question": "In Sterile Processing Technician practice, a wrapper is incompatible with the intended sterilization method. Which response best addresses the issue?",
+      "choices": [
+        "Remove it from the set for appropriate evaluation.",
+        "Reconcile the discrepancy under the assembly procedure.",
+        "Remove the package from ready-to-use stock and reprocess as applicable.",
+        "Choose a validated compatible packaging system."
+      ],
+      "answer": "Choose a validated compatible packaging system.",
+      "explanation": "The system must allow processing and maintain the sterile barrier. Choose a validated compatible packaging system."
+    },
+    {
+      "topic": "Visible residual soil",
+      "question": "In Sterile Processing Technician practice, inspection finds debris on a processed item before assembly. The planned response is to return it to the appropriate cleaning step. What supports that decision?",
+      "choices": [
+        "Defects can affect function and patient safety.",
+        "A compromised barrier cannot reliably maintain sterility.",
+        "Packaging and sterilization do not substitute for cleaning.",
+        "An accurate count sheet supports reliable set preparation."
+      ],
+      "answer": "Packaging and sterilization do not substitute for cleaning.",
+      "explanation": "Packaging and sterilization do not substitute for cleaning. Return it to the appropriate cleaning step."
+    },
+    {
+      "topic": "Loaner instruments",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: escalate the timing and documentation problem before use?",
+      "choices": [
+        "An item cannot be linked to the record for its processing lot.",
+        "A loaner set arrives without sufficient time or instructions for validated processing.",
+        "A package stored beyond a handling incident appears crushed.",
+        "A washer repeatedly reports an unresolved cycle fault."
+      ],
+      "answer": "A loaner set arrives without sufficient time or instructions for validated processing.",
+      "explanation": "Loaner devices require the same validated safety processes. Escalate the timing and documentation problem before use."
+    },
+    {
+      "topic": "Contaminated item handling",
+      "question": "In Sterile Processing Technician practice, a worker is preparing to handle used devices in decontamination. The planned response is to use the required task-specific protection and facility workflow. What supports that decision?",
+      "choices": [
+        "Events during handling can compromise a sterile barrier.",
+        "An unresolved fault can affect process performance.",
+        "Loaner devices require the same validated safety processes.",
+        "Contaminated devices can expose workers to hazardous material."
+      ],
+      "answer": "Contaminated devices can expose workers to hazardous material.",
+      "explanation": "Contaminated devices can expose workers to hazardous material. Use the required task-specific protection and facility workflow."
+    },
+    {
+      "topic": "Load traceability",
+      "question": "In Sterile Processing Technician practice, an item cannot be linked to the record for its processing lot. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sterile storage events",
+        "Contaminated item handling",
+        "Load traceability",
+        "Equipment maintenance"
+      ],
+      "answer": "Load traceability",
+      "explanation": "Traceability supports recalls and accountability. Resolve the traceability discrepancy before release."
+    },
+    {
+      "topic": "Package selection",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “Any wrapper can be used with any processing method.” Which principle corrects that conclusion?",
+      "choices": [
+        "A changed external indicator restores sterile barrier integrity.",
+        "The tray can be labeled complete despite an unresolved count.",
+        "A damaged instrument is acceptable if there is no visible soil.",
+        "The system must allow processing and maintain the sterile barrier."
+      ],
+      "answer": "The system must allow processing and maintain the sterile barrier.",
+      "explanation": "The system must allow processing and maintain the sterile barrier. Choose a validated compatible packaging system."
+    },
+    {
+      "topic": "Equipment maintenance",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: stop relying on it and escalate under equipment procedures?",
+      "choices": [
+        "A package stored beyond a handling incident appears crushed.",
+        "An item cannot be linked to the record for its processing lot.",
+        "A loaner set arrives without sufficient time or instructions for validated processing.",
+        "A washer repeatedly reports an unresolved cycle fault."
+      ],
+      "answer": "A washer repeatedly reports an unresolved cycle fault.",
+      "explanation": "An unresolved fault can affect process performance. Stop relying on it and escalate under equipment procedures."
+    },
+    {
+      "topic": "Package integrity",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “A changed external indicator restores sterile barrier integrity.” Which principle corrects that conclusion?",
+      "choices": [
+        "A later indicator result makes retained debris acceptable.",
+        "A damaged instrument is acceptable if there is no visible soil.",
+        "The tray can be labeled complete despite an unresolved count.",
+        "A compromised barrier cannot reliably maintain sterility."
+      ],
+      "answer": "A compromised barrier cannot reliably maintain sterility.",
+      "explanation": "A compromised barrier cannot reliably maintain sterility. Remove the package from ready-to-use stock and reprocess as applicable."
+    },
+    {
+      "topic": "Loaner instruments",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “A vendor delivery label confirms the set may bypass processing.” Which principle corrects that conclusion?",
+      "choices": [
+        "Loaner devices require the same validated safety processes.",
+        "Sterility depends only on the calendar date.",
+        "Knowing today's date is equivalent to identifying a specific load.",
+        "The same load can be released if the washer door unlocked."
+      ],
+      "answer": "Loaner devices require the same validated safety processes.",
+      "explanation": "Loaner devices require the same validated safety processes. Escalate the timing and documentation problem before use."
+    },
+    {
+      "topic": "Instrument inspection",
+      "question": "In Sterile Processing Technician practice, an instrument has a damaged working tip before assembly. Which response best addresses the issue?",
+      "choices": [
+        "Return it to the appropriate cleaning step.",
+        "Remove the package from ready-to-use stock and reprocess as applicable.",
+        "Remove it from the set for appropriate evaluation.",
+        "Choose a validated compatible packaging system."
+      ],
+      "answer": "Remove it from the set for appropriate evaluation.",
+      "explanation": "Defects can affect function and patient safety. Remove it from the set for appropriate evaluation."
+    },
+    {
+      "topic": "Disassembly",
+      "question": "In Sterile Processing Technician practice, a multi-part device was cleaned fully assembled despite disassembly instructions. The planned response is to follow the specified disassembly and cleaning sequence. What supports that decision?",
+      "choices": [
+        "Validated requirements can differ by item and method.",
+        "Delayed or improper point-of-use handling can make cleaning more difficult.",
+        "Hidden surfaces may not be exposed when a device remains assembled.",
+        "Separating contaminated and clean items reduces cross-contamination."
+      ],
+      "answer": "Hidden surfaces may not be exposed when a device remains assembled.",
+      "explanation": "Hidden surfaces may not be exposed when a device remains assembled. Follow the specified disassembly and cleaning sequence."
+    },
+    {
+      "topic": "Internal indicator",
+      "question": "In Sterile Processing Technician practice, an internal indicator result does not meet expectations. The planned response is to follow the discrepancy and load disposition procedure. What supports that decision?",
+      "choices": [
+        "Documented physical parameters are part of process verification.",
+        "A positive result can indicate a failure requiring investigation.",
+        "An external process indicator signals exposure to a process condition.",
+        "Internal monitoring provides information about conditions inside a package."
+      ],
+      "answer": "Internal monitoring provides information about conditions inside a package.",
+      "explanation": "Internal monitoring provides information about conditions inside a package. Follow the discrepancy and load disposition procedure."
+    },
+    {
+      "topic": "Sterile storage events",
+      "question": "In Sterile Processing Technician practice, a package stored beyond a handling incident appears crushed. Which response best addresses the issue?",
+      "choices": [
+        "Stop relying on it and escalate under equipment procedures.",
+        "Inspect and handle it according to package integrity procedures.",
+        "Use the required task-specific protection and facility workflow.",
+        "Resolve the traceability discrepancy before release."
+      ],
+      "answer": "Inspect and handle it according to package integrity procedures.",
+      "explanation": "Events during handling can compromise a sterile barrier. Inspect and handle it according to package integrity procedures."
+    },
+    {
+      "topic": "Biological indicator",
+      "question": "In Sterile Processing Technician practice, a biological monitor produces an unexpected positive result. Which topic is most directly tested by this case?",
+      "choices": [
+        "External indicator",
+        "Physical cycle records",
+        "Biological indicator",
+        "Internal indicator"
+      ],
+      "answer": "Biological indicator",
+      "explanation": "A positive result can indicate a failure requiring investigation. Follow the documented escalation and load recall procedure."
+    },
+    {
+      "topic": "Internal indicator",
+      "question": "In Sterile Processing Technician practice, an internal indicator result does not meet expectations. Which response best addresses the issue?",
+      "choices": [
+        "Follow the documented escalation and load recall procedure.",
+        "Follow the discrepancy and load disposition procedure.",
+        "Interpret the result alongside the required load checks.",
+        "Hold disposition pending review under the monitoring procedure."
+      ],
+      "answer": "Follow the discrepancy and load disposition procedure.",
+      "explanation": "Internal monitoring provides information about conditions inside a package. Follow the discrepancy and load disposition procedure."
+    },
+    {
+      "topic": "Cleaning chemistry",
+      "question": "A learner reviewing Sterile Processing Technician practice concludes, “Extra detergent always improves cleaning.” Which principle corrects that conclusion?",
+      "choices": [
+        "Concentration can affect cleaning performance and compatibility.",
+        "An assembled device guarantees contact with cleaning solution throughout.",
+        "A method used for one instrument is automatically valid for all devices.",
+        "Drying soil onto instruments improves later cleaning."
+      ],
+      "answer": "Concentration can affect cleaning performance and compatibility.",
+      "explanation": "Concentration can affect cleaning performance and compatibility. Prepare the solution according to the applicable instructions."
+    },
+    {
+      "topic": "Cleaning chemistry",
+      "question": "In Sterile Processing Technician practice, detergent is mixed at a concentration outside the specified range. The planned response is to prepare the solution according to the applicable instructions. What supports that decision?",
+      "choices": [
+        "Hidden surfaces may not be exposed when a device remains assembled.",
+        "Delayed or improper point-of-use handling can make cleaning more difficult.",
+        "Validated requirements can differ by item and method.",
+        "Concentration can affect cleaning performance and compatibility."
+      ],
+      "answer": "Concentration can affect cleaning performance and compatibility.",
+      "explanation": "Concentration can affect cleaning performance and compatibility. Prepare the solution according to the applicable instructions."
+    },
+    {
+      "topic": "Load traceability",
+      "question": "In Sterile Processing Technician practice, an item cannot be linked to the record for its processing lot. The planned response is to resolve the traceability discrepancy before release. What supports that decision?",
+      "choices": [
+        "Contaminated devices can expose workers to hazardous material.",
+        "Events during handling can compromise a sterile barrier.",
+        "Traceability supports recalls and accountability.",
+        "An unresolved fault can affect process performance."
+      ],
+      "answer": "Traceability supports recalls and accountability.",
+      "explanation": "Traceability supports recalls and accountability. Resolve the traceability discrepancy before release."
+    },
+    {
+      "topic": "External indicator",
+      "question": "Which observation most directly supports this follow-up in Sterile Processing Technician practice: interpret the result alongside the required load checks?",
+      "choices": [
+        "An internal indicator result does not meet expectations.",
+        "Time or temperature documentation is incomplete for a processed load.",
+        "An external process indicator has changed color.",
+        "A biological monitor produces an unexpected positive result."
+      ],
+      "answer": "An external process indicator has changed color.",
+      "explanation": "An external process indicator signals exposure to a process condition. Interpret the result alongside the required load checks."
+    },
+    {
+      "topic": "Set assembly",
+      "question": "In Sterile Processing Technician practice, the count sheet and tray contents do not agree. The planned response is to reconcile the discrepancy under the assembly procedure. What supports that decision?",
+      "choices": [
+        "A compromised barrier cannot reliably maintain sterility.",
+        "An accurate count sheet supports reliable set preparation.",
+        "The system must allow processing and maintain the sterile barrier.",
+        "Defects can affect function and patient safety."
+      ],
+      "answer": "An accurate count sheet supports reliable set preparation.",
+      "explanation": "An accurate count sheet supports reliable set preparation. Reconcile the discrepancy under the assembly procedure."
+    },
+    {
+      "topic": "External indicator",
+      "question": "In Sterile Processing Technician practice, an external process indicator has changed color. Which response best addresses the issue?",
+      "choices": [
+        "Interpret the result alongside the required load checks.",
+        "Hold disposition pending review under the monitoring procedure.",
+        "Follow the documented escalation and load recall procedure.",
+        "Follow the discrepancy and load disposition procedure."
+      ],
+      "answer": "Interpret the result alongside the required load checks.",
+      "explanation": "An external process indicator signals exposure to a process condition. Interpret the result alongside the required load checks."
+    },
+    {
+      "topic": "Equipment maintenance",
+      "question": "In Sterile Processing Technician practice, a washer repeatedly reports an unresolved cycle fault. The planned response is to stop relying on it and escalate under equipment procedures. What supports that decision?",
+      "choices": [
+        "Loaner devices require the same validated safety processes.",
+        "An unresolved fault can affect process performance.",
+        "Traceability supports recalls and accountability.",
+        "Events during handling can compromise a sterile barrier."
+      ],
+      "answer": "An unresolved fault can affect process performance.",
+      "explanation": "An unresolved fault can affect process performance. Stop relying on it and escalate under equipment procedures."
+    },
+    {
+      "topic": "Set assembly",
+      "question": "In Sterile Processing Technician practice, the count sheet and tray contents do not agree. Which response best addresses the issue?",
+      "choices": [
+        "Remove it from the set for appropriate evaluation.",
+        "Remove the package from ready-to-use stock and reprocess as applicable.",
+        "Reconcile the discrepancy under the assembly procedure.",
+        "Choose a validated compatible packaging system."
+      ],
+      "answer": "Reconcile the discrepancy under the assembly procedure.",
+      "explanation": "An accurate count sheet supports reliable set preparation. Reconcile the discrepancy under the assembly procedure."
+    },
+    {
+      "topic": "Internal indicator",
+      "question": "In Sterile Processing Technician practice, an internal indicator result does not meet expectations. Which topic is most directly tested by this case?",
+      "choices": [
+        "Biological indicator",
+        "Internal indicator",
+        "Physical cycle records",
+        "External indicator"
+      ],
+      "answer": "Internal indicator",
+      "explanation": "Internal monitoring provides information about conditions inside a package. Follow the discrepancy and load disposition procedure."
+    },
+    {
+      "topic": "Transport separation",
+      "question": "In Sterile Processing Technician practice, sealed bins for contaminated devices are staged beside sterile stock. Which topic is most directly tested by this case?",
+      "choices": [
+        "Cleaning chemistry",
+        "Disassembly",
+        "Point-of-use handling",
+        "Transport separation"
+      ],
+      "answer": "Transport separation",
+      "explanation": "Separating contaminated and clean items reduces cross-contamination. Maintain the required separation and transport workflow."
+    }
+  ]
+}

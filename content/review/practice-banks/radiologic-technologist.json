@@ -1,0 +1,1216 @@
+{
+  "pathway": "Radiologic Technologist",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.arrt.org/pages/arrt-reference-documents/by-document-type/examination-content-specifications"
+  ],
+  "questions": [
+    {
+      "topic": "Image record correction",
+      "question": "In Radiologic Technologist practice, a completed image is assigned to an incorrect encounter. Which response best addresses the issue?",
+      "choices": [
+        "Evaluate coverage separately from sharpness.",
+        "Follow the traceable correction and notification process.",
+        "Use the specified assistance and transfer equipment.",
+        "Demonstrate and confirm understanding before exposure."
+      ],
+      "answer": "Follow the traceable correction and notification process.",
+      "explanation": "The image must be linked reliably to the correct encounter. Follow the traceable correction and notification process."
+    },
+    {
+      "topic": "Collimation",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: collimate to the justified exam area under protocol?",
+      "choices": [
+        "The intended joint is partly outside the planned field.",
+        "The field extends far beyond the anatomy required for the image.",
+        "Bony edges lack sharpness after visible patient movement.",
+        "An imaging order and active workstation display show different people."
+      ],
+      "answer": "The field extends far beyond the anatomy required for the image.",
+      "explanation": "Limiting field size can reduce irradiated tissue and scatter. Collimate to the justified exam area under protocol."
+    },
+    {
+      "topic": "Exposure justification",
+      "question": "In Radiologic Technologist practice, the same clinically adequate view was acquired earlier and a repeat is requested without explanation. The planned response is to clarify the clinical need before repeating. What supports that decision?",
+      "choices": [
+        "Safe transfer depends on current mobility and support needs.",
+        "Repeats add exposure and should have a justified purpose.",
+        "Clear instructions can reduce motion and repeats.",
+        "The image must be linked reliably to the correct encounter."
+      ],
+      "answer": "Repeats add exposure and should have a justified purpose.",
+      "explanation": "Repeats add exposure and should have a justified purpose. Clarify the clinical need before repeating."
+    },
+    {
+      "topic": "Image annotation",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “An image position can always be inferred from its orientation alone.” Which principle corrects that conclusion?",
+      "choices": [
+        "Projection orientation has no effect on displayed length.",
+        "Position information can be important for interpretation.",
+        "Acceptable brightness proves receptor exposure was appropriate.",
+        "Greater object-to-detector distance always reduces image size."
+      ],
+      "answer": "Position information can be important for interpretation.",
+      "explanation": "Position information can be important for interpretation. Follow the approved annotation and correction procedure."
+    },
+    {
+      "topic": "Positioning landmark",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: review positioning and centering before making the exposure?",
+      "choices": [
+        "Bony edges lack sharpness after visible patient movement.",
+        "The intended joint is partly outside the planned field.",
+        "An imaging order and active workstation display show different people.",
+        "An order's side does not match the clinical history and marker selection."
+      ],
+      "answer": "The intended joint is partly outside the planned field.",
+      "explanation": "Centering and field placement determine anatomy included. Review positioning and centering before making the exposure."
+    },
+    {
+      "topic": "Exposure justification",
+      "question": "In Radiologic Technologist practice, the same clinically adequate view was acquired earlier and a repeat is requested without explanation. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the clinical need before repeating.",
+        "Demonstrate and confirm understanding before exposure.",
+        "Follow the traceable correction and notification process.",
+        "Use the specified assistance and transfer equipment."
+      ],
+      "answer": "Clarify the clinical need before repeating.",
+      "explanation": "Repeats add exposure and should have a justified purpose. Clarify the clinical need before repeating."
+    },
+    {
+      "topic": "Patient and order match",
+      "question": "In Radiologic Technologist practice, an imaging order and active workstation display show different people. The planned response is to verify approved identifiers and reconcile the discrepancy. What supports that decision?",
+      "choices": [
+        "Limiting field size can reduce irradiated tissue and scatter.",
+        "Centering and field placement determine anatomy included.",
+        "Pre-exposure reconciliation helps prevent wrong-side imaging.",
+        "Imaging must be performed and attributed for the intended patient."
+      ],
+      "answer": "Imaging must be performed and attributed for the intended patient.",
+      "explanation": "Imaging must be performed and attributed for the intended patient. Verify approved identifiers and reconcile the discrepancy."
+    },
+    {
+      "topic": "Magnification",
+      "question": "In Radiologic Technologist practice, a projected object becomes larger when placed farther from the detector under otherwise comparable geometry. The planned response is to recognize the effect of object-to-detector separation. What supports that decision?",
+      "choices": [
+        "Repeat tracking can reveal patterns that guide improvements.",
+        "Projection geometry affects displayed shape.",
+        "Greater object-to-detector distance can increase magnification.",
+        "Position information can be important for interpretation."
+      ],
+      "answer": "Greater object-to-detector distance can increase magnification.",
+      "explanation": "Greater object-to-detector distance can increase magnification. Recognize the effect of object-to-detector separation."
+    },
+    {
+      "topic": "Quality review",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: evaluate coverage separately from sharpness?",
+      "choices": [
+        "An image is sharp but misses part of the clinical target.",
+        "A patient needs assistance moving from a stretcher to the table.",
+        "The same clinically adequate view was acquired earlier and a repeat is requested without explanation.",
+        "A patient cannot explain the breath instructions just given."
+      ],
+      "answer": "An image is sharp but misses part of the clinical target.",
+      "explanation": "Diagnostic utility depends on whether required anatomy is included. Evaluate coverage separately from sharpness."
+    },
+    {
+      "topic": "Image annotation",
+      "question": "In Radiologic Technologist practice, the submitted image lacks the required positional annotation. Which topic is most directly tested by this case?",
+      "choices": [
+        "Magnification",
+        "Distortion",
+        "Exposure indicator",
+        "Image annotation"
+      ],
+      "answer": "Image annotation",
+      "explanation": "Position information can be important for interpretation. Follow the approved annotation and correction procedure."
+    },
+    {
+      "topic": "Repeat analysis",
+      "question": "In Radiologic Technologist practice, a repeat was made because relevant anatomy was clipped. Which topic is most directly tested by this case?",
+      "choices": [
+        "Image annotation",
+        "Distortion",
+        "Repeat analysis",
+        "Magnification"
+      ],
+      "answer": "Repeat analysis",
+      "explanation": "Repeat tracking can reveal patterns that guide improvements. Record the repeat reason accurately for quality review."
+    },
+    {
+      "topic": "Transfer safely",
+      "question": "In Radiologic Technologist practice, a patient needs assistance moving from a stretcher to the table. Which topic is most directly tested by this case?",
+      "choices": [
+        "Exposure justification",
+        "Image record correction",
+        "Transfer safely",
+        "Patient instructions"
+      ],
+      "answer": "Transfer safely",
+      "explanation": "Safe transfer depends on current mobility and support needs. Use the specified assistance and transfer equipment."
+    },
+    {
+      "topic": "Quality review",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “Sharp edges establish that all required anatomy was captured.” Which principle corrects that conclusion?",
+      "choices": [
+        "A repeat image is always beneficial.",
+        "Diagnostic utility depends on whether required anatomy is included.",
+        "A short transfer never requires assistance.",
+        "Repeating instructions at a higher volume always gives understanding."
+      ],
+      "answer": "Diagnostic utility depends on whether required anatomy is included.",
+      "explanation": "Diagnostic utility depends on whether required anatomy is included. Evaluate coverage separately from sharpness."
+    },
+    {
+      "topic": "Repeat analysis",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “Repeats should be ignored when a later image is usable.” Which principle corrects that conclusion?",
+      "choices": [
+        "An image position can always be inferred from its orientation alone.",
+        "Greater object-to-detector distance always reduces image size.",
+        "Projection orientation has no effect on displayed length.",
+        "Repeat tracking can reveal patterns that guide improvements."
+      ],
+      "answer": "Repeat tracking can reveal patterns that guide improvements.",
+      "explanation": "Repeat tracking can reveal patterns that guide improvements. Record the repeat reason accurately for quality review."
+    },
+    {
+      "topic": "Exposure justification",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: clarify the clinical need before repeating?",
+      "choices": [
+        "The same clinically adequate view was acquired earlier and a repeat is requested without explanation.",
+        "A patient cannot explain the breath instructions just given.",
+        "A patient needs assistance moving from a stretcher to the table.",
+        "A completed image is assigned to an incorrect encounter."
+      ],
+      "answer": "The same clinically adequate view was acquired earlier and a repeat is requested without explanation.",
+      "explanation": "Repeats add exposure and should have a justified purpose. Clarify the clinical need before repeating."
+    },
+    {
+      "topic": "Patient and order match",
+      "question": "In Radiologic Technologist practice, an imaging order and active workstation display show different people. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the correct side before exposure.",
+        "Review positioning and centering before making the exposure.",
+        "Verify approved identifiers and reconcile the discrepancy.",
+        "Collimate to the justified exam area under protocol."
+      ],
+      "answer": "Verify approved identifiers and reconcile the discrepancy.",
+      "explanation": "Imaging must be performed and attributed for the intended patient. Verify approved identifiers and reconcile the discrepancy."
+    },
+    {
+      "topic": "Motion blur",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “Changing display brightness alone removes motion blur.” Which principle corrects that conclusion?",
+      "choices": [
+        "Detector size alone guarantees complete coverage.",
+        "The workstation record always takes precedence over the order.",
+        "Motion during exposure can reduce spatial detail.",
+        "Widening the field always improves image quality."
+      ],
+      "answer": "Motion during exposure can reduce spatial detail.",
+      "explanation": "Motion during exposure can reduce spatial detail. Assess positioning support and motion reduction for any justified repeat."
+    },
+    {
+      "topic": "Patient and order match",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: verify approved identifiers and reconcile the discrepancy?",
+      "choices": [
+        "An imaging order and active workstation display show different people.",
+        "An order's side does not match the clinical history and marker selection.",
+        "The field extends far beyond the anatomy required for the image.",
+        "The intended joint is partly outside the planned field."
+      ],
+      "answer": "An imaging order and active workstation display show different people.",
+      "explanation": "Imaging must be performed and attributed for the intended patient. Verify approved identifiers and reconcile the discrepancy."
+    },
+    {
+      "topic": "Mobile radiography",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: follow exposure safety and communication procedures for the area?",
+      "choices": [
+        "A detector shows damage after a drop.",
+        "A bedside area contains several people before a planned exposure.",
+        "A patient reports a prior reaction before a contrast examination.",
+        "Shared positioning aids contact a patient during imaging."
+      ],
+      "answer": "A bedside area contains several people before a planned exposure.",
+      "explanation": "People nearby may need positioning or protection consistent with policy. Follow exposure safety and communication procedures for the area."
+    },
+    {
+      "topic": "Laterality",
+      "question": "In Radiologic Technologist practice, an order's side does not match the clinical history and marker selection. The planned response is to clarify the correct side before exposure. What supports that decision?",
+      "choices": [
+        "Limiting field size can reduce irradiated tissue and scatter.",
+        "Pre-exposure reconciliation helps prevent wrong-side imaging.",
+        "Centering and field placement determine anatomy included.",
+        "Imaging must be performed and attributed for the intended patient."
+      ],
+      "answer": "Pre-exposure reconciliation helps prevent wrong-side imaging.",
+      "explanation": "Pre-exposure reconciliation helps prevent wrong-side imaging. Clarify the correct side before exposure."
+    },
+    {
+      "topic": "Repeat analysis",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: record the repeat reason accurately for quality review?",
+      "choices": [
+        "A projected object becomes larger when placed farther from the detector under otherwise comparable geometry.",
+        "A structure appears foreshortened when poorly aligned relative to the detector and beam.",
+        "A repeat was made because relevant anatomy was clipped.",
+        "The submitted image lacks the required positional annotation."
+      ],
+      "answer": "A repeat was made because relevant anatomy was clipped.",
+      "explanation": "Repeat tracking can reveal patterns that guide improvements. Record the repeat reason accurately for quality review."
+    },
+    {
+      "topic": "Equipment defect",
+      "question": "In Radiologic Technologist practice, a detector shows damage after a drop. Which response best addresses the issue?",
+      "choices": [
+        "Clean and process the aids under the facility procedure.",
+        "Relay the details to the authorized team before proceeding.",
+        "Follow exposure safety and communication procedures for the area.",
+        "Remove it from use as directed and notify the responsible team."
+      ],
+      "answer": "Remove it from use as directed and notify the responsible team.",
+      "explanation": "Damage can affect safety or image quality. Remove it from use as directed and notify the responsible team."
+    },
+    {
+      "topic": "Magnification",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “Greater object-to-detector distance always reduces image size.” Which principle corrects that conclusion?",
+      "choices": [
+        "Projection orientation has no effect on displayed length.",
+        "An image position can always be inferred from its orientation alone.",
+        "Repeats should be ignored when a later image is usable.",
+        "Greater object-to-detector distance can increase magnification."
+      ],
+      "answer": "Greater object-to-detector distance can increase magnification.",
+      "explanation": "Greater object-to-detector distance can increase magnification. Recognize the effect of object-to-detector separation."
+    },
+    {
+      "topic": "Magnification",
+      "question": "In Radiologic Technologist practice, a projected object becomes larger when placed farther from the detector under otherwise comparable geometry. Which topic is most directly tested by this case?",
+      "choices": [
+        "Repeat analysis",
+        "Distortion",
+        "Image annotation",
+        "Magnification"
+      ],
+      "answer": "Magnification",
+      "explanation": "Greater object-to-detector distance can increase magnification. Recognize the effect of object-to-detector separation."
+    },
+    {
+      "topic": "Image annotation",
+      "question": "In Radiologic Technologist practice, the submitted image lacks the required positional annotation. The planned response is to follow the approved annotation and correction procedure. What supports that decision?",
+      "choices": [
+        "Greater object-to-detector distance can increase magnification.",
+        "Position information can be important for interpretation.",
+        "Digital processing can mask some exposure differences in displayed brightness.",
+        "Projection geometry affects displayed shape."
+      ],
+      "answer": "Position information can be important for interpretation.",
+      "explanation": "Position information can be important for interpretation. Follow the approved annotation and correction procedure."
+    },
+    {
+      "topic": "Equipment defect",
+      "question": "In Radiologic Technologist practice, a detector shows damage after a drop. Which topic is most directly tested by this case?",
+      "choices": [
+        "Mobile radiography",
+        "Contrast history",
+        "Equipment defect",
+        "Infection prevention"
+      ],
+      "answer": "Equipment defect",
+      "explanation": "Damage can affect safety or image quality. Remove it from use as directed and notify the responsible team."
+    },
+    {
+      "topic": "Exposure indicator",
+      "question": "In Radiologic Technologist practice, an image looks acceptable but its exposure indicator is outside the target range. Which response best addresses the issue?",
+      "choices": [
+        "Review the indicator and acquisition conditions under quality procedures.",
+        "Record the repeat reason accurately for quality review.",
+        "Recognize the effect of object-to-detector separation.",
+        "Review object, detector, and beam alignment."
+      ],
+      "answer": "Review the indicator and acquisition conditions under quality procedures.",
+      "explanation": "Digital processing can mask some exposure differences in displayed brightness. Review the indicator and acquisition conditions under quality procedures."
+    },
+    {
+      "topic": "Mobile radiography",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “A portable unit limits radiation to the detector footprint.” Which principle corrects that conclusion?",
+      "choices": [
+        "A detector is safe to use whenever it powers on.",
+        "People nearby may need positioning or protection consistent with policy.",
+        "A prior reaction matters only if documented in the current order.",
+        "A positioning aid needs cleaning only when visibly wet."
+      ],
+      "answer": "People nearby may need positioning or protection consistent with policy.",
+      "explanation": "People nearby may need positioning or protection consistent with policy. Follow exposure safety and communication procedures for the area."
+    },
+    {
+      "topic": "Contrast history",
+      "question": "In Radiologic Technologist practice, a patient reports a prior reaction before a contrast examination. Which response best addresses the issue?",
+      "choices": [
+        "Relay the details to the authorized team before proceeding.",
+        "Follow the facility's screening and escalation protocol before proceeding.",
+        "Clean and process the aids under the facility procedure.",
+        "Follow exposure safety and communication procedures for the area."
+      ],
+      "answer": "Relay the details to the authorized team before proceeding.",
+      "explanation": "Prior reaction history can affect assessment and preparation. Relay the details to the authorized team before proceeding."
+    },
+    {
+      "topic": "Image record correction",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: follow the traceable correction and notification process?",
+      "choices": [
+        "An image is sharp but misses part of the clinical target.",
+        "A patient cannot explain the breath instructions just given.",
+        "A completed image is assigned to an incorrect encounter.",
+        "A patient needs assistance moving from a stretcher to the table."
+      ],
+      "answer": "A completed image is assigned to an incorrect encounter.",
+      "explanation": "The image must be linked reliably to the correct encounter. Follow the traceable correction and notification process."
+    },
+    {
+      "topic": "Exposure indicator",
+      "question": "In Radiologic Technologist practice, an image looks acceptable but its exposure indicator is outside the target range. The planned response is to review the indicator and acquisition conditions under quality procedures. What supports that decision?",
+      "choices": [
+        "Repeat tracking can reveal patterns that guide improvements.",
+        "Digital processing can mask some exposure differences in displayed brightness.",
+        "Projection geometry affects displayed shape.",
+        "Greater object-to-detector distance can increase magnification."
+      ],
+      "answer": "Digital processing can mask some exposure differences in displayed brightness.",
+      "explanation": "Digital processing can mask some exposure differences in displayed brightness. Review the indicator and acquisition conditions under quality procedures."
+    },
+    {
+      "topic": "Laterality",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “Adding any laterality marker makes the side correct.” Which principle corrects that conclusion?",
+      "choices": [
+        "The workstation record always takes precedence over the order.",
+        "Detector size alone guarantees complete coverage.",
+        "Pre-exposure reconciliation helps prevent wrong-side imaging.",
+        "Widening the field always improves image quality."
+      ],
+      "answer": "Pre-exposure reconciliation helps prevent wrong-side imaging.",
+      "explanation": "Pre-exposure reconciliation helps prevent wrong-side imaging. Clarify the correct side before exposure."
+    },
+    {
+      "topic": "Infection prevention",
+      "question": "In Radiologic Technologist practice, shared positioning aids contact a patient during imaging. The planned response is to clean and process the aids under the facility procedure. What supports that decision?",
+      "choices": [
+        "Shared equipment can transmit contamination between uses.",
+        "Prior reaction history can affect assessment and preparation.",
+        "Damage can affect safety or image quality.",
+        "Patient context can affect how a justified exam is planned."
+      ],
+      "answer": "Shared equipment can transmit contamination between uses.",
+      "explanation": "Shared equipment can transmit contamination between uses. Clean and process the aids under the facility procedure."
+    },
+    {
+      "topic": "Pregnancy screening",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: follow the facility's screening and escalation protocol before proceeding?",
+      "choices": [
+        "A patient reports a prior reaction before a contrast examination.",
+        "A detector shows damage after a drop.",
+        "A patient provides uncertain information during applicable screening.",
+        "A bedside area contains several people before a planned exposure."
+      ],
+      "answer": "A patient provides uncertain information during applicable screening.",
+      "explanation": "Patient context can affect how a justified exam is planned. Follow the facility's screening and escalation protocol before proceeding."
+    },
+    {
+      "topic": "Patient instructions",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: demonstrate and confirm understanding before exposure?",
+      "choices": [
+        "A patient cannot explain the breath instructions just given.",
+        "The same clinically adequate view was acquired earlier and a repeat is requested without explanation.",
+        "A patient needs assistance moving from a stretcher to the table.",
+        "An image is sharp but misses part of the clinical target."
+      ],
+      "answer": "A patient cannot explain the breath instructions just given.",
+      "explanation": "Clear instructions can reduce motion and repeats. Demonstrate and confirm understanding before exposure."
+    },
+    {
+      "topic": "Distortion",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: review object, detector, and beam alignment?",
+      "choices": [
+        "A structure appears foreshortened when poorly aligned relative to the detector and beam.",
+        "A repeat was made because relevant anatomy was clipped.",
+        "The submitted image lacks the required positional annotation.",
+        "An image looks acceptable but its exposure indicator is outside the target range."
+      ],
+      "answer": "A structure appears foreshortened when poorly aligned relative to the detector and beam.",
+      "explanation": "Projection geometry affects displayed shape. Review object, detector, and beam alignment."
+    },
+    {
+      "topic": "Magnification",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: recognize the effect of object-to-detector separation?",
+      "choices": [
+        "A repeat was made because relevant anatomy was clipped.",
+        "A projected object becomes larger when placed farther from the detector under otherwise comparable geometry.",
+        "The submitted image lacks the required positional annotation.",
+        "A structure appears foreshortened when poorly aligned relative to the detector and beam."
+      ],
+      "answer": "A projected object becomes larger when placed farther from the detector under otherwise comparable geometry.",
+      "explanation": "Greater object-to-detector distance can increase magnification. Recognize the effect of object-to-detector separation."
+    },
+    {
+      "topic": "Infection prevention",
+      "question": "In Radiologic Technologist practice, shared positioning aids contact a patient during imaging. Which topic is most directly tested by this case?",
+      "choices": [
+        "Pregnancy screening",
+        "Equipment defect",
+        "Contrast history",
+        "Infection prevention"
+      ],
+      "answer": "Infection prevention",
+      "explanation": "Shared equipment can transmit contamination between uses. Clean and process the aids under the facility procedure."
+    },
+    {
+      "topic": "Exposure justification",
+      "question": "In Radiologic Technologist practice, the same clinically adequate view was acquired earlier and a repeat is requested without explanation. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transfer safely",
+        "Exposure justification",
+        "Image record correction",
+        "Patient instructions"
+      ],
+      "answer": "Exposure justification",
+      "explanation": "Repeats add exposure and should have a justified purpose. Clarify the clinical need before repeating."
+    },
+    {
+      "topic": "Repeat analysis",
+      "question": "In Radiologic Technologist practice, a repeat was made because relevant anatomy was clipped. The planned response is to record the repeat reason accurately for quality review. What supports that decision?",
+      "choices": [
+        "Repeat tracking can reveal patterns that guide improvements.",
+        "Greater object-to-detector distance can increase magnification.",
+        "Position information can be important for interpretation.",
+        "Projection geometry affects displayed shape."
+      ],
+      "answer": "Repeat tracking can reveal patterns that guide improvements.",
+      "explanation": "Repeat tracking can reveal patterns that guide improvements. Record the repeat reason accurately for quality review."
+    },
+    {
+      "topic": "Patient instructions",
+      "question": "In Radiologic Technologist practice, a patient cannot explain the breath instructions just given. Which response best addresses the issue?",
+      "choices": [
+        "Demonstrate and confirm understanding before exposure.",
+        "Use the specified assistance and transfer equipment.",
+        "Clarify the clinical need before repeating.",
+        "Evaluate coverage separately from sharpness."
+      ],
+      "answer": "Demonstrate and confirm understanding before exposure.",
+      "explanation": "Clear instructions can reduce motion and repeats. Demonstrate and confirm understanding before exposure."
+    },
+    {
+      "topic": "Image record correction",
+      "question": "In Radiologic Technologist practice, a completed image is assigned to an incorrect encounter. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transfer safely",
+        "Patient instructions",
+        "Quality review",
+        "Image record correction"
+      ],
+      "answer": "Image record correction",
+      "explanation": "The image must be linked reliably to the correct encounter. Follow the traceable correction and notification process."
+    },
+    {
+      "topic": "Image annotation",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: follow the approved annotation and correction procedure?",
+      "choices": [
+        "A structure appears foreshortened when poorly aligned relative to the detector and beam.",
+        "A projected object becomes larger when placed farther from the detector under otherwise comparable geometry.",
+        "The submitted image lacks the required positional annotation.",
+        "An image looks acceptable but its exposure indicator is outside the target range."
+      ],
+      "answer": "The submitted image lacks the required positional annotation.",
+      "explanation": "Position information can be important for interpretation. Follow the approved annotation and correction procedure."
+    },
+    {
+      "topic": "Quality review",
+      "question": "In Radiologic Technologist practice, an image is sharp but misses part of the clinical target. Which response best addresses the issue?",
+      "choices": [
+        "Demonstrate and confirm understanding before exposure.",
+        "Use the specified assistance and transfer equipment.",
+        "Clarify the clinical need before repeating.",
+        "Evaluate coverage separately from sharpness."
+      ],
+      "answer": "Evaluate coverage separately from sharpness.",
+      "explanation": "Diagnostic utility depends on whether required anatomy is included. Evaluate coverage separately from sharpness."
+    },
+    {
+      "topic": "Infection prevention",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “A positioning aid needs cleaning only when visibly wet.” Which principle corrects that conclusion?",
+      "choices": [
+        "Shared equipment can transmit contamination between uses.",
+        "A detector is safe to use whenever it powers on.",
+        "A prior reaction matters only if documented in the current order.",
+        "Uncertainty should be ignored if screening takes time."
+      ],
+      "answer": "Shared equipment can transmit contamination between uses.",
+      "explanation": "Shared equipment can transmit contamination between uses. Clean and process the aids under the facility procedure."
+    },
+    {
+      "topic": "Image record correction",
+      "question": "In Radiologic Technologist practice, a completed image is assigned to an incorrect encounter. The planned response is to follow the traceable correction and notification process. What supports that decision?",
+      "choices": [
+        "Diagnostic utility depends on whether required anatomy is included.",
+        "The image must be linked reliably to the correct encounter.",
+        "Safe transfer depends on current mobility and support needs.",
+        "Clear instructions can reduce motion and repeats."
+      ],
+      "answer": "The image must be linked reliably to the correct encounter.",
+      "explanation": "The image must be linked reliably to the correct encounter. Follow the traceable correction and notification process."
+    },
+    {
+      "topic": "Distortion",
+      "question": "In Radiologic Technologist practice, a structure appears foreshortened when poorly aligned relative to the detector and beam. Which topic is most directly tested by this case?",
+      "choices": [
+        "Exposure indicator",
+        "Repeat analysis",
+        "Distortion",
+        "Image annotation"
+      ],
+      "answer": "Distortion",
+      "explanation": "Projection geometry affects displayed shape. Review object, detector, and beam alignment."
+    },
+    {
+      "topic": "Contrast history",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “A prior reaction matters only if documented in the current order.” Which principle corrects that conclusion?",
+      "choices": [
+        "Prior reaction history can affect assessment and preparation.",
+        "A positioning aid needs cleaning only when visibly wet.",
+        "A portable unit limits radiation to the detector footprint.",
+        "Uncertainty should be ignored if screening takes time."
+      ],
+      "answer": "Prior reaction history can affect assessment and preparation.",
+      "explanation": "Prior reaction history can affect assessment and preparation. Relay the details to the authorized team before proceeding."
+    },
+    {
+      "topic": "Distortion",
+      "question": "In Radiologic Technologist practice, a structure appears foreshortened when poorly aligned relative to the detector and beam. The planned response is to review object, detector, and beam alignment. What supports that decision?",
+      "choices": [
+        "Digital processing can mask some exposure differences in displayed brightness.",
+        "Repeat tracking can reveal patterns that guide improvements.",
+        "Projection geometry affects displayed shape.",
+        "Position information can be important for interpretation."
+      ],
+      "answer": "Projection geometry affects displayed shape.",
+      "explanation": "Projection geometry affects displayed shape. Review object, detector, and beam alignment."
+    },
+    {
+      "topic": "Collimation",
+      "question": "In Radiologic Technologist practice, the field extends far beyond the anatomy required for the image. Which response best addresses the issue?",
+      "choices": [
+        "Collimate to the justified exam area under protocol.",
+        "Assess positioning support and motion reduction for any justified repeat.",
+        "Review positioning and centering before making the exposure.",
+        "Verify approved identifiers and reconcile the discrepancy."
+      ],
+      "answer": "Collimate to the justified exam area under protocol.",
+      "explanation": "Limiting field size can reduce irradiated tissue and scatter. Collimate to the justified exam area under protocol."
+    },
+    {
+      "topic": "Positioning landmark",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “Detector size alone guarantees complete coverage.” Which principle corrects that conclusion?",
+      "choices": [
+        "Centering and field placement determine anatomy included.",
+        "Changing display brightness alone removes motion blur.",
+        "The workstation record always takes precedence over the order.",
+        "Adding any laterality marker makes the side correct."
+      ],
+      "answer": "Centering and field placement determine anatomy included.",
+      "explanation": "Centering and field placement determine anatomy included. Review positioning and centering before making the exposure."
+    },
+    {
+      "topic": "Image annotation",
+      "question": "In Radiologic Technologist practice, the submitted image lacks the required positional annotation. Which response best addresses the issue?",
+      "choices": [
+        "Recognize the effect of object-to-detector separation.",
+        "Review the indicator and acquisition conditions under quality procedures.",
+        "Review object, detector, and beam alignment.",
+        "Follow the approved annotation and correction procedure."
+      ],
+      "answer": "Follow the approved annotation and correction procedure.",
+      "explanation": "Position information can be important for interpretation. Follow the approved annotation and correction procedure."
+    },
+    {
+      "topic": "Contrast history",
+      "question": "In Radiologic Technologist practice, a patient reports a prior reaction before a contrast examination. The planned response is to relay the details to the authorized team before proceeding. What supports that decision?",
+      "choices": [
+        "Prior reaction history can affect assessment and preparation.",
+        "Shared equipment can transmit contamination between uses.",
+        "People nearby may need positioning or protection consistent with policy.",
+        "Patient context can affect how a justified exam is planned."
+      ],
+      "answer": "Prior reaction history can affect assessment and preparation.",
+      "explanation": "Prior reaction history can affect assessment and preparation. Relay the details to the authorized team before proceeding."
+    },
+    {
+      "topic": "Distortion",
+      "question": "In Radiologic Technologist practice, a structure appears foreshortened when poorly aligned relative to the detector and beam. Which response best addresses the issue?",
+      "choices": [
+        "Record the repeat reason accurately for quality review.",
+        "Follow the approved annotation and correction procedure.",
+        "Review the indicator and acquisition conditions under quality procedures.",
+        "Review object, detector, and beam alignment."
+      ],
+      "answer": "Review object, detector, and beam alignment.",
+      "explanation": "Projection geometry affects displayed shape. Review object, detector, and beam alignment."
+    },
+    {
+      "topic": "Exposure indicator",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “Acceptable brightness proves receptor exposure was appropriate.” Which principle corrects that conclusion?",
+      "choices": [
+        "Projection orientation has no effect on displayed length.",
+        "Digital processing can mask some exposure differences in displayed brightness.",
+        "Repeats should be ignored when a later image is usable.",
+        "Greater object-to-detector distance always reduces image size."
+      ],
+      "answer": "Digital processing can mask some exposure differences in displayed brightness.",
+      "explanation": "Digital processing can mask some exposure differences in displayed brightness. Review the indicator and acquisition conditions under quality procedures."
+    },
+    {
+      "topic": "Exposure justification",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “A repeat image is always beneficial.” Which principle corrects that conclusion?",
+      "choices": [
+        "Copying the image without resolving the original attribution is sufficient.",
+        "Repeating instructions at a higher volume always gives understanding.",
+        "A short transfer never requires assistance.",
+        "Repeats add exposure and should have a justified purpose."
+      ],
+      "answer": "Repeats add exposure and should have a justified purpose.",
+      "explanation": "Repeats add exposure and should have a justified purpose. Clarify the clinical need before repeating."
+    },
+    {
+      "topic": "Motion blur",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: assess positioning support and motion reduction for any justified repeat?",
+      "choices": [
+        "The intended joint is partly outside the planned field.",
+        "An imaging order and active workstation display show different people.",
+        "Bony edges lack sharpness after visible patient movement.",
+        "The field extends far beyond the anatomy required for the image."
+      ],
+      "answer": "Bony edges lack sharpness after visible patient movement.",
+      "explanation": "Motion during exposure can reduce spatial detail. Assess positioning support and motion reduction for any justified repeat."
+    },
+    {
+      "topic": "Patient instructions",
+      "question": "In Radiologic Technologist practice, a patient cannot explain the breath instructions just given. The planned response is to demonstrate and confirm understanding before exposure. What supports that decision?",
+      "choices": [
+        "Clear instructions can reduce motion and repeats.",
+        "Safe transfer depends on current mobility and support needs.",
+        "Diagnostic utility depends on whether required anatomy is included.",
+        "Repeats add exposure and should have a justified purpose."
+      ],
+      "answer": "Clear instructions can reduce motion and repeats.",
+      "explanation": "Clear instructions can reduce motion and repeats. Demonstrate and confirm understanding before exposure."
+    },
+    {
+      "topic": "Equipment defect",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: remove it from use as directed and notify the responsible team?",
+      "choices": [
+        "A bedside area contains several people before a planned exposure.",
+        "A detector shows damage after a drop.",
+        "A patient reports a prior reaction before a contrast examination.",
+        "Shared positioning aids contact a patient during imaging."
+      ],
+      "answer": "A detector shows damage after a drop.",
+      "explanation": "Damage can affect safety or image quality. Remove it from use as directed and notify the responsible team."
+    },
+    {
+      "topic": "Laterality",
+      "question": "In Radiologic Technologist practice, an order's side does not match the clinical history and marker selection. Which topic is most directly tested by this case?",
+      "choices": [
+        "Positioning landmark",
+        "Patient and order match",
+        "Collimation",
+        "Laterality"
+      ],
+      "answer": "Laterality",
+      "explanation": "Pre-exposure reconciliation helps prevent wrong-side imaging. Clarify the correct side before exposure."
+    },
+    {
+      "topic": "Patient and order match",
+      "question": "In Radiologic Technologist practice, an imaging order and active workstation display show different people. Which topic is most directly tested by this case?",
+      "choices": [
+        "Patient and order match",
+        "Laterality",
+        "Positioning landmark",
+        "Collimation"
+      ],
+      "answer": "Patient and order match",
+      "explanation": "Imaging must be performed and attributed for the intended patient. Verify approved identifiers and reconcile the discrepancy."
+    },
+    {
+      "topic": "Motion blur",
+      "question": "In Radiologic Technologist practice, bony edges lack sharpness after visible patient movement. Which response best addresses the issue?",
+      "choices": [
+        "Review positioning and centering before making the exposure.",
+        "Verify approved identifiers and reconcile the discrepancy.",
+        "Assess positioning support and motion reduction for any justified repeat.",
+        "Collimate to the justified exam area under protocol."
+      ],
+      "answer": "Assess positioning support and motion reduction for any justified repeat.",
+      "explanation": "Motion during exposure can reduce spatial detail. Assess positioning support and motion reduction for any justified repeat."
+    },
+    {
+      "topic": "Exposure indicator",
+      "question": "In Radiologic Technologist practice, an image looks acceptable but its exposure indicator is outside the target range. Which topic is most directly tested by this case?",
+      "choices": [
+        "Repeat analysis",
+        "Exposure indicator",
+        "Magnification",
+        "Distortion"
+      ],
+      "answer": "Exposure indicator",
+      "explanation": "Digital processing can mask some exposure differences in displayed brightness. Review the indicator and acquisition conditions under quality procedures."
+    },
+    {
+      "topic": "Infection prevention",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: clean and process the aids under the facility procedure?",
+      "choices": [
+        "Shared positioning aids contact a patient during imaging.",
+        "A patient reports a prior reaction before a contrast examination.",
+        "A detector shows damage after a drop.",
+        "A patient provides uncertain information during applicable screening."
+      ],
+      "answer": "Shared positioning aids contact a patient during imaging.",
+      "explanation": "Shared equipment can transmit contamination between uses. Clean and process the aids under the facility procedure."
+    },
+    {
+      "topic": "Image record correction",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “Copying the image without resolving the original attribution is sufficient.” Which principle corrects that conclusion?",
+      "choices": [
+        "Repeating instructions at a higher volume always gives understanding.",
+        "A short transfer never requires assistance.",
+        "Sharp edges establish that all required anatomy was captured.",
+        "The image must be linked reliably to the correct encounter."
+      ],
+      "answer": "The image must be linked reliably to the correct encounter.",
+      "explanation": "The image must be linked reliably to the correct encounter. Follow the traceable correction and notification process."
+    },
+    {
+      "topic": "Magnification",
+      "question": "In Radiologic Technologist practice, a projected object becomes larger when placed farther from the detector under otherwise comparable geometry. Which response best addresses the issue?",
+      "choices": [
+        "Review object, detector, and beam alignment.",
+        "Follow the approved annotation and correction procedure.",
+        "Recognize the effect of object-to-detector separation.",
+        "Record the repeat reason accurately for quality review."
+      ],
+      "answer": "Recognize the effect of object-to-detector separation.",
+      "explanation": "Greater object-to-detector distance can increase magnification. Recognize the effect of object-to-detector separation."
+    },
+    {
+      "topic": "Contrast history",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: relay the details to the authorized team before proceeding?",
+      "choices": [
+        "A patient reports a prior reaction before a contrast examination.",
+        "A bedside area contains several people before a planned exposure.",
+        "A patient provides uncertain information during applicable screening.",
+        "Shared positioning aids contact a patient during imaging."
+      ],
+      "answer": "A patient reports a prior reaction before a contrast examination.",
+      "explanation": "Prior reaction history can affect assessment and preparation. Relay the details to the authorized team before proceeding."
+    },
+    {
+      "topic": "Transfer safely",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: use the specified assistance and transfer equipment?",
+      "choices": [
+        "The same clinically adequate view was acquired earlier and a repeat is requested without explanation.",
+        "A patient cannot explain the breath instructions just given.",
+        "A patient needs assistance moving from a stretcher to the table.",
+        "A completed image is assigned to an incorrect encounter."
+      ],
+      "answer": "A patient needs assistance moving from a stretcher to the table.",
+      "explanation": "Safe transfer depends on current mobility and support needs. Use the specified assistance and transfer equipment."
+    },
+    {
+      "topic": "Exposure indicator",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: review the indicator and acquisition conditions under quality procedures?",
+      "choices": [
+        "A structure appears foreshortened when poorly aligned relative to the detector and beam.",
+        "An image looks acceptable but its exposure indicator is outside the target range.",
+        "A repeat was made because relevant anatomy was clipped.",
+        "A projected object becomes larger when placed farther from the detector under otherwise comparable geometry."
+      ],
+      "answer": "An image looks acceptable but its exposure indicator is outside the target range.",
+      "explanation": "Digital processing can mask some exposure differences in displayed brightness. Review the indicator and acquisition conditions under quality procedures."
+    },
+    {
+      "topic": "Pregnancy screening",
+      "question": "In Radiologic Technologist practice, a patient provides uncertain information during applicable screening. Which topic is most directly tested by this case?",
+      "choices": [
+        "Contrast history",
+        "Pregnancy screening",
+        "Mobile radiography",
+        "Equipment defect"
+      ],
+      "answer": "Pregnancy screening",
+      "explanation": "Patient context can affect how a justified exam is planned. Follow the facility's screening and escalation protocol before proceeding."
+    },
+    {
+      "topic": "Transfer safely",
+      "question": "In Radiologic Technologist practice, a patient needs assistance moving from a stretcher to the table. The planned response is to use the specified assistance and transfer equipment. What supports that decision?",
+      "choices": [
+        "Clear instructions can reduce motion and repeats.",
+        "The image must be linked reliably to the correct encounter.",
+        "Safe transfer depends on current mobility and support needs.",
+        "Repeats add exposure and should have a justified purpose."
+      ],
+      "answer": "Safe transfer depends on current mobility and support needs.",
+      "explanation": "Safe transfer depends on current mobility and support needs. Use the specified assistance and transfer equipment."
+    },
+    {
+      "topic": "Infection prevention",
+      "question": "In Radiologic Technologist practice, shared positioning aids contact a patient during imaging. Which response best addresses the issue?",
+      "choices": [
+        "Remove it from use as directed and notify the responsible team.",
+        "Clean and process the aids under the facility procedure.",
+        "Follow the facility's screening and escalation protocol before proceeding.",
+        "Relay the details to the authorized team before proceeding."
+      ],
+      "answer": "Clean and process the aids under the facility procedure.",
+      "explanation": "Shared equipment can transmit contamination between uses. Clean and process the aids under the facility procedure."
+    },
+    {
+      "topic": "Repeat analysis",
+      "question": "In Radiologic Technologist practice, a repeat was made because relevant anatomy was clipped. Which response best addresses the issue?",
+      "choices": [
+        "Follow the approved annotation and correction procedure.",
+        "Review object, detector, and beam alignment.",
+        "Recognize the effect of object-to-detector separation.",
+        "Record the repeat reason accurately for quality review."
+      ],
+      "answer": "Record the repeat reason accurately for quality review.",
+      "explanation": "Repeat tracking can reveal patterns that guide improvements. Record the repeat reason accurately for quality review."
+    },
+    {
+      "topic": "Contrast history",
+      "question": "In Radiologic Technologist practice, a patient reports a prior reaction before a contrast examination. Which topic is most directly tested by this case?",
+      "choices": [
+        "Contrast history",
+        "Infection prevention",
+        "Pregnancy screening",
+        "Mobile radiography"
+      ],
+      "answer": "Contrast history",
+      "explanation": "Prior reaction history can affect assessment and preparation. Relay the details to the authorized team before proceeding."
+    },
+    {
+      "topic": "Equipment defect",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “A detector is safe to use whenever it powers on.” Which principle corrects that conclusion?",
+      "choices": [
+        "A portable unit limits radiation to the detector footprint.",
+        "A prior reaction matters only if documented in the current order.",
+        "Damage can affect safety or image quality.",
+        "A positioning aid needs cleaning only when visibly wet."
+      ],
+      "answer": "Damage can affect safety or image quality.",
+      "explanation": "Damage can affect safety or image quality. Remove it from use as directed and notify the responsible team."
+    },
+    {
+      "topic": "Transfer safely",
+      "question": "In Radiologic Technologist practice, a patient needs assistance moving from a stretcher to the table. Which response best addresses the issue?",
+      "choices": [
+        "Demonstrate and confirm understanding before exposure.",
+        "Clarify the clinical need before repeating.",
+        "Follow the traceable correction and notification process.",
+        "Use the specified assistance and transfer equipment."
+      ],
+      "answer": "Use the specified assistance and transfer equipment.",
+      "explanation": "Safe transfer depends on current mobility and support needs. Use the specified assistance and transfer equipment."
+    },
+    {
+      "topic": "Laterality",
+      "question": "In Radiologic Technologist practice, an order's side does not match the clinical history and marker selection. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the correct side before exposure.",
+        "Collimate to the justified exam area under protocol.",
+        "Verify approved identifiers and reconcile the discrepancy.",
+        "Review positioning and centering before making the exposure."
+      ],
+      "answer": "Clarify the correct side before exposure.",
+      "explanation": "Pre-exposure reconciliation helps prevent wrong-side imaging. Clarify the correct side before exposure."
+    },
+    {
+      "topic": "Patient instructions",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “Repeating instructions at a higher volume always gives understanding.” Which principle corrects that conclusion?",
+      "choices": [
+        "Clear instructions can reduce motion and repeats.",
+        "A repeat image is always beneficial.",
+        "Sharp edges establish that all required anatomy was captured.",
+        "A short transfer never requires assistance."
+      ],
+      "answer": "Clear instructions can reduce motion and repeats.",
+      "explanation": "Clear instructions can reduce motion and repeats. Demonstrate and confirm understanding before exposure."
+    },
+    {
+      "topic": "Pregnancy screening",
+      "question": "In Radiologic Technologist practice, a patient provides uncertain information during applicable screening. Which response best addresses the issue?",
+      "choices": [
+        "Relay the details to the authorized team before proceeding.",
+        "Follow the facility's screening and escalation protocol before proceeding.",
+        "Remove it from use as directed and notify the responsible team.",
+        "Follow exposure safety and communication procedures for the area."
+      ],
+      "answer": "Follow the facility's screening and escalation protocol before proceeding.",
+      "explanation": "Patient context can affect how a justified exam is planned. Follow the facility's screening and escalation protocol before proceeding."
+    },
+    {
+      "topic": "Patient and order match",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “The workstation record always takes precedence over the order.” Which principle corrects that conclusion?",
+      "choices": [
+        "Imaging must be performed and attributed for the intended patient.",
+        "Widening the field always improves image quality.",
+        "Adding any laterality marker makes the side correct.",
+        "Detector size alone guarantees complete coverage."
+      ],
+      "answer": "Imaging must be performed and attributed for the intended patient.",
+      "explanation": "Imaging must be performed and attributed for the intended patient. Verify approved identifiers and reconcile the discrepancy."
+    },
+    {
+      "topic": "Quality review",
+      "question": "In Radiologic Technologist practice, an image is sharp but misses part of the clinical target. Which topic is most directly tested by this case?",
+      "choices": [
+        "Quality review",
+        "Exposure justification",
+        "Patient instructions",
+        "Transfer safely"
+      ],
+      "answer": "Quality review",
+      "explanation": "Diagnostic utility depends on whether required anatomy is included. Evaluate coverage separately from sharpness."
+    },
+    {
+      "topic": "Positioning landmark",
+      "question": "In Radiologic Technologist practice, the intended joint is partly outside the planned field. Which topic is most directly tested by this case?",
+      "choices": [
+        "Motion blur",
+        "Patient and order match",
+        "Positioning landmark",
+        "Laterality"
+      ],
+      "answer": "Positioning landmark",
+      "explanation": "Centering and field placement determine anatomy included. Review positioning and centering before making the exposure."
+    },
+    {
+      "topic": "Collimation",
+      "question": "In Radiologic Technologist practice, the field extends far beyond the anatomy required for the image. Which topic is most directly tested by this case?",
+      "choices": [
+        "Patient and order match",
+        "Collimation",
+        "Motion blur",
+        "Positioning landmark"
+      ],
+      "answer": "Collimation",
+      "explanation": "Limiting field size can reduce irradiated tissue and scatter. Collimate to the justified exam area under protocol."
+    },
+    {
+      "topic": "Motion blur",
+      "question": "In Radiologic Technologist practice, bony edges lack sharpness after visible patient movement. Which topic is most directly tested by this case?",
+      "choices": [
+        "Collimation",
+        "Positioning landmark",
+        "Motion blur",
+        "Patient and order match"
+      ],
+      "answer": "Motion blur",
+      "explanation": "Motion during exposure can reduce spatial detail. Assess positioning support and motion reduction for any justified repeat."
+    },
+    {
+      "topic": "Collimation",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “Widening the field always improves image quality.” Which principle corrects that conclusion?",
+      "choices": [
+        "Changing display brightness alone removes motion blur.",
+        "The workstation record always takes precedence over the order.",
+        "Limiting field size can reduce irradiated tissue and scatter.",
+        "Detector size alone guarantees complete coverage."
+      ],
+      "answer": "Limiting field size can reduce irradiated tissue and scatter.",
+      "explanation": "Limiting field size can reduce irradiated tissue and scatter. Collimate to the justified exam area under protocol."
+    },
+    {
+      "topic": "Positioning landmark",
+      "question": "In Radiologic Technologist practice, the intended joint is partly outside the planned field. The planned response is to review positioning and centering before making the exposure. What supports that decision?",
+      "choices": [
+        "Motion during exposure can reduce spatial detail.",
+        "Imaging must be performed and attributed for the intended patient.",
+        "Centering and field placement determine anatomy included.",
+        "Pre-exposure reconciliation helps prevent wrong-side imaging."
+      ],
+      "answer": "Centering and field placement determine anatomy included.",
+      "explanation": "Centering and field placement determine anatomy included. Review positioning and centering before making the exposure."
+    },
+    {
+      "topic": "Laterality",
+      "question": "Which observation most directly supports this follow-up in Radiologic Technologist practice: clarify the correct side before exposure?",
+      "choices": [
+        "An imaging order and active workstation display show different people.",
+        "An order's side does not match the clinical history and marker selection.",
+        "The field extends far beyond the anatomy required for the image.",
+        "The intended joint is partly outside the planned field."
+      ],
+      "answer": "An order's side does not match the clinical history and marker selection.",
+      "explanation": "Pre-exposure reconciliation helps prevent wrong-side imaging. Clarify the correct side before exposure."
+    },
+    {
+      "topic": "Mobile radiography",
+      "question": "In Radiologic Technologist practice, a bedside area contains several people before a planned exposure. Which response best addresses the issue?",
+      "choices": [
+        "Follow exposure safety and communication procedures for the area.",
+        "Clean and process the aids under the facility procedure.",
+        "Relay the details to the authorized team before proceeding.",
+        "Remove it from use as directed and notify the responsible team."
+      ],
+      "answer": "Follow exposure safety and communication procedures for the area.",
+      "explanation": "People nearby may need positioning or protection consistent with policy. Follow exposure safety and communication procedures for the area."
+    },
+    {
+      "topic": "Positioning landmark",
+      "question": "In Radiologic Technologist practice, the intended joint is partly outside the planned field. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the correct side before exposure.",
+        "Review positioning and centering before making the exposure.",
+        "Assess positioning support and motion reduction for any justified repeat.",
+        "Verify approved identifiers and reconcile the discrepancy."
+      ],
+      "answer": "Review positioning and centering before making the exposure.",
+      "explanation": "Centering and field placement determine anatomy included. Review positioning and centering before making the exposure."
+    },
+    {
+      "topic": "Distortion",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “Projection orientation has no effect on displayed length.” Which principle corrects that conclusion?",
+      "choices": [
+        "Projection geometry affects displayed shape.",
+        "An image position can always be inferred from its orientation alone.",
+        "Repeats should be ignored when a later image is usable.",
+        "Acceptable brightness proves receptor exposure was appropriate."
+      ],
+      "answer": "Projection geometry affects displayed shape.",
+      "explanation": "Projection geometry affects displayed shape. Review object, detector, and beam alignment."
+    },
+    {
+      "topic": "Mobile radiography",
+      "question": "In Radiologic Technologist practice, a bedside area contains several people before a planned exposure. Which topic is most directly tested by this case?",
+      "choices": [
+        "Mobile radiography",
+        "Infection prevention",
+        "Contrast history",
+        "Equipment defect"
+      ],
+      "answer": "Mobile radiography",
+      "explanation": "People nearby may need positioning or protection consistent with policy. Follow exposure safety and communication procedures for the area."
+    },
+    {
+      "topic": "Patient instructions",
+      "question": "In Radiologic Technologist practice, a patient cannot explain the breath instructions just given. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transfer safely",
+        "Quality review",
+        "Exposure justification",
+        "Patient instructions"
+      ],
+      "answer": "Patient instructions",
+      "explanation": "Clear instructions can reduce motion and repeats. Demonstrate and confirm understanding before exposure."
+    },
+    {
+      "topic": "Motion blur",
+      "question": "In Radiologic Technologist practice, bony edges lack sharpness after visible patient movement. The planned response is to assess positioning support and motion reduction for any justified repeat. What supports that decision?",
+      "choices": [
+        "Centering and field placement determine anatomy included.",
+        "Limiting field size can reduce irradiated tissue and scatter.",
+        "Imaging must be performed and attributed for the intended patient.",
+        "Motion during exposure can reduce spatial detail."
+      ],
+      "answer": "Motion during exposure can reduce spatial detail.",
+      "explanation": "Motion during exposure can reduce spatial detail. Assess positioning support and motion reduction for any justified repeat."
+    },
+    {
+      "topic": "Transfer safely",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “A short transfer never requires assistance.” Which principle corrects that conclusion?",
+      "choices": [
+        "A repeat image is always beneficial.",
+        "Repeating instructions at a higher volume always gives understanding.",
+        "Copying the image without resolving the original attribution is sufficient.",
+        "Safe transfer depends on current mobility and support needs."
+      ],
+      "answer": "Safe transfer depends on current mobility and support needs.",
+      "explanation": "Safe transfer depends on current mobility and support needs. Use the specified assistance and transfer equipment."
+    },
+    {
+      "topic": "Collimation",
+      "question": "In Radiologic Technologist practice, the field extends far beyond the anatomy required for the image. The planned response is to collimate to the justified exam area under protocol. What supports that decision?",
+      "choices": [
+        "Imaging must be performed and attributed for the intended patient.",
+        "Motion during exposure can reduce spatial detail.",
+        "Limiting field size can reduce irradiated tissue and scatter.",
+        "Centering and field placement determine anatomy included."
+      ],
+      "answer": "Limiting field size can reduce irradiated tissue and scatter.",
+      "explanation": "Limiting field size can reduce irradiated tissue and scatter. Collimate to the justified exam area under protocol."
+    },
+    {
+      "topic": "Equipment defect",
+      "question": "In Radiologic Technologist practice, a detector shows damage after a drop. The planned response is to remove it from use as directed and notify the responsible team. What supports that decision?",
+      "choices": [
+        "Shared equipment can transmit contamination between uses.",
+        "Damage can affect safety or image quality.",
+        "Prior reaction history can affect assessment and preparation.",
+        "People nearby may need positioning or protection consistent with policy."
+      ],
+      "answer": "Damage can affect safety or image quality.",
+      "explanation": "Damage can affect safety or image quality. Remove it from use as directed and notify the responsible team."
+    },
+    {
+      "topic": "Quality review",
+      "question": "In Radiologic Technologist practice, an image is sharp but misses part of the clinical target. The planned response is to evaluate coverage separately from sharpness. What supports that decision?",
+      "choices": [
+        "Diagnostic utility depends on whether required anatomy is included.",
+        "Repeats add exposure and should have a justified purpose.",
+        "Clear instructions can reduce motion and repeats.",
+        "Safe transfer depends on current mobility and support needs."
+      ],
+      "answer": "Diagnostic utility depends on whether required anatomy is included.",
+      "explanation": "Diagnostic utility depends on whether required anatomy is included. Evaluate coverage separately from sharpness."
+    },
+    {
+      "topic": "Mobile radiography",
+      "question": "In Radiologic Technologist practice, a bedside area contains several people before a planned exposure. The planned response is to follow exposure safety and communication procedures for the area. What supports that decision?",
+      "choices": [
+        "Damage can affect safety or image quality.",
+        "Prior reaction history can affect assessment and preparation.",
+        "Shared equipment can transmit contamination between uses.",
+        "People nearby may need positioning or protection consistent with policy."
+      ],
+      "answer": "People nearby may need positioning or protection consistent with policy.",
+      "explanation": "People nearby may need positioning or protection consistent with policy. Follow exposure safety and communication procedures for the area."
+    },
+    {
+      "topic": "Pregnancy screening",
+      "question": "In Radiologic Technologist practice, a patient provides uncertain information during applicable screening. The planned response is to follow the facility's screening and escalation protocol before proceeding. What supports that decision?",
+      "choices": [
+        "Damage can affect safety or image quality.",
+        "Patient context can affect how a justified exam is planned.",
+        "Prior reaction history can affect assessment and preparation.",
+        "People nearby may need positioning or protection consistent with policy."
+      ],
+      "answer": "Patient context can affect how a justified exam is planned.",
+      "explanation": "Patient context can affect how a justified exam is planned. Follow the facility's screening and escalation protocol before proceeding."
+    },
+    {
+      "topic": "Pregnancy screening",
+      "question": "A learner reviewing Radiologic Technologist practice concludes, “Uncertainty should be ignored if screening takes time.” Which principle corrects that conclusion?",
+      "choices": [
+        "Patient context can affect how a justified exam is planned.",
+        "A detector is safe to use whenever it powers on.",
+        "A prior reaction matters only if documented in the current order.",
+        "A portable unit limits radiation to the detector footprint."
+      ],
+      "answer": "Patient context can affect how a justified exam is planned.",
+      "explanation": "Patient context can affect how a justified exam is planned. Follow the facility's screening and escalation protocol before proceeding."
+    }
+  ]
+}

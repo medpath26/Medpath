@@ -1,0 +1,1216 @@
+{
+  "pathway": "Nurse Practitioner (NP)",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.nursingworld.org/our-certifications/family-nurse-practitioner/"
+  ],
+  "questions": [
+    {
+      "topic": "Age-appropriate history",
+      "question": "In Nurse Practitioner (NP) practice, an adolescent has concerns they hesitate to raise in front of others. Which topic is most directly tested by this case?",
+      "choices": [
+        "Age-appropriate history",
+        "Safety netting",
+        "Communication access",
+        "Diagnostic test selection"
+      ],
+      "answer": "Age-appropriate history",
+      "explanation": "Privacy can help elicit concerns and requires clear limits. Provide appropriate confidential discussion within applicable rules."
+    },
+    {
+      "topic": "Clinical prevention follow-up",
+      "question": "In Nurse Practitioner (NP) practice, a screening result needs confirmation but no owner is assigned. The planned response is to arrange the next step and explicit follow-up ownership. What supports that decision?",
+      "choices": [
+        "A screening program needs a reliable connection to follow-up.",
+        "Clearance can affect exposure to renally eliminated medicines.",
+        "Measurements depend on context and device technique.",
+        "Conflicting instructions can delay needed care."
+      ],
+      "answer": "A screening program needs a reliable connection to follow-up.",
+      "explanation": "A screening program needs a reliable connection to follow-up. Arrange the next step and explicit follow-up ownership."
+    },
+    {
+      "topic": "Differential diagnosis",
+      "question": "In Nurse Practitioner (NP) practice, new evidence conflicts with a likely diagnosis selected at intake. The planned response is to reassess the working differential. What supports that decision?",
+      "choices": [
+        "Chart differences can create unintended duplication or dosing errors.",
+        "Screening depends on context and potential benefits and harms.",
+        "New findings can change visit urgency.",
+        "Diagnostic reasoning should evolve with additional evidence."
+      ],
+      "answer": "Diagnostic reasoning should evolve with additional evidence.",
+      "explanation": "Diagnostic reasoning should evolve with additional evidence. Reassess the working differential."
+    },
+    {
+      "topic": "Diagnostic test selection",
+      "question": "In Nurse Practitioner (NP) practice, a test is proposed but the team cannot identify how its result would change care. The planned response is to clarify the clinical question and consider whether the test adds value. What supports that decision?",
+      "choices": [
+        "Privacy can help elicit concerns and requires clear limits.",
+        "Test utility depends partly on how results inform action.",
+        "An uncertain condition can evolve after the visit.",
+        "Remote information can be insufficient for some clinical decisions."
+      ],
+      "answer": "Test utility depends partly on how results inform action.",
+      "explanation": "Test utility depends partly on how results inform action. Clarify the clinical question and consider whether the test adds value."
+    },
+    {
+      "topic": "Diagnostic test selection",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: clarify the clinical question and consider whether the test adds value?",
+      "choices": [
+        "A patient is discharged with a provisional explanation for persistent symptoms.",
+        "A new symptom cannot be adequately evaluated by the available remote examination.",
+        "A test is proposed but the team cannot identify how its result would change care.",
+        "An adolescent has concerns they hesitate to raise in front of others."
+      ],
+      "answer": "A test is proposed but the team cannot identify how its result would change care.",
+      "explanation": "Test utility depends partly on how results inform action. Clarify the clinical question and consider whether the test adds value."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: verify the current regimen and reconcile the entries?",
+      "choices": [
+        "Two clinically reasonable options differ in burden and the patient's priorities are unknown.",
+        "A routine visit reveals a new concerning symptom.",
+        "New evidence conflicts with a likely diagnosis selected at intake.",
+        "An outside specialist changed a medicine but the old dose remains listed."
+      ],
+      "answer": "An outside specialist changed a medicine but the old dose remains listed.",
+      "explanation": "Chart differences can create unintended duplication or dosing errors. Verify the current regimen and reconcile the entries."
+    },
+    {
+      "topic": "Longitudinal goals",
+      "question": "In Nurse Practitioner (NP) practice, a chronic illness goal conflicts with the patient's resources and priorities. The planned response is to agree on a feasible measurable next step. What supports that decision?",
+      "choices": [
+        "Feasible goals account for barriers and patient priorities.",
+        "Measurement changes can alter reported performance independently of care quality.",
+        "A single data point may reflect variation or a true change.",
+        "A clear consultation question supports focused follow-up."
+      ],
+      "answer": "Feasible goals account for barriers and patient priorities.",
+      "explanation": "Feasible goals account for barriers and patient priorities. Agree on a feasible measurable next step."
+    },
+    {
+      "topic": "Vaccination history",
+      "question": "In Nurse Practitioner (NP) practice, a patient recalls a vaccine but details conflict with available records. Which topic is most directly tested by this case?",
+      "choices": [
+        "Vaccination history",
+        "Longitudinal goals",
+        "Outcome trends",
+        "Consultation question"
+      ],
+      "answer": "Vaccination history",
+      "explanation": "Timing and product can affect vaccine planning. Check reliable records and current recommendations."
+    },
+    {
+      "topic": "Differential diagnosis",
+      "question": "In Nurse Practitioner (NP) practice, new evidence conflicts with a likely diagnosis selected at intake. Which topic is most directly tested by this case?",
+      "choices": [
+        "Clinical prioritization",
+        "Differential diagnosis",
+        "Medication reconciliation",
+        "Screening eligibility"
+      ],
+      "answer": "Differential diagnosis",
+      "explanation": "Diagnostic reasoning should evolve with additional evidence. Reassess the working differential."
+    },
+    {
+      "topic": "Remote assessment limits",
+      "question": "In Nurse Practitioner (NP) practice, a new symptom cannot be adequately evaluated by the available remote examination. Which response best addresses the issue?",
+      "choices": [
+        "Provide appropriate confidential discussion within applicable rules.",
+        "Clarify the clinical question and consider whether the test adds value.",
+        "Explain the expected course, follow-up, and return concerns.",
+        "Arrange an appropriate in-person or urgent evaluation."
+      ],
+      "answer": "Arrange an appropriate in-person or urgent evaluation.",
+      "explanation": "Remote information can be insufficient for some clinical decisions. Arrange an appropriate in-person or urgent evaluation."
+    },
+    {
+      "topic": "Renal dosing",
+      "question": "In Nurse Practitioner (NP) practice, renal function has changed since a medication was prescribed. The planned response is to review the drug-specific dosing guidance and patient status. What supports that decision?",
+      "choices": [
+        "Conflicting instructions can delay needed care.",
+        "Measurements depend on context and device technique.",
+        "A screening program needs a reliable connection to follow-up.",
+        "Clearance can affect exposure to renally eliminated medicines."
+      ],
+      "answer": "Clearance can affect exposure to renally eliminated medicines.",
+      "explanation": "Clearance can affect exposure to renally eliminated medicines. Review the drug-specific dosing guidance and patient status."
+    },
+    {
+      "topic": "Deprescribing review",
+      "question": "In Nurse Practitioner (NP) practice, a patient has an ongoing medication with an uncertain indication. Which response best addresses the issue?",
+      "choices": [
+        "Review measurement technique and conditions before interpreting the difference.",
+        "Clarify the indication and review risks before deciding with the patient.",
+        "Arrange the next step and explicit follow-up ownership.",
+        "Review the drug-specific dosing guidance and patient status."
+      ],
+      "answer": "Clarify the indication and review risks before deciding with the patient.",
+      "explanation": "Medicine continuation and discontinuation both require clinical context. Clarify the indication and review risks before deciding with the patient."
+    },
+    {
+      "topic": "Monitoring chronic illness",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: review measurement technique and conditions before interpreting the difference?",
+      "choices": [
+        "Two office readings differ from a consistent home log.",
+        "A patient has an ongoing medication with an uncertain indication.",
+        "A screening result needs confirmation but no owner is assigned.",
+        "A discharge instruction and clinic list conflict about follow-up."
+      ],
+      "answer": "Two office readings differ from a consistent home log.",
+      "explanation": "Measurements depend on context and device technique. Review measurement technique and conditions before interpreting the difference."
+    },
+    {
+      "topic": "Differential diagnosis",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: reassess the working differential?",
+      "choices": [
+        "An outside specialist changed a medicine but the old dose remains listed.",
+        "A routine visit reveals a new concerning symptom.",
+        "A patient requests screening based on a relative's recommendation.",
+        "New evidence conflicts with a likely diagnosis selected at intake."
+      ],
+      "answer": "New evidence conflicts with a likely diagnosis selected at intake.",
+      "explanation": "Diagnostic reasoning should evolve with additional evidence. Reassess the working differential."
+    },
+    {
+      "topic": "Outcome trends",
+      "question": "In Nurse Practitioner (NP) practice, a single new reading is outside the usual range and the technique is uncertain. Which topic is most directly tested by this case?",
+      "choices": [
+        "Quality improvement",
+        "Consultation question",
+        "Outcome trends",
+        "Vaccination history"
+      ],
+      "answer": "Outcome trends",
+      "explanation": "A single data point may reflect variation or a true change. Interpret it with trend, technique, and clinical status."
+    },
+    {
+      "topic": "Quality improvement",
+      "question": "In Nurse Practitioner (NP) practice, a clinic change is followed by better recorded outcomes but the measurement system also changed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Vaccination history",
+        "Outcome trends",
+        "Consultation question",
+        "Quality improvement"
+      ],
+      "answer": "Quality improvement",
+      "explanation": "Measurement changes can alter reported performance independently of care quality. Check whether documentation changes affected the apparent improvement."
+    },
+    {
+      "topic": "Screening eligibility",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “A relative's eligibility establishes the patient's eligibility.” Which principle corrects that conclusion?",
+      "choices": [
+        "Screening depends on context and potential benefits and harms.",
+        "An intake diagnosis remains definitive regardless of later findings.",
+        "The option preferred by the clinician is automatically the best choice.",
+        "The appointment type determines urgency even after new findings."
+      ],
+      "answer": "Screening depends on context and potential benefits and harms.",
+      "explanation": "Screening depends on context and potential benefits and harms. Check current eligibility and individual risk."
+    },
+    {
+      "topic": "Deprescribing review",
+      "question": "In Nurse Practitioner (NP) practice, a patient has an ongoing medication with an uncertain indication. Which topic is most directly tested by this case?",
+      "choices": [
+        "Deprescribing review",
+        "Clinical prevention follow-up",
+        "Monitoring chronic illness",
+        "Renal dosing"
+      ],
+      "answer": "Deprescribing review",
+      "explanation": "Medicine continuation and discontinuation both require clinical context. Clarify the indication and review risks before deciding with the patient."
+    },
+    {
+      "topic": "Diagnostic test selection",
+      "question": "In Nurse Practitioner (NP) practice, a test is proposed but the team cannot identify how its result would change care. Which topic is most directly tested by this case?",
+      "choices": [
+        "Diagnostic test selection",
+        "Safety netting",
+        "Age-appropriate history",
+        "Remote assessment limits"
+      ],
+      "answer": "Diagnostic test selection",
+      "explanation": "Test utility depends partly on how results inform action. Clarify the clinical question and consider whether the test adds value."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "In Nurse Practitioner (NP) practice, an outside specialist changed a medicine but the old dose remains listed. Which response best addresses the issue?",
+      "choices": [
+        "Reassess the immediate concern before routine tasks.",
+        "Discuss benefits, harms, and patient preferences.",
+        "Reassess the working differential.",
+        "Verify the current regimen and reconcile the entries."
+      ],
+      "answer": "Verify the current regimen and reconcile the entries.",
+      "explanation": "Chart differences can create unintended duplication or dosing errors. Verify the current regimen and reconcile the entries."
+    },
+    {
+      "topic": "Quality improvement",
+      "question": "In Nurse Practitioner (NP) practice, a clinic change is followed by better recorded outcomes but the measurement system also changed. The planned response is to check whether documentation changes affected the apparent improvement. What supports that decision?",
+      "choices": [
+        "Measurement changes can alter reported performance independently of care quality.",
+        "A single data point may reflect variation or a true change.",
+        "A clear consultation question supports focused follow-up.",
+        "Timing and product can affect vaccine planning."
+      ],
+      "answer": "Measurement changes can alter reported performance independently of care quality.",
+      "explanation": "Measurement changes can alter reported performance independently of care quality. Check whether documentation changes affected the apparent improvement."
+    },
+    {
+      "topic": "Differential diagnosis",
+      "question": "In Nurse Practitioner (NP) practice, new evidence conflicts with a likely diagnosis selected at intake. Which response best addresses the issue?",
+      "choices": [
+        "Reassess the immediate concern before routine tasks.",
+        "Reassess the working differential.",
+        "Verify the current regimen and reconcile the entries.",
+        "Check current eligibility and individual risk."
+      ],
+      "answer": "Reassess the working differential.",
+      "explanation": "Diagnostic reasoning should evolve with additional evidence. Reassess the working differential."
+    },
+    {
+      "topic": "Safety netting",
+      "question": "In Nurse Practitioner (NP) practice, a patient is discharged with a provisional explanation for persistent symptoms. The planned response is to explain the expected course, follow-up, and return concerns. What supports that decision?",
+      "choices": [
+        "An uncertain condition can evolve after the visit.",
+        "Feedback identifies gaps in how instructions were understood.",
+        "Privacy can help elicit concerns and requires clear limits.",
+        "Remote information can be insufficient for some clinical decisions."
+      ],
+      "answer": "An uncertain condition can evolve after the visit.",
+      "explanation": "An uncertain condition can evolve after the visit. Explain the expected course, follow-up, and return concerns."
+    },
+    {
+      "topic": "Deprescribing review",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “An unclear indication makes abrupt cessation universally safe.” Which principle corrects that conclusion?",
+      "choices": [
+        "An old prescription makes current renal function irrelevant.",
+        "Home and clinic values can never be compared meaningfully.",
+        "Medicine continuation and discontinuation both require clinical context.",
+        "A result in the portal automatically completes follow-up."
+      ],
+      "answer": "Medicine continuation and discontinuation both require clinical context.",
+      "explanation": "Medicine continuation and discontinuation both require clinical context. Clarify the indication and review risks before deciding with the patient."
+    },
+    {
+      "topic": "Screening eligibility",
+      "question": "In Nurse Practitioner (NP) practice, a patient requests screening based on a relative's recommendation. The planned response is to check current eligibility and individual risk. What supports that decision?",
+      "choices": [
+        "Preference-sensitive choices depend on how the patient values trade-offs.",
+        "Diagnostic reasoning should evolve with additional evidence.",
+        "New findings can change visit urgency.",
+        "Screening depends on context and potential benefits and harms."
+      ],
+      "answer": "Screening depends on context and potential benefits and harms.",
+      "explanation": "Screening depends on context and potential benefits and harms. Check current eligibility and individual risk."
+    },
+    {
+      "topic": "Safety netting",
+      "question": "In Nurse Practitioner (NP) practice, a patient is discharged with a provisional explanation for persistent symptoms. Which topic is most directly tested by this case?",
+      "choices": [
+        "Safety netting",
+        "Communication access",
+        "Age-appropriate history",
+        "Remote assessment limits"
+      ],
+      "answer": "Safety netting",
+      "explanation": "An uncertain condition can evolve after the visit. Explain the expected course, follow-up, and return concerns."
+    },
+    {
+      "topic": "Quality improvement",
+      "question": "In Nurse Practitioner (NP) practice, a clinic change is followed by better recorded outcomes but the measurement system also changed. Which response best addresses the issue?",
+      "choices": [
+        "Check reliable records and current recommendations.",
+        "Interpret it with trend, technique, and clinical status.",
+        "Check whether documentation changes affected the apparent improvement.",
+        "State the reason, relevant findings, and desired input."
+      ],
+      "answer": "Check whether documentation changes affected the apparent improvement.",
+      "explanation": "Measurement changes can alter reported performance independently of care quality. Check whether documentation changes affected the apparent improvement."
+    },
+    {
+      "topic": "Clinical prioritization",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: reassess the immediate concern before routine tasks?",
+      "choices": [
+        "A patient requests screening based on a relative's recommendation.",
+        "New evidence conflicts with a likely diagnosis selected at intake.",
+        "An outside specialist changed a medicine but the old dose remains listed.",
+        "A routine visit reveals a new concerning symptom."
+      ],
+      "answer": "A routine visit reveals a new concerning symptom.",
+      "explanation": "New findings can change visit urgency. Reassess the immediate concern before routine tasks."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "In Nurse Practitioner (NP) practice, an outside specialist changed a medicine but the old dose remains listed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Shared decisions",
+        "Differential diagnosis",
+        "Medication reconciliation",
+        "Clinical prioritization"
+      ],
+      "answer": "Medication reconciliation",
+      "explanation": "Chart differences can create unintended duplication or dosing errors. Verify the current regimen and reconcile the entries."
+    },
+    {
+      "topic": "Clinical prioritization",
+      "question": "In Nurse Practitioner (NP) practice, a routine visit reveals a new concerning symptom. Which response best addresses the issue?",
+      "choices": [
+        "Check current eligibility and individual risk.",
+        "Reassess the working differential.",
+        "Verify the current regimen and reconcile the entries.",
+        "Reassess the immediate concern before routine tasks."
+      ],
+      "answer": "Reassess the immediate concern before routine tasks.",
+      "explanation": "New findings can change visit urgency. Reassess the immediate concern before routine tasks."
+    },
+    {
+      "topic": "Remote assessment limits",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “A video visit can replace every in-person examination.” Which principle corrects that conclusion?",
+      "choices": [
+        "Adolescent history must always be taken solely through a caregiver.",
+        "Every additional test improves the quality of care.",
+        "Remote information can be insufficient for some clinical decisions.",
+        "A provisional explanation precludes meaningful return instructions."
+      ],
+      "answer": "Remote information can be insufficient for some clinical decisions.",
+      "explanation": "Remote information can be insufficient for some clinical decisions. Arrange an appropriate in-person or urgent evaluation."
+    },
+    {
+      "topic": "Diagnostic test selection",
+      "question": "In Nurse Practitioner (NP) practice, a test is proposed but the team cannot identify how its result would change care. Which response best addresses the issue?",
+      "choices": [
+        "Arrange an appropriate in-person or urgent evaluation.",
+        "Provide appropriate confidential discussion within applicable rules.",
+        "Clarify the clinical question and consider whether the test adds value.",
+        "Explain the expected course, follow-up, and return concerns."
+      ],
+      "answer": "Clarify the clinical question and consider whether the test adds value.",
+      "explanation": "Test utility depends partly on how results inform action. Clarify the clinical question and consider whether the test adds value."
+    },
+    {
+      "topic": "Renal dosing",
+      "question": "In Nurse Practitioner (NP) practice, renal function has changed since a medication was prescribed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Clinical prevention follow-up",
+        "Monitoring chronic illness",
+        "Care transitions",
+        "Renal dosing"
+      ],
+      "answer": "Renal dosing",
+      "explanation": "Clearance can affect exposure to renally eliminated medicines. Review the drug-specific dosing guidance and patient status."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "In Nurse Practitioner (NP) practice, an outside specialist changed a medicine but the old dose remains listed. The planned response is to verify the current regimen and reconcile the entries. What supports that decision?",
+      "choices": [
+        "Preference-sensitive choices depend on how the patient values trade-offs.",
+        "Diagnostic reasoning should evolve with additional evidence.",
+        "Chart differences can create unintended duplication or dosing errors.",
+        "New findings can change visit urgency."
+      ],
+      "answer": "Chart differences can create unintended duplication or dosing errors.",
+      "explanation": "Chart differences can create unintended duplication or dosing errors. Verify the current regimen and reconcile the entries."
+    },
+    {
+      "topic": "Screening eligibility",
+      "question": "In Nurse Practitioner (NP) practice, a patient requests screening based on a relative's recommendation. Which topic is most directly tested by this case?",
+      "choices": [
+        "Differential diagnosis",
+        "Shared decisions",
+        "Clinical prioritization",
+        "Screening eligibility"
+      ],
+      "answer": "Screening eligibility",
+      "explanation": "Screening depends on context and potential benefits and harms. Check current eligibility and individual risk."
+    },
+    {
+      "topic": "Longitudinal goals",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: agree on a feasible measurable next step?",
+      "choices": [
+        "A chronic illness goal conflicts with the patient's resources and priorities.",
+        "A clinic change is followed by better recorded outcomes but the measurement system also changed.",
+        "A referral lacks the issue the receiving clinician is asked to address.",
+        "A single new reading is outside the usual range and the technique is uncertain."
+      ],
+      "answer": "A chronic illness goal conflicts with the patient's resources and priorities.",
+      "explanation": "Feasible goals account for barriers and patient priorities. Agree on a feasible measurable next step."
+    },
+    {
+      "topic": "Longitudinal goals",
+      "question": "In Nurse Practitioner (NP) practice, a chronic illness goal conflicts with the patient's resources and priorities. Which response best addresses the issue?",
+      "choices": [
+        "Check whether documentation changes affected the apparent improvement.",
+        "Interpret it with trend, technique, and clinical status.",
+        "State the reason, relevant findings, and desired input.",
+        "Agree on a feasible measurable next step."
+      ],
+      "answer": "Agree on a feasible measurable next step.",
+      "explanation": "Feasible goals account for barriers and patient priorities. Agree on a feasible measurable next step."
+    },
+    {
+      "topic": "Care transitions",
+      "question": "In Nurse Practitioner (NP) practice, a discharge instruction and clinic list conflict about follow-up. Which response best addresses the issue?",
+      "choices": [
+        "Review measurement technique and conditions before interpreting the difference.",
+        "Clarify the transition plan with the relevant team.",
+        "Clarify the indication and review risks before deciding with the patient.",
+        "Arrange the next step and explicit follow-up ownership."
+      ],
+      "answer": "Clarify the transition plan with the relevant team.",
+      "explanation": "Conflicting instructions can delay needed care. Clarify the transition plan with the relevant team."
+    },
+    {
+      "topic": "Clinical prioritization",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “The appointment type determines urgency even after new findings.” Which principle corrects that conclusion?",
+      "choices": [
+        "New findings can change visit urgency.",
+        "The most recently entered record always represents verified use.",
+        "A relative's eligibility establishes the patient's eligibility.",
+        "An intake diagnosis remains definitive regardless of later findings."
+      ],
+      "answer": "New findings can change visit urgency.",
+      "explanation": "New findings can change visit urgency. Reassess the immediate concern before routine tasks."
+    },
+    {
+      "topic": "Outcome trends",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “Every isolated value determines the long-term trend.” Which principle corrects that conclusion?",
+      "choices": [
+        "An improved recorded rate proves the change caused clinical improvement.",
+        "Patient recollection alone establishes a complete verified series.",
+        "A single data point may reflect variation or a true change.",
+        "The receiving clinician can infer every referral objective from a diagnosis code."
+      ],
+      "answer": "A single data point may reflect variation or a true change.",
+      "explanation": "A single data point may reflect variation or a true change. Interpret it with trend, technique, and clinical status."
+    },
+    {
+      "topic": "Consultation question",
+      "question": "In Nurse Practitioner (NP) practice, a referral lacks the issue the receiving clinician is asked to address. Which topic is most directly tested by this case?",
+      "choices": [
+        "Vaccination history",
+        "Longitudinal goals",
+        "Outcome trends",
+        "Consultation question"
+      ],
+      "answer": "Consultation question",
+      "explanation": "A clear consultation question supports focused follow-up. State the reason, relevant findings, and desired input."
+    },
+    {
+      "topic": "Shared decisions",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “The option preferred by the clinician is automatically the best choice.” Which principle corrects that conclusion?",
+      "choices": [
+        "The most recently entered record always represents verified use.",
+        "A relative's eligibility establishes the patient's eligibility.",
+        "Preference-sensitive choices depend on how the patient values trade-offs.",
+        "The appointment type determines urgency even after new findings."
+      ],
+      "answer": "Preference-sensitive choices depend on how the patient values trade-offs.",
+      "explanation": "Preference-sensitive choices depend on how the patient values trade-offs. Discuss benefits, harms, and patient preferences."
+    },
+    {
+      "topic": "Consultation question",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: state the reason, relevant findings, and desired input?",
+      "choices": [
+        "A single new reading is outside the usual range and the technique is uncertain.",
+        "A patient recalls a vaccine but details conflict with available records.",
+        "A referral lacks the issue the receiving clinician is asked to address.",
+        "A chronic illness goal conflicts with the patient's resources and priorities."
+      ],
+      "answer": "A referral lacks the issue the receiving clinician is asked to address.",
+      "explanation": "A clear consultation question supports focused follow-up. State the reason, relevant findings, and desired input."
+    },
+    {
+      "topic": "Renal dosing",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “An old prescription makes current renal function irrelevant.” Which principle corrects that conclusion?",
+      "choices": [
+        "A result in the portal automatically completes follow-up.",
+        "The clinic should assume someone else will resolve the conflict.",
+        "Home and clinic values can never be compared meaningfully.",
+        "Clearance can affect exposure to renally eliminated medicines."
+      ],
+      "answer": "Clearance can affect exposure to renally eliminated medicines.",
+      "explanation": "Clearance can affect exposure to renally eliminated medicines. Review the drug-specific dosing guidance and patient status."
+    },
+    {
+      "topic": "Age-appropriate history",
+      "question": "In Nurse Practitioner (NP) practice, an adolescent has concerns they hesitate to raise in front of others. The planned response is to provide appropriate confidential discussion within applicable rules. What supports that decision?",
+      "choices": [
+        "Privacy can help elicit concerns and requires clear limits.",
+        "Feedback identifies gaps in how instructions were understood.",
+        "Test utility depends partly on how results inform action.",
+        "An uncertain condition can evolve after the visit."
+      ],
+      "answer": "Privacy can help elicit concerns and requires clear limits.",
+      "explanation": "Privacy can help elicit concerns and requires clear limits. Provide appropriate confidential discussion within applicable rules."
+    },
+    {
+      "topic": "Clinical prevention follow-up",
+      "question": "In Nurse Practitioner (NP) practice, a screening result needs confirmation but no owner is assigned. Which response best addresses the issue?",
+      "choices": [
+        "Arrange the next step and explicit follow-up ownership.",
+        "Clarify the transition plan with the relevant team.",
+        "Review measurement technique and conditions before interpreting the difference.",
+        "Review the drug-specific dosing guidance and patient status."
+      ],
+      "answer": "Arrange the next step and explicit follow-up ownership.",
+      "explanation": "A screening program needs a reliable connection to follow-up. Arrange the next step and explicit follow-up ownership."
+    },
+    {
+      "topic": "Consultation question",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “The receiving clinician can infer every referral objective from a diagnosis code.” Which principle corrects that conclusion?",
+      "choices": [
+        "Patient recollection alone establishes a complete verified series.",
+        "Patient resources have no effect on achievable goals.",
+        "A clear consultation question supports focused follow-up.",
+        "Every isolated value determines the long-term trend."
+      ],
+      "answer": "A clear consultation question supports focused follow-up.",
+      "explanation": "A clear consultation question supports focused follow-up. State the reason, relevant findings, and desired input."
+    },
+    {
+      "topic": "Diagnostic test selection",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “Every additional test improves the quality of care.” Which principle corrects that conclusion?",
+      "choices": [
+        "A video visit can replace every in-person examination.",
+        "Adolescent history must always be taken solely through a caregiver.",
+        "Test utility depends partly on how results inform action.",
+        "A provisional explanation precludes meaningful return instructions."
+      ],
+      "answer": "Test utility depends partly on how results inform action.",
+      "explanation": "Test utility depends partly on how results inform action. Clarify the clinical question and consider whether the test adds value."
+    },
+    {
+      "topic": "Communication access",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “Technical wording is required for an informed decision.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every additional test improves the quality of care.",
+        "Feedback identifies gaps in how instructions were understood.",
+        "Adolescent history must always be taken solely through a caregiver.",
+        "A provisional explanation precludes meaningful return instructions."
+      ],
+      "answer": "Feedback identifies gaps in how instructions were understood.",
+      "explanation": "Feedback identifies gaps in how instructions were understood. Use accessible language and check understanding."
+    },
+    {
+      "topic": "Consultation question",
+      "question": "In Nurse Practitioner (NP) practice, a referral lacks the issue the receiving clinician is asked to address. Which response best addresses the issue?",
+      "choices": [
+        "Agree on a feasible measurable next step.",
+        "State the reason, relevant findings, and desired input.",
+        "Interpret it with trend, technique, and clinical status.",
+        "Check reliable records and current recommendations."
+      ],
+      "answer": "State the reason, relevant findings, and desired input.",
+      "explanation": "A clear consultation question supports focused follow-up. State the reason, relevant findings, and desired input."
+    },
+    {
+      "topic": "Vaccination history",
+      "question": "In Nurse Practitioner (NP) practice, a patient recalls a vaccine but details conflict with available records. The planned response is to check reliable records and current recommendations. What supports that decision?",
+      "choices": [
+        "Timing and product can affect vaccine planning.",
+        "A clear consultation question supports focused follow-up.",
+        "Feasible goals account for barriers and patient priorities.",
+        "A single data point may reflect variation or a true change."
+      ],
+      "answer": "Timing and product can affect vaccine planning.",
+      "explanation": "Timing and product can affect vaccine planning. Check reliable records and current recommendations."
+    },
+    {
+      "topic": "Shared decisions",
+      "question": "In Nurse Practitioner (NP) practice, two clinically reasonable options differ in burden and the patient's priorities are unknown. The planned response is to discuss benefits, harms, and patient preferences. What supports that decision?",
+      "choices": [
+        "New findings can change visit urgency.",
+        "Screening depends on context and potential benefits and harms.",
+        "Preference-sensitive choices depend on how the patient values trade-offs.",
+        "Chart differences can create unintended duplication or dosing errors."
+      ],
+      "answer": "Preference-sensitive choices depend on how the patient values trade-offs.",
+      "explanation": "Preference-sensitive choices depend on how the patient values trade-offs. Discuss benefits, harms, and patient preferences."
+    },
+    {
+      "topic": "Monitoring chronic illness",
+      "question": "In Nurse Practitioner (NP) practice, two office readings differ from a consistent home log. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the transition plan with the relevant team.",
+        "Clarify the indication and review risks before deciding with the patient.",
+        "Arrange the next step and explicit follow-up ownership.",
+        "Review measurement technique and conditions before interpreting the difference."
+      ],
+      "answer": "Review measurement technique and conditions before interpreting the difference.",
+      "explanation": "Measurements depend on context and device technique. Review measurement technique and conditions before interpreting the difference."
+    },
+    {
+      "topic": "Safety netting",
+      "question": "In Nurse Practitioner (NP) practice, a patient is discharged with a provisional explanation for persistent symptoms. Which response best addresses the issue?",
+      "choices": [
+        "Use accessible language and check understanding.",
+        "Arrange an appropriate in-person or urgent evaluation.",
+        "Explain the expected course, follow-up, and return concerns.",
+        "Provide appropriate confidential discussion within applicable rules."
+      ],
+      "answer": "Explain the expected course, follow-up, and return concerns.",
+      "explanation": "An uncertain condition can evolve after the visit. Explain the expected course, follow-up, and return concerns."
+    },
+    {
+      "topic": "Clinical prevention follow-up",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: arrange the next step and explicit follow-up ownership?",
+      "choices": [
+        "A discharge instruction and clinic list conflict about follow-up.",
+        "Renal function has changed since a medication was prescribed.",
+        "A screening result needs confirmation but no owner is assigned.",
+        "Two office readings differ from a consistent home log."
+      ],
+      "answer": "A screening result needs confirmation but no owner is assigned.",
+      "explanation": "A screening program needs a reliable connection to follow-up. Arrange the next step and explicit follow-up ownership."
+    },
+    {
+      "topic": "Monitoring chronic illness",
+      "question": "In Nurse Practitioner (NP) practice, two office readings differ from a consistent home log. The planned response is to review measurement technique and conditions before interpreting the difference. What supports that decision?",
+      "choices": [
+        "Medicine continuation and discontinuation both require clinical context.",
+        "Conflicting instructions can delay needed care.",
+        "A screening program needs a reliable connection to follow-up.",
+        "Measurements depend on context and device technique."
+      ],
+      "answer": "Measurements depend on context and device technique.",
+      "explanation": "Measurements depend on context and device technique. Review measurement technique and conditions before interpreting the difference."
+    },
+    {
+      "topic": "Outcome trends",
+      "question": "In Nurse Practitioner (NP) practice, a single new reading is outside the usual range and the technique is uncertain. The planned response is to interpret it with trend, technique, and clinical status. What supports that decision?",
+      "choices": [
+        "A clear consultation question supports focused follow-up.",
+        "Measurement changes can alter reported performance independently of care quality.",
+        "A single data point may reflect variation or a true change.",
+        "Timing and product can affect vaccine planning."
+      ],
+      "answer": "A single data point may reflect variation or a true change.",
+      "explanation": "A single data point may reflect variation or a true change. Interpret it with trend, technique, and clinical status."
+    },
+    {
+      "topic": "Quality improvement",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “An improved recorded rate proves the change caused clinical improvement.” Which principle corrects that conclusion?",
+      "choices": [
+        "Measurement changes can alter reported performance independently of care quality.",
+        "The receiving clinician can infer every referral objective from a diagnosis code.",
+        "Patient recollection alone establishes a complete verified series.",
+        "Every isolated value determines the long-term trend."
+      ],
+      "answer": "Measurement changes can alter reported performance independently of care quality.",
+      "explanation": "Measurement changes can alter reported performance independently of care quality. Check whether documentation changes affected the apparent improvement."
+    },
+    {
+      "topic": "Monitoring chronic illness",
+      "question": "In Nurse Practitioner (NP) practice, two office readings differ from a consistent home log. Which topic is most directly tested by this case?",
+      "choices": [
+        "Deprescribing review",
+        "Monitoring chronic illness",
+        "Clinical prevention follow-up",
+        "Care transitions"
+      ],
+      "answer": "Monitoring chronic illness",
+      "explanation": "Measurements depend on context and device technique. Review measurement technique and conditions before interpreting the difference."
+    },
+    {
+      "topic": "Remote assessment limits",
+      "question": "In Nurse Practitioner (NP) practice, a new symptom cannot be adequately evaluated by the available remote examination. Which topic is most directly tested by this case?",
+      "choices": [
+        "Diagnostic test selection",
+        "Safety netting",
+        "Remote assessment limits",
+        "Age-appropriate history"
+      ],
+      "answer": "Remote assessment limits",
+      "explanation": "Remote information can be insufficient for some clinical decisions. Arrange an appropriate in-person or urgent evaluation."
+    },
+    {
+      "topic": "Communication access",
+      "question": "In Nurse Practitioner (NP) practice, a patient cannot explain a plan discussed through technical language. Which topic is most directly tested by this case?",
+      "choices": [
+        "Age-appropriate history",
+        "Communication access",
+        "Diagnostic test selection",
+        "Safety netting"
+      ],
+      "answer": "Communication access",
+      "explanation": "Feedback identifies gaps in how instructions were understood. Use accessible language and check understanding."
+    },
+    {
+      "topic": "Longitudinal goals",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “Patient resources have no effect on achievable goals.” Which principle corrects that conclusion?",
+      "choices": [
+        "Feasible goals account for barriers and patient priorities.",
+        "An improved recorded rate proves the change caused clinical improvement.",
+        "The receiving clinician can infer every referral objective from a diagnosis code.",
+        "Every isolated value determines the long-term trend."
+      ],
+      "answer": "Feasible goals account for barriers and patient priorities.",
+      "explanation": "Feasible goals account for barriers and patient priorities. Agree on a feasible measurable next step."
+    },
+    {
+      "topic": "Differential diagnosis",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “An intake diagnosis remains definitive regardless of later findings.” Which principle corrects that conclusion?",
+      "choices": [
+        "A relative's eligibility establishes the patient's eligibility.",
+        "The appointment type determines urgency even after new findings.",
+        "Diagnostic reasoning should evolve with additional evidence.",
+        "The most recently entered record always represents verified use."
+      ],
+      "answer": "Diagnostic reasoning should evolve with additional evidence.",
+      "explanation": "Diagnostic reasoning should evolve with additional evidence. Reassess the working differential."
+    },
+    {
+      "topic": "Monitoring chronic illness",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “Home and clinic values can never be compared meaningfully.” Which principle corrects that conclusion?",
+      "choices": [
+        "Measurements depend on context and device technique.",
+        "The clinic should assume someone else will resolve the conflict.",
+        "A result in the portal automatically completes follow-up.",
+        "An unclear indication makes abrupt cessation universally safe."
+      ],
+      "answer": "Measurements depend on context and device technique.",
+      "explanation": "Measurements depend on context and device technique. Review measurement technique and conditions before interpreting the difference."
+    },
+    {
+      "topic": "Safety netting",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: explain the expected course, follow-up, and return concerns?",
+      "choices": [
+        "An adolescent has concerns they hesitate to raise in front of others.",
+        "A patient is discharged with a provisional explanation for persistent symptoms.",
+        "A new symptom cannot be adequately evaluated by the available remote examination.",
+        "A patient cannot explain a plan discussed through technical language."
+      ],
+      "answer": "A patient is discharged with a provisional explanation for persistent symptoms.",
+      "explanation": "An uncertain condition can evolve after the visit. Explain the expected course, follow-up, and return concerns."
+    },
+    {
+      "topic": "Care transitions",
+      "question": "In Nurse Practitioner (NP) practice, a discharge instruction and clinic list conflict about follow-up. The planned response is to clarify the transition plan with the relevant team. What supports that decision?",
+      "choices": [
+        "Measurements depend on context and device technique.",
+        "Medicine continuation and discontinuation both require clinical context.",
+        "Conflicting instructions can delay needed care.",
+        "A screening program needs a reliable connection to follow-up."
+      ],
+      "answer": "Conflicting instructions can delay needed care.",
+      "explanation": "Conflicting instructions can delay needed care. Clarify the transition plan with the relevant team."
+    },
+    {
+      "topic": "Renal dosing",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: review the drug-specific dosing guidance and patient status?",
+      "choices": [
+        "A screening result needs confirmation but no owner is assigned.",
+        "Two office readings differ from a consistent home log.",
+        "Renal function has changed since a medication was prescribed.",
+        "A discharge instruction and clinic list conflict about follow-up."
+      ],
+      "answer": "Renal function has changed since a medication was prescribed.",
+      "explanation": "Clearance can affect exposure to renally eliminated medicines. Review the drug-specific dosing guidance and patient status."
+    },
+    {
+      "topic": "Shared decisions",
+      "question": "In Nurse Practitioner (NP) practice, two clinically reasonable options differ in burden and the patient's priorities are unknown. Which response best addresses the issue?",
+      "choices": [
+        "Check current eligibility and individual risk.",
+        "Verify the current regimen and reconcile the entries.",
+        "Discuss benefits, harms, and patient preferences.",
+        "Reassess the immediate concern before routine tasks."
+      ],
+      "answer": "Discuss benefits, harms, and patient preferences.",
+      "explanation": "Preference-sensitive choices depend on how the patient values trade-offs. Discuss benefits, harms, and patient preferences."
+    },
+    {
+      "topic": "Communication access",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: use accessible language and check understanding?",
+      "choices": [
+        "An adolescent has concerns they hesitate to raise in front of others.",
+        "A patient is discharged with a provisional explanation for persistent symptoms.",
+        "A patient cannot explain a plan discussed through technical language.",
+        "A test is proposed but the team cannot identify how its result would change care."
+      ],
+      "answer": "A patient cannot explain a plan discussed through technical language.",
+      "explanation": "Feedback identifies gaps in how instructions were understood. Use accessible language and check understanding."
+    },
+    {
+      "topic": "Clinical prioritization",
+      "question": "In Nurse Practitioner (NP) practice, a routine visit reveals a new concerning symptom. The planned response is to reassess the immediate concern before routine tasks. What supports that decision?",
+      "choices": [
+        "Diagnostic reasoning should evolve with additional evidence.",
+        "Screening depends on context and potential benefits and harms.",
+        "Chart differences can create unintended duplication or dosing errors.",
+        "New findings can change visit urgency."
+      ],
+      "answer": "New findings can change visit urgency.",
+      "explanation": "New findings can change visit urgency. Reassess the immediate concern before routine tasks."
+    },
+    {
+      "topic": "Shared decisions",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: discuss benefits, harms, and patient preferences?",
+      "choices": [
+        "A routine visit reveals a new concerning symptom.",
+        "Two clinically reasonable options differ in burden and the patient's priorities are unknown.",
+        "An outside specialist changed a medicine but the old dose remains listed.",
+        "A patient requests screening based on a relative's recommendation."
+      ],
+      "answer": "Two clinically reasonable options differ in burden and the patient's priorities are unknown.",
+      "explanation": "Preference-sensitive choices depend on how the patient values trade-offs. Discuss benefits, harms, and patient preferences."
+    },
+    {
+      "topic": "Renal dosing",
+      "question": "In Nurse Practitioner (NP) practice, renal function has changed since a medication was prescribed. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the transition plan with the relevant team.",
+        "Arrange the next step and explicit follow-up ownership.",
+        "Review measurement technique and conditions before interpreting the difference.",
+        "Review the drug-specific dosing guidance and patient status."
+      ],
+      "answer": "Review the drug-specific dosing guidance and patient status.",
+      "explanation": "Clearance can affect exposure to renally eliminated medicines. Review the drug-specific dosing guidance and patient status."
+    },
+    {
+      "topic": "Vaccination history",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “Patient recollection alone establishes a complete verified series.” Which principle corrects that conclusion?",
+      "choices": [
+        "The receiving clinician can infer every referral objective from a diagnosis code.",
+        "Patient resources have no effect on achievable goals.",
+        "Every isolated value determines the long-term trend.",
+        "Timing and product can affect vaccine planning."
+      ],
+      "answer": "Timing and product can affect vaccine planning.",
+      "explanation": "Timing and product can affect vaccine planning. Check reliable records and current recommendations."
+    },
+    {
+      "topic": "Remote assessment limits",
+      "question": "In Nurse Practitioner (NP) practice, a new symptom cannot be adequately evaluated by the available remote examination. The planned response is to arrange an appropriate in-person or urgent evaluation. What supports that decision?",
+      "choices": [
+        "An uncertain condition can evolve after the visit.",
+        "Privacy can help elicit concerns and requires clear limits.",
+        "Remote information can be insufficient for some clinical decisions.",
+        "Test utility depends partly on how results inform action."
+      ],
+      "answer": "Remote information can be insufficient for some clinical decisions.",
+      "explanation": "Remote information can be insufficient for some clinical decisions. Arrange an appropriate in-person or urgent evaluation."
+    },
+    {
+      "topic": "Deprescribing review",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: clarify the indication and review risks before deciding with the patient?",
+      "choices": [
+        "Two office readings differ from a consistent home log.",
+        "A screening result needs confirmation but no owner is assigned.",
+        "A patient has an ongoing medication with an uncertain indication.",
+        "Renal function has changed since a medication was prescribed."
+      ],
+      "answer": "A patient has an ongoing medication with an uncertain indication.",
+      "explanation": "Medicine continuation and discontinuation both require clinical context. Clarify the indication and review risks before deciding with the patient."
+    },
+    {
+      "topic": "Age-appropriate history",
+      "question": "In Nurse Practitioner (NP) practice, an adolescent has concerns they hesitate to raise in front of others. Which response best addresses the issue?",
+      "choices": [
+        "Provide appropriate confidential discussion within applicable rules.",
+        "Explain the expected course, follow-up, and return concerns.",
+        "Clarify the clinical question and consider whether the test adds value.",
+        "Use accessible language and check understanding."
+      ],
+      "answer": "Provide appropriate confidential discussion within applicable rules.",
+      "explanation": "Privacy can help elicit concerns and requires clear limits. Provide appropriate confidential discussion within applicable rules."
+    },
+    {
+      "topic": "Vaccination history",
+      "question": "In Nurse Practitioner (NP) practice, a patient recalls a vaccine but details conflict with available records. Which response best addresses the issue?",
+      "choices": [
+        "Interpret it with trend, technique, and clinical status.",
+        "State the reason, relevant findings, and desired input.",
+        "Agree on a feasible measurable next step.",
+        "Check reliable records and current recommendations."
+      ],
+      "answer": "Check reliable records and current recommendations.",
+      "explanation": "Timing and product can affect vaccine planning. Check reliable records and current recommendations."
+    },
+    {
+      "topic": "Clinical prevention follow-up",
+      "question": "In Nurse Practitioner (NP) practice, a screening result needs confirmation but no owner is assigned. Which topic is most directly tested by this case?",
+      "choices": [
+        "Clinical prevention follow-up",
+        "Monitoring chronic illness",
+        "Renal dosing",
+        "Care transitions"
+      ],
+      "answer": "Clinical prevention follow-up",
+      "explanation": "A screening program needs a reliable connection to follow-up. Arrange the next step and explicit follow-up ownership."
+    },
+    {
+      "topic": "Safety netting",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “A provisional explanation precludes meaningful return instructions.” Which principle corrects that conclusion?",
+      "choices": [
+        "Adolescent history must always be taken solely through a caregiver.",
+        "An uncertain condition can evolve after the visit.",
+        "Technical wording is required for an informed decision.",
+        "A video visit can replace every in-person examination."
+      ],
+      "answer": "An uncertain condition can evolve after the visit.",
+      "explanation": "An uncertain condition can evolve after the visit. Explain the expected course, follow-up, and return concerns."
+    },
+    {
+      "topic": "Shared decisions",
+      "question": "In Nurse Practitioner (NP) practice, two clinically reasonable options differ in burden and the patient's priorities are unknown. Which topic is most directly tested by this case?",
+      "choices": [
+        "Clinical prioritization",
+        "Shared decisions",
+        "Medication reconciliation",
+        "Screening eligibility"
+      ],
+      "answer": "Shared decisions",
+      "explanation": "Preference-sensitive choices depend on how the patient values trade-offs. Discuss benefits, harms, and patient preferences."
+    },
+    {
+      "topic": "Screening eligibility",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: check current eligibility and individual risk?",
+      "choices": [
+        "A routine visit reveals a new concerning symptom.",
+        "A patient requests screening based on a relative's recommendation.",
+        "New evidence conflicts with a likely diagnosis selected at intake.",
+        "Two clinically reasonable options differ in burden and the patient's priorities are unknown."
+      ],
+      "answer": "A patient requests screening based on a relative's recommendation.",
+      "explanation": "Screening depends on context and potential benefits and harms. Check current eligibility and individual risk."
+    },
+    {
+      "topic": "Care transitions",
+      "question": "In Nurse Practitioner (NP) practice, a discharge instruction and clinic list conflict about follow-up. Which topic is most directly tested by this case?",
+      "choices": [
+        "Deprescribing review",
+        "Clinical prevention follow-up",
+        "Monitoring chronic illness",
+        "Care transitions"
+      ],
+      "answer": "Care transitions",
+      "explanation": "Conflicting instructions can delay needed care. Clarify the transition plan with the relevant team."
+    },
+    {
+      "topic": "Age-appropriate history",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “Adolescent history must always be taken solely through a caregiver.” Which principle corrects that conclusion?",
+      "choices": [
+        "Privacy can help elicit concerns and requires clear limits.",
+        "Every additional test improves the quality of care.",
+        "Technical wording is required for an informed decision.",
+        "A provisional explanation precludes meaningful return instructions."
+      ],
+      "answer": "Privacy can help elicit concerns and requires clear limits.",
+      "explanation": "Privacy can help elicit concerns and requires clear limits. Provide appropriate confidential discussion within applicable rules."
+    },
+    {
+      "topic": "Outcome trends",
+      "question": "In Nurse Practitioner (NP) practice, a single new reading is outside the usual range and the technique is uncertain. Which response best addresses the issue?",
+      "choices": [
+        "State the reason, relevant findings, and desired input.",
+        "Check whether documentation changes affected the apparent improvement.",
+        "Interpret it with trend, technique, and clinical status.",
+        "Check reliable records and current recommendations."
+      ],
+      "answer": "Interpret it with trend, technique, and clinical status.",
+      "explanation": "A single data point may reflect variation or a true change. Interpret it with trend, technique, and clinical status."
+    },
+    {
+      "topic": "Clinical prioritization",
+      "question": "In Nurse Practitioner (NP) practice, a routine visit reveals a new concerning symptom. Which topic is most directly tested by this case?",
+      "choices": [
+        "Medication reconciliation",
+        "Clinical prioritization",
+        "Differential diagnosis",
+        "Screening eligibility"
+      ],
+      "answer": "Clinical prioritization",
+      "explanation": "New findings can change visit urgency. Reassess the immediate concern before routine tasks."
+    },
+    {
+      "topic": "Clinical prevention follow-up",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “A result in the portal automatically completes follow-up.” Which principle corrects that conclusion?",
+      "choices": [
+        "Home and clinic values can never be compared meaningfully.",
+        "A screening program needs a reliable connection to follow-up.",
+        "The clinic should assume someone else will resolve the conflict.",
+        "An old prescription makes current renal function irrelevant."
+      ],
+      "answer": "A screening program needs a reliable connection to follow-up.",
+      "explanation": "A screening program needs a reliable connection to follow-up. Arrange the next step and explicit follow-up ownership."
+    },
+    {
+      "topic": "Outcome trends",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: interpret it with trend, technique, and clinical status?",
+      "choices": [
+        "A clinic change is followed by better recorded outcomes but the measurement system also changed.",
+        "A single new reading is outside the usual range and the technique is uncertain.",
+        "A patient recalls a vaccine but details conflict with available records.",
+        "A referral lacks the issue the receiving clinician is asked to address."
+      ],
+      "answer": "A single new reading is outside the usual range and the technique is uncertain.",
+      "explanation": "A single data point may reflect variation or a true change. Interpret it with trend, technique, and clinical status."
+    },
+    {
+      "topic": "Age-appropriate history",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: provide appropriate confidential discussion within applicable rules?",
+      "choices": [
+        "An adolescent has concerns they hesitate to raise in front of others.",
+        "A test is proposed but the team cannot identify how its result would change care.",
+        "A patient cannot explain a plan discussed through technical language.",
+        "A patient is discharged with a provisional explanation for persistent symptoms."
+      ],
+      "answer": "An adolescent has concerns they hesitate to raise in front of others.",
+      "explanation": "Privacy can help elicit concerns and requires clear limits. Provide appropriate confidential discussion within applicable rules."
+    },
+    {
+      "topic": "Care transitions",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “The clinic should assume someone else will resolve the conflict.” Which principle corrects that conclusion?",
+      "choices": [
+        "Conflicting instructions can delay needed care.",
+        "An unclear indication makes abrupt cessation universally safe.",
+        "Home and clinic values can never be compared meaningfully.",
+        "A result in the portal automatically completes follow-up."
+      ],
+      "answer": "Conflicting instructions can delay needed care.",
+      "explanation": "Conflicting instructions can delay needed care. Clarify the transition plan with the relevant team."
+    },
+    {
+      "topic": "Communication access",
+      "question": "In Nurse Practitioner (NP) practice, a patient cannot explain a plan discussed through technical language. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the clinical question and consider whether the test adds value.",
+        "Use accessible language and check understanding.",
+        "Provide appropriate confidential discussion within applicable rules.",
+        "Explain the expected course, follow-up, and return concerns."
+      ],
+      "answer": "Use accessible language and check understanding.",
+      "explanation": "Feedback identifies gaps in how instructions were understood. Use accessible language and check understanding."
+    },
+    {
+      "topic": "Consultation question",
+      "question": "In Nurse Practitioner (NP) practice, a referral lacks the issue the receiving clinician is asked to address. The planned response is to state the reason, relevant findings, and desired input. What supports that decision?",
+      "choices": [
+        "Timing and product can affect vaccine planning.",
+        "A single data point may reflect variation or a true change.",
+        "A clear consultation question supports focused follow-up.",
+        "Feasible goals account for barriers and patient priorities."
+      ],
+      "answer": "A clear consultation question supports focused follow-up.",
+      "explanation": "A clear consultation question supports focused follow-up. State the reason, relevant findings, and desired input."
+    },
+    {
+      "topic": "Vaccination history",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: check reliable records and current recommendations?",
+      "choices": [
+        "A referral lacks the issue the receiving clinician is asked to address.",
+        "A single new reading is outside the usual range and the technique is uncertain.",
+        "A patient recalls a vaccine but details conflict with available records.",
+        "A chronic illness goal conflicts with the patient's resources and priorities."
+      ],
+      "answer": "A patient recalls a vaccine but details conflict with available records.",
+      "explanation": "Timing and product can affect vaccine planning. Check reliable records and current recommendations."
+    },
+    {
+      "topic": "Communication access",
+      "question": "In Nurse Practitioner (NP) practice, a patient cannot explain a plan discussed through technical language. The planned response is to use accessible language and check understanding. What supports that decision?",
+      "choices": [
+        "Test utility depends partly on how results inform action.",
+        "Feedback identifies gaps in how instructions were understood.",
+        "Privacy can help elicit concerns and requires clear limits.",
+        "An uncertain condition can evolve after the visit."
+      ],
+      "answer": "Feedback identifies gaps in how instructions were understood.",
+      "explanation": "Feedback identifies gaps in how instructions were understood. Use accessible language and check understanding."
+    },
+    {
+      "topic": "Longitudinal goals",
+      "question": "In Nurse Practitioner (NP) practice, a chronic illness goal conflicts with the patient's resources and priorities. Which topic is most directly tested by this case?",
+      "choices": [
+        "Longitudinal goals",
+        "Outcome trends",
+        "Quality improvement",
+        "Consultation question"
+      ],
+      "answer": "Longitudinal goals",
+      "explanation": "Feasible goals account for barriers and patient priorities. Agree on a feasible measurable next step."
+    },
+    {
+      "topic": "Remote assessment limits",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: arrange an appropriate in-person or urgent evaluation?",
+      "choices": [
+        "A test is proposed but the team cannot identify how its result would change care.",
+        "A new symptom cannot be adequately evaluated by the available remote examination.",
+        "An adolescent has concerns they hesitate to raise in front of others.",
+        "A patient is discharged with a provisional explanation for persistent symptoms."
+      ],
+      "answer": "A new symptom cannot be adequately evaluated by the available remote examination.",
+      "explanation": "Remote information can be insufficient for some clinical decisions. Arrange an appropriate in-person or urgent evaluation."
+    },
+    {
+      "topic": "Deprescribing review",
+      "question": "In Nurse Practitioner (NP) practice, a patient has an ongoing medication with an uncertain indication. The planned response is to clarify the indication and review risks before deciding with the patient. What supports that decision?",
+      "choices": [
+        "Measurements depend on context and device technique.",
+        "Clearance can affect exposure to renally eliminated medicines.",
+        "A screening program needs a reliable connection to follow-up.",
+        "Medicine continuation and discontinuation both require clinical context."
+      ],
+      "answer": "Medicine continuation and discontinuation both require clinical context.",
+      "explanation": "Medicine continuation and discontinuation both require clinical context. Clarify the indication and review risks before deciding with the patient."
+    },
+    {
+      "topic": "Quality improvement",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: check whether documentation changes affected the apparent improvement?",
+      "choices": [
+        "A clinic change is followed by better recorded outcomes but the measurement system also changed.",
+        "A single new reading is outside the usual range and the technique is uncertain.",
+        "A referral lacks the issue the receiving clinician is asked to address.",
+        "A patient recalls a vaccine but details conflict with available records."
+      ],
+      "answer": "A clinic change is followed by better recorded outcomes but the measurement system also changed.",
+      "explanation": "Measurement changes can alter reported performance independently of care quality. Check whether documentation changes affected the apparent improvement."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "A learner reviewing Nurse Practitioner (NP) practice concludes, “The most recently entered record always represents verified use.” Which principle corrects that conclusion?",
+      "choices": [
+        "The appointment type determines urgency even after new findings.",
+        "An intake diagnosis remains definitive regardless of later findings.",
+        "Chart differences can create unintended duplication or dosing errors.",
+        "The option preferred by the clinician is automatically the best choice."
+      ],
+      "answer": "Chart differences can create unintended duplication or dosing errors.",
+      "explanation": "Chart differences can create unintended duplication or dosing errors. Verify the current regimen and reconcile the entries."
+    },
+    {
+      "topic": "Screening eligibility",
+      "question": "In Nurse Practitioner (NP) practice, a patient requests screening based on a relative's recommendation. Which response best addresses the issue?",
+      "choices": [
+        "Check current eligibility and individual risk.",
+        "Discuss benefits, harms, and patient preferences.",
+        "Reassess the working differential.",
+        "Reassess the immediate concern before routine tasks."
+      ],
+      "answer": "Check current eligibility and individual risk.",
+      "explanation": "Screening depends on context and potential benefits and harms. Check current eligibility and individual risk."
+    },
+    {
+      "topic": "Care transitions",
+      "question": "Which observation most directly supports this follow-up in Nurse Practitioner (NP) practice: clarify the transition plan with the relevant team?",
+      "choices": [
+        "A discharge instruction and clinic list conflict about follow-up.",
+        "A patient has an ongoing medication with an uncertain indication.",
+        "A screening result needs confirmation but no owner is assigned.",
+        "Two office readings differ from a consistent home log."
+      ],
+      "answer": "A discharge instruction and clinic list conflict about follow-up.",
+      "explanation": "Conflicting instructions can delay needed care. Clarify the transition plan with the relevant team."
+    }
+  ]
+}

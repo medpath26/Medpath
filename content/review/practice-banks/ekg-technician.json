@@ -1,0 +1,1216 @@
+{
+  "pathway": "EKG Technician",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://info.nhanow.com/hubfs/Test%20Plans/nha_2017-cet-test-plan.pdf"
+  ],
+  "questions": [
+    {
+      "topic": "Gain setting",
+      "question": "A learner reviewing EKG Technician practice concludes, “A taller display always means greater cardiac voltage.” Which principle corrects that conclusion?",
+      "choices": [
+        "The V1 location is interchangeable with nearby chest locations.",
+        "Gain affects the relationship between voltage and display height.",
+        "Vertical grid height determines the ventricular rate.",
+        "Wider paper deflections necessarily mean a slower rhythm."
+      ],
+      "answer": "Gain affects the relationship between voltage and display height.",
+      "explanation": "Gain affects the relationship between voltage and display height. Check the gain reference before comparing voltage."
+    },
+    {
+      "topic": "Paper speed",
+      "question": "In EKG Technician practice, the same waveform appears wider after the speed setting changes. The planned response is to verify settings before interpreting interval widths. What supports that decision?",
+      "choices": [
+        "Body position can affect recording appearance.",
+        "Faster paper speed spreads a given time interval across more horizontal space.",
+        "Precordial recordings depend on consistent chest locations.",
+        "Gain affects the relationship between voltage and display height."
+      ],
+      "answer": "Faster paper speed spreads a given time interval across more horizontal space.",
+      "explanation": "Faster paper speed spreads a given time interval across more horizontal space. Verify settings before interpreting interval widths."
+    },
+    {
+      "topic": "QRS width",
+      "question": "In EKG Technician practice, the start and end of a ventricular complex are visible. The planned response is to measure its duration on the horizontal time scale. What supports that decision?",
+      "choices": [
+        "A diary helps correlate events with recorded rhythm.",
+        "The QRS width represents time across ventricular depolarization.",
+        "Symptoms can require assessment independently of recording appearance.",
+        "The interval includes atrial activation and conduction to ventricular onset."
+      ],
+      "answer": "The QRS width represents time across ventricular depolarization.",
+      "explanation": "The QRS width represents time across ventricular depolarization. Measure its duration on the horizontal time scale."
+    },
+    {
+      "topic": "Patient posture",
+      "question": "In EKG Technician practice, serial tracings are being compared after a significant posture change. Which response best addresses the issue?",
+      "choices": [
+        "Check the gain reference before comparing voltage.",
+        "Use the measured interval and the calibrated time scale.",
+        "Record the posture difference and obtain a comparable tracing if indicated.",
+        "Verify settings before interpreting interval widths."
+      ],
+      "answer": "Record the posture difference and obtain a comparable tracing if indicated.",
+      "explanation": "Body position can affect recording appearance. Record the posture difference and obtain a comparable tracing if indicated."
+    },
+    {
+      "topic": "Irregular rhythm rate",
+      "question": "In EKG Technician practice, beat spacing varies substantially across a known strip duration. The planned response is to count the beats across the documented duration to estimate average rate. What supports that decision?",
+      "choices": [
+        "A diary helps correlate events with recorded rhythm.",
+        "The interval includes atrial activation and conduction to ventricular onset.",
+        "A single interval may not represent the average of an irregular rhythm.",
+        "Symptoms can require assessment independently of recording appearance."
+      ],
+      "answer": "A single interval may not represent the average of an irregular rhythm.",
+      "explanation": "A single interval may not represent the average of an irregular rhythm. Count the beats across the documented duration to estimate average rate."
+    },
+    {
+      "topic": "PR interval landmarks",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: measure from P onset to QRS onset?",
+      "choices": [
+        "A learner is timing a P wave followed by a QRS complex.",
+        "The start and end of a ventricular complex are visible.",
+        "Beat spacing varies substantially across a known strip duration.",
+        "A patient wants to record why an event button was pressed."
+      ],
+      "answer": "A learner is timing a P wave followed by a QRS complex.",
+      "explanation": "The interval includes atrial activation and conduction to ventricular onset. Measure from P onset to QRS onset."
+    },
+    {
+      "topic": "Paper speed",
+      "question": "In EKG Technician practice, the same waveform appears wider after the speed setting changes. Which response best addresses the issue?",
+      "choices": [
+        "Verify settings before interpreting interval widths.",
+        "Check the gain reference before comparing voltage.",
+        "Locate the prescribed landmark and reacquire as appropriate.",
+        "Record the posture difference and obtain a comparable tracing if indicated."
+      ],
+      "answer": "Verify settings before interpreting interval widths.",
+      "explanation": "Faster paper speed spreads a given time interval across more horizontal space. Verify settings before interpreting interval widths."
+    },
+    {
+      "topic": "Patient symptoms",
+      "question": "In EKG Technician practice, a patient develops symptoms during an apparently clean tracing. Which response best addresses the issue?",
+      "choices": [
+        "Alert clinical staff and follow the response procedure.",
+        "Count the beats across the documented duration to estimate average rate.",
+        "Measure from P onset to QRS onset.",
+        "Record symptom time and activity according to instructions."
+      ],
+      "answer": "Alert clinical staff and follow the response procedure.",
+      "explanation": "Symptoms can require assessment independently of recording appearance. Alert clinical staff and follow the response procedure."
+    },
+    {
+      "topic": "Patient posture",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: record the posture difference and obtain a comparable tracing if indicated?",
+      "choices": [
+        "The same waveform appears wider after the speed setting changes.",
+        "Waveform amplitude changes when gain changes.",
+        "Serial tracings are being compared after a significant posture change.",
+        "Consecutive R waves are separated consistently on a strip with known speed."
+      ],
+      "answer": "Serial tracings are being compared after a significant posture change.",
+      "explanation": "Body position can affect recording appearance. Record the posture difference and obtain a comparable tracing if indicated."
+    },
+    {
+      "topic": "QRS width",
+      "question": "In EKG Technician practice, the start and end of a ventricular complex are visible. Which topic is most directly tested by this case?",
+      "choices": [
+        "Ambulatory monitor diary",
+        "QRS width",
+        "Patient symptoms",
+        "PR interval landmarks"
+      ],
+      "answer": "QRS width",
+      "explanation": "The QRS width represents time across ventricular depolarization. Measure its duration on the horizontal time scale."
+    },
+    {
+      "topic": "Lead wire strain",
+      "question": "In EKG Technician practice, movement repeatedly pulls on a monitor connection. The planned response is to secure the cable using the approved setup. What supports that decision?",
+      "choices": [
+        "Shared equipment can transfer contamination between patients.",
+        "Cable strain can introduce artifact or detach electrodes.",
+        "Escalation and formal interpretation serve different purposes.",
+        "An ECG must be reliably assigned to its patient."
+      ],
+      "answer": "Cable strain can introduce artifact or detach electrodes.",
+      "explanation": "Cable strain can introduce artifact or detach electrodes. Secure the cable using the approved setup."
+    },
+    {
+      "topic": "Urgent notification",
+      "question": "In EKG Technician practice, a concerning finding appears but the test has not been formally interpreted. The planned response is to notify the responsible clinician according to the escalation procedure. What supports that decision?",
+      "choices": [
+        "Shared equipment can transfer contamination between patients.",
+        "An ECG must be reliably assigned to its patient.",
+        "Context can assist interpretation and comparison.",
+        "Escalation and formal interpretation serve different purposes."
+      ],
+      "answer": "Escalation and formal interpretation serve different purposes.",
+      "explanation": "Escalation and formal interpretation serve different purposes. Notify the responsible clinician according to the escalation procedure."
+    },
+    {
+      "topic": "Regular rhythm rate",
+      "question": "In EKG Technician practice, consecutive R waves are separated consistently on a strip with known speed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Patient posture",
+        "Regular rhythm rate",
+        "Paper speed",
+        "Precordial placement"
+      ],
+      "answer": "Regular rhythm rate",
+      "explanation": "Heart rate is the reciprocal of beat interval when expressed in matching units. Use the measured interval and the calibrated time scale."
+    },
+    {
+      "topic": "Patient symptoms",
+      "question": "A learner reviewing EKG Technician practice concludes, “A clean tracing rules out the need to report symptoms.” Which principle corrects that conclusion?",
+      "choices": [
+        "A diary is useless when the monitor records continuously.",
+        "The interval begins at the end of the QRS.",
+        "Symptoms can require assessment independently of recording appearance.",
+        "The shortest R-R interval gives the exact average rate."
+      ],
+      "answer": "Symptoms can require assessment independently of recording appearance.",
+      "explanation": "Symptoms can require assessment independently of recording appearance. Alert clinical staff and follow the response procedure."
+    },
+    {
+      "topic": "Tracing annotations",
+      "question": "A learner reviewing EKG Technician practice concludes, “Recording conditions should be omitted whenever the tracing is readable.” Which principle corrects that conclusion?",
+      "choices": [
+        "A date stamp alone makes patient selection unnecessary.",
+        "Context can assist interpretation and comparison.",
+        "A technician should wait for a final report before escalating any concern.",
+        "Cable routing does not affect recording quality."
+      ],
+      "answer": "Context can assist interpretation and comparison.",
+      "explanation": "Context can assist interpretation and comparison. Record relevant conditions and their timing."
+    },
+    {
+      "topic": "Urgent notification",
+      "question": "A learner reviewing EKG Technician practice concludes, “A technician should wait for a final report before escalating any concern.” Which principle corrects that conclusion?",
+      "choices": [
+        "Recording conditions should be omitted whenever the tracing is readable.",
+        "A dry electrode cable never needs cleaning.",
+        "Escalation and formal interpretation serve different purposes.",
+        "A date stamp alone makes patient selection unnecessary."
+      ],
+      "answer": "Escalation and formal interpretation serve different purposes.",
+      "explanation": "Escalation and formal interpretation serve different purposes. Notify the responsible clinician according to the escalation procedure."
+    },
+    {
+      "topic": "Device hygiene",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: reprocess it according to approved instructions?",
+      "choices": [
+        "A concerning finding appears but the test has not been formally interpreted.",
+        "Oxygen use and symptoms changed during acquisition.",
+        "Reusable acquisition equipment was used in a previous examination.",
+        "Movement repeatedly pulls on a monitor connection."
+      ],
+      "answer": "Reusable acquisition equipment was used in a previous examination.",
+      "explanation": "Shared equipment can transfer contamination between patients. Reprocess it according to approved instructions."
+    },
+    {
+      "topic": "Ambulatory monitor diary",
+      "question": "In EKG Technician practice, a patient wants to record why an event button was pressed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Patient symptoms",
+        "QRS width",
+        "Irregular rhythm rate",
+        "Ambulatory monitor diary"
+      ],
+      "answer": "Ambulatory monitor diary",
+      "explanation": "A diary helps correlate events with recorded rhythm. Record symptom time and activity according to instructions."
+    },
+    {
+      "topic": "PR interval landmarks",
+      "question": "In EKG Technician practice, a learner is timing a P wave followed by a QRS complex. Which topic is most directly tested by this case?",
+      "choices": [
+        "Irregular rhythm rate",
+        "QRS width",
+        "PR interval landmarks",
+        "Ambulatory monitor diary"
+      ],
+      "answer": "PR interval landmarks",
+      "explanation": "The interval includes atrial activation and conduction to ventricular onset. Measure from P onset to QRS onset."
+    },
+    {
+      "topic": "Patient symptoms",
+      "question": "In EKG Technician practice, a patient develops symptoms during an apparently clean tracing. Which topic is most directly tested by this case?",
+      "choices": [
+        "Ambulatory monitor diary",
+        "PR interval landmarks",
+        "Irregular rhythm rate",
+        "Patient symptoms"
+      ],
+      "answer": "Patient symptoms",
+      "explanation": "Symptoms can require assessment independently of recording appearance. Alert clinical staff and follow the response procedure."
+    },
+    {
+      "topic": "Muscle artifact",
+      "question": "In EKG Technician practice, a cold patient shivers during an acquisition. Which topic is most directly tested by this case?",
+      "choices": [
+        "Baseline wander",
+        "Muscle artifact",
+        "Limb lead reversal",
+        "Electrical interference"
+      ],
+      "answer": "Muscle artifact",
+      "explanation": "Skeletal muscle activity can interfere with cardiac signal recording. Improve comfort and repeat when appropriate."
+    },
+    {
+      "topic": "Urgent notification",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: notify the responsible clinician according to the escalation procedure?",
+      "choices": [
+        "Reusable acquisition equipment was used in a previous examination.",
+        "A concerning finding appears but the test has not been formally interpreted.",
+        "The acquisition device still displays the previous patient's demographics.",
+        "Oxygen use and symptoms changed during acquisition."
+      ],
+      "answer": "A concerning finding appears but the test has not been formally interpreted.",
+      "explanation": "Escalation and formal interpretation serve different purposes. Notify the responsible clinician according to the escalation procedure."
+    },
+    {
+      "topic": "Muscle artifact",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: improve comfort and repeat when appropriate?",
+      "choices": [
+        "An unexpected polarity pattern appears after limb electrodes were switched.",
+        "The baseline moves slowly with breathing and poor electrode adhesion is visible.",
+        "Regular high-frequency interference appears across several leads.",
+        "A cold patient shivers during an acquisition."
+      ],
+      "answer": "A cold patient shivers during an acquisition.",
+      "explanation": "Skeletal muscle activity can interfere with cardiac signal recording. Improve comfort and repeat when appropriate."
+    },
+    {
+      "topic": "Irregular rhythm rate",
+      "question": "In EKG Technician practice, beat spacing varies substantially across a known strip duration. Which topic is most directly tested by this case?",
+      "choices": [
+        "Ambulatory monitor diary",
+        "Patient symptoms",
+        "Irregular rhythm rate",
+        "PR interval landmarks"
+      ],
+      "answer": "Irregular rhythm rate",
+      "explanation": "A single interval may not represent the average of an irregular rhythm. Count the beats across the documented duration to estimate average rate."
+    },
+    {
+      "topic": "Tracing annotations",
+      "question": "In EKG Technician practice, oxygen use and symptoms changed during acquisition. The planned response is to record relevant conditions and their timing. What supports that decision?",
+      "choices": [
+        "Context can assist interpretation and comparison.",
+        "Cable strain can introduce artifact or detach electrodes.",
+        "An ECG must be reliably assigned to its patient.",
+        "Escalation and formal interpretation serve different purposes."
+      ],
+      "answer": "Context can assist interpretation and comparison.",
+      "explanation": "Context can assist interpretation and comparison. Record relevant conditions and their timing."
+    },
+    {
+      "topic": "Baseline wander",
+      "question": "In EKG Technician practice, the baseline moves slowly with breathing and poor electrode adhesion is visible. Which topic is most directly tested by this case?",
+      "choices": [
+        "Baseline wander",
+        "Limb lead reversal",
+        "Muscle artifact",
+        "Electrode contact"
+      ],
+      "answer": "Baseline wander",
+      "explanation": "Electrode movement can shift the recorded baseline. Check skin preparation and adhesion before acquiring again."
+    },
+    {
+      "topic": "PR interval landmarks",
+      "question": "A learner reviewing EKG Technician practice concludes, “The interval begins at the end of the QRS.” Which principle corrects that conclusion?",
+      "choices": [
+        "The interval includes atrial activation and conduction to ventricular onset.",
+        "The shortest R-R interval gives the exact average rate.",
+        "A diary is useless when the monitor records continuously.",
+        "Measure peak height to obtain the QRS duration."
+      ],
+      "answer": "The interval includes atrial activation and conduction to ventricular onset.",
+      "explanation": "The interval includes atrial activation and conduction to ventricular onset. Measure from P onset to QRS onset."
+    },
+    {
+      "topic": "PR interval landmarks",
+      "question": "In EKG Technician practice, a learner is timing a P wave followed by a QRS complex. Which response best addresses the issue?",
+      "choices": [
+        "Record symptom time and activity according to instructions.",
+        "Count the beats across the documented duration to estimate average rate.",
+        "Measure its duration on the horizontal time scale.",
+        "Measure from P onset to QRS onset."
+      ],
+      "answer": "Measure from P onset to QRS onset.",
+      "explanation": "The interval includes atrial activation and conduction to ventricular onset. Measure from P onset to QRS onset."
+    },
+    {
+      "topic": "Precordial placement",
+      "question": "In EKG Technician practice, an electrode marked V1 is found in the wrong intercostal space. Which topic is most directly tested by this case?",
+      "choices": [
+        "Gain setting",
+        "Precordial placement",
+        "Patient posture",
+        "Paper speed"
+      ],
+      "answer": "Precordial placement",
+      "explanation": "Precordial recordings depend on consistent chest locations. Locate the prescribed landmark and reacquire as appropriate."
+    },
+    {
+      "topic": "Ambulatory monitor diary",
+      "question": "A learner reviewing EKG Technician practice concludes, “A diary is useless when the monitor records continuously.” Which principle corrects that conclusion?",
+      "choices": [
+        "Measure peak height to obtain the QRS duration.",
+        "A diary helps correlate events with recorded rhythm.",
+        "A clean tracing rules out the need to report symptoms.",
+        "The shortest R-R interval gives the exact average rate."
+      ],
+      "answer": "A diary helps correlate events with recorded rhythm.",
+      "explanation": "A diary helps correlate events with recorded rhythm. Record symptom time and activity according to instructions."
+    },
+    {
+      "topic": "Irregular rhythm rate",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: count the beats across the documented duration to estimate average rate?",
+      "choices": [
+        "Beat spacing varies substantially across a known strip duration.",
+        "A patient develops symptoms during an apparently clean tracing.",
+        "A patient wants to record why an event button was pressed.",
+        "A learner is timing a P wave followed by a QRS complex."
+      ],
+      "answer": "Beat spacing varies substantially across a known strip duration.",
+      "explanation": "A single interval may not represent the average of an irregular rhythm. Count the beats across the documented duration to estimate average rate."
+    },
+    {
+      "topic": "Regular rhythm rate",
+      "question": "In EKG Technician practice, consecutive R waves are separated consistently on a strip with known speed. The planned response is to use the measured interval and the calibrated time scale. What supports that decision?",
+      "choices": [
+        "Precordial recordings depend on consistent chest locations.",
+        "Faster paper speed spreads a given time interval across more horizontal space.",
+        "Body position can affect recording appearance.",
+        "Heart rate is the reciprocal of beat interval when expressed in matching units."
+      ],
+      "answer": "Heart rate is the reciprocal of beat interval when expressed in matching units.",
+      "explanation": "Heart rate is the reciprocal of beat interval when expressed in matching units. Use the measured interval and the calibrated time scale."
+    },
+    {
+      "topic": "Urgent notification",
+      "question": "In EKG Technician practice, a concerning finding appears but the test has not been formally interpreted. Which topic is most directly tested by this case?",
+      "choices": [
+        "Tracing annotations",
+        "Device hygiene",
+        "Urgent notification",
+        "Correct patient record"
+      ],
+      "answer": "Urgent notification",
+      "explanation": "Escalation and formal interpretation serve different purposes. Notify the responsible clinician according to the escalation procedure."
+    },
+    {
+      "topic": "Correct patient record",
+      "question": "A learner reviewing EKG Technician practice concludes, “A date stamp alone makes patient selection unnecessary.” Which principle corrects that conclusion?",
+      "choices": [
+        "Cable routing does not affect recording quality.",
+        "A dry electrode cable never needs cleaning.",
+        "An ECG must be reliably assigned to its patient.",
+        "A technician should wait for a final report before escalating any concern."
+      ],
+      "answer": "An ECG must be reliably assigned to its patient.",
+      "explanation": "An ECG must be reliably assigned to its patient. Verify and correct the active patient record before recording."
+    },
+    {
+      "topic": "QRS width",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: measure its duration on the horizontal time scale?",
+      "choices": [
+        "A patient wants to record why an event button was pressed.",
+        "A learner is timing a P wave followed by a QRS complex.",
+        "A patient develops symptoms during an apparently clean tracing.",
+        "The start and end of a ventricular complex are visible."
+      ],
+      "answer": "The start and end of a ventricular complex are visible.",
+      "explanation": "The QRS width represents time across ventricular depolarization. Measure its duration on the horizontal time scale."
+    },
+    {
+      "topic": "Baseline wander",
+      "question": "A learner reviewing EKG Technician practice concludes, “A moving baseline establishes ST elevation.” Which principle corrects that conclusion?",
+      "choices": [
+        "Intermittent dropout always indicates intermittent cardiac arrest.",
+        "Fine interference always represents atrial activity.",
+        "Lead labels are independent of electrode connection.",
+        "Electrode movement can shift the recorded baseline."
+      ],
+      "answer": "Electrode movement can shift the recorded baseline.",
+      "explanation": "Electrode movement can shift the recorded baseline. Check skin preparation and adhesion before acquiring again."
+    },
+    {
+      "topic": "Device hygiene",
+      "question": "In EKG Technician practice, reusable acquisition equipment was used in a previous examination. The planned response is to reprocess it according to approved instructions. What supports that decision?",
+      "choices": [
+        "Escalation and formal interpretation serve different purposes.",
+        "Cable strain can introduce artifact or detach electrodes.",
+        "Context can assist interpretation and comparison.",
+        "Shared equipment can transfer contamination between patients."
+      ],
+      "answer": "Shared equipment can transfer contamination between patients.",
+      "explanation": "Shared equipment can transfer contamination between patients. Reprocess it according to approved instructions."
+    },
+    {
+      "topic": "Patient posture",
+      "question": "In EKG Technician practice, serial tracings are being compared after a significant posture change. Which topic is most directly tested by this case?",
+      "choices": [
+        "Regular rhythm rate",
+        "Patient posture",
+        "Gain setting",
+        "Paper speed"
+      ],
+      "answer": "Patient posture",
+      "explanation": "Body position can affect recording appearance. Record the posture difference and obtain a comparable tracing if indicated."
+    },
+    {
+      "topic": "Ambulatory monitor diary",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: record symptom time and activity according to instructions?",
+      "choices": [
+        "A patient develops symptoms during an apparently clean tracing.",
+        "The start and end of a ventricular complex are visible.",
+        "A patient wants to record why an event button was pressed.",
+        "Beat spacing varies substantially across a known strip duration."
+      ],
+      "answer": "A patient wants to record why an event button was pressed.",
+      "explanation": "A diary helps correlate events with recorded rhythm. Record symptom time and activity according to instructions."
+    },
+    {
+      "topic": "Muscle artifact",
+      "question": "In EKG Technician practice, a cold patient shivers during an acquisition. Which response best addresses the issue?",
+      "choices": [
+        "Verify and correct the limb connections before repeating.",
+        "Check skin preparation and adhesion before acquiring again.",
+        "Inspect electrical connections and nearby equipment according to procedure.",
+        "Improve comfort and repeat when appropriate."
+      ],
+      "answer": "Improve comfort and repeat when appropriate.",
+      "explanation": "Skeletal muscle activity can interfere with cardiac signal recording. Improve comfort and repeat when appropriate."
+    },
+    {
+      "topic": "Baseline wander",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: check skin preparation and adhesion before acquiring again?",
+      "choices": [
+        "An unexpected polarity pattern appears after limb electrodes were switched.",
+        "A cold patient shivers during an acquisition.",
+        "The baseline moves slowly with breathing and poor electrode adhesion is visible.",
+        "One lead has intermittent dropouts while the patient remains still."
+      ],
+      "answer": "The baseline moves slowly with breathing and poor electrode adhesion is visible.",
+      "explanation": "Electrode movement can shift the recorded baseline. Check skin preparation and adhesion before acquiring again."
+    },
+    {
+      "topic": "Patient posture",
+      "question": "A learner reviewing EKG Technician practice concludes, “A posture difference never affects interpretation.” Which principle corrects that conclusion?",
+      "choices": [
+        "Wider paper deflections necessarily mean a slower rhythm.",
+        "A taller display always means greater cardiac voltage.",
+        "Body position can affect recording appearance.",
+        "Vertical grid height determines the ventricular rate."
+      ],
+      "answer": "Body position can affect recording appearance.",
+      "explanation": "Body position can affect recording appearance. Record the posture difference and obtain a comparable tracing if indicated."
+    },
+    {
+      "topic": "Lead wire strain",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: secure the cable using the approved setup?",
+      "choices": [
+        "Movement repeatedly pulls on a monitor connection.",
+        "The acquisition device still displays the previous patient's demographics.",
+        "Reusable acquisition equipment was used in a previous examination.",
+        "A concerning finding appears but the test has not been formally interpreted."
+      ],
+      "answer": "Movement repeatedly pulls on a monitor connection.",
+      "explanation": "Cable strain can introduce artifact or detach electrodes. Secure the cable using the approved setup."
+    },
+    {
+      "topic": "Limb lead reversal",
+      "question": "A learner reviewing EKG Technician practice concludes, “Lead labels are independent of electrode connection.” Which principle corrects that conclusion?",
+      "choices": [
+        "Changing a lead connection can change waveform polarity.",
+        "A moving baseline establishes ST elevation.",
+        "Fine interference always represents atrial activity.",
+        "High-frequency noise is necessarily ventricular activity."
+      ],
+      "answer": "Changing a lead connection can change waveform polarity.",
+      "explanation": "Changing a lead connection can change waveform polarity. Verify and correct the limb connections before repeating."
+    },
+    {
+      "topic": "Electrical interference",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: inspect electrical connections and nearby equipment according to procedure?",
+      "choices": [
+        "Regular high-frequency interference appears across several leads.",
+        "One lead has intermittent dropouts while the patient remains still.",
+        "The baseline moves slowly with breathing and poor electrode adhesion is visible.",
+        "An unexpected polarity pattern appears after limb electrodes were switched."
+      ],
+      "answer": "Regular high-frequency interference appears across several leads.",
+      "explanation": "External electrical noise can affect multiple leads. Inspect electrical connections and nearby equipment according to procedure."
+    },
+    {
+      "topic": "Urgent notification",
+      "question": "In EKG Technician practice, a concerning finding appears but the test has not been formally interpreted. Which response best addresses the issue?",
+      "choices": [
+        "Record relevant conditions and their timing.",
+        "Reprocess it according to approved instructions.",
+        "Notify the responsible clinician according to the escalation procedure.",
+        "Verify and correct the active patient record before recording."
+      ],
+      "answer": "Notify the responsible clinician according to the escalation procedure.",
+      "explanation": "Escalation and formal interpretation serve different purposes. Notify the responsible clinician according to the escalation procedure."
+    },
+    {
+      "topic": "Lead wire strain",
+      "question": "In EKG Technician practice, movement repeatedly pulls on a monitor connection. Which response best addresses the issue?",
+      "choices": [
+        "Secure the cable using the approved setup.",
+        "Verify and correct the active patient record before recording.",
+        "Notify the responsible clinician according to the escalation procedure.",
+        "Reprocess it according to approved instructions."
+      ],
+      "answer": "Secure the cable using the approved setup.",
+      "explanation": "Cable strain can introduce artifact or detach electrodes. Secure the cable using the approved setup."
+    },
+    {
+      "topic": "Electrode contact",
+      "question": "In EKG Technician practice, one lead has intermittent dropouts while the patient remains still. Which topic is most directly tested by this case?",
+      "choices": [
+        "Limb lead reversal",
+        "Electrical interference",
+        "Electrode contact",
+        "Baseline wander"
+      ],
+      "answer": "Electrode contact",
+      "explanation": "A poor connection can interrupt a lead signal. Check the affected electrode and cable contact."
+    },
+    {
+      "topic": "Irregular rhythm rate",
+      "question": "In EKG Technician practice, beat spacing varies substantially across a known strip duration. Which response best addresses the issue?",
+      "choices": [
+        "Count the beats across the documented duration to estimate average rate.",
+        "Measure from P onset to QRS onset.",
+        "Alert clinical staff and follow the response procedure.",
+        "Record symptom time and activity according to instructions."
+      ],
+      "answer": "Count the beats across the documented duration to estimate average rate.",
+      "explanation": "A single interval may not represent the average of an irregular rhythm. Count the beats across the documented duration to estimate average rate."
+    },
+    {
+      "topic": "Gain setting",
+      "question": "In EKG Technician practice, waveform amplitude changes when gain changes. Which topic is most directly tested by this case?",
+      "choices": [
+        "Paper speed",
+        "Gain setting",
+        "Regular rhythm rate",
+        "Precordial placement"
+      ],
+      "answer": "Gain setting",
+      "explanation": "Gain affects the relationship between voltage and display height. Check the gain reference before comparing voltage."
+    },
+    {
+      "topic": "Ambulatory monitor diary",
+      "question": "In EKG Technician practice, a patient wants to record why an event button was pressed. Which response best addresses the issue?",
+      "choices": [
+        "Record symptom time and activity according to instructions.",
+        "Measure its duration on the horizontal time scale.",
+        "Alert clinical staff and follow the response procedure.",
+        "Count the beats across the documented duration to estimate average rate."
+      ],
+      "answer": "Record symptom time and activity according to instructions.",
+      "explanation": "A diary helps correlate events with recorded rhythm. Record symptom time and activity according to instructions."
+    },
+    {
+      "topic": "Device hygiene",
+      "question": "In EKG Technician practice, reusable acquisition equipment was used in a previous examination. Which topic is most directly tested by this case?",
+      "choices": [
+        "Urgent notification",
+        "Lead wire strain",
+        "Tracing annotations",
+        "Device hygiene"
+      ],
+      "answer": "Device hygiene",
+      "explanation": "Shared equipment can transfer contamination between patients. Reprocess it according to approved instructions."
+    },
+    {
+      "topic": "Paper speed",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: verify settings before interpreting interval widths?",
+      "choices": [
+        "The same waveform appears wider after the speed setting changes.",
+        "Serial tracings are being compared after a significant posture change.",
+        "Waveform amplitude changes when gain changes.",
+        "An electrode marked V1 is found in the wrong intercostal space."
+      ],
+      "answer": "The same waveform appears wider after the speed setting changes.",
+      "explanation": "Faster paper speed spreads a given time interval across more horizontal space. Verify settings before interpreting interval widths."
+    },
+    {
+      "topic": "Gain setting",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: check the gain reference before comparing voltage?",
+      "choices": [
+        "Consecutive R waves are separated consistently on a strip with known speed.",
+        "The same waveform appears wider after the speed setting changes.",
+        "An electrode marked V1 is found in the wrong intercostal space.",
+        "Waveform amplitude changes when gain changes."
+      ],
+      "answer": "Waveform amplitude changes when gain changes.",
+      "explanation": "Gain affects the relationship between voltage and display height. Check the gain reference before comparing voltage."
+    },
+    {
+      "topic": "QRS width",
+      "question": "A learner reviewing EKG Technician practice concludes, “Measure peak height to obtain the QRS duration.” Which principle corrects that conclusion?",
+      "choices": [
+        "A clean tracing rules out the need to report symptoms.",
+        "A diary is useless when the monitor records continuously.",
+        "The interval begins at the end of the QRS.",
+        "The QRS width represents time across ventricular depolarization."
+      ],
+      "answer": "The QRS width represents time across ventricular depolarization.",
+      "explanation": "The QRS width represents time across ventricular depolarization. Measure its duration on the horizontal time scale."
+    },
+    {
+      "topic": "Regular rhythm rate",
+      "question": "In EKG Technician practice, consecutive R waves are separated consistently on a strip with known speed. Which response best addresses the issue?",
+      "choices": [
+        "Locate the prescribed landmark and reacquire as appropriate.",
+        "Verify settings before interpreting interval widths.",
+        "Record the posture difference and obtain a comparable tracing if indicated.",
+        "Use the measured interval and the calibrated time scale."
+      ],
+      "answer": "Use the measured interval and the calibrated time scale.",
+      "explanation": "Heart rate is the reciprocal of beat interval when expressed in matching units. Use the measured interval and the calibrated time scale."
+    },
+    {
+      "topic": "Limb lead reversal",
+      "question": "In EKG Technician practice, an unexpected polarity pattern appears after limb electrodes were switched. The planned response is to verify and correct the limb connections before repeating. What supports that decision?",
+      "choices": [
+        "Skeletal muscle activity can interfere with cardiac signal recording.",
+        "Electrode movement can shift the recorded baseline.",
+        "External electrical noise can affect multiple leads.",
+        "Changing a lead connection can change waveform polarity."
+      ],
+      "answer": "Changing a lead connection can change waveform polarity.",
+      "explanation": "Changing a lead connection can change waveform polarity. Verify and correct the limb connections before repeating."
+    },
+    {
+      "topic": "Patient symptoms",
+      "question": "In EKG Technician practice, a patient develops symptoms during an apparently clean tracing. The planned response is to alert clinical staff and follow the response procedure. What supports that decision?",
+      "choices": [
+        "A single interval may not represent the average of an irregular rhythm.",
+        "The interval includes atrial activation and conduction to ventricular onset.",
+        "A diary helps correlate events with recorded rhythm.",
+        "Symptoms can require assessment independently of recording appearance."
+      ],
+      "answer": "Symptoms can require assessment independently of recording appearance.",
+      "explanation": "Symptoms can require assessment independently of recording appearance. Alert clinical staff and follow the response procedure."
+    },
+    {
+      "topic": "Precordial placement",
+      "question": "A learner reviewing EKG Technician practice concludes, “The V1 location is interchangeable with nearby chest locations.” Which principle corrects that conclusion?",
+      "choices": [
+        "Precordial recordings depend on consistent chest locations.",
+        "Wider paper deflections necessarily mean a slower rhythm.",
+        "A taller display always means greater cardiac voltage.",
+        "A posture difference never affects interpretation."
+      ],
+      "answer": "Precordial recordings depend on consistent chest locations.",
+      "explanation": "Precordial recordings depend on consistent chest locations. Locate the prescribed landmark and reacquire as appropriate."
+    },
+    {
+      "topic": "Electrical interference",
+      "question": "A learner reviewing EKG Technician practice concludes, “High-frequency noise is necessarily ventricular activity.” Which principle corrects that conclusion?",
+      "choices": [
+        "External electrical noise can affect multiple leads.",
+        "Intermittent dropout always indicates intermittent cardiac arrest.",
+        "A moving baseline establishes ST elevation.",
+        "Lead labels are independent of electrode connection."
+      ],
+      "answer": "External electrical noise can affect multiple leads.",
+      "explanation": "External electrical noise can affect multiple leads. Inspect electrical connections and nearby equipment according to procedure."
+    },
+    {
+      "topic": "Precordial placement",
+      "question": "In EKG Technician practice, an electrode marked V1 is found in the wrong intercostal space. Which response best addresses the issue?",
+      "choices": [
+        "Locate the prescribed landmark and reacquire as appropriate.",
+        "Verify settings before interpreting interval widths.",
+        "Record the posture difference and obtain a comparable tracing if indicated.",
+        "Check the gain reference before comparing voltage."
+      ],
+      "answer": "Locate the prescribed landmark and reacquire as appropriate.",
+      "explanation": "Precordial recordings depend on consistent chest locations. Locate the prescribed landmark and reacquire as appropriate."
+    },
+    {
+      "topic": "Electrical interference",
+      "question": "In EKG Technician practice, regular high-frequency interference appears across several leads. Which response best addresses the issue?",
+      "choices": [
+        "Verify and correct the limb connections before repeating.",
+        "Check the affected electrode and cable contact.",
+        "Inspect electrical connections and nearby equipment according to procedure.",
+        "Check skin preparation and adhesion before acquiring again."
+      ],
+      "answer": "Inspect electrical connections and nearby equipment according to procedure.",
+      "explanation": "External electrical noise can affect multiple leads. Inspect electrical connections and nearby equipment according to procedure."
+    },
+    {
+      "topic": "Baseline wander",
+      "question": "In EKG Technician practice, the baseline moves slowly with breathing and poor electrode adhesion is visible. Which response best addresses the issue?",
+      "choices": [
+        "Check the affected electrode and cable contact.",
+        "Verify and correct the limb connections before repeating.",
+        "Improve comfort and repeat when appropriate.",
+        "Check skin preparation and adhesion before acquiring again."
+      ],
+      "answer": "Check skin preparation and adhesion before acquiring again.",
+      "explanation": "Electrode movement can shift the recorded baseline. Check skin preparation and adhesion before acquiring again."
+    },
+    {
+      "topic": "Correct patient record",
+      "question": "In EKG Technician practice, the acquisition device still displays the previous patient's demographics. The planned response is to verify and correct the active patient record before recording. What supports that decision?",
+      "choices": [
+        "An ECG must be reliably assigned to its patient.",
+        "Shared equipment can transfer contamination between patients.",
+        "Escalation and formal interpretation serve different purposes.",
+        "Cable strain can introduce artifact or detach electrodes."
+      ],
+      "answer": "An ECG must be reliably assigned to its patient.",
+      "explanation": "An ECG must be reliably assigned to its patient. Verify and correct the active patient record before recording."
+    },
+    {
+      "topic": "Electrode contact",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: check the affected electrode and cable contact?",
+      "choices": [
+        "Regular high-frequency interference appears across several leads.",
+        "One lead has intermittent dropouts while the patient remains still.",
+        "An unexpected polarity pattern appears after limb electrodes were switched.",
+        "The baseline moves slowly with breathing and poor electrode adhesion is visible."
+      ],
+      "answer": "One lead has intermittent dropouts while the patient remains still.",
+      "explanation": "A poor connection can interrupt a lead signal. Check the affected electrode and cable contact."
+    },
+    {
+      "topic": "Paper speed",
+      "question": "In EKG Technician practice, the same waveform appears wider after the speed setting changes. Which topic is most directly tested by this case?",
+      "choices": [
+        "Precordial placement",
+        "Patient posture",
+        "Gain setting",
+        "Paper speed"
+      ],
+      "answer": "Paper speed",
+      "explanation": "Faster paper speed spreads a given time interval across more horizontal space. Verify settings before interpreting interval widths."
+    },
+    {
+      "topic": "Limb lead reversal",
+      "question": "In EKG Technician practice, an unexpected polarity pattern appears after limb electrodes were switched. Which response best addresses the issue?",
+      "choices": [
+        "Improve comfort and repeat when appropriate.",
+        "Verify and correct the limb connections before repeating.",
+        "Inspect electrical connections and nearby equipment according to procedure.",
+        "Check skin preparation and adhesion before acquiring again."
+      ],
+      "answer": "Verify and correct the limb connections before repeating.",
+      "explanation": "Changing a lead connection can change waveform polarity. Verify and correct the limb connections before repeating."
+    },
+    {
+      "topic": "Electrode contact",
+      "question": "In EKG Technician practice, one lead has intermittent dropouts while the patient remains still. Which response best addresses the issue?",
+      "choices": [
+        "Inspect electrical connections and nearby equipment according to procedure.",
+        "Check skin preparation and adhesion before acquiring again.",
+        "Verify and correct the limb connections before repeating.",
+        "Check the affected electrode and cable contact."
+      ],
+      "answer": "Check the affected electrode and cable contact.",
+      "explanation": "A poor connection can interrupt a lead signal. Check the affected electrode and cable contact."
+    },
+    {
+      "topic": "PR interval landmarks",
+      "question": "In EKG Technician practice, a learner is timing a P wave followed by a QRS complex. The planned response is to measure from P onset to QRS onset. What supports that decision?",
+      "choices": [
+        "A diary helps correlate events with recorded rhythm.",
+        "The interval includes atrial activation and conduction to ventricular onset.",
+        "The QRS width represents time across ventricular depolarization.",
+        "A single interval may not represent the average of an irregular rhythm."
+      ],
+      "answer": "The interval includes atrial activation and conduction to ventricular onset.",
+      "explanation": "The interval includes atrial activation and conduction to ventricular onset. Measure from P onset to QRS onset."
+    },
+    {
+      "topic": "Electrical interference",
+      "question": "In EKG Technician practice, regular high-frequency interference appears across several leads. Which topic is most directly tested by this case?",
+      "choices": [
+        "Limb lead reversal",
+        "Electrical interference",
+        "Electrode contact",
+        "Baseline wander"
+      ],
+      "answer": "Electrical interference",
+      "explanation": "External electrical noise can affect multiple leads. Inspect electrical connections and nearby equipment according to procedure."
+    },
+    {
+      "topic": "Limb lead reversal",
+      "question": "In EKG Technician practice, an unexpected polarity pattern appears after limb electrodes were switched. Which topic is most directly tested by this case?",
+      "choices": [
+        "Baseline wander",
+        "Limb lead reversal",
+        "Electrical interference",
+        "Muscle artifact"
+      ],
+      "answer": "Limb lead reversal",
+      "explanation": "Changing a lead connection can change waveform polarity. Verify and correct the limb connections before repeating."
+    },
+    {
+      "topic": "Correct patient record",
+      "question": "In EKG Technician practice, the acquisition device still displays the previous patient's demographics. Which response best addresses the issue?",
+      "choices": [
+        "Secure the cable using the approved setup.",
+        "Notify the responsible clinician according to the escalation procedure.",
+        "Reprocess it according to approved instructions.",
+        "Verify and correct the active patient record before recording."
+      ],
+      "answer": "Verify and correct the active patient record before recording.",
+      "explanation": "An ECG must be reliably assigned to its patient. Verify and correct the active patient record before recording."
+    },
+    {
+      "topic": "Muscle artifact",
+      "question": "In EKG Technician practice, a cold patient shivers during an acquisition. The planned response is to improve comfort and repeat when appropriate. What supports that decision?",
+      "choices": [
+        "Changing a lead connection can change waveform polarity.",
+        "Skeletal muscle activity can interfere with cardiac signal recording.",
+        "External electrical noise can affect multiple leads.",
+        "Electrode movement can shift the recorded baseline."
+      ],
+      "answer": "Skeletal muscle activity can interfere with cardiac signal recording.",
+      "explanation": "Skeletal muscle activity can interfere with cardiac signal recording. Improve comfort and repeat when appropriate."
+    },
+    {
+      "topic": "Limb lead reversal",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: verify and correct the limb connections before repeating?",
+      "choices": [
+        "Regular high-frequency interference appears across several leads.",
+        "The baseline moves slowly with breathing and poor electrode adhesion is visible.",
+        "A cold patient shivers during an acquisition.",
+        "An unexpected polarity pattern appears after limb electrodes were switched."
+      ],
+      "answer": "An unexpected polarity pattern appears after limb electrodes were switched.",
+      "explanation": "Changing a lead connection can change waveform polarity. Verify and correct the limb connections before repeating."
+    },
+    {
+      "topic": "Patient posture",
+      "question": "In EKG Technician practice, serial tracings are being compared after a significant posture change. The planned response is to record the posture difference and obtain a comparable tracing if indicated. What supports that decision?",
+      "choices": [
+        "Heart rate is the reciprocal of beat interval when expressed in matching units.",
+        "Faster paper speed spreads a given time interval across more horizontal space.",
+        "Gain affects the relationship between voltage and display height.",
+        "Body position can affect recording appearance."
+      ],
+      "answer": "Body position can affect recording appearance.",
+      "explanation": "Body position can affect recording appearance. Record the posture difference and obtain a comparable tracing if indicated."
+    },
+    {
+      "topic": "Regular rhythm rate",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: use the measured interval and the calibrated time scale?",
+      "choices": [
+        "Serial tracings are being compared after a significant posture change.",
+        "The same waveform appears wider after the speed setting changes.",
+        "Consecutive R waves are separated consistently on a strip with known speed.",
+        "An electrode marked V1 is found in the wrong intercostal space."
+      ],
+      "answer": "Consecutive R waves are separated consistently on a strip with known speed.",
+      "explanation": "Heart rate is the reciprocal of beat interval when expressed in matching units. Use the measured interval and the calibrated time scale."
+    },
+    {
+      "topic": "Ambulatory monitor diary",
+      "question": "In EKG Technician practice, a patient wants to record why an event button was pressed. The planned response is to record symptom time and activity according to instructions. What supports that decision?",
+      "choices": [
+        "A diary helps correlate events with recorded rhythm.",
+        "Symptoms can require assessment independently of recording appearance.",
+        "A single interval may not represent the average of an irregular rhythm.",
+        "The QRS width represents time across ventricular depolarization."
+      ],
+      "answer": "A diary helps correlate events with recorded rhythm.",
+      "explanation": "A diary helps correlate events with recorded rhythm. Record symptom time and activity according to instructions."
+    },
+    {
+      "topic": "Precordial placement",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: locate the prescribed landmark and reacquire as appropriate?",
+      "choices": [
+        "Waveform amplitude changes when gain changes.",
+        "An electrode marked V1 is found in the wrong intercostal space.",
+        "Serial tracings are being compared after a significant posture change.",
+        "The same waveform appears wider after the speed setting changes."
+      ],
+      "answer": "An electrode marked V1 is found in the wrong intercostal space.",
+      "explanation": "Precordial recordings depend on consistent chest locations. Locate the prescribed landmark and reacquire as appropriate."
+    },
+    {
+      "topic": "Muscle artifact",
+      "question": "A learner reviewing EKG Technician practice concludes, “Fine interference always represents atrial activity.” Which principle corrects that conclusion?",
+      "choices": [
+        "A moving baseline establishes ST elevation.",
+        "Lead labels are independent of electrode connection.",
+        "High-frequency noise is necessarily ventricular activity.",
+        "Skeletal muscle activity can interfere with cardiac signal recording."
+      ],
+      "answer": "Skeletal muscle activity can interfere with cardiac signal recording.",
+      "explanation": "Skeletal muscle activity can interfere with cardiac signal recording. Improve comfort and repeat when appropriate."
+    },
+    {
+      "topic": "Electrode contact",
+      "question": "A learner reviewing EKG Technician practice concludes, “Intermittent dropout always indicates intermittent cardiac arrest.” Which principle corrects that conclusion?",
+      "choices": [
+        "A poor connection can interrupt a lead signal.",
+        "Lead labels are independent of electrode connection.",
+        "High-frequency noise is necessarily ventricular activity.",
+        "A moving baseline establishes ST elevation."
+      ],
+      "answer": "A poor connection can interrupt a lead signal.",
+      "explanation": "A poor connection can interrupt a lead signal. Check the affected electrode and cable contact."
+    },
+    {
+      "topic": "Baseline wander",
+      "question": "In EKG Technician practice, the baseline moves slowly with breathing and poor electrode adhesion is visible. The planned response is to check skin preparation and adhesion before acquiring again. What supports that decision?",
+      "choices": [
+        "A poor connection can interrupt a lead signal.",
+        "Changing a lead connection can change waveform polarity.",
+        "Skeletal muscle activity can interfere with cardiac signal recording.",
+        "Electrode movement can shift the recorded baseline."
+      ],
+      "answer": "Electrode movement can shift the recorded baseline.",
+      "explanation": "Electrode movement can shift the recorded baseline. Check skin preparation and adhesion before acquiring again."
+    },
+    {
+      "topic": "Tracing annotations",
+      "question": "In EKG Technician practice, oxygen use and symptoms changed during acquisition. Which topic is most directly tested by this case?",
+      "choices": [
+        "Urgent notification",
+        "Correct patient record",
+        "Lead wire strain",
+        "Tracing annotations"
+      ],
+      "answer": "Tracing annotations",
+      "explanation": "Context can assist interpretation and comparison. Record relevant conditions and their timing."
+    },
+    {
+      "topic": "Regular rhythm rate",
+      "question": "A learner reviewing EKG Technician practice concludes, “Vertical grid height determines the ventricular rate.” Which principle corrects that conclusion?",
+      "choices": [
+        "A posture difference never affects interpretation.",
+        "Wider paper deflections necessarily mean a slower rhythm.",
+        "The V1 location is interchangeable with nearby chest locations.",
+        "Heart rate is the reciprocal of beat interval when expressed in matching units."
+      ],
+      "answer": "Heart rate is the reciprocal of beat interval when expressed in matching units.",
+      "explanation": "Heart rate is the reciprocal of beat interval when expressed in matching units. Use the measured interval and the calibrated time scale."
+    },
+    {
+      "topic": "Precordial placement",
+      "question": "In EKG Technician practice, an electrode marked V1 is found in the wrong intercostal space. The planned response is to locate the prescribed landmark and reacquire as appropriate. What supports that decision?",
+      "choices": [
+        "Precordial recordings depend on consistent chest locations.",
+        "Faster paper speed spreads a given time interval across more horizontal space.",
+        "Gain affects the relationship between voltage and display height.",
+        "Body position can affect recording appearance."
+      ],
+      "answer": "Precordial recordings depend on consistent chest locations.",
+      "explanation": "Precordial recordings depend on consistent chest locations. Locate the prescribed landmark and reacquire as appropriate."
+    },
+    {
+      "topic": "Electrode contact",
+      "question": "In EKG Technician practice, one lead has intermittent dropouts while the patient remains still. The planned response is to check the affected electrode and cable contact. What supports that decision?",
+      "choices": [
+        "Changing a lead connection can change waveform polarity.",
+        "External electrical noise can affect multiple leads.",
+        "A poor connection can interrupt a lead signal.",
+        "Electrode movement can shift the recorded baseline."
+      ],
+      "answer": "A poor connection can interrupt a lead signal.",
+      "explanation": "A poor connection can interrupt a lead signal. Check the affected electrode and cable contact."
+    },
+    {
+      "topic": "Correct patient record",
+      "question": "In EKG Technician practice, the acquisition device still displays the previous patient's demographics. Which topic is most directly tested by this case?",
+      "choices": [
+        "Urgent notification",
+        "Device hygiene",
+        "Lead wire strain",
+        "Correct patient record"
+      ],
+      "answer": "Correct patient record",
+      "explanation": "An ECG must be reliably assigned to its patient. Verify and correct the active patient record before recording."
+    },
+    {
+      "topic": "Gain setting",
+      "question": "In EKG Technician practice, waveform amplitude changes when gain changes. The planned response is to check the gain reference before comparing voltage. What supports that decision?",
+      "choices": [
+        "Heart rate is the reciprocal of beat interval when expressed in matching units.",
+        "Precordial recordings depend on consistent chest locations.",
+        "Faster paper speed spreads a given time interval across more horizontal space.",
+        "Gain affects the relationship between voltage and display height."
+      ],
+      "answer": "Gain affects the relationship between voltage and display height.",
+      "explanation": "Gain affects the relationship between voltage and display height. Check the gain reference before comparing voltage."
+    },
+    {
+      "topic": "Irregular rhythm rate",
+      "question": "A learner reviewing EKG Technician practice concludes, “The shortest R-R interval gives the exact average rate.” Which principle corrects that conclusion?",
+      "choices": [
+        "A diary is useless when the monitor records continuously.",
+        "A single interval may not represent the average of an irregular rhythm.",
+        "The interval begins at the end of the QRS.",
+        "A clean tracing rules out the need to report symptoms."
+      ],
+      "answer": "A single interval may not represent the average of an irregular rhythm.",
+      "explanation": "A single interval may not represent the average of an irregular rhythm. Count the beats across the documented duration to estimate average rate."
+    },
+    {
+      "topic": "Gain setting",
+      "question": "In EKG Technician practice, waveform amplitude changes when gain changes. Which response best addresses the issue?",
+      "choices": [
+        "Verify settings before interpreting interval widths.",
+        "Use the measured interval and the calibrated time scale.",
+        "Check the gain reference before comparing voltage.",
+        "Locate the prescribed landmark and reacquire as appropriate."
+      ],
+      "answer": "Check the gain reference before comparing voltage.",
+      "explanation": "Gain affects the relationship between voltage and display height. Check the gain reference before comparing voltage."
+    },
+    {
+      "topic": "Tracing annotations",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: record relevant conditions and their timing?",
+      "choices": [
+        "The acquisition device still displays the previous patient's demographics.",
+        "Oxygen use and symptoms changed during acquisition.",
+        "A concerning finding appears but the test has not been formally interpreted.",
+        "Movement repeatedly pulls on a monitor connection."
+      ],
+      "answer": "Oxygen use and symptoms changed during acquisition.",
+      "explanation": "Context can assist interpretation and comparison. Record relevant conditions and their timing."
+    },
+    {
+      "topic": "QRS width",
+      "question": "In EKG Technician practice, the start and end of a ventricular complex are visible. Which response best addresses the issue?",
+      "choices": [
+        "Measure its duration on the horizontal time scale.",
+        "Record symptom time and activity according to instructions.",
+        "Alert clinical staff and follow the response procedure.",
+        "Measure from P onset to QRS onset."
+      ],
+      "answer": "Measure its duration on the horizontal time scale.",
+      "explanation": "The QRS width represents time across ventricular depolarization. Measure its duration on the horizontal time scale."
+    },
+    {
+      "topic": "Tracing annotations",
+      "question": "In EKG Technician practice, oxygen use and symptoms changed during acquisition. Which response best addresses the issue?",
+      "choices": [
+        "Secure the cable using the approved setup.",
+        "Verify and correct the active patient record before recording.",
+        "Notify the responsible clinician according to the escalation procedure.",
+        "Record relevant conditions and their timing."
+      ],
+      "answer": "Record relevant conditions and their timing.",
+      "explanation": "Context can assist interpretation and comparison. Record relevant conditions and their timing."
+    },
+    {
+      "topic": "Correct patient record",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: verify and correct the active patient record before recording?",
+      "choices": [
+        "Movement repeatedly pulls on a monitor connection.",
+        "A concerning finding appears but the test has not been formally interpreted.",
+        "Reusable acquisition equipment was used in a previous examination.",
+        "The acquisition device still displays the previous patient's demographics."
+      ],
+      "answer": "The acquisition device still displays the previous patient's demographics.",
+      "explanation": "An ECG must be reliably assigned to its patient. Verify and correct the active patient record before recording."
+    },
+    {
+      "topic": "Device hygiene",
+      "question": "In EKG Technician practice, reusable acquisition equipment was used in a previous examination. Which response best addresses the issue?",
+      "choices": [
+        "Reprocess it according to approved instructions.",
+        "Notify the responsible clinician according to the escalation procedure.",
+        "Record relevant conditions and their timing.",
+        "Secure the cable using the approved setup."
+      ],
+      "answer": "Reprocess it according to approved instructions.",
+      "explanation": "Shared equipment can transfer contamination between patients. Reprocess it according to approved instructions."
+    },
+    {
+      "topic": "Patient symptoms",
+      "question": "Which observation most directly supports this follow-up in EKG Technician practice: alert clinical staff and follow the response procedure?",
+      "choices": [
+        "A patient develops symptoms during an apparently clean tracing.",
+        "Beat spacing varies substantially across a known strip duration.",
+        "A patient wants to record why an event button was pressed.",
+        "A learner is timing a P wave followed by a QRS complex."
+      ],
+      "answer": "A patient develops symptoms during an apparently clean tracing.",
+      "explanation": "Symptoms can require assessment independently of recording appearance. Alert clinical staff and follow the response procedure."
+    },
+    {
+      "topic": "Electrical interference",
+      "question": "In EKG Technician practice, regular high-frequency interference appears across several leads. The planned response is to inspect electrical connections and nearby equipment according to procedure. What supports that decision?",
+      "choices": [
+        "Changing a lead connection can change waveform polarity.",
+        "A poor connection can interrupt a lead signal.",
+        "External electrical noise can affect multiple leads.",
+        "Electrode movement can shift the recorded baseline."
+      ],
+      "answer": "External electrical noise can affect multiple leads.",
+      "explanation": "External electrical noise can affect multiple leads. Inspect electrical connections and nearby equipment according to procedure."
+    },
+    {
+      "topic": "Lead wire strain",
+      "question": "In EKG Technician practice, movement repeatedly pulls on a monitor connection. Which topic is most directly tested by this case?",
+      "choices": [
+        "Correct patient record",
+        "Urgent notification",
+        "Lead wire strain",
+        "Device hygiene"
+      ],
+      "answer": "Lead wire strain",
+      "explanation": "Cable strain can introduce artifact or detach electrodes. Secure the cable using the approved setup."
+    },
+    {
+      "topic": "Device hygiene",
+      "question": "A learner reviewing EKG Technician practice concludes, “A dry electrode cable never needs cleaning.” Which principle corrects that conclusion?",
+      "choices": [
+        "A technician should wait for a final report before escalating any concern.",
+        "Shared equipment can transfer contamination between patients.",
+        "Cable routing does not affect recording quality.",
+        "Recording conditions should be omitted whenever the tracing is readable."
+      ],
+      "answer": "Shared equipment can transfer contamination between patients.",
+      "explanation": "Shared equipment can transfer contamination between patients. Reprocess it according to approved instructions."
+    },
+    {
+      "topic": "Lead wire strain",
+      "question": "A learner reviewing EKG Technician practice concludes, “Cable routing does not affect recording quality.” Which principle corrects that conclusion?",
+      "choices": [
+        "A dry electrode cable never needs cleaning.",
+        "A technician should wait for a final report before escalating any concern.",
+        "Cable strain can introduce artifact or detach electrodes.",
+        "A date stamp alone makes patient selection unnecessary."
+      ],
+      "answer": "Cable strain can introduce artifact or detach electrodes.",
+      "explanation": "Cable strain can introduce artifact or detach electrodes. Secure the cable using the approved setup."
+    },
+    {
+      "topic": "Paper speed",
+      "question": "A learner reviewing EKG Technician practice concludes, “Wider paper deflections necessarily mean a slower rhythm.” Which principle corrects that conclusion?",
+      "choices": [
+        "Faster paper speed spreads a given time interval across more horizontal space.",
+        "The V1 location is interchangeable with nearby chest locations.",
+        "A taller display always means greater cardiac voltage.",
+        "A posture difference never affects interpretation."
+      ],
+      "answer": "Faster paper speed spreads a given time interval across more horizontal space.",
+      "explanation": "Faster paper speed spreads a given time interval across more horizontal space. Verify settings before interpreting interval widths."
+    }
+  ]
+}

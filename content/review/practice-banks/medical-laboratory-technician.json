@@ -1,0 +1,1217 @@
+{
+  "pathway": "Medical Laboratory Technician",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 8,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.ascp.org/boc/explore-credentials/view-all-credentials/MLT"
+  ],
+  "questions": [
+    {
+      "topic": "Specimen identification",
+      "question": "A specimen arrives without the required patient identifiers. What should the technician do?",
+      "choices": [
+        "Follow the laboratory’s specimen rejection or clarification procedure",
+        "Guess the patient from the time of collection",
+        "Add a name based on a nearby requisition",
+        "Test it and assign the result later"
+      ],
+      "answer": "Follow the laboratory’s specimen rejection or clarification procedure",
+      "explanation": "Unlabeled or inadequately labeled specimens require resolution under laboratory policy to prevent patient identification errors."
+    },
+    {
+      "topic": "Quality control",
+      "question": "A control result falls outside the laboratory’s acceptable range. What is the appropriate general response?",
+      "choices": [
+        "Follow the laboratory’s procedure for investigating the failure before reporting affected results",
+        "Change the control result to the expected value",
+        "Ignore it if the analyzer displays no alarm",
+        "Release all results without review"
+      ],
+      "answer": "Follow the laboratory’s procedure for investigating the failure before reporting affected results",
+      "explanation": "Out-of-range quality control requires investigation and resolution according to the laboratory’s established procedures."
+    },
+    {
+      "topic": "Result communication",
+      "question": "A verified result meets the laboratory’s critical-value criteria. What should happen next?",
+      "choices": [
+        "Communicate it promptly using the laboratory’s established process",
+        "Wait for the next routine report without checking policy",
+        "Post it in a public area",
+        "Discard the result"
+      ],
+      "answer": "Communicate it promptly using the laboratory’s established process",
+      "explanation": "Critical-result communication should follow the laboratory’s procedures for notification, verification, and documentation."
+    },
+    {
+      "topic": "Specimen handling",
+      "question": "A sample arrives outside its required transport conditions. What should the technician do?",
+      "choices": [
+        "Change the collection time to make it appear acceptable",
+        "Follow laboratory policy for assessing suitability and notifying the appropriate staff",
+        "Test it without considering the transport issue",
+        "Discard all samples from the same location automatically"
+      ],
+      "answer": "Follow laboratory policy for assessing suitability and notifying the appropriate staff",
+      "explanation": "Specimen suitability and next steps depend on the laboratory’s approved handling and rejection procedures."
+    },
+    {
+      "topic": "Analyzer maintenance",
+      "question": "An instrument displays a maintenance alert before testing begins. What is the appropriate action?",
+      "choices": [
+        "Clear the alert without checking it",
+        "Continue testing and omit the alert from records",
+        "Follow the laboratory’s documented maintenance and escalation procedure",
+        "Ask the patient to repair the instrument"
+      ],
+      "answer": "Follow the laboratory’s documented maintenance and escalation procedure",
+      "explanation": "Equipment alerts should be addressed using established procedures before affected testing continues."
+    },
+    {
+      "topic": "Privacy",
+      "question": "A person without an authorized reason asks for a patient’s laboratory result. What should the technician do?",
+      "choices": [
+        "Share the result if the person sounds familiar",
+        "Follow the laboratory’s access and disclosure policy",
+        "Post the result where staff and visitors can see it",
+        "Send the result to a personal email account"
+      ],
+      "answer": "Follow the laboratory’s access and disclosure policy",
+      "explanation": "Laboratory results should be disclosed only through authorized channels and applicable policy."
+    },
+    {
+      "topic": "Microscopy",
+      "question": "Why should microscope setup and focus be checked before interpreting a specimen?",
+      "choices": [
+        "It guarantees the result is clinically normal",
+        "It eliminates the need for quality control",
+        "It changes the patient’s identity",
+        "Poor setup can make structures difficult to distinguish"
+      ],
+      "answer": "Poor setup can make structures difficult to distinguish",
+      "explanation": "Proper setup supports visualization; interpretation still depends on training and laboratory procedures."
+    },
+    {
+      "topic": "Specimen handling",
+      "question": "Why should collection time be documented when required?",
+      "choices": [
+        "It replaces patient identifiers",
+        "It can affect assessment of specimen handling and result interpretation",
+        "It guarantees the specimen was stored correctly",
+        "It makes the test immune to delays"
+      ],
+      "answer": "It can affect assessment of specimen handling and result interpretation",
+      "explanation": "Collection timing can matter for specimen stability and interpretation, depending on the test and laboratory policy."
+    },
+    {
+      "topic": "Reference intervals",
+      "question": "In Medical Laboratory Technician practice, a report uses an interval for an age group different from the patient. Which topic is most directly tested by this case?",
+      "choices": [
+        "Systematic error",
+        "Reference intervals",
+        "Precision",
+        "Critical values"
+      ],
+      "answer": "Reference intervals",
+      "explanation": "Reference intervals can vary by population and analytical method. Check the applicable reference interval before interpreting the flag."
+    },
+    {
+      "topic": "Urinalysis correlation",
+      "question": "In Medical Laboratory Technician practice, a reagent strip finding and microscopy result appear discordant. Which response best addresses the issue?",
+      "choices": [
+        "Review the smear using the applicable reflex procedure.",
+        "Verify sample stability and handling requirements for the requested assay.",
+        "Hold release and escalate through the transfusion service procedure.",
+        "Review sample conditions, method limitations, and procedure before reporting."
+      ],
+      "answer": "Review sample conditions, method limitations, and procedure before reporting.",
+      "explanation": "Strip reactions and microscopic observations measure different properties. Review sample conditions, method limitations, and procedure before reporting."
+    },
+    {
+      "topic": "Cell morphology",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: review the smear using the applicable reflex procedure?",
+      "choices": [
+        "A compatibility testing result is unexpected before a planned product release.",
+        "A reagent strip finding and microscopy result appear discordant.",
+        "An analyzer flags a differential that requires smear review.",
+        "Cells appear washed out and poorly defined on a prepared slide."
+      ],
+      "answer": "An analyzer flags a differential that requires smear review.",
+      "explanation": "Flags can identify samples that require manual examination. Review the smear using the applicable reflex procedure."
+    },
+    {
+      "topic": "Corrected report",
+      "question": "In Medical Laboratory Technician practice, a released result is later found to need correction. Which topic is most directly tested by this case?",
+      "choices": [
+        "Corrected report",
+        "Proficiency testing",
+        "Lot verification",
+        "Carryover"
+      ],
+      "answer": "Corrected report",
+      "explanation": "The correction process preserves communication and the reporting record. Issue a traceable correction and notify appropriate recipients under policy."
+    },
+    {
+      "topic": "Corrected report",
+      "question": "In Medical Laboratory Technician practice, a released result is later found to need correction. Which response best addresses the issue?",
+      "choices": [
+        "Investigate potential carryover under the analyzer procedure.",
+        "Investigate the error and document corrective action.",
+        "Issue a traceable correction and notify appropriate recipients under policy.",
+        "Complete the required lot comparison before use."
+      ],
+      "answer": "Issue a traceable correction and notify appropriate recipients under policy.",
+      "explanation": "The correction process preserves communication and the reporting record. Issue a traceable correction and notify appropriate recipients under policy."
+    },
+    {
+      "topic": "Calibration versus control",
+      "question": "In Medical Laboratory Technician practice, the analyzer completes a calibration but the independent control remains unacceptable. Which response best addresses the issue?",
+      "choices": [
+        "Hold affected results and investigate under the quality procedure.",
+        "Check the assay-specific interference and acceptance criteria.",
+        "Follow the specimen identification discrepancy procedure before testing.",
+        "Troubleshoot before releasing affected results."
+      ],
+      "answer": "Troubleshoot before releasing affected results.",
+      "explanation": "Calibration sets the measurement relationship and control checks performance separately. Troubleshoot before releasing affected results."
+    },
+    {
+      "topic": "Carryover",
+      "question": "In Medical Laboratory Technician practice, a low-concentration sample follows a very high result and is unexpectedly elevated. The planned response is to investigate potential carryover under the analyzer procedure. What supports that decision?",
+      "choices": [
+        "Lot comparisons help detect shifts introduced by changed materials.",
+        "The correction process preserves communication and the reporting record.",
+        "A leaking container can affect suitability and expose handlers.",
+        "Residual material can affect a subsequent measurement."
+      ],
+      "answer": "Residual material can affect a subsequent measurement.",
+      "explanation": "Residual material can affect a subsequent measurement. Investigate potential carryover under the analyzer procedure."
+    },
+    {
+      "topic": "Specimen identification",
+      "question": "In Medical Laboratory Technician practice, the tube label and requisition have conflicting identifiers. Which response best addresses the issue?",
+      "choices": [
+        "Check the assay-specific interference and acceptance criteria.",
+        "Review the assay's fill and rejection criteria.",
+        "Follow the specimen identification discrepancy procedure before testing.",
+        "Hold affected results and investigate under the quality procedure."
+      ],
+      "answer": "Follow the specimen identification discrepancy procedure before testing.",
+      "explanation": "A result attached to the wrong person can cause clinical harm. Follow the specimen identification discrepancy procedure before testing."
+    },
+    {
+      "topic": "Coagulation sample handling",
+      "question": "In Medical Laboratory Technician practice, a coagulation tube is markedly underfilled. Which topic is most directly tested by this case?",
+      "choices": [
+        "Coagulation sample handling",
+        "Specimen integrity",
+        "Control failure",
+        "Specimen identification"
+      ],
+      "answer": "Coagulation sample handling",
+      "explanation": "Incorrect blood-to-anticoagulant ratio can alter clot-based results. Review the assay's fill and rejection criteria."
+    },
+    {
+      "topic": "Specimen integrity",
+      "question": "In Medical Laboratory Technician practice, a visible alteration is noted in a sample for an assay susceptible to interference. The planned response is to check the assay-specific interference and acceptance criteria. What supports that decision?",
+      "choices": [
+        "Specimen interference can affect some analytes differently from others.",
+        "Incorrect blood-to-anticoagulant ratio can alter clot-based results.",
+        "Control failure calls the measurement system's performance into question.",
+        "Calibration sets the measurement relationship and control checks performance separately."
+      ],
+      "answer": "Specimen interference can affect some analytes differently from others.",
+      "explanation": "Specimen interference can affect some analytes differently from others. Check the assay-specific interference and acceptance criteria."
+    },
+    {
+      "topic": "Specimen storage",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “Acceptable room-temperature duration is identical for all tests.” Which principle corrects that conclusion?",
+      "choices": [
+        "Poor contrast demonstrates abnormal cell morphology.",
+        "Every automated differential flag has a known diagnosis.",
+        "Time and temperature can change specimen suitability.",
+        "An earlier compatible unit guarantees current compatibility."
+      ],
+      "answer": "Time and temperature can change specimen suitability.",
+      "explanation": "Time and temperature can change specimen suitability. Verify sample stability and handling requirements for the requested assay."
+    },
+    {
+      "topic": "Carryover",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: investigate potential carryover under the analyzer procedure?",
+      "choices": [
+        "A low-concentration sample follows a very high result and is unexpectedly elevated.",
+        "A replacement reagent lot is scheduled for patient use.",
+        "A released result is later found to need correction.",
+        "A sample arrives with signs of leakage."
+      ],
+      "answer": "A low-concentration sample follows a very high result and is unexpectedly elevated.",
+      "explanation": "Residual material can affect a subsequent measurement. Investigate potential carryover under the analyzer procedure."
+    },
+    {
+      "topic": "Delta check",
+      "question": "In Medical Laboratory Technician practice, a result differs unexpectedly from a recent result for the same patient. Which response best addresses the issue?",
+      "choices": [
+        "Describe the result as repeatable under those conditions.",
+        "Notify the designated recipient and document the communication.",
+        "Investigate the difference under the delta-check policy.",
+        "Check the applicable reference interval before interpreting the flag."
+      ],
+      "answer": "Investigate the difference under the delta-check policy.",
+      "explanation": "A change may reflect clinical change, identification error, or analytical issues. Investigate the difference under the delta-check policy."
+    },
+    {
+      "topic": "Specimen integrity",
+      "question": "In Medical Laboratory Technician practice, a visible alteration is noted in a sample for an assay susceptible to interference. Which response best addresses the issue?",
+      "choices": [
+        "Check the assay-specific interference and acceptance criteria.",
+        "Hold affected results and investigate under the quality procedure.",
+        "Troubleshoot before releasing affected results.",
+        "Review the assay's fill and rejection criteria."
+      ],
+      "answer": "Check the assay-specific interference and acceptance criteria.",
+      "explanation": "Specimen interference can affect some analytes differently from others. Check the assay-specific interference and acceptance criteria."
+    },
+    {
+      "topic": "Calibration versus control",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: troubleshoot before releasing affected results?",
+      "choices": [
+        "A visible alteration is noted in a sample for an assay susceptible to interference.",
+        "An internal quality control result is outside the acceptable range.",
+        "The analyzer completes a calibration but the independent control remains unacceptable.",
+        "The tube label and requisition have conflicting identifiers."
+      ],
+      "answer": "The analyzer completes a calibration but the independent control remains unacceptable.",
+      "explanation": "Calibration sets the measurement relationship and control checks performance separately. Troubleshoot before releasing affected results."
+    },
+    {
+      "topic": "Systematic error",
+      "question": "In Medical Laboratory Technician practice, control values shift together after a reagent lot change. Which response best addresses the issue?",
+      "choices": [
+        "Investigate a possible lot-associated shift under the quality procedure.",
+        "Investigate the difference under the delta-check policy.",
+        "Check the applicable reference interval before interpreting the flag.",
+        "Describe the result as repeatable under those conditions."
+      ],
+      "answer": "Investigate a possible lot-associated shift under the quality procedure.",
+      "explanation": "A consistent shift can signal systematic bias. Investigate a possible lot-associated shift under the quality procedure."
+    },
+    {
+      "topic": "Critical values",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: notify the designated recipient and document the communication?",
+      "choices": [
+        "A result differs unexpectedly from a recent result for the same patient.",
+        "Replicate control measurements cluster closely together.",
+        "Control values shift together after a reagent lot change.",
+        "An analytically verified result meets the facility's critical notification threshold."
+      ],
+      "answer": "An analytically verified result meets the facility's critical notification threshold.",
+      "explanation": "Timely reliable reporting supports urgent clinical response. Notify the designated recipient and document the communication."
+    },
+    {
+      "topic": "Carryover",
+      "question": "In Medical Laboratory Technician practice, a low-concentration sample follows a very high result and is unexpectedly elevated. Which response best addresses the issue?",
+      "choices": [
+        "Issue a traceable correction and notify appropriate recipients under policy.",
+        "Apply the specimen safety and acceptance procedures.",
+        "Complete the required lot comparison before use.",
+        "Investigate potential carryover under the analyzer procedure."
+      ],
+      "answer": "Investigate potential carryover under the analyzer procedure.",
+      "explanation": "Residual material can affect a subsequent measurement. Investigate potential carryover under the analyzer procedure."
+    },
+    {
+      "topic": "Urinalysis correlation",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: review sample conditions, method limitations, and procedure before reporting?",
+      "choices": [
+        "A reagent strip finding and microscopy result appear discordant.",
+        "An analyzer flags a differential that requires smear review.",
+        "A compatibility testing result is unexpected before a planned product release.",
+        "A sample is received after an undocumented interval at room temperature."
+      ],
+      "answer": "A reagent strip finding and microscopy result appear discordant.",
+      "explanation": "Strip reactions and microscopic observations measure different properties. Review sample conditions, method limitations, and procedure before reporting."
+    },
+    {
+      "topic": "Lot verification",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “Matching product names establish equivalent measurement performance.” Which principle corrects that conclusion?",
+      "choices": [
+        "A proficiency error can be dismissed whenever daily controls pass.",
+        "Lot comparisons help detect shifts introduced by changed materials.",
+        "Result order never influences a potential analytical error.",
+        "Silently replacing the number is sufficient for a previously released result."
+      ],
+      "answer": "Lot comparisons help detect shifts introduced by changed materials.",
+      "explanation": "Lot comparisons help detect shifts introduced by changed materials. Complete the required lot comparison before use."
+    },
+    {
+      "topic": "Coagulation sample handling",
+      "question": "In Medical Laboratory Technician practice, a coagulation tube is markedly underfilled. Which response best addresses the issue?",
+      "choices": [
+        "Follow the specimen identification discrepancy procedure before testing.",
+        "Review the assay's fill and rejection criteria.",
+        "Check the assay-specific interference and acceptance criteria.",
+        "Hold affected results and investigate under the quality procedure."
+      ],
+      "answer": "Review the assay's fill and rejection criteria.",
+      "explanation": "Incorrect blood-to-anticoagulant ratio can alter clot-based results. Review the assay's fill and rejection criteria."
+    },
+    {
+      "topic": "Reference intervals",
+      "question": "In Medical Laboratory Technician practice, a report uses an interval for an age group different from the patient. Which response best addresses the issue?",
+      "choices": [
+        "Check the applicable reference interval before interpreting the flag.",
+        "Investigate a possible lot-associated shift under the quality procedure.",
+        "Describe the result as repeatable under those conditions.",
+        "Notify the designated recipient and document the communication."
+      ],
+      "answer": "Check the applicable reference interval before interpreting the flag.",
+      "explanation": "Reference intervals can vary by population and analytical method. Check the applicable reference interval before interpreting the flag."
+    },
+    {
+      "topic": "Critical values",
+      "question": "In Medical Laboratory Technician practice, an analytically verified result meets the facility's critical notification threshold. The planned response is to notify the designated recipient and document the communication. What supports that decision?",
+      "choices": [
+        "A change may reflect clinical change, identification error, or analytical issues.",
+        "Timely reliable reporting supports urgent clinical response.",
+        "Precision concerns agreement among repeated measurements.",
+        "A consistent shift can signal systematic bias."
+      ],
+      "answer": "Timely reliable reporting supports urgent clinical response.",
+      "explanation": "Timely reliable reporting supports urgent clinical response. Notify the designated recipient and document the communication."
+    },
+    {
+      "topic": "Proficiency testing",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “A proficiency error can be dismissed whenever daily controls pass.” Which principle corrects that conclusion?",
+      "choices": [
+        "External assessment helps evaluate performance beyond daily internal checks.",
+        "Result order never influences a potential analytical error.",
+        "An intact label means a leaking sample is acceptable.",
+        "Matching product names establish equivalent measurement performance."
+      ],
+      "answer": "External assessment helps evaluate performance beyond daily internal checks.",
+      "explanation": "External assessment helps evaluate performance beyond daily internal checks. Investigate the error and document corrective action."
+    },
+    {
+      "topic": "Specimen identification",
+      "question": "In Medical Laboratory Technician practice, the tube label and requisition have conflicting identifiers. The planned response is to follow the specimen identification discrepancy procedure before testing. What supports that decision?",
+      "choices": [
+        "Control failure calls the measurement system's performance into question.",
+        "A result attached to the wrong person can cause clinical harm.",
+        "Incorrect blood-to-anticoagulant ratio can alter clot-based results.",
+        "Specimen interference can affect some analytes differently from others."
+      ],
+      "answer": "A result attached to the wrong person can cause clinical harm.",
+      "explanation": "A result attached to the wrong person can cause clinical harm. Follow the specimen identification discrepancy procedure before testing."
+    },
+    {
+      "topic": "Cell morphology",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “Every automated differential flag has a known diagnosis.” Which principle corrects that conclusion?",
+      "choices": [
+        "An earlier compatible unit guarantees current compatibility.",
+        "A disagreement means either method should be selected arbitrarily.",
+        "Poor contrast demonstrates abnormal cell morphology.",
+        "Flags can identify samples that require manual examination."
+      ],
+      "answer": "Flags can identify samples that require manual examination.",
+      "explanation": "Flags can identify samples that require manual examination. Review the smear using the applicable reflex procedure."
+    },
+    {
+      "topic": "Critical values",
+      "question": "In Medical Laboratory Technician practice, an analytically verified result meets the facility's critical notification threshold. Which topic is most directly tested by this case?",
+      "choices": [
+        "Delta check",
+        "Systematic error",
+        "Precision",
+        "Critical values"
+      ],
+      "answer": "Critical values",
+      "explanation": "Timely reliable reporting supports urgent clinical response. Notify the designated recipient and document the communication."
+    },
+    {
+      "topic": "Proficiency testing",
+      "question": "In Medical Laboratory Technician practice, a survey result differs from the acceptable comparison group. Which response best addresses the issue?",
+      "choices": [
+        "Investigate potential carryover under the analyzer procedure.",
+        "Apply the specimen safety and acceptance procedures.",
+        "Investigate the error and document corrective action.",
+        "Complete the required lot comparison before use."
+      ],
+      "answer": "Investigate the error and document corrective action.",
+      "explanation": "External assessment helps evaluate performance beyond daily internal checks. Investigate the error and document corrective action."
+    },
+    {
+      "topic": "Carryover",
+      "question": "In Medical Laboratory Technician practice, a low-concentration sample follows a very high result and is unexpectedly elevated. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen transport",
+        "Lot verification",
+        "Carryover",
+        "Corrected report"
+      ],
+      "answer": "Carryover",
+      "explanation": "Residual material can affect a subsequent measurement. Investigate potential carryover under the analyzer procedure."
+    },
+    {
+      "topic": "Cell morphology",
+      "question": "In Medical Laboratory Technician practice, an analyzer flags a differential that requires smear review. The planned response is to review the smear using the applicable reflex procedure. What supports that decision?",
+      "choices": [
+        "Flags can identify samples that require manual examination.",
+        "An unresolved discrepancy can affect transfusion safety.",
+        "Optical setup changes contrast and visibility.",
+        "Strip reactions and microscopic observations measure different properties."
+      ],
+      "answer": "Flags can identify samples that require manual examination.",
+      "explanation": "Flags can identify samples that require manual examination. Review the smear using the applicable reflex procedure."
+    },
+    {
+      "topic": "Lot verification",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: complete the required lot comparison before use?",
+      "choices": [
+        "A low-concentration sample follows a very high result and is unexpectedly elevated.",
+        "A replacement reagent lot is scheduled for patient use.",
+        "A released result is later found to need correction.",
+        "A survey result differs from the acceptable comparison group."
+      ],
+      "answer": "A replacement reagent lot is scheduled for patient use.",
+      "explanation": "Lot comparisons help detect shifts introduced by changed materials. Complete the required lot comparison before use."
+    },
+    {
+      "topic": "Specimen transport",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “An intact label means a leaking sample is acceptable.” Which principle corrects that conclusion?",
+      "choices": [
+        "A leaking container can affect suitability and expose handlers.",
+        "Matching product names establish equivalent measurement performance.",
+        "Result order never influences a potential analytical error.",
+        "A proficiency error can be dismissed whenever daily controls pass."
+      ],
+      "answer": "A leaking container can affect suitability and expose handlers.",
+      "explanation": "A leaking container can affect suitability and expose handlers. Apply the specimen safety and acceptance procedures."
+    },
+    {
+      "topic": "Control failure",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: hold affected results and investigate under the quality procedure?",
+      "choices": [
+        "The analyzer completes a calibration but the independent control remains unacceptable.",
+        "A coagulation tube is markedly underfilled.",
+        "An internal quality control result is outside the acceptable range.",
+        "The tube label and requisition have conflicting identifiers."
+      ],
+      "answer": "An internal quality control result is outside the acceptable range.",
+      "explanation": "Control failure calls the measurement system's performance into question. Hold affected results and investigate under the quality procedure."
+    },
+    {
+      "topic": "Coagulation sample handling",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “The ratio is irrelevant if the analyzer can aspirate the sample.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every visibly altered specimen produces invalid results for every assay.",
+        "Incorrect blood-to-anticoagulant ratio can alter clot-based results.",
+        "A matching collection time is enough to resolve conflicting identity.",
+        "Patient results can be released because the instrument produced numerical values."
+      ],
+      "answer": "Incorrect blood-to-anticoagulant ratio can alter clot-based results.",
+      "explanation": "Incorrect blood-to-anticoagulant ratio can alter clot-based results. Review the assay's fill and rejection criteria."
+    },
+    {
+      "topic": "Urinalysis correlation",
+      "question": "In Medical Laboratory Technician practice, a reagent strip finding and microscopy result appear discordant. Which topic is most directly tested by this case?",
+      "choices": [
+        "Cell morphology",
+        "Urinalysis correlation",
+        "Specimen storage",
+        "Crossmatch discrepancy"
+      ],
+      "answer": "Urinalysis correlation",
+      "explanation": "Strip reactions and microscopic observations measure different properties. Review sample conditions, method limitations, and procedure before reporting."
+    },
+    {
+      "topic": "Specimen storage",
+      "question": "In Medical Laboratory Technician practice, a sample is received after an undocumented interval at room temperature. Which response best addresses the issue?",
+      "choices": [
+        "Hold release and escalate through the transfusion service procedure.",
+        "Verify sample stability and handling requirements for the requested assay.",
+        "Check illumination and focus before interpreting morphology.",
+        "Review the smear using the applicable reflex procedure."
+      ],
+      "answer": "Verify sample stability and handling requirements for the requested assay.",
+      "explanation": "Time and temperature can change specimen suitability. Verify sample stability and handling requirements for the requested assay."
+    },
+    {
+      "topic": "Lot verification",
+      "question": "In Medical Laboratory Technician practice, a replacement reagent lot is scheduled for patient use. Which topic is most directly tested by this case?",
+      "choices": [
+        "Lot verification",
+        "Corrected report",
+        "Proficiency testing",
+        "Carryover"
+      ],
+      "answer": "Lot verification",
+      "explanation": "Lot comparisons help detect shifts introduced by changed materials. Complete the required lot comparison before use."
+    },
+    {
+      "topic": "Specimen integrity",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: check the assay-specific interference and acceptance criteria?",
+      "choices": [
+        "The analyzer completes a calibration but the independent control remains unacceptable.",
+        "A visible alteration is noted in a sample for an assay susceptible to interference.",
+        "A coagulation tube is markedly underfilled.",
+        "An internal quality control result is outside the acceptable range."
+      ],
+      "answer": "A visible alteration is noted in a sample for an assay susceptible to interference.",
+      "explanation": "Specimen interference can affect some analytes differently from others. Check the assay-specific interference and acceptance criteria."
+    },
+    {
+      "topic": "Delta check",
+      "question": "In Medical Laboratory Technician practice, a result differs unexpectedly from a recent result for the same patient. The planned response is to investigate the difference under the delta-check policy. What supports that decision?",
+      "choices": [
+        "Precision concerns agreement among repeated measurements.",
+        "Reference intervals can vary by population and analytical method.",
+        "A change may reflect clinical change, identification error, or analytical issues.",
+        "Timely reliable reporting supports urgent clinical response."
+      ],
+      "answer": "A change may reflect clinical change, identification error, or analytical issues.",
+      "explanation": "A change may reflect clinical change, identification error, or analytical issues. Investigate the difference under the delta-check policy."
+    },
+    {
+      "topic": "Delta check",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: investigate the difference under the delta-check policy?",
+      "choices": [
+        "A result differs unexpectedly from a recent result for the same patient.",
+        "An analytically verified result meets the facility's critical notification threshold.",
+        "Replicate control measurements cluster closely together.",
+        "A report uses an interval for an age group different from the patient."
+      ],
+      "answer": "A result differs unexpectedly from a recent result for the same patient.",
+      "explanation": "A change may reflect clinical change, identification error, or analytical issues. Investigate the difference under the delta-check policy."
+    },
+    {
+      "topic": "Control failure",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “Patient results can be released because the instrument produced numerical values.” Which principle corrects that conclusion?",
+      "choices": [
+        "The ratio is irrelevant if the analyzer can aspirate the sample.",
+        "A matching collection time is enough to resolve conflicting identity.",
+        "A completed calibration proves all subsequent quality control results are acceptable.",
+        "Control failure calls the measurement system's performance into question."
+      ],
+      "answer": "Control failure calls the measurement system's performance into question.",
+      "explanation": "Control failure calls the measurement system's performance into question. Hold affected results and investigate under the quality procedure."
+    },
+    {
+      "topic": "Calibration versus control",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “A completed calibration proves all subsequent quality control results are acceptable.” Which principle corrects that conclusion?",
+      "choices": [
+        "Patient results can be released because the instrument produced numerical values.",
+        "Every visibly altered specimen produces invalid results for every assay.",
+        "Calibration sets the measurement relationship and control checks performance separately.",
+        "A matching collection time is enough to resolve conflicting identity."
+      ],
+      "answer": "Calibration sets the measurement relationship and control checks performance separately.",
+      "explanation": "Calibration sets the measurement relationship and control checks performance separately. Troubleshoot before releasing affected results."
+    },
+    {
+      "topic": "Proficiency testing",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: investigate the error and document corrective action?",
+      "choices": [
+        "A low-concentration sample follows a very high result and is unexpectedly elevated.",
+        "A replacement reagent lot is scheduled for patient use.",
+        "A survey result differs from the acceptable comparison group.",
+        "A sample arrives with signs of leakage."
+      ],
+      "answer": "A survey result differs from the acceptable comparison group.",
+      "explanation": "External assessment helps evaluate performance beyond daily internal checks. Investigate the error and document corrective action."
+    },
+    {
+      "topic": "Cell morphology",
+      "question": "In Medical Laboratory Technician practice, an analyzer flags a differential that requires smear review. Which topic is most directly tested by this case?",
+      "choices": [
+        "Urinalysis correlation",
+        "Microscope illumination",
+        "Cell morphology",
+        "Crossmatch discrepancy"
+      ],
+      "answer": "Cell morphology",
+      "explanation": "Flags can identify samples that require manual examination. Review the smear using the applicable reflex procedure."
+    },
+    {
+      "topic": "Critical values",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “Putting the result in the chart always replaces required direct notification.” Which principle corrects that conclusion?",
+      "choices": [
+        "A delta alert proves the latest sample is mislabeled.",
+        "A consistent shift indicates random error exclusively.",
+        "Timely reliable reporting supports urgent clinical response.",
+        "Close agreement among repeats alone establishes accuracy."
+      ],
+      "answer": "Timely reliable reporting supports urgent clinical response.",
+      "explanation": "Timely reliable reporting supports urgent clinical response. Notify the designated recipient and document the communication."
+    },
+    {
+      "topic": "Microscope illumination",
+      "question": "In Medical Laboratory Technician practice, cells appear washed out and poorly defined on a prepared slide. Which topic is most directly tested by this case?",
+      "choices": [
+        "Cell morphology",
+        "Microscope illumination",
+        "Specimen storage",
+        "Urinalysis correlation"
+      ],
+      "answer": "Microscope illumination",
+      "explanation": "Optical setup changes contrast and visibility. Check illumination and focus before interpreting morphology."
+    },
+    {
+      "topic": "Delta check",
+      "question": "In Medical Laboratory Technician practice, a result differs unexpectedly from a recent result for the same patient. Which topic is most directly tested by this case?",
+      "choices": [
+        "Reference intervals",
+        "Delta check",
+        "Critical values",
+        "Precision"
+      ],
+      "answer": "Delta check",
+      "explanation": "A change may reflect clinical change, identification error, or analytical issues. Investigate the difference under the delta-check policy."
+    },
+    {
+      "topic": "Precision",
+      "question": "In Medical Laboratory Technician practice, replicate control measurements cluster closely together. The planned response is to describe the result as repeatable under those conditions. What supports that decision?",
+      "choices": [
+        "Timely reliable reporting supports urgent clinical response.",
+        "Precision concerns agreement among repeated measurements.",
+        "A change may reflect clinical change, identification error, or analytical issues.",
+        "Reference intervals can vary by population and analytical method."
+      ],
+      "answer": "Precision concerns agreement among repeated measurements.",
+      "explanation": "Precision concerns agreement among repeated measurements. Describe the result as repeatable under those conditions."
+    },
+    {
+      "topic": "Cell morphology",
+      "question": "In Medical Laboratory Technician practice, an analyzer flags a differential that requires smear review. Which response best addresses the issue?",
+      "choices": [
+        "Review the smear using the applicable reflex procedure.",
+        "Review sample conditions, method limitations, and procedure before reporting.",
+        "Hold release and escalate through the transfusion service procedure.",
+        "Check illumination and focus before interpreting morphology."
+      ],
+      "answer": "Review the smear using the applicable reflex procedure.",
+      "explanation": "Flags can identify samples that require manual examination. Review the smear using the applicable reflex procedure."
+    },
+    {
+      "topic": "Specimen storage",
+      "question": "In Medical Laboratory Technician practice, a sample is received after an undocumented interval at room temperature. The planned response is to verify sample stability and handling requirements for the requested assay. What supports that decision?",
+      "choices": [
+        "Flags can identify samples that require manual examination.",
+        "Time and temperature can change specimen suitability.",
+        "Optical setup changes contrast and visibility.",
+        "An unresolved discrepancy can affect transfusion safety."
+      ],
+      "answer": "Time and temperature can change specimen suitability.",
+      "explanation": "Time and temperature can change specimen suitability. Verify sample stability and handling requirements for the requested assay."
+    },
+    {
+      "topic": "Specimen storage",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: verify sample stability and handling requirements for the requested assay?",
+      "choices": [
+        "Cells appear washed out and poorly defined on a prepared slide.",
+        "A compatibility testing result is unexpected before a planned product release.",
+        "A sample is received after an undocumented interval at room temperature.",
+        "An analyzer flags a differential that requires smear review."
+      ],
+      "answer": "A sample is received after an undocumented interval at room temperature.",
+      "explanation": "Time and temperature can change specimen suitability. Verify sample stability and handling requirements for the requested assay."
+    },
+    {
+      "topic": "Critical values",
+      "question": "In Medical Laboratory Technician practice, an analytically verified result meets the facility's critical notification threshold. Which response best addresses the issue?",
+      "choices": [
+        "Investigate a possible lot-associated shift under the quality procedure.",
+        "Investigate the difference under the delta-check policy.",
+        "Notify the designated recipient and document the communication.",
+        "Describe the result as repeatable under those conditions."
+      ],
+      "answer": "Notify the designated recipient and document the communication.",
+      "explanation": "Timely reliable reporting supports urgent clinical response. Notify the designated recipient and document the communication."
+    },
+    {
+      "topic": "Lot verification",
+      "question": "In Medical Laboratory Technician practice, a replacement reagent lot is scheduled for patient use. The planned response is to complete the required lot comparison before use. What supports that decision?",
+      "choices": [
+        "External assessment helps evaluate performance beyond daily internal checks.",
+        "Lot comparisons help detect shifts introduced by changed materials.",
+        "Residual material can affect a subsequent measurement.",
+        "The correction process preserves communication and the reporting record."
+      ],
+      "answer": "Lot comparisons help detect shifts introduced by changed materials.",
+      "explanation": "Lot comparisons help detect shifts introduced by changed materials. Complete the required lot comparison before use."
+    },
+    {
+      "topic": "Reference intervals",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: check the applicable reference interval before interpreting the flag?",
+      "choices": [
+        "A report uses an interval for an age group different from the patient.",
+        "Replicate control measurements cluster closely together.",
+        "An analytically verified result meets the facility's critical notification threshold.",
+        "Control values shift together after a reagent lot change."
+      ],
+      "answer": "A report uses an interval for an age group different from the patient.",
+      "explanation": "Reference intervals can vary by population and analytical method. Check the applicable reference interval before interpreting the flag."
+    },
+    {
+      "topic": "Precision",
+      "question": "In Medical Laboratory Technician practice, replicate control measurements cluster closely together. Which response best addresses the issue?",
+      "choices": [
+        "Notify the designated recipient and document the communication.",
+        "Investigate the difference under the delta-check policy.",
+        "Check the applicable reference interval before interpreting the flag.",
+        "Describe the result as repeatable under those conditions."
+      ],
+      "answer": "Describe the result as repeatable under those conditions.",
+      "explanation": "Precision concerns agreement among repeated measurements. Describe the result as repeatable under those conditions."
+    },
+    {
+      "topic": "Precision",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: describe the result as repeatable under those conditions?",
+      "choices": [
+        "A result differs unexpectedly from a recent result for the same patient.",
+        "Replicate control measurements cluster closely together.",
+        "An analytically verified result meets the facility's critical notification threshold.",
+        "A report uses an interval for an age group different from the patient."
+      ],
+      "answer": "Replicate control measurements cluster closely together.",
+      "explanation": "Precision concerns agreement among repeated measurements. Describe the result as repeatable under those conditions."
+    },
+    {
+      "topic": "Specimen integrity",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “Every visibly altered specimen produces invalid results for every assay.” Which principle corrects that conclusion?",
+      "choices": [
+        "The ratio is irrelevant if the analyzer can aspirate the sample.",
+        "A completed calibration proves all subsequent quality control results are acceptable.",
+        "Specimen interference can affect some analytes differently from others.",
+        "Patient results can be released because the instrument produced numerical values."
+      ],
+      "answer": "Specimen interference can affect some analytes differently from others.",
+      "explanation": "Specimen interference can affect some analytes differently from others. Check the assay-specific interference and acceptance criteria."
+    },
+    {
+      "topic": "Reference intervals",
+      "question": "In Medical Laboratory Technician practice, a report uses an interval for an age group different from the patient. The planned response is to check the applicable reference interval before interpreting the flag. What supports that decision?",
+      "choices": [
+        "Precision concerns agreement among repeated measurements.",
+        "Reference intervals can vary by population and analytical method.",
+        "Timely reliable reporting supports urgent clinical response.",
+        "A consistent shift can signal systematic bias."
+      ],
+      "answer": "Reference intervals can vary by population and analytical method.",
+      "explanation": "Reference intervals can vary by population and analytical method. Check the applicable reference interval before interpreting the flag."
+    },
+    {
+      "topic": "Specimen identification",
+      "question": "In Medical Laboratory Technician practice, the tube label and requisition have conflicting identifiers. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen identification",
+        "Coagulation sample handling",
+        "Control failure",
+        "Specimen integrity"
+      ],
+      "answer": "Specimen identification",
+      "explanation": "A result attached to the wrong person can cause clinical harm. Follow the specimen identification discrepancy procedure before testing."
+    },
+    {
+      "topic": "Specimen transport",
+      "question": "In Medical Laboratory Technician practice, a sample arrives with signs of leakage. Which response best addresses the issue?",
+      "choices": [
+        "Apply the specimen safety and acceptance procedures.",
+        "Investigate the error and document corrective action.",
+        "Complete the required lot comparison before use.",
+        "Investigate potential carryover under the analyzer procedure."
+      ],
+      "answer": "Apply the specimen safety and acceptance procedures.",
+      "explanation": "A leaking container can affect suitability and expose handlers. Apply the specimen safety and acceptance procedures."
+    },
+    {
+      "topic": "Control failure",
+      "question": "In Medical Laboratory Technician practice, an internal quality control result is outside the acceptable range. Which topic is most directly tested by this case?",
+      "choices": [
+        "Control failure",
+        "Calibration versus control",
+        "Coagulation sample handling",
+        "Specimen identification"
+      ],
+      "answer": "Control failure",
+      "explanation": "Control failure calls the measurement system's performance into question. Hold affected results and investigate under the quality procedure."
+    },
+    {
+      "topic": "Coagulation sample handling",
+      "question": "In Medical Laboratory Technician practice, a coagulation tube is markedly underfilled. The planned response is to review the assay's fill and rejection criteria. What supports that decision?",
+      "choices": [
+        "A result attached to the wrong person can cause clinical harm.",
+        "Specimen interference can affect some analytes differently from others.",
+        "Incorrect blood-to-anticoagulant ratio can alter clot-based results.",
+        "Control failure calls the measurement system's performance into question."
+      ],
+      "answer": "Incorrect blood-to-anticoagulant ratio can alter clot-based results.",
+      "explanation": "Incorrect blood-to-anticoagulant ratio can alter clot-based results. Review the assay's fill and rejection criteria."
+    },
+    {
+      "topic": "Reference intervals",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “A single reference interval applies across age groups and analyzers.” Which principle corrects that conclusion?",
+      "choices": [
+        "Reference intervals can vary by population and analytical method.",
+        "Putting the result in the chart always replaces required direct notification.",
+        "A consistent shift indicates random error exclusively.",
+        "Close agreement among repeats alone establishes accuracy."
+      ],
+      "answer": "Reference intervals can vary by population and analytical method.",
+      "explanation": "Reference intervals can vary by population and analytical method. Check the applicable reference interval before interpreting the flag."
+    },
+    {
+      "topic": "Urinalysis correlation",
+      "question": "In Medical Laboratory Technician practice, a reagent strip finding and microscopy result appear discordant. The planned response is to review sample conditions, method limitations, and procedure before reporting. What supports that decision?",
+      "choices": [
+        "Time and temperature can change specimen suitability.",
+        "Strip reactions and microscopic observations measure different properties.",
+        "An unresolved discrepancy can affect transfusion safety.",
+        "Flags can identify samples that require manual examination."
+      ],
+      "answer": "Strip reactions and microscopic observations measure different properties.",
+      "explanation": "Strip reactions and microscopic observations measure different properties. Review sample conditions, method limitations, and procedure before reporting."
+    },
+    {
+      "topic": "Microscope illumination",
+      "question": "In Medical Laboratory Technician practice, cells appear washed out and poorly defined on a prepared slide. The planned response is to check illumination and focus before interpreting morphology. What supports that decision?",
+      "choices": [
+        "Time and temperature can change specimen suitability.",
+        "Flags can identify samples that require manual examination.",
+        "Strip reactions and microscopic observations measure different properties.",
+        "Optical setup changes contrast and visibility."
+      ],
+      "answer": "Optical setup changes contrast and visibility.",
+      "explanation": "Optical setup changes contrast and visibility. Check illumination and focus before interpreting morphology."
+    },
+    {
+      "topic": "Systematic error",
+      "question": "In Medical Laboratory Technician practice, control values shift together after a reagent lot change. The planned response is to investigate a possible lot-associated shift under the quality procedure. What supports that decision?",
+      "choices": [
+        "A consistent shift can signal systematic bias.",
+        "Precision concerns agreement among repeated measurements.",
+        "Reference intervals can vary by population and analytical method.",
+        "A change may reflect clinical change, identification error, or analytical issues."
+      ],
+      "answer": "A consistent shift can signal systematic bias.",
+      "explanation": "A consistent shift can signal systematic bias. Investigate a possible lot-associated shift under the quality procedure."
+    },
+    {
+      "topic": "Calibration versus control",
+      "question": "In Medical Laboratory Technician practice, the analyzer completes a calibration but the independent control remains unacceptable. Which topic is most directly tested by this case?",
+      "choices": [
+        "Calibration versus control",
+        "Control failure",
+        "Specimen integrity",
+        "Specimen identification"
+      ],
+      "answer": "Calibration versus control",
+      "explanation": "Calibration sets the measurement relationship and control checks performance separately. Troubleshoot before releasing affected results."
+    },
+    {
+      "topic": "Precision",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “Close agreement among repeats alone establishes accuracy.” Which principle corrects that conclusion?",
+      "choices": [
+        "Precision concerns agreement among repeated measurements.",
+        "A single reference interval applies across age groups and analyzers.",
+        "A delta alert proves the latest sample is mislabeled.",
+        "Putting the result in the chart always replaces required direct notification."
+      ],
+      "answer": "Precision concerns agreement among repeated measurements.",
+      "explanation": "Precision concerns agreement among repeated measurements. Describe the result as repeatable under those conditions."
+    },
+    {
+      "topic": "Precision",
+      "question": "In Medical Laboratory Technician practice, replicate control measurements cluster closely together. Which topic is most directly tested by this case?",
+      "choices": [
+        "Critical values",
+        "Delta check",
+        "Reference intervals",
+        "Precision"
+      ],
+      "answer": "Precision",
+      "explanation": "Precision concerns agreement among repeated measurements. Describe the result as repeatable under those conditions."
+    },
+    {
+      "topic": "Microscope illumination",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “Poor contrast demonstrates abnormal cell morphology.” Which principle corrects that conclusion?",
+      "choices": [
+        "Optical setup changes contrast and visibility.",
+        "Acceptable room-temperature duration is identical for all tests.",
+        "Every automated differential flag has a known diagnosis.",
+        "A disagreement means either method should be selected arbitrarily."
+      ],
+      "answer": "Optical setup changes contrast and visibility.",
+      "explanation": "Optical setup changes contrast and visibility. Check illumination and focus before interpreting morphology."
+    },
+    {
+      "topic": "Specimen identification",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “A matching collection time is enough to resolve conflicting identity.” Which principle corrects that conclusion?",
+      "choices": [
+        "The ratio is irrelevant if the analyzer can aspirate the sample.",
+        "A result attached to the wrong person can cause clinical harm.",
+        "Every visibly altered specimen produces invalid results for every assay.",
+        "Patient results can be released because the instrument produced numerical values."
+      ],
+      "answer": "A result attached to the wrong person can cause clinical harm.",
+      "explanation": "A result attached to the wrong person can cause clinical harm. Follow the specimen identification discrepancy procedure before testing."
+    },
+    {
+      "topic": "Microscope illumination",
+      "question": "In Medical Laboratory Technician practice, cells appear washed out and poorly defined on a prepared slide. Which response best addresses the issue?",
+      "choices": [
+        "Verify sample stability and handling requirements for the requested assay.",
+        "Check illumination and focus before interpreting morphology.",
+        "Review sample conditions, method limitations, and procedure before reporting.",
+        "Review the smear using the applicable reflex procedure."
+      ],
+      "answer": "Check illumination and focus before interpreting morphology.",
+      "explanation": "Optical setup changes contrast and visibility. Check illumination and focus before interpreting morphology."
+    },
+    {
+      "topic": "Proficiency testing",
+      "question": "In Medical Laboratory Technician practice, a survey result differs from the acceptable comparison group. The planned response is to investigate the error and document corrective action. What supports that decision?",
+      "choices": [
+        "External assessment helps evaluate performance beyond daily internal checks.",
+        "A leaking container can affect suitability and expose handlers.",
+        "Residual material can affect a subsequent measurement.",
+        "Lot comparisons help detect shifts introduced by changed materials."
+      ],
+      "answer": "External assessment helps evaluate performance beyond daily internal checks.",
+      "explanation": "External assessment helps evaluate performance beyond daily internal checks. Investigate the error and document corrective action."
+    },
+    {
+      "topic": "Corrected report",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “Silently replacing the number is sufficient for a previously released result.” Which principle corrects that conclusion?",
+      "choices": [
+        "Matching product names establish equivalent measurement performance.",
+        "The correction process preserves communication and the reporting record.",
+        "A proficiency error can be dismissed whenever daily controls pass.",
+        "Result order never influences a potential analytical error."
+      ],
+      "answer": "The correction process preserves communication and the reporting record.",
+      "explanation": "The correction process preserves communication and the reporting record. Issue a traceable correction and notify appropriate recipients under policy."
+    },
+    {
+      "topic": "Control failure",
+      "question": "In Medical Laboratory Technician practice, an internal quality control result is outside the acceptable range. The planned response is to hold affected results and investigate under the quality procedure. What supports that decision?",
+      "choices": [
+        "Calibration sets the measurement relationship and control checks performance separately.",
+        "Incorrect blood-to-anticoagulant ratio can alter clot-based results.",
+        "Control failure calls the measurement system's performance into question.",
+        "A result attached to the wrong person can cause clinical harm."
+      ],
+      "answer": "Control failure calls the measurement system's performance into question.",
+      "explanation": "Control failure calls the measurement system's performance into question. Hold affected results and investigate under the quality procedure."
+    },
+    {
+      "topic": "Crossmatch discrepancy",
+      "question": "In Medical Laboratory Technician practice, a compatibility testing result is unexpected before a planned product release. Which response best addresses the issue?",
+      "choices": [
+        "Review sample conditions, method limitations, and procedure before reporting.",
+        "Check illumination and focus before interpreting morphology.",
+        "Hold release and escalate through the transfusion service procedure.",
+        "Review the smear using the applicable reflex procedure."
+      ],
+      "answer": "Hold release and escalate through the transfusion service procedure.",
+      "explanation": "An unresolved discrepancy can affect transfusion safety. Hold release and escalate through the transfusion service procedure."
+    },
+    {
+      "topic": "Crossmatch discrepancy",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: hold release and escalate through the transfusion service procedure?",
+      "choices": [
+        "Cells appear washed out and poorly defined on a prepared slide.",
+        "A reagent strip finding and microscopy result appear discordant.",
+        "An analyzer flags a differential that requires smear review.",
+        "A compatibility testing result is unexpected before a planned product release."
+      ],
+      "answer": "A compatibility testing result is unexpected before a planned product release.",
+      "explanation": "An unresolved discrepancy can affect transfusion safety. Hold release and escalate through the transfusion service procedure."
+    },
+    {
+      "topic": "Crossmatch discrepancy",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “An earlier compatible unit guarantees current compatibility.” Which principle corrects that conclusion?",
+      "choices": [
+        "An unresolved discrepancy can affect transfusion safety.",
+        "Every automated differential flag has a known diagnosis.",
+        "Poor contrast demonstrates abnormal cell morphology.",
+        "A disagreement means either method should be selected arbitrarily."
+      ],
+      "answer": "An unresolved discrepancy can affect transfusion safety.",
+      "explanation": "An unresolved discrepancy can affect transfusion safety. Hold release and escalate through the transfusion service procedure."
+    },
+    {
+      "topic": "Systematic error",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: investigate a possible lot-associated shift under the quality procedure?",
+      "choices": [
+        "Replicate control measurements cluster closely together.",
+        "A report uses an interval for an age group different from the patient.",
+        "A result differs unexpectedly from a recent result for the same patient.",
+        "Control values shift together after a reagent lot change."
+      ],
+      "answer": "Control values shift together after a reagent lot change.",
+      "explanation": "A consistent shift can signal systematic bias. Investigate a possible lot-associated shift under the quality procedure."
+    },
+    {
+      "topic": "Calibration versus control",
+      "question": "In Medical Laboratory Technician practice, the analyzer completes a calibration but the independent control remains unacceptable. The planned response is to troubleshoot before releasing affected results. What supports that decision?",
+      "choices": [
+        "Calibration sets the measurement relationship and control checks performance separately.",
+        "A result attached to the wrong person can cause clinical harm.",
+        "Control failure calls the measurement system's performance into question.",
+        "Specimen interference can affect some analytes differently from others."
+      ],
+      "answer": "Calibration sets the measurement relationship and control checks performance separately.",
+      "explanation": "Calibration sets the measurement relationship and control checks performance separately. Troubleshoot before releasing affected results."
+    },
+    {
+      "topic": "Coagulation sample handling",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: review the assay's fill and rejection criteria?",
+      "choices": [
+        "The tube label and requisition have conflicting identifiers.",
+        "An internal quality control result is outside the acceptable range.",
+        "A visible alteration is noted in a sample for an assay susceptible to interference.",
+        "A coagulation tube is markedly underfilled."
+      ],
+      "answer": "A coagulation tube is markedly underfilled.",
+      "explanation": "Incorrect blood-to-anticoagulant ratio can alter clot-based results. Review the assay's fill and rejection criteria."
+    },
+    {
+      "topic": "Specimen transport",
+      "question": "In Medical Laboratory Technician practice, a sample arrives with signs of leakage. The planned response is to apply the specimen safety and acceptance procedures. What supports that decision?",
+      "choices": [
+        "A leaking container can affect suitability and expose handlers.",
+        "Lot comparisons help detect shifts introduced by changed materials.",
+        "External assessment helps evaluate performance beyond daily internal checks.",
+        "Residual material can affect a subsequent measurement."
+      ],
+      "answer": "A leaking container can affect suitability and expose handlers.",
+      "explanation": "A leaking container can affect suitability and expose handlers. Apply the specimen safety and acceptance procedures."
+    },
+    {
+      "topic": "Crossmatch discrepancy",
+      "question": "In Medical Laboratory Technician practice, a compatibility testing result is unexpected before a planned product release. Which topic is most directly tested by this case?",
+      "choices": [
+        "Urinalysis correlation",
+        "Crossmatch discrepancy",
+        "Microscope illumination",
+        "Cell morphology"
+      ],
+      "answer": "Crossmatch discrepancy",
+      "explanation": "An unresolved discrepancy can affect transfusion safety. Hold release and escalate through the transfusion service procedure."
+    },
+    {
+      "topic": "Delta check",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “A delta alert proves the latest sample is mislabeled.” Which principle corrects that conclusion?",
+      "choices": [
+        "Close agreement among repeats alone establishes accuracy.",
+        "A single reference interval applies across age groups and analyzers.",
+        "Putting the result in the chart always replaces required direct notification.",
+        "A change may reflect clinical change, identification error, or analytical issues."
+      ],
+      "answer": "A change may reflect clinical change, identification error, or analytical issues.",
+      "explanation": "A change may reflect clinical change, identification error, or analytical issues. Investigate the difference under the delta-check policy."
+    },
+    {
+      "topic": "Control failure",
+      "question": "In Medical Laboratory Technician practice, an internal quality control result is outside the acceptable range. Which response best addresses the issue?",
+      "choices": [
+        "Hold affected results and investigate under the quality procedure.",
+        "Follow the specimen identification discrepancy procedure before testing.",
+        "Review the assay's fill and rejection criteria.",
+        "Troubleshoot before releasing affected results."
+      ],
+      "answer": "Hold affected results and investigate under the quality procedure.",
+      "explanation": "Control failure calls the measurement system's performance into question. Hold affected results and investigate under the quality procedure."
+    },
+    {
+      "topic": "Specimen identification",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: follow the specimen identification discrepancy procedure before testing?",
+      "choices": [
+        "An internal quality control result is outside the acceptable range.",
+        "A coagulation tube is markedly underfilled.",
+        "The tube label and requisition have conflicting identifiers.",
+        "A visible alteration is noted in a sample for an assay susceptible to interference."
+      ],
+      "answer": "The tube label and requisition have conflicting identifiers.",
+      "explanation": "A result attached to the wrong person can cause clinical harm. Follow the specimen identification discrepancy procedure before testing."
+    },
+    {
+      "topic": "Specimen integrity",
+      "question": "In Medical Laboratory Technician practice, a visible alteration is noted in a sample for an assay susceptible to interference. Which topic is most directly tested by this case?",
+      "choices": [
+        "Control failure",
+        "Specimen integrity",
+        "Calibration versus control",
+        "Coagulation sample handling"
+      ],
+      "answer": "Specimen integrity",
+      "explanation": "Specimen interference can affect some analytes differently from others. Check the assay-specific interference and acceptance criteria."
+    },
+    {
+      "topic": "Specimen transport",
+      "question": "In Medical Laboratory Technician practice, a sample arrives with signs of leakage. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen transport",
+        "Proficiency testing",
+        "Lot verification",
+        "Carryover"
+      ],
+      "answer": "Specimen transport",
+      "explanation": "A leaking container can affect suitability and expose handlers. Apply the specimen safety and acceptance procedures."
+    },
+    {
+      "topic": "Urinalysis correlation",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “A disagreement means either method should be selected arbitrarily.” Which principle corrects that conclusion?",
+      "choices": [
+        "An earlier compatible unit guarantees current compatibility.",
+        "Acceptable room-temperature duration is identical for all tests.",
+        "Strip reactions and microscopic observations measure different properties.",
+        "Every automated differential flag has a known diagnosis."
+      ],
+      "answer": "Strip reactions and microscopic observations measure different properties.",
+      "explanation": "Strip reactions and microscopic observations measure different properties. Review sample conditions, method limitations, and procedure before reporting."
+    },
+    {
+      "topic": "Systematic error",
+      "question": "A learner reviewing Medical Laboratory Technician practice concludes, “A consistent shift indicates random error exclusively.” Which principle corrects that conclusion?",
+      "choices": [
+        "A single reference interval applies across age groups and analyzers.",
+        "A consistent shift can signal systematic bias.",
+        "Close agreement among repeats alone establishes accuracy.",
+        "A delta alert proves the latest sample is mislabeled."
+      ],
+      "answer": "A consistent shift can signal systematic bias.",
+      "explanation": "A consistent shift can signal systematic bias. Investigate a possible lot-associated shift under the quality procedure."
+    },
+    {
+      "topic": "Corrected report",
+      "question": "Which observation most directly supports this follow-up in Medical Laboratory Technician practice: issue a traceable correction and notify appropriate recipients under policy?",
+      "choices": [
+        "A survey result differs from the acceptable comparison group.",
+        "A low-concentration sample follows a very high result and is unexpectedly elevated.",
+        "A released result is later found to need correction.",
+        "A replacement reagent lot is scheduled for patient use."
+      ],
+      "answer": "A released result is later found to need correction.",
+      "explanation": "The correction process preserves communication and the reporting record. Issue a traceable correction and notify appropriate recipients under policy."
+    },
+    {
+      "topic": "Systematic error",
+      "question": "In Medical Laboratory Technician practice, control values shift together after a reagent lot change. Which topic is most directly tested by this case?",
+      "choices": [
+        "Precision",
+        "Delta check",
+        "Reference intervals",
+        "Systematic error"
+      ],
+      "answer": "Systematic error",
+      "explanation": "A consistent shift can signal systematic bias. Investigate a possible lot-associated shift under the quality procedure."
+    }
+  ],
+  "source_checked": "2026-11-30"
+}

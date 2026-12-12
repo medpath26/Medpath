@@ -1,0 +1,1216 @@
+{
+  "pathway": "Diagnostic Medical Sonographer",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.ardms.org/wp-content/uploads/pdf/SPI-Examination-Content-Outline.pdf"
+  ],
+  "questions": [
+    {
+      "topic": "Frame rate",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Frame rate is independent of how much data each frame collects.” Which principle corrects that conclusion?",
+      "choices": [
+        "More lines and focal zones take time to acquire.",
+        "Increasing the filter can never remove real flow information.",
+        "Angle correction should always be perpendicular to flow.",
+        "One image is always sufficient to characterize an uncertain finding."
+      ],
+      "answer": "More lines and focal zones take time to acquire.",
+      "explanation": "More lines and focal zones take time to acquire. Optimize sector width and focal settings for the task."
+    },
+    {
+      "topic": "Sample gate placement",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: position the gate to sample the intended region?",
+      "choices": [
+        "The velocity cursor points across the vessel instead of along its flow direction.",
+        "The spectral gate straddles two regions with distinct velocities.",
+        "A low-velocity component disappears after wall filtering is increased.",
+        "A wide sector with many focus settings updates too slowly for a moving target."
+      ],
+      "answer": "The spectral gate straddles two regions with distinct velocities.",
+      "explanation": "The gate selects which moving scatterers contribute to the spectrum. Position the gate to sample the intended region."
+    },
+    {
+      "topic": "Acoustic shadowing",
+      "question": "In Diagnostic Medical Sonographer practice, a strong reflector produces reduced echoes behind it. The planned response is to interpret the posterior dark region in light of the overlying structure. What supports that decision?",
+      "choices": [
+        "Attenuation increases with depth and can be compensated selectively.",
+        "Higher frequencies generally improve detail at the expense of penetration.",
+        "Lateral beam width varies with depth and focus.",
+        "Reflection or attenuation can reduce sound reaching tissues beyond a structure."
+      ],
+      "answer": "Reflection or attenuation can reduce sound reaching tissues beyond a structure.",
+      "explanation": "Reflection or attenuation can reduce sound reaching tissues beyond a structure. Interpret the posterior dark region in light of the overlying structure."
+    },
+    {
+      "topic": "Color Doppler scale",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: assess for aliasing and adjust scale if appropriate?",
+      "choices": [
+        "A high-velocity color display wraps at the configured scale.",
+        "A tendon darkens when the probe angle changes and brightens when corrected.",
+        "Color speckle extends into expected stationary tissue.",
+        "A series of evenly spaced repeated echoes appears beneath a bright interface."
+      ],
+      "answer": "A high-velocity color display wraps at the configured scale.",
+      "explanation": "Displayed frequency shifts can exceed the unaliased sampling range. Assess for aliasing and adjust scale if appropriate."
+    },
+    {
+      "topic": "Acoustic output",
+      "question": "In Diagnostic Medical Sonographer practice, additional scanning time is proposed without an imaging need. The planned response is to keep exposure proportionate to the diagnostic information needed. What supports that decision?",
+      "choices": [
+        "Required processing depends on contact type and device compatibility.",
+        "Prudent use weighs exam needs against output and exposure time.",
+        "Caliper placement affects the measured dimension.",
+        "Wrong-side labels can misdirect interpretation and follow-up."
+      ],
+      "answer": "Prudent use weighs exam needs against output and exposure time.",
+      "explanation": "Prudent use weighs exam needs against output and exposure time. Keep exposure proportionate to the diagnostic information needed."
+    },
+    {
+      "topic": "Orthogonal views",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: seek orthogonal images and correlate the finding?",
+      "choices": [
+        "A wide sector with many focus settings updates too slowly for a moving target.",
+        "A low-velocity component disappears after wall filtering is increased.",
+        "The spectral gate straddles two regions with distinct velocities.",
+        "A finding is visible in a single plane and uncertain in the other."
+      ],
+      "answer": "A finding is visible in a single plane and uncertain in the other.",
+      "explanation": "Multiple views help distinguish anatomy from a plane-specific effect. Seek orthogonal images and correlate the finding."
+    },
+    {
+      "topic": "Anisotropy",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Angle-dependent darkening proves a tear.” Which principle corrects that conclusion?",
+      "choices": [
+        "Specular reflection from tendon fibers is angle dependent.",
+        "Any color outside a lumen represents vessel extension.",
+        "Each parallel line necessarily represents a separate anatomical boundary.",
+        "Distal brightening proves a second solid structure."
+      ],
+      "answer": "Specular reflection from tendon fibers is angle dependent.",
+      "explanation": "Specular reflection from tendon fibers is angle dependent. Reassess the structure with beam alignment corrected."
+    },
+    {
+      "topic": "Measurement calipers",
+      "question": "In Diagnostic Medical Sonographer practice, measurements differ because the caliper edge convention changed. Which response best addresses the issue?",
+      "choices": [
+        "Check the procedure appropriate to its use and device instructions.",
+        "Reposition the equipment and patient where feasible.",
+        "Resolve the discrepancy using the documentation procedure.",
+        "Use the exam-specific measurement convention consistently."
+      ],
+      "answer": "Use the exam-specific measurement convention consistently.",
+      "explanation": "Caliper placement affects the measured dimension. Use the exam-specific measurement convention consistently."
+    },
+    {
+      "topic": "Frame rate",
+      "question": "In Diagnostic Medical Sonographer practice, a wide sector with many focus settings updates too slowly for a moving target. The planned response is to optimize sector width and focal settings for the task. What supports that decision?",
+      "choices": [
+        "Multiple views help distinguish anatomy from a plane-specific effect.",
+        "The estimated velocity depends on the beam-flow angle.",
+        "Higher filtering can suppress genuine low-frequency shifts.",
+        "More lines and focal zones take time to acquire."
+      ],
+      "answer": "More lines and focal zones take time to acquire.",
+      "explanation": "More lines and focal zones take time to acquire. Optimize sector width and focal settings for the task."
+    },
+    {
+      "topic": "Anisotropy",
+      "question": "In Diagnostic Medical Sonographer practice, a tendon darkens when the probe angle changes and brightens when corrected. Which topic is most directly tested by this case?",
+      "choices": [
+        "Posterior enhancement",
+        "Color gain",
+        "Reverberation",
+        "Anisotropy"
+      ],
+      "answer": "Anisotropy",
+      "explanation": "Specular reflection from tendon fibers is angle dependent. Reassess the structure with beam alignment corrected."
+    },
+    {
+      "topic": "Transducer frequency",
+      "question": "In Diagnostic Medical Sonographer practice, a deeper structure is poorly visible with the current high-frequency probe. The planned response is to consider a lower frequency suitable for the required depth. What supports that decision?",
+      "choices": [
+        "Higher frequencies generally improve detail at the expense of penetration.",
+        "Excess depth reduces the target's useful display size.",
+        "Attenuation increases with depth and can be compensated selectively.",
+        "Lateral beam width varies with depth and focus."
+      ],
+      "answer": "Higher frequencies generally improve detail at the expense of penetration.",
+      "explanation": "Higher frequencies generally improve detail at the expense of penetration. Consider a lower frequency suitable for the required depth."
+    },
+    {
+      "topic": "Focal zone",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Focus should always be placed at the deepest displayed point.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every dark posterior region is a fluid collection.",
+        "Displayed depth cannot be changed without moving the patient.",
+        "Lateral beam width varies with depth and focus.",
+        "Only overall gain can change the displayed brightness."
+      ],
+      "answer": "Lateral beam width varies with depth and focus.",
+      "explanation": "Lateral beam width varies with depth and focus. Position the focal zone near the area of interest."
+    },
+    {
+      "topic": "Frame rate",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: optimize sector width and focal settings for the task?",
+      "choices": [
+        "A wide sector with many focus settings updates too slowly for a moving target.",
+        "A finding is visible in a single plane and uncertain in the other.",
+        "A low-velocity component disappears after wall filtering is increased.",
+        "The velocity cursor points across the vessel instead of along its flow direction."
+      ],
+      "answer": "A wide sector with many focus settings updates too slowly for a moving target.",
+      "explanation": "More lines and focal zones take time to acquire. Optimize sector width and focal settings for the task."
+    },
+    {
+      "topic": "Depth setting",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: adjust displayed depth to fit the intended structures?",
+      "choices": [
+        "The target occupies a small portion near the top of a deep image.",
+        "A deeper structure is poorly visible with the current high-frequency probe.",
+        "A strong reflector produces reduced echoes behind it.",
+        "Detail matters most at a specific depth on a B-mode image."
+      ],
+      "answer": "The target occupies a small portion near the top of a deep image.",
+      "explanation": "Excess depth reduces the target's useful display size. Adjust displayed depth to fit the intended structures."
+    },
+    {
+      "topic": "Transducer frequency",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Higher frequency always gives better penetration.” Which principle corrects that conclusion?",
+      "choices": [
+        "Focus should always be placed at the deepest displayed point.",
+        "Only overall gain can change the displayed brightness.",
+        "Displayed depth cannot be changed without moving the patient.",
+        "Higher frequencies generally improve detail at the expense of penetration."
+      ],
+      "answer": "Higher frequencies generally improve detail at the expense of penetration.",
+      "explanation": "Higher frequencies generally improve detail at the expense of penetration. Consider a lower frequency suitable for the required depth."
+    },
+    {
+      "topic": "Orthogonal views",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “One image is always sufficient to characterize an uncertain finding.” Which principle corrects that conclusion?",
+      "choices": [
+        "Frame rate is independent of how much data each frame collects.",
+        "Gate placement changes only the color of the display.",
+        "Increasing the filter can never remove real flow information.",
+        "Multiple views help distinguish anatomy from a plane-specific effect."
+      ],
+      "answer": "Multiple views help distinguish anatomy from a plane-specific effect.",
+      "explanation": "Multiple views help distinguish anatomy from a plane-specific effect. Seek orthogonal images and correlate the finding."
+    },
+    {
+      "topic": "Color gain",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: reduce gain to an appropriate level and reassess?",
+      "choices": [
+        "A high-velocity color display wraps at the configured scale.",
+        "Echoes distal to a low-attenuation structure appear brighter than adjacent tissue.",
+        "A series of evenly spaced repeated echoes appears beneath a bright interface.",
+        "Color speckle extends into expected stationary tissue."
+      ],
+      "answer": "Color speckle extends into expected stationary tissue.",
+      "explanation": "Excess color gain can display noise outside the flow region. Reduce gain to an appropriate level and reassess."
+    },
+    {
+      "topic": "Measurement calipers",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Edge selection does not affect measurements.” Which principle corrects that conclusion?",
+      "choices": [
+        "More grip force corrects prolonged shoulder reach.",
+        "A laterality discrepancy can be left for the reader to infer.",
+        "A disposable cover always eliminates probe reprocessing.",
+        "Caliper placement affects the measured dimension."
+      ],
+      "answer": "Caliper placement affects the measured dimension.",
+      "explanation": "Caliper placement affects the measured dimension. Use the exam-specific measurement convention consistently."
+    },
+    {
+      "topic": "Sample gate placement",
+      "question": "In Diagnostic Medical Sonographer practice, the spectral gate straddles two regions with distinct velocities. The planned response is to position the gate to sample the intended region. What supports that decision?",
+      "choices": [
+        "Higher filtering can suppress genuine low-frequency shifts.",
+        "The estimated velocity depends on the beam-flow angle.",
+        "More lines and focal zones take time to acquire.",
+        "The gate selects which moving scatterers contribute to the spectrum."
+      ],
+      "answer": "The gate selects which moving scatterers contribute to the spectrum.",
+      "explanation": "The gate selects which moving scatterers contribute to the spectrum. Position the gate to sample the intended region."
+    },
+    {
+      "topic": "Transducer frequency",
+      "question": "In Diagnostic Medical Sonographer practice, a deeper structure is poorly visible with the current high-frequency probe. Which response best addresses the issue?",
+      "choices": [
+        "Consider a lower frequency suitable for the required depth.",
+        "Adjust displayed depth to fit the intended structures.",
+        "Position the focal zone near the area of interest.",
+        "Adjust depth-specific gain while preserving relevant anatomy."
+      ],
+      "answer": "Consider a lower frequency suitable for the required depth.",
+      "explanation": "Higher frequencies generally improve detail at the expense of penetration. Consider a lower frequency suitable for the required depth."
+    },
+    {
+      "topic": "Frame rate",
+      "question": "In Diagnostic Medical Sonographer practice, a wide sector with many focus settings updates too slowly for a moving target. Which topic is most directly tested by this case?",
+      "choices": [
+        "Spectral angle correction",
+        "Frame rate",
+        "Wall filter",
+        "Orthogonal views"
+      ],
+      "answer": "Frame rate",
+      "explanation": "More lines and focal zones take time to acquire. Optimize sector width and focal settings for the task."
+    },
+    {
+      "topic": "Color gain",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Any color outside a lumen represents vessel extension.” Which principle corrects that conclusion?",
+      "choices": [
+        "Each parallel line necessarily represents a separate anatomical boundary.",
+        "Distal brightening proves a second solid structure.",
+        "Excess color gain can display noise outside the flow region.",
+        "Color reversal always proves actual reverse flow."
+      ],
+      "answer": "Excess color gain can display noise outside the flow region.",
+      "explanation": "Excess color gain can display noise outside the flow region. Reduce gain to an appropriate level and reassess."
+    },
+    {
+      "topic": "Ergonomic setup",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: reposition the equipment and patient where feasible?",
+      "choices": [
+        "A long scan requires sustained reaching across the patient.",
+        "An examination is complete and a probe requires facility-approved reprocessing.",
+        "Measurements differ because the caliper edge convention changed.",
+        "An archived image and worksheet disagree about the side scanned."
+      ],
+      "answer": "A long scan requires sustained reaching across the patient.",
+      "explanation": "Reducing sustained reach can reduce musculoskeletal load. Reposition the equipment and patient where feasible."
+    },
+    {
+      "topic": "Acoustic output",
+      "question": "In Diagnostic Medical Sonographer practice, additional scanning time is proposed without an imaging need. Which response best addresses the issue?",
+      "choices": [
+        "Resolve the discrepancy using the documentation procedure.",
+        "Keep exposure proportionate to the diagnostic information needed.",
+        "Use the exam-specific measurement convention consistently.",
+        "Check the procedure appropriate to its use and device instructions."
+      ],
+      "answer": "Keep exposure proportionate to the diagnostic information needed.",
+      "explanation": "Prudent use weighs exam needs against output and exposure time. Keep exposure proportionate to the diagnostic information needed."
+    },
+    {
+      "topic": "Anisotropy",
+      "question": "In Diagnostic Medical Sonographer practice, a tendon darkens when the probe angle changes and brightens when corrected. The planned response is to reassess the structure with beam alignment corrected. What supports that decision?",
+      "choices": [
+        "Multiple round trips can display echoes at apparent deeper locations.",
+        "Excess color gain can display noise outside the flow region.",
+        "Less attenuation can leave more sound to return from distal structures.",
+        "Specular reflection from tendon fibers is angle dependent."
+      ],
+      "answer": "Specular reflection from tendon fibers is angle dependent.",
+      "explanation": "Specular reflection from tendon fibers is angle dependent. Reassess the structure with beam alignment corrected."
+    },
+    {
+      "topic": "Posterior enhancement",
+      "question": "In Diagnostic Medical Sonographer practice, echoes distal to a low-attenuation structure appear brighter than adjacent tissue. The planned response is to recognize through-transmission as a possible explanation. What supports that decision?",
+      "choices": [
+        "Specular reflection from tendon fibers is angle dependent.",
+        "Excess color gain can display noise outside the flow region.",
+        "Less attenuation can leave more sound to return from distal structures.",
+        "Displayed frequency shifts can exceed the unaliased sampling range."
+      ],
+      "answer": "Less attenuation can leave more sound to return from distal structures.",
+      "explanation": "Less attenuation can leave more sound to return from distal structures. Recognize through-transmission as a possible explanation."
+    },
+    {
+      "topic": "Transducer processing",
+      "question": "In Diagnostic Medical Sonographer practice, an examination is complete and a probe requires facility-approved reprocessing. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transducer processing",
+        "Measurement calipers",
+        "Acoustic output",
+        "Laterality markers"
+      ],
+      "answer": "Transducer processing",
+      "explanation": "Required processing depends on contact type and device compatibility. Check the procedure appropriate to its use and device instructions."
+    },
+    {
+      "topic": "Posterior enhancement",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Distal brightening proves a second solid structure.” Which principle corrects that conclusion?",
+      "choices": [
+        "Less attenuation can leave more sound to return from distal structures.",
+        "Any color outside a lumen represents vessel extension.",
+        "Angle-dependent darkening proves a tear.",
+        "Color reversal always proves actual reverse flow."
+      ],
+      "answer": "Less attenuation can leave more sound to return from distal structures.",
+      "explanation": "Less attenuation can leave more sound to return from distal structures. Recognize through-transmission as a possible explanation."
+    },
+    {
+      "topic": "Measurement calipers",
+      "question": "In Diagnostic Medical Sonographer practice, measurements differ because the caliper edge convention changed. The planned response is to use the exam-specific measurement convention consistently. What supports that decision?",
+      "choices": [
+        "Caliper placement affects the measured dimension.",
+        "Reducing sustained reach can reduce musculoskeletal load.",
+        "Wrong-side labels can misdirect interpretation and follow-up.",
+        "Required processing depends on contact type and device compatibility."
+      ],
+      "answer": "Caliper placement affects the measured dimension.",
+      "explanation": "Caliper placement affects the measured dimension. Use the exam-specific measurement convention consistently."
+    },
+    {
+      "topic": "Depth setting",
+      "question": "In Diagnostic Medical Sonographer practice, the target occupies a small portion near the top of a deep image. The planned response is to adjust displayed depth to fit the intended structures. What supports that decision?",
+      "choices": [
+        "Lateral beam width varies with depth and focus.",
+        "Reflection or attenuation can reduce sound reaching tissues beyond a structure.",
+        "Higher frequencies generally improve detail at the expense of penetration.",
+        "Excess depth reduces the target's useful display size."
+      ],
+      "answer": "Excess depth reduces the target's useful display size.",
+      "explanation": "Excess depth reduces the target's useful display size. Adjust displayed depth to fit the intended structures."
+    },
+    {
+      "topic": "Spectral angle correction",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Angle correction should always be perpendicular to flow.” Which principle corrects that conclusion?",
+      "choices": [
+        "Gate placement changes only the color of the display.",
+        "Frame rate is independent of how much data each frame collects.",
+        "Increasing the filter can never remove real flow information.",
+        "The estimated velocity depends on the beam-flow angle."
+      ],
+      "answer": "The estimated velocity depends on the beam-flow angle.",
+      "explanation": "The estimated velocity depends on the beam-flow angle. Align the correction with the documented flow direction."
+    },
+    {
+      "topic": "Ergonomic setup",
+      "question": "In Diagnostic Medical Sonographer practice, a long scan requires sustained reaching across the patient. Which topic is most directly tested by this case?",
+      "choices": [
+        "Laterality markers",
+        "Ergonomic setup",
+        "Measurement calipers",
+        "Transducer processing"
+      ],
+      "answer": "Ergonomic setup",
+      "explanation": "Reducing sustained reach can reduce musculoskeletal load. Reposition the equipment and patient where feasible."
+    },
+    {
+      "topic": "Spectral angle correction",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: align the correction with the documented flow direction?",
+      "choices": [
+        "A low-velocity component disappears after wall filtering is increased.",
+        "A wide sector with many focus settings updates too slowly for a moving target.",
+        "The spectral gate straddles two regions with distinct velocities.",
+        "The velocity cursor points across the vessel instead of along its flow direction."
+      ],
+      "answer": "The velocity cursor points across the vessel instead of along its flow direction.",
+      "explanation": "The estimated velocity depends on the beam-flow angle. Align the correction with the documented flow direction."
+    },
+    {
+      "topic": "Transducer processing",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “A disposable cover always eliminates probe reprocessing.” Which principle corrects that conclusion?",
+      "choices": [
+        "More scanning time is automatically better if no new information is expected.",
+        "Required processing depends on contact type and device compatibility.",
+        "Edge selection does not affect measurements.",
+        "A laterality discrepancy can be left for the reader to infer."
+      ],
+      "answer": "Required processing depends on contact type and device compatibility.",
+      "explanation": "Required processing depends on contact type and device compatibility. Check the procedure appropriate to its use and device instructions."
+    },
+    {
+      "topic": "Posterior enhancement",
+      "question": "In Diagnostic Medical Sonographer practice, echoes distal to a low-attenuation structure appear brighter than adjacent tissue. Which response best addresses the issue?",
+      "choices": [
+        "Assess for aliasing and adjust scale if appropriate.",
+        "Reduce gain to an appropriate level and reassess.",
+        "Recognize through-transmission as a possible explanation.",
+        "Reassess the structure with beam alignment corrected."
+      ],
+      "answer": "Recognize through-transmission as a possible explanation.",
+      "explanation": "Less attenuation can leave more sound to return from distal structures. Recognize through-transmission as a possible explanation."
+    },
+    {
+      "topic": "Ergonomic setup",
+      "question": "In Diagnostic Medical Sonographer practice, a long scan requires sustained reaching across the patient. The planned response is to reposition the equipment and patient where feasible. What supports that decision?",
+      "choices": [
+        "Wrong-side labels can misdirect interpretation and follow-up.",
+        "Reducing sustained reach can reduce musculoskeletal load.",
+        "Caliper placement affects the measured dimension.",
+        "Required processing depends on contact type and device compatibility."
+      ],
+      "answer": "Reducing sustained reach can reduce musculoskeletal load.",
+      "explanation": "Reducing sustained reach can reduce musculoskeletal load. Reposition the equipment and patient where feasible."
+    },
+    {
+      "topic": "Transducer processing",
+      "question": "In Diagnostic Medical Sonographer practice, an examination is complete and a probe requires facility-approved reprocessing. The planned response is to check the procedure appropriate to its use and device instructions. What supports that decision?",
+      "choices": [
+        "Wrong-side labels can misdirect interpretation and follow-up.",
+        "Prudent use weighs exam needs against output and exposure time.",
+        "Caliper placement affects the measured dimension.",
+        "Required processing depends on contact type and device compatibility."
+      ],
+      "answer": "Required processing depends on contact type and device compatibility.",
+      "explanation": "Required processing depends on contact type and device compatibility. Check the procedure appropriate to its use and device instructions."
+    },
+    {
+      "topic": "Depth setting",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Displayed depth cannot be changed without moving the patient.” Which principle corrects that conclusion?",
+      "choices": [
+        "Focus should always be placed at the deepest displayed point.",
+        "Excess depth reduces the target's useful display size.",
+        "Every dark posterior region is a fluid collection.",
+        "Higher frequency always gives better penetration."
+      ],
+      "answer": "Excess depth reduces the target's useful display size.",
+      "explanation": "Excess depth reduces the target's useful display size. Adjust displayed depth to fit the intended structures."
+    },
+    {
+      "topic": "Color Doppler scale",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Color reversal always proves actual reverse flow.” Which principle corrects that conclusion?",
+      "choices": [
+        "Each parallel line necessarily represents a separate anatomical boundary.",
+        "Angle-dependent darkening proves a tear.",
+        "Displayed frequency shifts can exceed the unaliased sampling range.",
+        "Any color outside a lumen represents vessel extension."
+      ],
+      "answer": "Displayed frequency shifts can exceed the unaliased sampling range.",
+      "explanation": "Displayed frequency shifts can exceed the unaliased sampling range. Assess for aliasing and adjust scale if appropriate."
+    },
+    {
+      "topic": "Acoustic output",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: keep exposure proportionate to the diagnostic information needed?",
+      "choices": [
+        "An archived image and worksheet disagree about the side scanned.",
+        "Additional scanning time is proposed without an imaging need.",
+        "Measurements differ because the caliper edge convention changed.",
+        "An examination is complete and a probe requires facility-approved reprocessing."
+      ],
+      "answer": "Additional scanning time is proposed without an imaging need.",
+      "explanation": "Prudent use weighs exam needs against output and exposure time. Keep exposure proportionate to the diagnostic information needed."
+    },
+    {
+      "topic": "Acoustic shadowing",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Every dark posterior region is a fluid collection.” Which principle corrects that conclusion?",
+      "choices": [
+        "Focus should always be placed at the deepest displayed point.",
+        "Only overall gain can change the displayed brightness.",
+        "Reflection or attenuation can reduce sound reaching tissues beyond a structure.",
+        "Higher frequency always gives better penetration."
+      ],
+      "answer": "Reflection or attenuation can reduce sound reaching tissues beyond a structure.",
+      "explanation": "Reflection or attenuation can reduce sound reaching tissues beyond a structure. Interpret the posterior dark region in light of the overlying structure."
+    },
+    {
+      "topic": "Wall filter",
+      "question": "In Diagnostic Medical Sonographer practice, a low-velocity component disappears after wall filtering is increased. Which topic is most directly tested by this case?",
+      "choices": [
+        "Wall filter",
+        "Spectral angle correction",
+        "Orthogonal views",
+        "Sample gate placement"
+      ],
+      "answer": "Wall filter",
+      "explanation": "Higher filtering can suppress genuine low-frequency shifts. Reconsider filter settings and verify the low-flow assessment."
+    },
+    {
+      "topic": "Time gain compensation",
+      "question": "In Diagnostic Medical Sonographer practice, deeper echoes are uniformly dim while near-field detail looks appropriate. Which topic is most directly tested by this case?",
+      "choices": [
+        "Depth setting",
+        "Focal zone",
+        "Acoustic shadowing",
+        "Time gain compensation"
+      ],
+      "answer": "Time gain compensation",
+      "explanation": "Attenuation increases with depth and can be compensated selectively. Adjust depth-specific gain while preserving relevant anatomy."
+    },
+    {
+      "topic": "Color gain",
+      "question": "In Diagnostic Medical Sonographer practice, color speckle extends into expected stationary tissue. The planned response is to reduce gain to an appropriate level and reassess. What supports that decision?",
+      "choices": [
+        "Displayed frequency shifts can exceed the unaliased sampling range.",
+        "Multiple round trips can display echoes at apparent deeper locations.",
+        "Excess color gain can display noise outside the flow region.",
+        "Less attenuation can leave more sound to return from distal structures."
+      ],
+      "answer": "Excess color gain can display noise outside the flow region.",
+      "explanation": "Excess color gain can display noise outside the flow region. Reduce gain to an appropriate level and reassess."
+    },
+    {
+      "topic": "Acoustic output",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “More scanning time is automatically better if no new information is expected.” Which principle corrects that conclusion?",
+      "choices": [
+        "A disposable cover always eliminates probe reprocessing.",
+        "Edge selection does not affect measurements.",
+        "Prudent use weighs exam needs against output and exposure time.",
+        "A laterality discrepancy can be left for the reader to infer."
+      ],
+      "answer": "Prudent use weighs exam needs against output and exposure time.",
+      "explanation": "Prudent use weighs exam needs against output and exposure time. Keep exposure proportionate to the diagnostic information needed."
+    },
+    {
+      "topic": "Laterality markers",
+      "question": "In Diagnostic Medical Sonographer practice, an archived image and worksheet disagree about the side scanned. The planned response is to resolve the discrepancy using the documentation procedure. What supports that decision?",
+      "choices": [
+        "Required processing depends on contact type and device compatibility.",
+        "Reducing sustained reach can reduce musculoskeletal load.",
+        "Caliper placement affects the measured dimension.",
+        "Wrong-side labels can misdirect interpretation and follow-up."
+      ],
+      "answer": "Wrong-side labels can misdirect interpretation and follow-up.",
+      "explanation": "Wrong-side labels can misdirect interpretation and follow-up. Resolve the discrepancy using the documentation procedure."
+    },
+    {
+      "topic": "Spectral angle correction",
+      "question": "In Diagnostic Medical Sonographer practice, the velocity cursor points across the vessel instead of along its flow direction. The planned response is to align the correction with the documented flow direction. What supports that decision?",
+      "choices": [
+        "The gate selects which moving scatterers contribute to the spectrum.",
+        "Higher filtering can suppress genuine low-frequency shifts.",
+        "The estimated velocity depends on the beam-flow angle.",
+        "More lines and focal zones take time to acquire."
+      ],
+      "answer": "The estimated velocity depends on the beam-flow angle.",
+      "explanation": "The estimated velocity depends on the beam-flow angle. Align the correction with the documented flow direction."
+    },
+    {
+      "topic": "Transducer processing",
+      "question": "In Diagnostic Medical Sonographer practice, an examination is complete and a probe requires facility-approved reprocessing. Which response best addresses the issue?",
+      "choices": [
+        "Keep exposure proportionate to the diagnostic information needed.",
+        "Check the procedure appropriate to its use and device instructions.",
+        "Resolve the discrepancy using the documentation procedure.",
+        "Use the exam-specific measurement convention consistently."
+      ],
+      "answer": "Check the procedure appropriate to its use and device instructions.",
+      "explanation": "Required processing depends on contact type and device compatibility. Check the procedure appropriate to its use and device instructions."
+    },
+    {
+      "topic": "Transducer processing",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: check the procedure appropriate to its use and device instructions?",
+      "choices": [
+        "Additional scanning time is proposed without an imaging need.",
+        "Measurements differ because the caliper edge convention changed.",
+        "An examination is complete and a probe requires facility-approved reprocessing.",
+        "An archived image and worksheet disagree about the side scanned."
+      ],
+      "answer": "An examination is complete and a probe requires facility-approved reprocessing.",
+      "explanation": "Required processing depends on contact type and device compatibility. Check the procedure appropriate to its use and device instructions."
+    },
+    {
+      "topic": "Ergonomic setup",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “More grip force corrects prolonged shoulder reach.” Which principle corrects that conclusion?",
+      "choices": [
+        "Edge selection does not affect measurements.",
+        "Reducing sustained reach can reduce musculoskeletal load.",
+        "A laterality discrepancy can be left for the reader to infer.",
+        "A disposable cover always eliminates probe reprocessing."
+      ],
+      "answer": "Reducing sustained reach can reduce musculoskeletal load.",
+      "explanation": "Reducing sustained reach can reduce musculoskeletal load. Reposition the equipment and patient where feasible."
+    },
+    {
+      "topic": "Time gain compensation",
+      "question": "In Diagnostic Medical Sonographer practice, deeper echoes are uniformly dim while near-field detail looks appropriate. Which response best addresses the issue?",
+      "choices": [
+        "Adjust depth-specific gain while preserving relevant anatomy.",
+        "Interpret the posterior dark region in light of the overlying structure.",
+        "Adjust displayed depth to fit the intended structures.",
+        "Position the focal zone near the area of interest."
+      ],
+      "answer": "Adjust depth-specific gain while preserving relevant anatomy.",
+      "explanation": "Attenuation increases with depth and can be compensated selectively. Adjust depth-specific gain while preserving relevant anatomy."
+    },
+    {
+      "topic": "Laterality markers",
+      "question": "In Diagnostic Medical Sonographer practice, an archived image and worksheet disagree about the side scanned. Which topic is most directly tested by this case?",
+      "choices": [
+        "Laterality markers",
+        "Measurement calipers",
+        "Ergonomic setup",
+        "Transducer processing"
+      ],
+      "answer": "Laterality markers",
+      "explanation": "Wrong-side labels can misdirect interpretation and follow-up. Resolve the discrepancy using the documentation procedure."
+    },
+    {
+      "topic": "Frame rate",
+      "question": "In Diagnostic Medical Sonographer practice, a wide sector with many focus settings updates too slowly for a moving target. Which response best addresses the issue?",
+      "choices": [
+        "Optimize sector width and focal settings for the task.",
+        "Seek orthogonal images and correlate the finding.",
+        "Align the correction with the documented flow direction.",
+        "Reconsider filter settings and verify the low-flow assessment."
+      ],
+      "answer": "Optimize sector width and focal settings for the task.",
+      "explanation": "More lines and focal zones take time to acquire. Optimize sector width and focal settings for the task."
+    },
+    {
+      "topic": "Spectral angle correction",
+      "question": "In Diagnostic Medical Sonographer practice, the velocity cursor points across the vessel instead of along its flow direction. Which response best addresses the issue?",
+      "choices": [
+        "Align the correction with the documented flow direction.",
+        "Position the gate to sample the intended region.",
+        "Reconsider filter settings and verify the low-flow assessment.",
+        "Optimize sector width and focal settings for the task."
+      ],
+      "answer": "Align the correction with the documented flow direction.",
+      "explanation": "The estimated velocity depends on the beam-flow angle. Align the correction with the documented flow direction."
+    },
+    {
+      "topic": "Time gain compensation",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Only overall gain can change the displayed brightness.” Which principle corrects that conclusion?",
+      "choices": [
+        "Focus should always be placed at the deepest displayed point.",
+        "Displayed depth cannot be changed without moving the patient.",
+        "Every dark posterior region is a fluid collection.",
+        "Attenuation increases with depth and can be compensated selectively."
+      ],
+      "answer": "Attenuation increases with depth and can be compensated selectively.",
+      "explanation": "Attenuation increases with depth and can be compensated selectively. Adjust depth-specific gain while preserving relevant anatomy."
+    },
+    {
+      "topic": "Acoustic output",
+      "question": "In Diagnostic Medical Sonographer practice, additional scanning time is proposed without an imaging need. Which topic is most directly tested by this case?",
+      "choices": [
+        "Laterality markers",
+        "Measurement calipers",
+        "Transducer processing",
+        "Acoustic output"
+      ],
+      "answer": "Acoustic output",
+      "explanation": "Prudent use weighs exam needs against output and exposure time. Keep exposure proportionate to the diagnostic information needed."
+    },
+    {
+      "topic": "Spectral angle correction",
+      "question": "In Diagnostic Medical Sonographer practice, the velocity cursor points across the vessel instead of along its flow direction. Which topic is most directly tested by this case?",
+      "choices": [
+        "Wall filter",
+        "Sample gate placement",
+        "Frame rate",
+        "Spectral angle correction"
+      ],
+      "answer": "Spectral angle correction",
+      "explanation": "The estimated velocity depends on the beam-flow angle. Align the correction with the documented flow direction."
+    },
+    {
+      "topic": "Measurement calipers",
+      "question": "In Diagnostic Medical Sonographer practice, measurements differ because the caliper edge convention changed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Ergonomic setup",
+        "Measurement calipers",
+        "Laterality markers",
+        "Transducer processing"
+      ],
+      "answer": "Measurement calipers",
+      "explanation": "Caliper placement affects the measured dimension. Use the exam-specific measurement convention consistently."
+    },
+    {
+      "topic": "Focal zone",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: position the focal zone near the area of interest?",
+      "choices": [
+        "Deeper echoes are uniformly dim while near-field detail looks appropriate.",
+        "Detail matters most at a specific depth on a B-mode image.",
+        "A strong reflector produces reduced echoes behind it.",
+        "The target occupies a small portion near the top of a deep image."
+      ],
+      "answer": "Detail matters most at a specific depth on a B-mode image.",
+      "explanation": "Lateral beam width varies with depth and focus. Position the focal zone near the area of interest."
+    },
+    {
+      "topic": "Reverberation",
+      "question": "In Diagnostic Medical Sonographer practice, a series of evenly spaced repeated echoes appears beneath a bright interface. The planned response is to assess whether repeated reflections explain the pattern. What supports that decision?",
+      "choices": [
+        "Displayed frequency shifts can exceed the unaliased sampling range.",
+        "Multiple round trips can display echoes at apparent deeper locations.",
+        "Specular reflection from tendon fibers is angle dependent.",
+        "Excess color gain can display noise outside the flow region."
+      ],
+      "answer": "Multiple round trips can display echoes at apparent deeper locations.",
+      "explanation": "Multiple round trips can display echoes at apparent deeper locations. Assess whether repeated reflections explain the pattern."
+    },
+    {
+      "topic": "Focal zone",
+      "question": "In Diagnostic Medical Sonographer practice, detail matters most at a specific depth on a B-mode image. Which topic is most directly tested by this case?",
+      "choices": [
+        "Acoustic shadowing",
+        "Focal zone",
+        "Time gain compensation",
+        "Depth setting"
+      ],
+      "answer": "Focal zone",
+      "explanation": "Lateral beam width varies with depth and focus. Position the focal zone near the area of interest."
+    },
+    {
+      "topic": "Focal zone",
+      "question": "In Diagnostic Medical Sonographer practice, detail matters most at a specific depth on a B-mode image. Which response best addresses the issue?",
+      "choices": [
+        "Adjust depth-specific gain while preserving relevant anatomy.",
+        "Interpret the posterior dark region in light of the overlying structure.",
+        "Adjust displayed depth to fit the intended structures.",
+        "Position the focal zone near the area of interest."
+      ],
+      "answer": "Position the focal zone near the area of interest.",
+      "explanation": "Lateral beam width varies with depth and focus. Position the focal zone near the area of interest."
+    },
+    {
+      "topic": "Wall filter",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: reconsider filter settings and verify the low-flow assessment?",
+      "choices": [
+        "The velocity cursor points across the vessel instead of along its flow direction.",
+        "A low-velocity component disappears after wall filtering is increased.",
+        "The spectral gate straddles two regions with distinct velocities.",
+        "A finding is visible in a single plane and uncertain in the other."
+      ],
+      "answer": "A low-velocity component disappears after wall filtering is increased.",
+      "explanation": "Higher filtering can suppress genuine low-frequency shifts. Reconsider filter settings and verify the low-flow assessment."
+    },
+    {
+      "topic": "Color Doppler scale",
+      "question": "In Diagnostic Medical Sonographer practice, a high-velocity color display wraps at the configured scale. The planned response is to assess for aliasing and adjust scale if appropriate. What supports that decision?",
+      "choices": [
+        "Displayed frequency shifts can exceed the unaliased sampling range.",
+        "Excess color gain can display noise outside the flow region.",
+        "Specular reflection from tendon fibers is angle dependent.",
+        "Multiple round trips can display echoes at apparent deeper locations."
+      ],
+      "answer": "Displayed frequency shifts can exceed the unaliased sampling range.",
+      "explanation": "Displayed frequency shifts can exceed the unaliased sampling range. Assess for aliasing and adjust scale if appropriate."
+    },
+    {
+      "topic": "Sample gate placement",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Gate placement changes only the color of the display.” Which principle corrects that conclusion?",
+      "choices": [
+        "Increasing the filter can never remove real flow information.",
+        "Angle correction should always be perpendicular to flow.",
+        "Frame rate is independent of how much data each frame collects.",
+        "The gate selects which moving scatterers contribute to the spectrum."
+      ],
+      "answer": "The gate selects which moving scatterers contribute to the spectrum.",
+      "explanation": "The gate selects which moving scatterers contribute to the spectrum. Position the gate to sample the intended region."
+    },
+    {
+      "topic": "Orthogonal views",
+      "question": "In Diagnostic Medical Sonographer practice, a finding is visible in a single plane and uncertain in the other. The planned response is to seek orthogonal images and correlate the finding. What supports that decision?",
+      "choices": [
+        "The gate selects which moving scatterers contribute to the spectrum.",
+        "Multiple views help distinguish anatomy from a plane-specific effect.",
+        "More lines and focal zones take time to acquire.",
+        "Higher filtering can suppress genuine low-frequency shifts."
+      ],
+      "answer": "Multiple views help distinguish anatomy from a plane-specific effect.",
+      "explanation": "Multiple views help distinguish anatomy from a plane-specific effect. Seek orthogonal images and correlate the finding."
+    },
+    {
+      "topic": "Transducer frequency",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: consider a lower frequency suitable for the required depth?",
+      "choices": [
+        "The target occupies a small portion near the top of a deep image.",
+        "Detail matters most at a specific depth on a B-mode image.",
+        "A deeper structure is poorly visible with the current high-frequency probe.",
+        "Deeper echoes are uniformly dim while near-field detail looks appropriate."
+      ],
+      "answer": "A deeper structure is poorly visible with the current high-frequency probe.",
+      "explanation": "Higher frequencies generally improve detail at the expense of penetration. Consider a lower frequency suitable for the required depth."
+    },
+    {
+      "topic": "Laterality markers",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “A laterality discrepancy can be left for the reader to infer.” Which principle corrects that conclusion?",
+      "choices": [
+        "Wrong-side labels can misdirect interpretation and follow-up.",
+        "A disposable cover always eliminates probe reprocessing.",
+        "More grip force corrects prolonged shoulder reach.",
+        "Edge selection does not affect measurements."
+      ],
+      "answer": "Wrong-side labels can misdirect interpretation and follow-up.",
+      "explanation": "Wrong-side labels can misdirect interpretation and follow-up. Resolve the discrepancy using the documentation procedure."
+    },
+    {
+      "topic": "Time gain compensation",
+      "question": "In Diagnostic Medical Sonographer practice, deeper echoes are uniformly dim while near-field detail looks appropriate. The planned response is to adjust depth-specific gain while preserving relevant anatomy. What supports that decision?",
+      "choices": [
+        "Reflection or attenuation can reduce sound reaching tissues beyond a structure.",
+        "Excess depth reduces the target's useful display size.",
+        "Attenuation increases with depth and can be compensated selectively.",
+        "Lateral beam width varies with depth and focus."
+      ],
+      "answer": "Attenuation increases with depth and can be compensated selectively.",
+      "explanation": "Attenuation increases with depth and can be compensated selectively. Adjust depth-specific gain while preserving relevant anatomy."
+    },
+    {
+      "topic": "Reverberation",
+      "question": "In Diagnostic Medical Sonographer practice, a series of evenly spaced repeated echoes appears beneath a bright interface. Which topic is most directly tested by this case?",
+      "choices": [
+        "Anisotropy",
+        "Color gain",
+        "Color Doppler scale",
+        "Reverberation"
+      ],
+      "answer": "Reverberation",
+      "explanation": "Multiple round trips can display echoes at apparent deeper locations. Assess whether repeated reflections explain the pattern."
+    },
+    {
+      "topic": "Laterality markers",
+      "question": "In Diagnostic Medical Sonographer practice, an archived image and worksheet disagree about the side scanned. Which response best addresses the issue?",
+      "choices": [
+        "Use the exam-specific measurement convention consistently.",
+        "Resolve the discrepancy using the documentation procedure.",
+        "Reposition the equipment and patient where feasible.",
+        "Check the procedure appropriate to its use and device instructions."
+      ],
+      "answer": "Resolve the discrepancy using the documentation procedure.",
+      "explanation": "Wrong-side labels can misdirect interpretation and follow-up. Resolve the discrepancy using the documentation procedure."
+    },
+    {
+      "topic": "Sample gate placement",
+      "question": "In Diagnostic Medical Sonographer practice, the spectral gate straddles two regions with distinct velocities. Which topic is most directly tested by this case?",
+      "choices": [
+        "Wall filter",
+        "Spectral angle correction",
+        "Sample gate placement",
+        "Frame rate"
+      ],
+      "answer": "Sample gate placement",
+      "explanation": "The gate selects which moving scatterers contribute to the spectrum. Position the gate to sample the intended region."
+    },
+    {
+      "topic": "Acoustic shadowing",
+      "question": "In Diagnostic Medical Sonographer practice, a strong reflector produces reduced echoes behind it. Which response best addresses the issue?",
+      "choices": [
+        "Adjust depth-specific gain while preserving relevant anatomy.",
+        "Consider a lower frequency suitable for the required depth.",
+        "Position the focal zone near the area of interest.",
+        "Interpret the posterior dark region in light of the overlying structure."
+      ],
+      "answer": "Interpret the posterior dark region in light of the overlying structure.",
+      "explanation": "Reflection or attenuation can reduce sound reaching tissues beyond a structure. Interpret the posterior dark region in light of the overlying structure."
+    },
+    {
+      "topic": "Depth setting",
+      "question": "In Diagnostic Medical Sonographer practice, the target occupies a small portion near the top of a deep image. Which response best addresses the issue?",
+      "choices": [
+        "Adjust displayed depth to fit the intended structures.",
+        "Consider a lower frequency suitable for the required depth.",
+        "Position the focal zone near the area of interest.",
+        "Interpret the posterior dark region in light of the overlying structure."
+      ],
+      "answer": "Adjust displayed depth to fit the intended structures.",
+      "explanation": "Excess depth reduces the target's useful display size. Adjust displayed depth to fit the intended structures."
+    },
+    {
+      "topic": "Orthogonal views",
+      "question": "In Diagnostic Medical Sonographer practice, a finding is visible in a single plane and uncertain in the other. Which topic is most directly tested by this case?",
+      "choices": [
+        "Frame rate",
+        "Sample gate placement",
+        "Orthogonal views",
+        "Wall filter"
+      ],
+      "answer": "Orthogonal views",
+      "explanation": "Multiple views help distinguish anatomy from a plane-specific effect. Seek orthogonal images and correlate the finding."
+    },
+    {
+      "topic": "Acoustic shadowing",
+      "question": "In Diagnostic Medical Sonographer practice, a strong reflector produces reduced echoes behind it. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transducer frequency",
+        "Acoustic shadowing",
+        "Focal zone",
+        "Time gain compensation"
+      ],
+      "answer": "Acoustic shadowing",
+      "explanation": "Reflection or attenuation can reduce sound reaching tissues beyond a structure. Interpret the posterior dark region in light of the overlying structure."
+    },
+    {
+      "topic": "Color gain",
+      "question": "In Diagnostic Medical Sonographer practice, color speckle extends into expected stationary tissue. Which response best addresses the issue?",
+      "choices": [
+        "Assess whether repeated reflections explain the pattern.",
+        "Recognize through-transmission as a possible explanation.",
+        "Assess for aliasing and adjust scale if appropriate.",
+        "Reduce gain to an appropriate level and reassess."
+      ],
+      "answer": "Reduce gain to an appropriate level and reassess.",
+      "explanation": "Excess color gain can display noise outside the flow region. Reduce gain to an appropriate level and reassess."
+    },
+    {
+      "topic": "Depth setting",
+      "question": "In Diagnostic Medical Sonographer practice, the target occupies a small portion near the top of a deep image. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transducer frequency",
+        "Acoustic shadowing",
+        "Depth setting",
+        "Focal zone"
+      ],
+      "answer": "Depth setting",
+      "explanation": "Excess depth reduces the target's useful display size. Adjust displayed depth to fit the intended structures."
+    },
+    {
+      "topic": "Color gain",
+      "question": "In Diagnostic Medical Sonographer practice, color speckle extends into expected stationary tissue. Which topic is most directly tested by this case?",
+      "choices": [
+        "Posterior enhancement",
+        "Color gain",
+        "Color Doppler scale",
+        "Reverberation"
+      ],
+      "answer": "Color gain",
+      "explanation": "Excess color gain can display noise outside the flow region. Reduce gain to an appropriate level and reassess."
+    },
+    {
+      "topic": "Reverberation",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Each parallel line necessarily represents a separate anatomical boundary.” Which principle corrects that conclusion?",
+      "choices": [
+        "Any color outside a lumen represents vessel extension.",
+        "Multiple round trips can display echoes at apparent deeper locations.",
+        "Color reversal always proves actual reverse flow.",
+        "Angle-dependent darkening proves a tear."
+      ],
+      "answer": "Multiple round trips can display echoes at apparent deeper locations.",
+      "explanation": "Multiple round trips can display echoes at apparent deeper locations. Assess whether repeated reflections explain the pattern."
+    },
+    {
+      "topic": "Acoustic shadowing",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: interpret the posterior dark region in light of the overlying structure?",
+      "choices": [
+        "Detail matters most at a specific depth on a B-mode image.",
+        "Deeper echoes are uniformly dim while near-field detail looks appropriate.",
+        "A deeper structure is poorly visible with the current high-frequency probe.",
+        "A strong reflector produces reduced echoes behind it."
+      ],
+      "answer": "A strong reflector produces reduced echoes behind it.",
+      "explanation": "Reflection or attenuation can reduce sound reaching tissues beyond a structure. Interpret the posterior dark region in light of the overlying structure."
+    },
+    {
+      "topic": "Reverberation",
+      "question": "In Diagnostic Medical Sonographer practice, a series of evenly spaced repeated echoes appears beneath a bright interface. Which response best addresses the issue?",
+      "choices": [
+        "Assess whether repeated reflections explain the pattern.",
+        "Reassess the structure with beam alignment corrected.",
+        "Reduce gain to an appropriate level and reassess.",
+        "Assess for aliasing and adjust scale if appropriate."
+      ],
+      "answer": "Assess whether repeated reflections explain the pattern.",
+      "explanation": "Multiple round trips can display echoes at apparent deeper locations. Assess whether repeated reflections explain the pattern."
+    },
+    {
+      "topic": "Posterior enhancement",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: recognize through-transmission as a possible explanation?",
+      "choices": [
+        "Color speckle extends into expected stationary tissue.",
+        "A tendon darkens when the probe angle changes and brightens when corrected.",
+        "A high-velocity color display wraps at the configured scale.",
+        "Echoes distal to a low-attenuation structure appear brighter than adjacent tissue."
+      ],
+      "answer": "Echoes distal to a low-attenuation structure appear brighter than adjacent tissue.",
+      "explanation": "Less attenuation can leave more sound to return from distal structures. Recognize through-transmission as a possible explanation."
+    },
+    {
+      "topic": "Focal zone",
+      "question": "In Diagnostic Medical Sonographer practice, detail matters most at a specific depth on a B-mode image. The planned response is to position the focal zone near the area of interest. What supports that decision?",
+      "choices": [
+        "Lateral beam width varies with depth and focus.",
+        "Reflection or attenuation can reduce sound reaching tissues beyond a structure.",
+        "Excess depth reduces the target's useful display size.",
+        "Attenuation increases with depth and can be compensated selectively."
+      ],
+      "answer": "Lateral beam width varies with depth and focus.",
+      "explanation": "Lateral beam width varies with depth and focus. Position the focal zone near the area of interest."
+    },
+    {
+      "topic": "Measurement calipers",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: use the exam-specific measurement convention consistently?",
+      "choices": [
+        "A long scan requires sustained reaching across the patient.",
+        "Measurements differ because the caliper edge convention changed.",
+        "An archived image and worksheet disagree about the side scanned.",
+        "An examination is complete and a probe requires facility-approved reprocessing."
+      ],
+      "answer": "Measurements differ because the caliper edge convention changed.",
+      "explanation": "Caliper placement affects the measured dimension. Use the exam-specific measurement convention consistently."
+    },
+    {
+      "topic": "Reverberation",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: assess whether repeated reflections explain the pattern?",
+      "choices": [
+        "Color speckle extends into expected stationary tissue.",
+        "A tendon darkens when the probe angle changes and brightens when corrected.",
+        "A series of evenly spaced repeated echoes appears beneath a bright interface.",
+        "A high-velocity color display wraps at the configured scale."
+      ],
+      "answer": "A series of evenly spaced repeated echoes appears beneath a bright interface.",
+      "explanation": "Multiple round trips can display echoes at apparent deeper locations. Assess whether repeated reflections explain the pattern."
+    },
+    {
+      "topic": "Anisotropy",
+      "question": "In Diagnostic Medical Sonographer practice, a tendon darkens when the probe angle changes and brightens when corrected. Which response best addresses the issue?",
+      "choices": [
+        "Assess whether repeated reflections explain the pattern.",
+        "Recognize through-transmission as a possible explanation.",
+        "Reduce gain to an appropriate level and reassess.",
+        "Reassess the structure with beam alignment corrected."
+      ],
+      "answer": "Reassess the structure with beam alignment corrected.",
+      "explanation": "Specular reflection from tendon fibers is angle dependent. Reassess the structure with beam alignment corrected."
+    },
+    {
+      "topic": "Posterior enhancement",
+      "question": "In Diagnostic Medical Sonographer practice, echoes distal to a low-attenuation structure appear brighter than adjacent tissue. Which topic is most directly tested by this case?",
+      "choices": [
+        "Color gain",
+        "Color Doppler scale",
+        "Posterior enhancement",
+        "Anisotropy"
+      ],
+      "answer": "Posterior enhancement",
+      "explanation": "Less attenuation can leave more sound to return from distal structures. Recognize through-transmission as a possible explanation."
+    },
+    {
+      "topic": "Wall filter",
+      "question": "In Diagnostic Medical Sonographer practice, a low-velocity component disappears after wall filtering is increased. The planned response is to reconsider filter settings and verify the low-flow assessment. What supports that decision?",
+      "choices": [
+        "Multiple views help distinguish anatomy from a plane-specific effect.",
+        "Higher filtering can suppress genuine low-frequency shifts.",
+        "The estimated velocity depends on the beam-flow angle.",
+        "The gate selects which moving scatterers contribute to the spectrum."
+      ],
+      "answer": "Higher filtering can suppress genuine low-frequency shifts.",
+      "explanation": "Higher filtering can suppress genuine low-frequency shifts. Reconsider filter settings and verify the low-flow assessment."
+    },
+    {
+      "topic": "Anisotropy",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: reassess the structure with beam alignment corrected?",
+      "choices": [
+        "A series of evenly spaced repeated echoes appears beneath a bright interface.",
+        "A tendon darkens when the probe angle changes and brightens when corrected.",
+        "Color speckle extends into expected stationary tissue.",
+        "Echoes distal to a low-attenuation structure appear brighter than adjacent tissue."
+      ],
+      "answer": "A tendon darkens when the probe angle changes and brightens when corrected.",
+      "explanation": "Specular reflection from tendon fibers is angle dependent. Reassess the structure with beam alignment corrected."
+    },
+    {
+      "topic": "Ergonomic setup",
+      "question": "In Diagnostic Medical Sonographer practice, a long scan requires sustained reaching across the patient. Which response best addresses the issue?",
+      "choices": [
+        "Reposition the equipment and patient where feasible.",
+        "Check the procedure appropriate to its use and device instructions.",
+        "Resolve the discrepancy using the documentation procedure.",
+        "Use the exam-specific measurement convention consistently."
+      ],
+      "answer": "Reposition the equipment and patient where feasible.",
+      "explanation": "Reducing sustained reach can reduce musculoskeletal load. Reposition the equipment and patient where feasible."
+    },
+    {
+      "topic": "Laterality markers",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: resolve the discrepancy using the documentation procedure?",
+      "choices": [
+        "An examination is complete and a probe requires facility-approved reprocessing.",
+        "A long scan requires sustained reaching across the patient.",
+        "Measurements differ because the caliper edge convention changed.",
+        "An archived image and worksheet disagree about the side scanned."
+      ],
+      "answer": "An archived image and worksheet disagree about the side scanned.",
+      "explanation": "Wrong-side labels can misdirect interpretation and follow-up. Resolve the discrepancy using the documentation procedure."
+    },
+    {
+      "topic": "Orthogonal views",
+      "question": "In Diagnostic Medical Sonographer practice, a finding is visible in a single plane and uncertain in the other. Which response best addresses the issue?",
+      "choices": [
+        "Reconsider filter settings and verify the low-flow assessment.",
+        "Seek orthogonal images and correlate the finding.",
+        "Optimize sector width and focal settings for the task.",
+        "Position the gate to sample the intended region."
+      ],
+      "answer": "Seek orthogonal images and correlate the finding.",
+      "explanation": "Multiple views help distinguish anatomy from a plane-specific effect. Seek orthogonal images and correlate the finding."
+    },
+    {
+      "topic": "Time gain compensation",
+      "question": "Which observation most directly supports this follow-up in Diagnostic Medical Sonographer practice: adjust depth-specific gain while preserving relevant anatomy?",
+      "choices": [
+        "Detail matters most at a specific depth on a B-mode image.",
+        "A strong reflector produces reduced echoes behind it.",
+        "Deeper echoes are uniformly dim while near-field detail looks appropriate.",
+        "The target occupies a small portion near the top of a deep image."
+      ],
+      "answer": "Deeper echoes are uniformly dim while near-field detail looks appropriate.",
+      "explanation": "Attenuation increases with depth and can be compensated selectively. Adjust depth-specific gain while preserving relevant anatomy."
+    },
+    {
+      "topic": "Color Doppler scale",
+      "question": "In Diagnostic Medical Sonographer practice, a high-velocity color display wraps at the configured scale. Which topic is most directly tested by this case?",
+      "choices": [
+        "Reverberation",
+        "Color Doppler scale",
+        "Anisotropy",
+        "Color gain"
+      ],
+      "answer": "Color Doppler scale",
+      "explanation": "Displayed frequency shifts can exceed the unaliased sampling range. Assess for aliasing and adjust scale if appropriate."
+    },
+    {
+      "topic": "Wall filter",
+      "question": "A learner reviewing Diagnostic Medical Sonographer practice concludes, “Increasing the filter can never remove real flow information.” Which principle corrects that conclusion?",
+      "choices": [
+        "One image is always sufficient to characterize an uncertain finding.",
+        "Angle correction should always be perpendicular to flow.",
+        "Gate placement changes only the color of the display.",
+        "Higher filtering can suppress genuine low-frequency shifts."
+      ],
+      "answer": "Higher filtering can suppress genuine low-frequency shifts.",
+      "explanation": "Higher filtering can suppress genuine low-frequency shifts. Reconsider filter settings and verify the low-flow assessment."
+    },
+    {
+      "topic": "Color Doppler scale",
+      "question": "In Diagnostic Medical Sonographer practice, a high-velocity color display wraps at the configured scale. Which response best addresses the issue?",
+      "choices": [
+        "Reassess the structure with beam alignment corrected.",
+        "Reduce gain to an appropriate level and reassess.",
+        "Assess for aliasing and adjust scale if appropriate.",
+        "Assess whether repeated reflections explain the pattern."
+      ],
+      "answer": "Assess for aliasing and adjust scale if appropriate.",
+      "explanation": "Displayed frequency shifts can exceed the unaliased sampling range. Assess for aliasing and adjust scale if appropriate."
+    },
+    {
+      "topic": "Wall filter",
+      "question": "In Diagnostic Medical Sonographer practice, a low-velocity component disappears after wall filtering is increased. Which response best addresses the issue?",
+      "choices": [
+        "Align the correction with the documented flow direction.",
+        "Seek orthogonal images and correlate the finding.",
+        "Position the gate to sample the intended region.",
+        "Reconsider filter settings and verify the low-flow assessment."
+      ],
+      "answer": "Reconsider filter settings and verify the low-flow assessment.",
+      "explanation": "Higher filtering can suppress genuine low-frequency shifts. Reconsider filter settings and verify the low-flow assessment."
+    },
+    {
+      "topic": "Sample gate placement",
+      "question": "In Diagnostic Medical Sonographer practice, the spectral gate straddles two regions with distinct velocities. Which response best addresses the issue?",
+      "choices": [
+        "Reconsider filter settings and verify the low-flow assessment.",
+        "Position the gate to sample the intended region.",
+        "Align the correction with the documented flow direction.",
+        "Optimize sector width and focal settings for the task."
+      ],
+      "answer": "Position the gate to sample the intended region.",
+      "explanation": "The gate selects which moving scatterers contribute to the spectrum. Position the gate to sample the intended region."
+    },
+    {
+      "topic": "Transducer frequency",
+      "question": "In Diagnostic Medical Sonographer practice, a deeper structure is poorly visible with the current high-frequency probe. Which topic is most directly tested by this case?",
+      "choices": [
+        "Time gain compensation",
+        "Depth setting",
+        "Focal zone",
+        "Transducer frequency"
+      ],
+      "answer": "Transducer frequency",
+      "explanation": "Higher frequencies generally improve detail at the expense of penetration. Consider a lower frequency suitable for the required depth."
+    }
+  ]
+}

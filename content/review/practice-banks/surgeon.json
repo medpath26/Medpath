@@ -1,0 +1,1216 @@
+{
+  "pathway": "Surgeon (MD/DO Specialty)",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.abms.org/member-boards/specialty-subspecialty-certificates/"
+  ],
+  "questions": [
+    {
+      "topic": "Operative positioning",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: coordinate position and protection with the team?",
+      "choices": [
+        "A team member raises an unresolved concern during the verification pause.",
+        "New symptoms are reported after the initial assessment.",
+        "The planned position creates concern about pressure or access for a specific patient.",
+        "The consent form and team plan list different procedure details."
+      ],
+      "answer": "The planned position creates concern about pressure or access for a specific patient.",
+      "explanation": "Positioning affects exposure, physiology, and injury risk. Coordinate position and protection with the team."
+    },
+    {
+      "topic": "Objective outcome tracking",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “A changed definition has no impact on outcome comparisons.” Which principle corrects that conclusion?",
+      "choices": [
+        "Outcome definitions can change measured performance.",
+        "Submitting a specimen guarantees the result will reach the patient.",
+        "A request spoken into the room is automatically acknowledged.",
+        "Requesting a resource guarantees immediate availability."
+      ],
+      "answer": "Outcome definitions can change measured performance.",
+      "explanation": "Outcome definitions can change measured performance. Compare data using consistent definitions or explain the difference."
+    },
+    {
+      "topic": "Postoperative handoff",
+      "question": "In Surgeon (MD/DO Specialty) practice, the receiving team is unaware of an important intraoperative change. Which response best addresses the issue?",
+      "choices": [
+        "Record the event, response, and relevant outcome accurately.",
+        "Communicate the change and its monitoring implications.",
+        "Explain specific return concerns and appropriate follow-up.",
+        "Reassess and consider possible complications in context."
+      ],
+      "answer": "Communicate the change and its monitoring implications.",
+      "explanation": "Specific operative events can shape immediate postoperative care. Communicate the change and its monitoring implications."
+    },
+    {
+      "topic": "Referral and follow-up",
+      "question": "In Surgeon (MD/DO Specialty) practice, a required pathology result will return after discharge. Which response best addresses the issue?",
+      "choices": [
+        "Report it through the safety process for analysis.",
+        "Identify who will review and communicate the result.",
+        "Compare data using consistent definitions or explain the difference.",
+        "Use clear directed communication and confirmation."
+      ],
+      "answer": "Identify who will review and communicate the result.",
+      "explanation": "Pending results need explicit follow-up ownership. Identify who will review and communicate the result."
+    },
+    {
+      "topic": "Intraoperative plan change",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “The original plan can be expanded without considering relevant consent.” Which principle corrects that conclusion?",
+      "choices": [
+        "A specimen name alone conveys its anatomical orientation.",
+        "Having an order proves appropriate administration occurred.",
+        "The reason and authority for a change matter in operative decisions.",
+        "A difficult case permits ignoring a count discrepancy."
+      ],
+      "answer": "The reason and authority for a change matter in operative decisions.",
+      "explanation": "The reason and authority for a change matter in operative decisions. Review clinical urgency, consent scope, and team communication."
+    },
+    {
+      "topic": "Procedure verification",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “The schedule overrides a conflicting consent form.” Which principle corrects that conclusion?",
+      "choices": [
+        "A signed consent form resolves a known misunderstanding.",
+        "Clearance already documented cannot be revisited.",
+        "Agreement on patient, site, and procedure supports safe surgery.",
+        "The same positioning approach suits every patient."
+      ],
+      "answer": "Agreement on patient, site, and procedure supports safe surgery.",
+      "explanation": "Agreement on patient, site, and procedure supports safe surgery. Pause preparation and reconcile the discrepancy with the team."
+    },
+    {
+      "topic": "Team communication",
+      "question": "In Surgeon (MD/DO Specialty) practice, two requests are made simultaneously during a critical transition. Which topic is most directly tested by this case?",
+      "choices": [
+        "Safety event review",
+        "Referral and follow-up",
+        "Team communication",
+        "Blood availability"
+      ],
+      "answer": "Team communication",
+      "explanation": "Closed-loop communication reduces uncertainty about completion. Use clear directed communication and confirmation."
+    },
+    {
+      "topic": "Intraoperative plan change",
+      "question": "In Surgeon (MD/DO Specialty) practice, findings require considering a different procedure from the planned one. Which response best addresses the issue?",
+      "choices": [
+        "Review clinical urgency, consent scope, and team communication.",
+        "Follow the retained-item prevention and escalation procedure.",
+        "Verify the order and administration details as part of the safety process.",
+        "Confirm orientation and specimen communication before transfer."
+      ],
+      "answer": "Review clinical urgency, consent scope, and team communication.",
+      "explanation": "The reason and authority for a change matter in operative decisions. Review clinical urgency, consent scope, and team communication."
+    },
+    {
+      "topic": "Perioperative risk assessment",
+      "question": "In Surgeon (MD/DO Specialty) practice, new symptoms are reported after the initial assessment. Which response best addresses the issue?",
+      "choices": [
+        "Clarify expected benefits, risks, and alternatives before proceeding.",
+        "Resolve the concern before proceeding.",
+        "Pause preparation and reconcile the discrepancy with the team.",
+        "Reassess the plan with the relevant perioperative team."
+      ],
+      "answer": "Reassess the plan with the relevant perioperative team.",
+      "explanation": "Changes in condition can change risk and timing. Reassess the plan with the relevant perioperative team."
+    },
+    {
+      "topic": "Team communication",
+      "question": "In Surgeon (MD/DO Specialty) practice, two requests are made simultaneously during a critical transition. The planned response is to use clear directed communication and confirmation. What supports that decision?",
+      "choices": [
+        "Near misses can identify system weaknesses before harm occurs.",
+        "Closed-loop communication reduces uncertainty about completion.",
+        "Pending results need explicit follow-up ownership.",
+        "Anticipating resource needs supports timely response to complications."
+      ],
+      "answer": "Closed-loop communication reduces uncertainty about completion.",
+      "explanation": "Closed-loop communication reduces uncertainty about completion. Use clear directed communication and confirmation."
+    },
+    {
+      "topic": "Time-out participation",
+      "question": "In Surgeon (MD/DO Specialty) practice, a team member raises an unresolved concern during the verification pause. The planned response is to resolve the concern before proceeding. What supports that decision?",
+      "choices": [
+        "Consent discussions address material expectations and trade-offs.",
+        "A time-out is an active team check with shared responsibility.",
+        "Changes in condition can change risk and timing.",
+        "Agreement on patient, site, and procedure supports safe surgery."
+      ],
+      "answer": "A time-out is an active team check with shared responsibility.",
+      "explanation": "A time-out is an active team check with shared responsibility. Resolve the concern before proceeding."
+    },
+    {
+      "topic": "Sterile field concern",
+      "question": "In Surgeon (MD/DO Specialty) practice, a team member observes a possible breach that others did not see. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen orientation",
+        "Sterile field concern",
+        "Intraoperative plan change",
+        "Unresolved count"
+      ],
+      "answer": "Sterile field concern",
+      "explanation": "Speaking up allows the team to address a possible exposure. Pause as appropriate and resolve the sterility concern."
+    },
+    {
+      "topic": "Postoperative handoff",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “A generic statement that the operation ended is a complete handoff.” Which principle corrects that conclusion?",
+      "choices": [
+        "An expected recovery timeline overrides contrary findings.",
+        "Routine written paperwork establishes understanding.",
+        "Specific operative events can shape immediate postoperative care.",
+        "A completed procedure code records every operative event."
+      ],
+      "answer": "Specific operative events can shape immediate postoperative care.",
+      "explanation": "Specific operative events can shape immediate postoperative care. Communicate the change and its monitoring implications."
+    },
+    {
+      "topic": "Postoperative handoff",
+      "question": "In Surgeon (MD/DO Specialty) practice, the receiving team is unaware of an important intraoperative change. The planned response is to communicate the change and its monitoring implications. What supports that decision?",
+      "choices": [
+        "The operative record supports continuity and accountability.",
+        "A change in trajectory can matter before a definitive diagnosis.",
+        "Specific operative events can shape immediate postoperative care.",
+        "Clear escalation instructions support timely assessment after discharge."
+      ],
+      "answer": "Specific operative events can shape immediate postoperative care.",
+      "explanation": "Specific operative events can shape immediate postoperative care. Communicate the change and its monitoring implications."
+    },
+    {
+      "topic": "Unresolved count",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “A difficult case permits ignoring a count discrepancy.” Which principle corrects that conclusion?",
+      "choices": [
+        "A breach can be ignored unless everyone saw it.",
+        "An unresolved count may indicate a retained item.",
+        "Having an order proves appropriate administration occurred.",
+        "A specimen name alone conveys its anatomical orientation."
+      ],
+      "answer": "An unresolved count may indicate a retained item.",
+      "explanation": "An unresolved count may indicate a retained item. Follow the retained-item prevention and escalation procedure."
+    },
+    {
+      "topic": "Monitoring for complications",
+      "question": "In Surgeon (MD/DO Specialty) practice, a postoperative finding differs from the expected trajectory. The planned response is to reassess and consider possible complications in context. What supports that decision?",
+      "choices": [
+        "A change in trajectory can matter before a definitive diagnosis.",
+        "Specific operative events can shape immediate postoperative care.",
+        "Clear escalation instructions support timely assessment after discharge.",
+        "Accurate device records support patient follow-up and recalls."
+      ],
+      "answer": "A change in trajectory can matter before a definitive diagnosis.",
+      "explanation": "A change in trajectory can matter before a definitive diagnosis. Reassess and consider possible complications in context."
+    },
+    {
+      "topic": "Return precautions",
+      "question": "In Surgeon (MD/DO Specialty) practice, a patient leaving after surgery is unclear which changes require contact. Which topic is most directly tested by this case?",
+      "choices": [
+        "Return precautions",
+        "Postoperative handoff",
+        "Monitoring for complications",
+        "Operative documentation"
+      ],
+      "answer": "Return precautions",
+      "explanation": "Clear escalation instructions support timely assessment after discharge. Explain specific return concerns and appropriate follow-up."
+    },
+    {
+      "topic": "Safety event review",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “A lack of patient harm makes reporting unnecessary.” Which principle corrects that conclusion?",
+      "choices": [
+        "A request spoken into the room is automatically acknowledged.",
+        "A changed definition has no impact on outcome comparisons.",
+        "Requesting a resource guarantees immediate availability.",
+        "Near misses can identify system weaknesses before harm occurs."
+      ],
+      "answer": "Near misses can identify system weaknesses before harm occurs.",
+      "explanation": "Near misses can identify system weaknesses before harm occurs. Report it through the safety process for analysis."
+    },
+    {
+      "topic": "Objective outcome tracking",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: compare data using consistent definitions or explain the difference?",
+      "choices": [
+        "A team claims recovery improved using an outcome definition that changed mid-study.",
+        "Two requests are made simultaneously during a critical transition.",
+        "A required pathology result will return after discharge.",
+        "A planned procedure needs preparation and requested resources are unconfirmed."
+      ],
+      "answer": "A team claims recovery improved using an outcome definition that changed mid-study.",
+      "explanation": "Outcome definitions can change measured performance. Compare data using consistent definitions or explain the difference."
+    },
+    {
+      "topic": "Sterile field concern",
+      "question": "In Surgeon (MD/DO Specialty) practice, a team member observes a possible breach that others did not see. Which response best addresses the issue?",
+      "choices": [
+        "Pause as appropriate and resolve the sterility concern.",
+        "Confirm orientation and specimen communication before transfer.",
+        "Review clinical urgency, consent scope, and team communication.",
+        "Follow the retained-item prevention and escalation procedure."
+      ],
+      "answer": "Pause as appropriate and resolve the sterility concern.",
+      "explanation": "Speaking up allows the team to address a possible exposure. Pause as appropriate and resolve the sterility concern."
+    },
+    {
+      "topic": "Specimen orientation",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “A specimen name alone conveys its anatomical orientation.” Which principle corrects that conclusion?",
+      "choices": [
+        "A difficult case permits ignoring a count discrepancy.",
+        "Correct orientation supports clinically interpretable margin reporting.",
+        "Having an order proves appropriate administration occurred.",
+        "The original plan can be expanded without considering relevant consent."
+      ],
+      "answer": "Correct orientation supports clinically interpretable margin reporting.",
+      "explanation": "Correct orientation supports clinically interpretable margin reporting. Confirm orientation and specimen communication before transfer."
+    },
+    {
+      "topic": "Specimen orientation",
+      "question": "In Surgeon (MD/DO Specialty) practice, pathology needs to distinguish margins on an oriented specimen. The planned response is to confirm orientation and specimen communication before transfer. What supports that decision?",
+      "choices": [
+        "The reason and authority for a change matter in operative decisions.",
+        "Timing and appropriateness matter when prophylaxis is indicated.",
+        "An unresolved count may indicate a retained item.",
+        "Correct orientation supports clinically interpretable margin reporting."
+      ],
+      "answer": "Correct orientation supports clinically interpretable margin reporting.",
+      "explanation": "Correct orientation supports clinically interpretable margin reporting. Confirm orientation and specimen communication before transfer."
+    },
+    {
+      "topic": "Perioperative risk assessment",
+      "question": "In Surgeon (MD/DO Specialty) practice, new symptoms are reported after the initial assessment. Which topic is most directly tested by this case?",
+      "choices": [
+        "Perioperative risk assessment",
+        "Informed consent",
+        "Procedure verification",
+        "Time-out participation"
+      ],
+      "answer": "Perioperative risk assessment",
+      "explanation": "Changes in condition can change risk and timing. Reassess the plan with the relevant perioperative team."
+    },
+    {
+      "topic": "Time-out participation",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “Reading the checklist aloud completes verification regardless of discrepancies.” Which principle corrects that conclusion?",
+      "choices": [
+        "A signed consent form resolves a known misunderstanding.",
+        "Clearance already documented cannot be revisited.",
+        "A time-out is an active team check with shared responsibility.",
+        "The schedule overrides a conflicting consent form."
+      ],
+      "answer": "A time-out is an active team check with shared responsibility.",
+      "explanation": "A time-out is an active team check with shared responsibility. Resolve the concern before proceeding."
+    },
+    {
+      "topic": "Operative documentation",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: record the event, response, and relevant outcome accurately?",
+      "choices": [
+        "A patient leaving after surgery is unclear which changes require contact.",
+        "An implant lot record and the placed product record differ.",
+        "The receiving team is unaware of an important intraoperative change.",
+        "An unexpected event was managed but the operative note omits it."
+      ],
+      "answer": "An unexpected event was managed but the operative note omits it.",
+      "explanation": "The operative record supports continuity and accountability. Record the event, response, and relevant outcome accurately."
+    },
+    {
+      "topic": "Intraoperative plan change",
+      "question": "In Surgeon (MD/DO Specialty) practice, findings require considering a different procedure from the planned one. Which topic is most directly tested by this case?",
+      "choices": [
+        "Antibiotic prophylaxis review",
+        "Unresolved count",
+        "Intraoperative plan change",
+        "Specimen orientation"
+      ],
+      "answer": "Intraoperative plan change",
+      "explanation": "The reason and authority for a change matter in operative decisions. Review clinical urgency, consent scope, and team communication."
+    },
+    {
+      "topic": "Procedure verification",
+      "question": "In Surgeon (MD/DO Specialty) practice, the consent form and team plan list different procedure details. Which topic is most directly tested by this case?",
+      "choices": [
+        "Operative positioning",
+        "Perioperative risk assessment",
+        "Informed consent",
+        "Procedure verification"
+      ],
+      "answer": "Procedure verification",
+      "explanation": "Agreement on patient, site, and procedure supports safe surgery. Pause preparation and reconcile the discrepancy with the team."
+    },
+    {
+      "topic": "Team communication",
+      "question": "In Surgeon (MD/DO Specialty) practice, two requests are made simultaneously during a critical transition. Which response best addresses the issue?",
+      "choices": [
+        "Report it through the safety process for analysis.",
+        "Identify who will review and communicate the result.",
+        "Confirm resource readiness with the relevant teams before proceeding.",
+        "Use clear directed communication and confirmation."
+      ],
+      "answer": "Use clear directed communication and confirmation.",
+      "explanation": "Closed-loop communication reduces uncertainty about completion. Use clear directed communication and confirmation."
+    },
+    {
+      "topic": "Operative positioning",
+      "question": "In Surgeon (MD/DO Specialty) practice, the planned position creates concern about pressure or access for a specific patient. Which topic is most directly tested by this case?",
+      "choices": [
+        "Perioperative risk assessment",
+        "Time-out participation",
+        "Operative positioning",
+        "Procedure verification"
+      ],
+      "answer": "Operative positioning",
+      "explanation": "Positioning affects exposure, physiology, and injury risk. Coordinate position and protection with the team."
+    },
+    {
+      "topic": "Return precautions",
+      "question": "In Surgeon (MD/DO Specialty) practice, a patient leaving after surgery is unclear which changes require contact. The planned response is to explain specific return concerns and appropriate follow-up. What supports that decision?",
+      "choices": [
+        "Specific operative events can shape immediate postoperative care.",
+        "Clear escalation instructions support timely assessment after discharge.",
+        "The operative record supports continuity and accountability.",
+        "A change in trajectory can matter before a definitive diagnosis."
+      ],
+      "answer": "Clear escalation instructions support timely assessment after discharge.",
+      "explanation": "Clear escalation instructions support timely assessment after discharge. Explain specific return concerns and appropriate follow-up."
+    },
+    {
+      "topic": "Time-out participation",
+      "question": "In Surgeon (MD/DO Specialty) practice, a team member raises an unresolved concern during the verification pause. Which topic is most directly tested by this case?",
+      "choices": [
+        "Informed consent",
+        "Perioperative risk assessment",
+        "Procedure verification",
+        "Time-out participation"
+      ],
+      "answer": "Time-out participation",
+      "explanation": "A time-out is an active team check with shared responsibility. Resolve the concern before proceeding."
+    },
+    {
+      "topic": "Perioperative risk assessment",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “Clearance already documented cannot be revisited.” Which principle corrects that conclusion?",
+      "choices": [
+        "A signed consent form resolves a known misunderstanding.",
+        "The schedule overrides a conflicting consent form.",
+        "Reading the checklist aloud completes verification regardless of discrepancies.",
+        "Changes in condition can change risk and timing."
+      ],
+      "answer": "Changes in condition can change risk and timing.",
+      "explanation": "Changes in condition can change risk and timing. Reassess the plan with the relevant perioperative team."
+    },
+    {
+      "topic": "Postoperative handoff",
+      "question": "In Surgeon (MD/DO Specialty) practice, the receiving team is unaware of an important intraoperative change. Which topic is most directly tested by this case?",
+      "choices": [
+        "Postoperative handoff",
+        "Return precautions",
+        "Monitoring for complications",
+        "Operative documentation"
+      ],
+      "answer": "Postoperative handoff",
+      "explanation": "Specific operative events can shape immediate postoperative care. Communicate the change and its monitoring implications."
+    },
+    {
+      "topic": "Postoperative handoff",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: communicate the change and its monitoring implications?",
+      "choices": [
+        "A patient leaving after surgery is unclear which changes require contact.",
+        "A postoperative finding differs from the expected trajectory.",
+        "An unexpected event was managed but the operative note omits it.",
+        "The receiving team is unaware of an important intraoperative change."
+      ],
+      "answer": "The receiving team is unaware of an important intraoperative change.",
+      "explanation": "Specific operative events can shape immediate postoperative care. Communicate the change and its monitoring implications."
+    },
+    {
+      "topic": "Procedure verification",
+      "question": "In Surgeon (MD/DO Specialty) practice, the consent form and team plan list different procedure details. The planned response is to pause preparation and reconcile the discrepancy with the team. What supports that decision?",
+      "choices": [
+        "Agreement on patient, site, and procedure supports safe surgery.",
+        "Consent discussions address material expectations and trade-offs.",
+        "Positioning affects exposure, physiology, and injury risk.",
+        "Changes in condition can change risk and timing."
+      ],
+      "answer": "Agreement on patient, site, and procedure supports safe surgery.",
+      "explanation": "Agreement on patient, site, and procedure supports safe surgery. Pause preparation and reconcile the discrepancy with the team."
+    },
+    {
+      "topic": "Informed consent",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: clarify expected benefits, risks, and alternatives before proceeding?",
+      "choices": [
+        "New symptoms are reported after the initial assessment.",
+        "The planned position creates concern about pressure or access for a specific patient.",
+        "A patient expects the procedure to eliminate a risk it can only reduce.",
+        "The consent form and team plan list different procedure details."
+      ],
+      "answer": "A patient expects the procedure to eliminate a risk it can only reduce.",
+      "explanation": "Consent discussions address material expectations and trade-offs. Clarify expected benefits, risks, and alternatives before proceeding."
+    },
+    {
+      "topic": "Blood availability",
+      "question": "In Surgeon (MD/DO Specialty) practice, a planned procedure needs preparation and requested resources are unconfirmed. The planned response is to confirm resource readiness with the relevant teams before proceeding. What supports that decision?",
+      "choices": [
+        "Outcome definitions can change measured performance.",
+        "Pending results need explicit follow-up ownership.",
+        "Closed-loop communication reduces uncertainty about completion.",
+        "Anticipating resource needs supports timely response to complications."
+      ],
+      "answer": "Anticipating resource needs supports timely response to complications.",
+      "explanation": "Anticipating resource needs supports timely response to complications. Confirm resource readiness with the relevant teams before proceeding."
+    },
+    {
+      "topic": "Procedure verification",
+      "question": "In Surgeon (MD/DO Specialty) practice, the consent form and team plan list different procedure details. Which response best addresses the issue?",
+      "choices": [
+        "Reassess the plan with the relevant perioperative team.",
+        "Pause preparation and reconcile the discrepancy with the team.",
+        "Coordinate position and protection with the team.",
+        "Clarify expected benefits, risks, and alternatives before proceeding."
+      ],
+      "answer": "Pause preparation and reconcile the discrepancy with the team.",
+      "explanation": "Agreement on patient, site, and procedure supports safe surgery. Pause preparation and reconcile the discrepancy with the team."
+    },
+    {
+      "topic": "Return precautions",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “Routine written paperwork establishes understanding.” Which principle corrects that conclusion?",
+      "choices": [
+        "Clear escalation instructions support timely assessment after discharge.",
+        "A generic statement that the operation ended is a complete handoff.",
+        "An expected recovery timeline overrides contrary findings.",
+        "A completed procedure code records every operative event."
+      ],
+      "answer": "Clear escalation instructions support timely assessment after discharge.",
+      "explanation": "Clear escalation instructions support timely assessment after discharge. Explain specific return concerns and appropriate follow-up."
+    },
+    {
+      "topic": "Specimen orientation",
+      "question": "In Surgeon (MD/DO Specialty) practice, pathology needs to distinguish margins on an oriented specimen. Which response best addresses the issue?",
+      "choices": [
+        "Confirm orientation and specimen communication before transfer.",
+        "Review clinical urgency, consent scope, and team communication.",
+        "Verify the order and administration details as part of the safety process.",
+        "Follow the retained-item prevention and escalation procedure."
+      ],
+      "answer": "Confirm orientation and specimen communication before transfer.",
+      "explanation": "Correct orientation supports clinically interpretable margin reporting. Confirm orientation and specimen communication before transfer."
+    },
+    {
+      "topic": "Unresolved count",
+      "question": "In Surgeon (MD/DO Specialty) practice, a final count differs from the expected count. Which response best addresses the issue?",
+      "choices": [
+        "Confirm orientation and specimen communication before transfer.",
+        "Pause as appropriate and resolve the sterility concern.",
+        "Follow the retained-item prevention and escalation procedure.",
+        "Verify the order and administration details as part of the safety process."
+      ],
+      "answer": "Follow the retained-item prevention and escalation procedure.",
+      "explanation": "An unresolved count may indicate a retained item. Follow the retained-item prevention and escalation procedure."
+    },
+    {
+      "topic": "Safety event review",
+      "question": "In Surgeon (MD/DO Specialty) practice, a near miss is intercepted during a standardized check. Which response best addresses the issue?",
+      "choices": [
+        "Use clear directed communication and confirmation.",
+        "Confirm resource readiness with the relevant teams before proceeding.",
+        "Compare data using consistent definitions or explain the difference.",
+        "Report it through the safety process for analysis."
+      ],
+      "answer": "Report it through the safety process for analysis.",
+      "explanation": "Near misses can identify system weaknesses before harm occurs. Report it through the safety process for analysis."
+    },
+    {
+      "topic": "Operative documentation",
+      "question": "In Surgeon (MD/DO Specialty) practice, an unexpected event was managed but the operative note omits it. Which response best addresses the issue?",
+      "choices": [
+        "Reconcile the product and traceability documentation.",
+        "Communicate the change and its monitoring implications.",
+        "Record the event, response, and relevant outcome accurately.",
+        "Explain specific return concerns and appropriate follow-up."
+      ],
+      "answer": "Record the event, response, and relevant outcome accurately.",
+      "explanation": "The operative record supports continuity and accountability. Record the event, response, and relevant outcome accurately."
+    },
+    {
+      "topic": "Device reconciliation",
+      "question": "In Surgeon (MD/DO Specialty) practice, an implant lot record and the placed product record differ. Which response best addresses the issue?",
+      "choices": [
+        "Reassess and consider possible complications in context.",
+        "Communicate the change and its monitoring implications.",
+        "Reconcile the product and traceability documentation.",
+        "Record the event, response, and relevant outcome accurately."
+      ],
+      "answer": "Reconcile the product and traceability documentation.",
+      "explanation": "Accurate device records support patient follow-up and recalls. Reconcile the product and traceability documentation."
+    },
+    {
+      "topic": "Safety event review",
+      "question": "In Surgeon (MD/DO Specialty) practice, a near miss is intercepted during a standardized check. The planned response is to report it through the safety process for analysis. What supports that decision?",
+      "choices": [
+        "Anticipating resource needs supports timely response to complications.",
+        "Near misses can identify system weaknesses before harm occurs.",
+        "Outcome definitions can change measured performance.",
+        "Closed-loop communication reduces uncertainty about completion."
+      ],
+      "answer": "Near misses can identify system weaknesses before harm occurs.",
+      "explanation": "Near misses can identify system weaknesses before harm occurs. Report it through the safety process for analysis."
+    },
+    {
+      "topic": "Objective outcome tracking",
+      "question": "In Surgeon (MD/DO Specialty) practice, a team claims recovery improved using an outcome definition that changed mid-study. Which response best addresses the issue?",
+      "choices": [
+        "Use clear directed communication and confirmation.",
+        "Compare data using consistent definitions or explain the difference.",
+        "Confirm resource readiness with the relevant teams before proceeding.",
+        "Identify who will review and communicate the result."
+      ],
+      "answer": "Compare data using consistent definitions or explain the difference.",
+      "explanation": "Outcome definitions can change measured performance. Compare data using consistent definitions or explain the difference."
+    },
+    {
+      "topic": "Operative documentation",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “A completed procedure code records every operative event.” Which principle corrects that conclusion?",
+      "choices": [
+        "Routine written paperwork establishes understanding.",
+        "A product category is enough to identify a specific implant lot.",
+        "The operative record supports continuity and accountability.",
+        "A generic statement that the operation ended is a complete handoff."
+      ],
+      "answer": "The operative record supports continuity and accountability.",
+      "explanation": "The operative record supports continuity and accountability. Record the event, response, and relevant outcome accurately."
+    },
+    {
+      "topic": "Objective outcome tracking",
+      "question": "In Surgeon (MD/DO Specialty) practice, a team claims recovery improved using an outcome definition that changed mid-study. Which topic is most directly tested by this case?",
+      "choices": [
+        "Blood availability",
+        "Referral and follow-up",
+        "Team communication",
+        "Objective outcome tracking"
+      ],
+      "answer": "Objective outcome tracking",
+      "explanation": "Outcome definitions can change measured performance. Compare data using consistent definitions or explain the difference."
+    },
+    {
+      "topic": "Antibiotic prophylaxis review",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “Having an order proves appropriate administration occurred.” Which principle corrects that conclusion?",
+      "choices": [
+        "Timing and appropriateness matter when prophylaxis is indicated.",
+        "A difficult case permits ignoring a count discrepancy.",
+        "A breach can be ignored unless everyone saw it.",
+        "A specimen name alone conveys its anatomical orientation."
+      ],
+      "answer": "Timing and appropriateness matter when prophylaxis is indicated.",
+      "explanation": "Timing and appropriateness matter when prophylaxis is indicated. Verify the order and administration details as part of the safety process."
+    },
+    {
+      "topic": "Operative documentation",
+      "question": "In Surgeon (MD/DO Specialty) practice, an unexpected event was managed but the operative note omits it. Which topic is most directly tested by this case?",
+      "choices": [
+        "Device reconciliation",
+        "Postoperative handoff",
+        "Operative documentation",
+        "Return precautions"
+      ],
+      "answer": "Operative documentation",
+      "explanation": "The operative record supports continuity and accountability. Record the event, response, and relevant outcome accurately."
+    },
+    {
+      "topic": "Return precautions",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: explain specific return concerns and appropriate follow-up?",
+      "choices": [
+        "The receiving team is unaware of an important intraoperative change.",
+        "A patient leaving after surgery is unclear which changes require contact.",
+        "A postoperative finding differs from the expected trajectory.",
+        "An unexpected event was managed but the operative note omits it."
+      ],
+      "answer": "A patient leaving after surgery is unclear which changes require contact.",
+      "explanation": "Clear escalation instructions support timely assessment after discharge. Explain specific return concerns and appropriate follow-up."
+    },
+    {
+      "topic": "Blood availability",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: confirm resource readiness with the relevant teams before proceeding?",
+      "choices": [
+        "A required pathology result will return after discharge.",
+        "Two requests are made simultaneously during a critical transition.",
+        "A planned procedure needs preparation and requested resources are unconfirmed.",
+        "A team claims recovery improved using an outcome definition that changed mid-study."
+      ],
+      "answer": "A planned procedure needs preparation and requested resources are unconfirmed.",
+      "explanation": "Anticipating resource needs supports timely response to complications. Confirm resource readiness with the relevant teams before proceeding."
+    },
+    {
+      "topic": "Informed consent",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “A signed consent form resolves a known misunderstanding.” Which principle corrects that conclusion?",
+      "choices": [
+        "Clearance already documented cannot be revisited.",
+        "The schedule overrides a conflicting consent form.",
+        "The same positioning approach suits every patient.",
+        "Consent discussions address material expectations and trade-offs."
+      ],
+      "answer": "Consent discussions address material expectations and trade-offs.",
+      "explanation": "Consent discussions address material expectations and trade-offs. Clarify expected benefits, risks, and alternatives before proceeding."
+    },
+    {
+      "topic": "Referral and follow-up",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: identify who will review and communicate the result?",
+      "choices": [
+        "A required pathology result will return after discharge.",
+        "A team claims recovery improved using an outcome definition that changed mid-study.",
+        "Two requests are made simultaneously during a critical transition.",
+        "A near miss is intercepted during a standardized check."
+      ],
+      "answer": "A required pathology result will return after discharge.",
+      "explanation": "Pending results need explicit follow-up ownership. Identify who will review and communicate the result."
+    },
+    {
+      "topic": "Unresolved count",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: follow the retained-item prevention and escalation procedure?",
+      "choices": [
+        "A final count differs from the expected count.",
+        "The team is unsure whether the planned prophylaxis followed the local protocol.",
+        "Pathology needs to distinguish margins on an oriented specimen.",
+        "A team member observes a possible breach that others did not see."
+      ],
+      "answer": "A final count differs from the expected count.",
+      "explanation": "An unresolved count may indicate a retained item. Follow the retained-item prevention and escalation procedure."
+    },
+    {
+      "topic": "Device reconciliation",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “A product category is enough to identify a specific implant lot.” Which principle corrects that conclusion?",
+      "choices": [
+        "Accurate device records support patient follow-up and recalls.",
+        "A completed procedure code records every operative event.",
+        "An expected recovery timeline overrides contrary findings.",
+        "A generic statement that the operation ended is a complete handoff."
+      ],
+      "answer": "Accurate device records support patient follow-up and recalls.",
+      "explanation": "Accurate device records support patient follow-up and recalls. Reconcile the product and traceability documentation."
+    },
+    {
+      "topic": "Operative positioning",
+      "question": "In Surgeon (MD/DO Specialty) practice, the planned position creates concern about pressure or access for a specific patient. Which response best addresses the issue?",
+      "choices": [
+        "Pause preparation and reconcile the discrepancy with the team.",
+        "Reassess the plan with the relevant perioperative team.",
+        "Coordinate position and protection with the team.",
+        "Resolve the concern before proceeding."
+      ],
+      "answer": "Coordinate position and protection with the team.",
+      "explanation": "Positioning affects exposure, physiology, and injury risk. Coordinate position and protection with the team."
+    },
+    {
+      "topic": "Antibiotic prophylaxis review",
+      "question": "In Surgeon (MD/DO Specialty) practice, the team is unsure whether the planned prophylaxis followed the local protocol. The planned response is to verify the order and administration details as part of the safety process. What supports that decision?",
+      "choices": [
+        "An unresolved count may indicate a retained item.",
+        "Timing and appropriateness matter when prophylaxis is indicated.",
+        "Correct orientation supports clinically interpretable margin reporting.",
+        "Speaking up allows the team to address a possible exposure."
+      ],
+      "answer": "Timing and appropriateness matter when prophylaxis is indicated.",
+      "explanation": "Timing and appropriateness matter when prophylaxis is indicated. Verify the order and administration details as part of the safety process."
+    },
+    {
+      "topic": "Informed consent",
+      "question": "In Surgeon (MD/DO Specialty) practice, a patient expects the procedure to eliminate a risk it can only reduce. Which topic is most directly tested by this case?",
+      "choices": [
+        "Procedure verification",
+        "Informed consent",
+        "Perioperative risk assessment",
+        "Operative positioning"
+      ],
+      "answer": "Informed consent",
+      "explanation": "Consent discussions address material expectations and trade-offs. Clarify expected benefits, risks, and alternatives before proceeding."
+    },
+    {
+      "topic": "Sterile field concern",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: pause as appropriate and resolve the sterility concern?",
+      "choices": [
+        "Findings require considering a different procedure from the planned one.",
+        "Pathology needs to distinguish margins on an oriented specimen.",
+        "A final count differs from the expected count.",
+        "A team member observes a possible breach that others did not see."
+      ],
+      "answer": "A team member observes a possible breach that others did not see.",
+      "explanation": "Speaking up allows the team to address a possible exposure. Pause as appropriate and resolve the sterility concern."
+    },
+    {
+      "topic": "Intraoperative plan change",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: review clinical urgency, consent scope, and team communication?",
+      "choices": [
+        "The team is unsure whether the planned prophylaxis followed the local protocol.",
+        "Pathology needs to distinguish margins on an oriented specimen.",
+        "A final count differs from the expected count.",
+        "Findings require considering a different procedure from the planned one."
+      ],
+      "answer": "Findings require considering a different procedure from the planned one.",
+      "explanation": "The reason and authority for a change matter in operative decisions. Review clinical urgency, consent scope, and team communication."
+    },
+    {
+      "topic": "Objective outcome tracking",
+      "question": "In Surgeon (MD/DO Specialty) practice, a team claims recovery improved using an outcome definition that changed mid-study. The planned response is to compare data using consistent definitions or explain the difference. What supports that decision?",
+      "choices": [
+        "Outcome definitions can change measured performance.",
+        "Anticipating resource needs supports timely response to complications.",
+        "Pending results need explicit follow-up ownership.",
+        "Closed-loop communication reduces uncertainty about completion."
+      ],
+      "answer": "Outcome definitions can change measured performance.",
+      "explanation": "Outcome definitions can change measured performance. Compare data using consistent definitions or explain the difference."
+    },
+    {
+      "topic": "Blood availability",
+      "question": "In Surgeon (MD/DO Specialty) practice, a planned procedure needs preparation and requested resources are unconfirmed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Blood availability",
+        "Referral and follow-up",
+        "Team communication",
+        "Objective outcome tracking"
+      ],
+      "answer": "Blood availability",
+      "explanation": "Anticipating resource needs supports timely response to complications. Confirm resource readiness with the relevant teams before proceeding."
+    },
+    {
+      "topic": "Monitoring for complications",
+      "question": "In Surgeon (MD/DO Specialty) practice, a postoperative finding differs from the expected trajectory. Which response best addresses the issue?",
+      "choices": [
+        "Reconcile the product and traceability documentation.",
+        "Explain specific return concerns and appropriate follow-up.",
+        "Reassess and consider possible complications in context.",
+        "Communicate the change and its monitoring implications."
+      ],
+      "answer": "Reassess and consider possible complications in context.",
+      "explanation": "A change in trajectory can matter before a definitive diagnosis. Reassess and consider possible complications in context."
+    },
+    {
+      "topic": "Return precautions",
+      "question": "In Surgeon (MD/DO Specialty) practice, a patient leaving after surgery is unclear which changes require contact. Which response best addresses the issue?",
+      "choices": [
+        "Record the event, response, and relevant outcome accurately.",
+        "Reassess and consider possible complications in context.",
+        "Communicate the change and its monitoring implications.",
+        "Explain specific return concerns and appropriate follow-up."
+      ],
+      "answer": "Explain specific return concerns and appropriate follow-up.",
+      "explanation": "Clear escalation instructions support timely assessment after discharge. Explain specific return concerns and appropriate follow-up."
+    },
+    {
+      "topic": "Antibiotic prophylaxis review",
+      "question": "In Surgeon (MD/DO Specialty) practice, the team is unsure whether the planned prophylaxis followed the local protocol. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen orientation",
+        "Antibiotic prophylaxis review",
+        "Unresolved count",
+        "Sterile field concern"
+      ],
+      "answer": "Antibiotic prophylaxis review",
+      "explanation": "Timing and appropriateness matter when prophylaxis is indicated. Verify the order and administration details as part of the safety process."
+    },
+    {
+      "topic": "Specimen orientation",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: confirm orientation and specimen communication before transfer?",
+      "choices": [
+        "A final count differs from the expected count.",
+        "The team is unsure whether the planned prophylaxis followed the local protocol.",
+        "Findings require considering a different procedure from the planned one.",
+        "Pathology needs to distinguish margins on an oriented specimen."
+      ],
+      "answer": "Pathology needs to distinguish margins on an oriented specimen.",
+      "explanation": "Correct orientation supports clinically interpretable margin reporting. Confirm orientation and specimen communication before transfer."
+    },
+    {
+      "topic": "Antibiotic prophylaxis review",
+      "question": "In Surgeon (MD/DO Specialty) practice, the team is unsure whether the planned prophylaxis followed the local protocol. Which response best addresses the issue?",
+      "choices": [
+        "Follow the retained-item prevention and escalation procedure.",
+        "Verify the order and administration details as part of the safety process.",
+        "Confirm orientation and specimen communication before transfer.",
+        "Pause as appropriate and resolve the sterility concern."
+      ],
+      "answer": "Verify the order and administration details as part of the safety process.",
+      "explanation": "Timing and appropriateness matter when prophylaxis is indicated. Verify the order and administration details as part of the safety process."
+    },
+    {
+      "topic": "Antibiotic prophylaxis review",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: verify the order and administration details as part of the safety process?",
+      "choices": [
+        "Pathology needs to distinguish margins on an oriented specimen.",
+        "A final count differs from the expected count.",
+        "The team is unsure whether the planned prophylaxis followed the local protocol.",
+        "A team member observes a possible breach that others did not see."
+      ],
+      "answer": "The team is unsure whether the planned prophylaxis followed the local protocol.",
+      "explanation": "Timing and appropriateness matter when prophylaxis is indicated. Verify the order and administration details as part of the safety process."
+    },
+    {
+      "topic": "Procedure verification",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: pause preparation and reconcile the discrepancy with the team?",
+      "choices": [
+        "The consent form and team plan list different procedure details.",
+        "New symptoms are reported after the initial assessment.",
+        "The planned position creates concern about pressure or access for a specific patient.",
+        "A patient expects the procedure to eliminate a risk it can only reduce."
+      ],
+      "answer": "The consent form and team plan list different procedure details.",
+      "explanation": "Agreement on patient, site, and procedure supports safe surgery. Pause preparation and reconcile the discrepancy with the team."
+    },
+    {
+      "topic": "Intraoperative plan change",
+      "question": "In Surgeon (MD/DO Specialty) practice, findings require considering a different procedure from the planned one. The planned response is to review clinical urgency, consent scope, and team communication. What supports that decision?",
+      "choices": [
+        "Timing and appropriateness matter when prophylaxis is indicated.",
+        "The reason and authority for a change matter in operative decisions.",
+        "Correct orientation supports clinically interpretable margin reporting.",
+        "An unresolved count may indicate a retained item."
+      ],
+      "answer": "The reason and authority for a change matter in operative decisions.",
+      "explanation": "The reason and authority for a change matter in operative decisions. Review clinical urgency, consent scope, and team communication."
+    },
+    {
+      "topic": "Monitoring for complications",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: reassess and consider possible complications in context?",
+      "choices": [
+        "A postoperative finding differs from the expected trajectory.",
+        "The receiving team is unaware of an important intraoperative change.",
+        "A patient leaving after surgery is unclear which changes require contact.",
+        "An implant lot record and the placed product record differ."
+      ],
+      "answer": "A postoperative finding differs from the expected trajectory.",
+      "explanation": "A change in trajectory can matter before a definitive diagnosis. Reassess and consider possible complications in context."
+    },
+    {
+      "topic": "Informed consent",
+      "question": "In Surgeon (MD/DO Specialty) practice, a patient expects the procedure to eliminate a risk it can only reduce. Which response best addresses the issue?",
+      "choices": [
+        "Reassess the plan with the relevant perioperative team.",
+        "Clarify expected benefits, risks, and alternatives before proceeding.",
+        "Coordinate position and protection with the team.",
+        "Pause preparation and reconcile the discrepancy with the team."
+      ],
+      "answer": "Clarify expected benefits, risks, and alternatives before proceeding.",
+      "explanation": "Consent discussions address material expectations and trade-offs. Clarify expected benefits, risks, and alternatives before proceeding."
+    },
+    {
+      "topic": "Referral and follow-up",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “Submitting a specimen guarantees the result will reach the patient.” Which principle corrects that conclusion?",
+      "choices": [
+        "A request spoken into the room is automatically acknowledged.",
+        "A lack of patient harm makes reporting unnecessary.",
+        "A changed definition has no impact on outcome comparisons.",
+        "Pending results need explicit follow-up ownership."
+      ],
+      "answer": "Pending results need explicit follow-up ownership.",
+      "explanation": "Pending results need explicit follow-up ownership. Identify who will review and communicate the result."
+    },
+    {
+      "topic": "Specimen orientation",
+      "question": "In Surgeon (MD/DO Specialty) practice, pathology needs to distinguish margins on an oriented specimen. Which topic is most directly tested by this case?",
+      "choices": [
+        "Unresolved count",
+        "Intraoperative plan change",
+        "Specimen orientation",
+        "Antibiotic prophylaxis review"
+      ],
+      "answer": "Specimen orientation",
+      "explanation": "Correct orientation supports clinically interpretable margin reporting. Confirm orientation and specimen communication before transfer."
+    },
+    {
+      "topic": "Informed consent",
+      "question": "In Surgeon (MD/DO Specialty) practice, a patient expects the procedure to eliminate a risk it can only reduce. The planned response is to clarify expected benefits, risks, and alternatives before proceeding. What supports that decision?",
+      "choices": [
+        "Positioning affects exposure, physiology, and injury risk.",
+        "Changes in condition can change risk and timing.",
+        "Consent discussions address material expectations and trade-offs.",
+        "Agreement on patient, site, and procedure supports safe surgery."
+      ],
+      "answer": "Consent discussions address material expectations and trade-offs.",
+      "explanation": "Consent discussions address material expectations and trade-offs. Clarify expected benefits, risks, and alternatives before proceeding."
+    },
+    {
+      "topic": "Team communication",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “A request spoken into the room is automatically acknowledged.” Which principle corrects that conclusion?",
+      "choices": [
+        "Closed-loop communication reduces uncertainty about completion.",
+        "A lack of patient harm makes reporting unnecessary.",
+        "Requesting a resource guarantees immediate availability.",
+        "Submitting a specimen guarantees the result will reach the patient."
+      ],
+      "answer": "Closed-loop communication reduces uncertainty about completion.",
+      "explanation": "Closed-loop communication reduces uncertainty about completion. Use clear directed communication and confirmation."
+    },
+    {
+      "topic": "Blood availability",
+      "question": "In Surgeon (MD/DO Specialty) practice, a planned procedure needs preparation and requested resources are unconfirmed. Which response best addresses the issue?",
+      "choices": [
+        "Confirm resource readiness with the relevant teams before proceeding.",
+        "Compare data using consistent definitions or explain the difference.",
+        "Identify who will review and communicate the result.",
+        "Use clear directed communication and confirmation."
+      ],
+      "answer": "Confirm resource readiness with the relevant teams before proceeding.",
+      "explanation": "Anticipating resource needs supports timely response to complications. Confirm resource readiness with the relevant teams before proceeding."
+    },
+    {
+      "topic": "Safety event review",
+      "question": "In Surgeon (MD/DO Specialty) practice, a near miss is intercepted during a standardized check. Which topic is most directly tested by this case?",
+      "choices": [
+        "Safety event review",
+        "Blood availability",
+        "Team communication",
+        "Objective outcome tracking"
+      ],
+      "answer": "Safety event review",
+      "explanation": "Near misses can identify system weaknesses before harm occurs. Report it through the safety process for analysis."
+    },
+    {
+      "topic": "Perioperative risk assessment",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: reassess the plan with the relevant perioperative team?",
+      "choices": [
+        "The consent form and team plan list different procedure details.",
+        "A patient expects the procedure to eliminate a risk it can only reduce.",
+        "A team member raises an unresolved concern during the verification pause.",
+        "New symptoms are reported after the initial assessment."
+      ],
+      "answer": "New symptoms are reported after the initial assessment.",
+      "explanation": "Changes in condition can change risk and timing. Reassess the plan with the relevant perioperative team."
+    },
+    {
+      "topic": "Referral and follow-up",
+      "question": "In Surgeon (MD/DO Specialty) practice, a required pathology result will return after discharge. Which topic is most directly tested by this case?",
+      "choices": [
+        "Safety event review",
+        "Objective outcome tracking",
+        "Referral and follow-up",
+        "Team communication"
+      ],
+      "answer": "Referral and follow-up",
+      "explanation": "Pending results need explicit follow-up ownership. Identify who will review and communicate the result."
+    },
+    {
+      "topic": "Operative positioning",
+      "question": "In Surgeon (MD/DO Specialty) practice, the planned position creates concern about pressure or access for a specific patient. The planned response is to coordinate position and protection with the team. What supports that decision?",
+      "choices": [
+        "Changes in condition can change risk and timing.",
+        "Agreement on patient, site, and procedure supports safe surgery.",
+        "Positioning affects exposure, physiology, and injury risk.",
+        "A time-out is an active team check with shared responsibility."
+      ],
+      "answer": "Positioning affects exposure, physiology, and injury risk.",
+      "explanation": "Positioning affects exposure, physiology, and injury risk. Coordinate position and protection with the team."
+    },
+    {
+      "topic": "Device reconciliation",
+      "question": "In Surgeon (MD/DO Specialty) practice, an implant lot record and the placed product record differ. The planned response is to reconcile the product and traceability documentation. What supports that decision?",
+      "choices": [
+        "The operative record supports continuity and accountability.",
+        "Specific operative events can shape immediate postoperative care.",
+        "A change in trajectory can matter before a definitive diagnosis.",
+        "Accurate device records support patient follow-up and recalls."
+      ],
+      "answer": "Accurate device records support patient follow-up and recalls.",
+      "explanation": "Accurate device records support patient follow-up and recalls. Reconcile the product and traceability documentation."
+    },
+    {
+      "topic": "Device reconciliation",
+      "question": "In Surgeon (MD/DO Specialty) practice, an implant lot record and the placed product record differ. Which topic is most directly tested by this case?",
+      "choices": [
+        "Monitoring for complications",
+        "Postoperative handoff",
+        "Device reconciliation",
+        "Operative documentation"
+      ],
+      "answer": "Device reconciliation",
+      "explanation": "Accurate device records support patient follow-up and recalls. Reconcile the product and traceability documentation."
+    },
+    {
+      "topic": "Sterile field concern",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “A breach can be ignored unless everyone saw it.” Which principle corrects that conclusion?",
+      "choices": [
+        "Speaking up allows the team to address a possible exposure.",
+        "A difficult case permits ignoring a count discrepancy.",
+        "A specimen name alone conveys its anatomical orientation.",
+        "The original plan can be expanded without considering relevant consent."
+      ],
+      "answer": "Speaking up allows the team to address a possible exposure.",
+      "explanation": "Speaking up allows the team to address a possible exposure. Pause as appropriate and resolve the sterility concern."
+    },
+    {
+      "topic": "Monitoring for complications",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “An expected recovery timeline overrides contrary findings.” Which principle corrects that conclusion?",
+      "choices": [
+        "A generic statement that the operation ended is a complete handoff.",
+        "A change in trajectory can matter before a definitive diagnosis.",
+        "Routine written paperwork establishes understanding.",
+        "A product category is enough to identify a specific implant lot."
+      ],
+      "answer": "A change in trajectory can matter before a definitive diagnosis.",
+      "explanation": "A change in trajectory can matter before a definitive diagnosis. Reassess and consider possible complications in context."
+    },
+    {
+      "topic": "Safety event review",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: report it through the safety process for analysis?",
+      "choices": [
+        "A near miss is intercepted during a standardized check.",
+        "A team claims recovery improved using an outcome definition that changed mid-study.",
+        "A planned procedure needs preparation and requested resources are unconfirmed.",
+        "Two requests are made simultaneously during a critical transition."
+      ],
+      "answer": "A near miss is intercepted during a standardized check.",
+      "explanation": "Near misses can identify system weaknesses before harm occurs. Report it through the safety process for analysis."
+    },
+    {
+      "topic": "Operative documentation",
+      "question": "In Surgeon (MD/DO Specialty) practice, an unexpected event was managed but the operative note omits it. The planned response is to record the event, response, and relevant outcome accurately. What supports that decision?",
+      "choices": [
+        "Accurate device records support patient follow-up and recalls.",
+        "The operative record supports continuity and accountability.",
+        "Clear escalation instructions support timely assessment after discharge.",
+        "Specific operative events can shape immediate postoperative care."
+      ],
+      "answer": "The operative record supports continuity and accountability.",
+      "explanation": "The operative record supports continuity and accountability. Record the event, response, and relevant outcome accurately."
+    },
+    {
+      "topic": "Blood availability",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “Requesting a resource guarantees immediate availability.” Which principle corrects that conclusion?",
+      "choices": [
+        "A request spoken into the room is automatically acknowledged.",
+        "Anticipating resource needs supports timely response to complications.",
+        "A changed definition has no impact on outcome comparisons.",
+        "Submitting a specimen guarantees the result will reach the patient."
+      ],
+      "answer": "Anticipating resource needs supports timely response to complications.",
+      "explanation": "Anticipating resource needs supports timely response to complications. Confirm resource readiness with the relevant teams before proceeding."
+    },
+    {
+      "topic": "Unresolved count",
+      "question": "In Surgeon (MD/DO Specialty) practice, a final count differs from the expected count. Which topic is most directly tested by this case?",
+      "choices": [
+        "Antibiotic prophylaxis review",
+        "Unresolved count",
+        "Specimen orientation",
+        "Sterile field concern"
+      ],
+      "answer": "Unresolved count",
+      "explanation": "An unresolved count may indicate a retained item. Follow the retained-item prevention and escalation procedure."
+    },
+    {
+      "topic": "Team communication",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: use clear directed communication and confirmation?",
+      "choices": [
+        "A near miss is intercepted during a standardized check.",
+        "A required pathology result will return after discharge.",
+        "A planned procedure needs preparation and requested resources are unconfirmed.",
+        "Two requests are made simultaneously during a critical transition."
+      ],
+      "answer": "Two requests are made simultaneously during a critical transition.",
+      "explanation": "Closed-loop communication reduces uncertainty about completion. Use clear directed communication and confirmation."
+    },
+    {
+      "topic": "Unresolved count",
+      "question": "In Surgeon (MD/DO Specialty) practice, a final count differs from the expected count. The planned response is to follow the retained-item prevention and escalation procedure. What supports that decision?",
+      "choices": [
+        "An unresolved count may indicate a retained item.",
+        "Correct orientation supports clinically interpretable margin reporting.",
+        "Timing and appropriateness matter when prophylaxis is indicated.",
+        "Speaking up allows the team to address a possible exposure."
+      ],
+      "answer": "An unresolved count may indicate a retained item.",
+      "explanation": "An unresolved count may indicate a retained item. Follow the retained-item prevention and escalation procedure."
+    },
+    {
+      "topic": "Device reconciliation",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: reconcile the product and traceability documentation?",
+      "choices": [
+        "The receiving team is unaware of an important intraoperative change.",
+        "An implant lot record and the placed product record differ.",
+        "A postoperative finding differs from the expected trajectory.",
+        "An unexpected event was managed but the operative note omits it."
+      ],
+      "answer": "An implant lot record and the placed product record differ.",
+      "explanation": "Accurate device records support patient follow-up and recalls. Reconcile the product and traceability documentation."
+    },
+    {
+      "topic": "Perioperative risk assessment",
+      "question": "In Surgeon (MD/DO Specialty) practice, new symptoms are reported after the initial assessment. The planned response is to reassess the plan with the relevant perioperative team. What supports that decision?",
+      "choices": [
+        "Changes in condition can change risk and timing.",
+        "Consent discussions address material expectations and trade-offs.",
+        "A time-out is an active team check with shared responsibility.",
+        "Agreement on patient, site, and procedure supports safe surgery."
+      ],
+      "answer": "Changes in condition can change risk and timing.",
+      "explanation": "Changes in condition can change risk and timing. Reassess the plan with the relevant perioperative team."
+    },
+    {
+      "topic": "Referral and follow-up",
+      "question": "In Surgeon (MD/DO Specialty) practice, a required pathology result will return after discharge. The planned response is to identify who will review and communicate the result. What supports that decision?",
+      "choices": [
+        "Outcome definitions can change measured performance.",
+        "Pending results need explicit follow-up ownership.",
+        "Closed-loop communication reduces uncertainty about completion.",
+        "Near misses can identify system weaknesses before harm occurs."
+      ],
+      "answer": "Pending results need explicit follow-up ownership.",
+      "explanation": "Pending results need explicit follow-up ownership. Identify who will review and communicate the result."
+    },
+    {
+      "topic": "Monitoring for complications",
+      "question": "In Surgeon (MD/DO Specialty) practice, a postoperative finding differs from the expected trajectory. Which topic is most directly tested by this case?",
+      "choices": [
+        "Monitoring for complications",
+        "Return precautions",
+        "Postoperative handoff",
+        "Device reconciliation"
+      ],
+      "answer": "Monitoring for complications",
+      "explanation": "A change in trajectory can matter before a definitive diagnosis. Reassess and consider possible complications in context."
+    },
+    {
+      "topic": "Time-out participation",
+      "question": "Which observation most directly supports this follow-up in Surgeon (MD/DO Specialty) practice: resolve the concern before proceeding?",
+      "choices": [
+        "New symptoms are reported after the initial assessment.",
+        "A patient expects the procedure to eliminate a risk it can only reduce.",
+        "A team member raises an unresolved concern during the verification pause.",
+        "The consent form and team plan list different procedure details."
+      ],
+      "answer": "A team member raises an unresolved concern during the verification pause.",
+      "explanation": "A time-out is an active team check with shared responsibility. Resolve the concern before proceeding."
+    },
+    {
+      "topic": "Time-out participation",
+      "question": "In Surgeon (MD/DO Specialty) practice, a team member raises an unresolved concern during the verification pause. Which response best addresses the issue?",
+      "choices": [
+        "Resolve the concern before proceeding.",
+        "Clarify expected benefits, risks, and alternatives before proceeding.",
+        "Reassess the plan with the relevant perioperative team.",
+        "Pause preparation and reconcile the discrepancy with the team."
+      ],
+      "answer": "Resolve the concern before proceeding.",
+      "explanation": "A time-out is an active team check with shared responsibility. Resolve the concern before proceeding."
+    },
+    {
+      "topic": "Operative positioning",
+      "question": "A learner reviewing Surgeon (MD/DO Specialty) practice concludes, “The same positioning approach suits every patient.” Which principle corrects that conclusion?",
+      "choices": [
+        "Positioning affects exposure, physiology, and injury risk.",
+        "The schedule overrides a conflicting consent form.",
+        "Clearance already documented cannot be revisited.",
+        "Reading the checklist aloud completes verification regardless of discrepancies."
+      ],
+      "answer": "Positioning affects exposure, physiology, and injury risk.",
+      "explanation": "Positioning affects exposure, physiology, and injury risk. Coordinate position and protection with the team."
+    },
+    {
+      "topic": "Sterile field concern",
+      "question": "In Surgeon (MD/DO Specialty) practice, a team member observes a possible breach that others did not see. The planned response is to pause as appropriate and resolve the sterility concern. What supports that decision?",
+      "choices": [
+        "An unresolved count may indicate a retained item.",
+        "The reason and authority for a change matter in operative decisions.",
+        "Speaking up allows the team to address a possible exposure.",
+        "Correct orientation supports clinically interpretable margin reporting."
+      ],
+      "answer": "Speaking up allows the team to address a possible exposure.",
+      "explanation": "Speaking up allows the team to address a possible exposure. Pause as appropriate and resolve the sterility concern."
+    }
+  ]
+}

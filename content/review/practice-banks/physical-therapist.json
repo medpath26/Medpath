@@ -1,0 +1,1217 @@
+{
+  "pathway": "Physical Therapist",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 8,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.fsbpt.org/Free-Resources/NPTE-Development/NPTE-Content"
+  ],
+  "questions": [
+    {
+      "topic": "Patient goals",
+      "question": "A patient wants to return to climbing stairs at home. How should this goal inform the therapy plan?",
+      "choices": [
+        "Consider the patient’s goal alongside the examination and safety findings",
+        "Replace the assessment with the goal alone",
+        "Ignore the goal because it is not a diagnosis",
+        "Promise a specific recovery date"
+      ],
+      "answer": "Consider the patient’s goal alongside the examination and safety findings",
+      "explanation": "Patient goals help direct individualized planning alongside clinical evaluation."
+    },
+    {
+      "topic": "Mobility safety",
+      "question": "A patient becomes lightheaded when standing during a supervised mobility session. What is the best immediate general response?",
+      "choices": [
+        "Assist the patient to a safe position and assess the response",
+        "Continue walking to improve tolerance",
+        "Leave the patient standing while finding paperwork",
+        "Document the event without responding"
+      ],
+      "answer": "Assist the patient to a safe position and assess the response",
+      "explanation": "Preventing a fall and reassessing are immediate priorities; follow local procedures and escalate as indicated."
+    },
+    {
+      "topic": "Functional assessment",
+      "question": "Which observation is most directly relevant to a patient’s goal of using stairs?",
+      "choices": [
+        "How the patient manages a step with appropriate support",
+        "The color of the patient’s shoes alone",
+        "The patient’s preferred appointment time",
+        "The size of the clinic waiting room"
+      ],
+      "answer": "How the patient manages a step with appropriate support",
+      "explanation": "Observing a relevant functional task can help identify strengths and barriers to the patient’s goal."
+    },
+    {
+      "topic": "Exercise response",
+      "question": "During supervised exercise a patient reports new chest discomfort. What is the safest general response?",
+      "choices": [
+        "Increase exercise intensity",
+        "Stop the activity, assess the situation, and follow the facility escalation process",
+        "Tell the patient to finish the set before mentioning it",
+        "Ignore the symptom if the patient is motivated"
+      ],
+      "answer": "Stop the activity, assess the situation, and follow the facility escalation process",
+      "explanation": "New chest discomfort during activity warrants stopping and responding according to the patient’s condition and local procedures."
+    },
+    {
+      "topic": "Assistive devices",
+      "question": "Before a patient practices with a walker, what should the clinician check?",
+      "choices": [
+        "Only the walker’s color",
+        "Whether another patient likes the device",
+        "That the device is appropriate, correctly adjusted, and safe for the patient",
+        "Whether the device fits in a storage closet"
+      ],
+      "answer": "That the device is appropriate, correctly adjusted, and safe for the patient",
+      "explanation": "Appropriate selection, adjustment, and inspection support safe device use."
+    },
+    {
+      "topic": "Progress measurement",
+      "question": "A patient wants to walk farther in the community. Which measure is most relevant to tracking that goal?",
+      "choices": [
+        "The number of clinic windows",
+        "Distance or duration walked under a consistent, appropriate assessment",
+        "The therapist’s commute time",
+        "The patient’s preferred music"
+      ],
+      "answer": "Distance or duration walked under a consistent, appropriate assessment",
+      "explanation": "A measurement related to the patient’s walking goal can help monitor change over time."
+    },
+    {
+      "topic": "Range of motion",
+      "question": "When comparing joint movement over time, what helps make findings meaningful?",
+      "choices": [
+        "Estimate with a different method each visit without recording it",
+        "Record only whether the patient arrived on time",
+        "Assume the opposite side is always normal",
+        "Use a consistent measurement method and document the position"
+      ],
+      "answer": "Use a consistent measurement method and document the position",
+      "explanation": "Consistent positioning and measurement improve the usefulness of comparisons while clinical context remains important."
+    },
+    {
+      "topic": "Patient education",
+      "question": "A patient is learning a home exercise. What helps check the instructions were understood?",
+      "choices": [
+        "Provide a handout without discussion and assume understanding",
+        "Ask the patient to demonstrate and explain the exercise",
+        "Increase repetitions before checking technique",
+        "Tell the patient not to ask questions"
+      ],
+      "answer": "Ask the patient to demonstrate and explain the exercise",
+      "explanation": "A demonstration and explanation allow the clinician to identify misunderstandings and tailor instruction."
+    },
+    {
+      "topic": "Six-minute walk",
+      "question": "In Physical Therapist practice, a therapy team needs a standardized measure of sustained walking performance. Which response best addresses the issue?",
+      "choices": [
+        "Document the test position and observed movement.",
+        "Use the applicable walk test protocol and record distance and conditions.",
+        "Document the change before comparing repetition counts.",
+        "Repeat the measure using documented positioning and landmarks."
+      ],
+      "answer": "Use the applicable walk test protocol and record distance and conditions.",
+      "explanation": "Time, assistive device, rest, and course conditions affect interpretation. Use the applicable walk test protocol and record distance and conditions."
+    },
+    {
+      "topic": "Goniometry",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: repeat the measure using documented positioning and landmarks?",
+      "choices": [
+        "The joint angle differs between visits when the patient position also changed.",
+        "A follow-up test uses armrests that were unavailable at baseline.",
+        "A clinician wants a repeatable measure of how quickly a patient walks.",
+        "A person moves the limb through its range when gravity is minimized but struggles against gravity."
+      ],
+      "answer": "The joint angle differs between visits when the patient position also changed.",
+      "explanation": "Positioning and landmark selection affect measured range of motion. Repeat the measure using documented positioning and landmarks."
+    },
+    {
+      "topic": "Walking endurance progression",
+      "question": "In Physical Therapist practice, a walking log has distance entries but omits rests and symptoms. The planned response is to record breaks and perceived exertion alongside distance. What supports that decision?",
+      "choices": [
+        "The assistance available at home affects whether the plan is feasible.",
+        "Equal distances can reflect different functional effort and rest requirements.",
+        "Persistent contact-area redness can reflect excessive pressure or friction.",
+        "Available passive motion and functional use measure different abilities."
+      ],
+      "answer": "Equal distances can reflect different functional effort and rest requirements.",
+      "explanation": "Equal distances can reflect different functional effort and rest requirements. Record breaks and perceived exertion alongside distance."
+    },
+    {
+      "topic": "Outcome interpretation",
+      "question": "In Physical Therapist practice, a reassessment score changes by one point and the team asks about meaningful change. Which response best addresses the issue?",
+      "choices": [
+        "Set a measurable goal tied to the home stair task.",
+        "Clarify symptom timing and triggers before choosing an assessment.",
+        "Pause and assess the response before deciding whether to resume.",
+        "Consider measurement error and the tool's interpretation guidance."
+      ],
+      "answer": "Consider measurement error and the tool's interpretation guidance.",
+      "explanation": "A small numerical difference can reflect measurement variability. Consider measurement error and the tool's interpretation guidance."
+    },
+    {
+      "topic": "Assistive device fit",
+      "question": "In Physical Therapist practice, a new cane requires the patient to hike the shoulder during standing practice. Which topic is most directly tested by this case?",
+      "choices": [
+        "Weight-bearing precautions",
+        "Assistive device fit",
+        "Tendon loading",
+        "Fall-risk screen"
+      ],
+      "answer": "Assistive device fit",
+      "explanation": "Device height can affect posture and upper-limb mechanics. Recheck cane fit and observe gait after adjustment."
+    },
+    {
+      "topic": "Functional goal setting",
+      "question": "In Physical Therapist practice, a patient wants to negotiate the stairs needed to enter their home. Which response best addresses the issue?",
+      "choices": [
+        "Assess performance across relevant environments and cueing conditions.",
+        "Set a measurable goal tied to the home stair task.",
+        "Clarify symptom timing and triggers before choosing an assessment.",
+        "Pause and assess the response before deciding whether to resume."
+      ],
+      "answer": "Set a measurable goal tied to the home stair task.",
+      "explanation": "Goals are more meaningful when linked to the patient's activities and measurable performance. Set a measurable goal tied to the home stair task."
+    },
+    {
+      "topic": "Neurologic mobility",
+      "question": "A learner reviewing Physical Therapist practice concludes, “Successful practice guarantees independent performance in all settings.” Which principle corrects that conclusion?",
+      "choices": [
+        "Only isolated joint angles qualify as therapy outcomes.",
+        "Transfer of a skill may differ from performance in the practiced context.",
+        "A planned exercise target takes priority over a new symptom.",
+        "Every score change is a clinically important change."
+      ],
+      "answer": "Transfer of a skill may differ from performance in the practiced context.",
+      "explanation": "Transfer of a skill may differ from performance in the practiced context. Assess performance across relevant environments and cueing conditions."
+    },
+    {
+      "topic": "Six-minute walk",
+      "question": "In Physical Therapist practice, a therapy team needs a standardized measure of sustained walking performance. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sit-to-stand",
+        "Six-minute walk",
+        "Goniometry",
+        "Manual muscle testing"
+      ],
+      "answer": "Six-minute walk",
+      "explanation": "Time, assistive device, rest, and course conditions affect interpretation. Use the applicable walk test protocol and record distance and conditions."
+    },
+    {
+      "topic": "Discharge planning",
+      "question": "In Physical Therapist practice, a patient's usual caregiver cannot attend the final transfer-training session. Which response best addresses the issue?",
+      "choices": [
+        "Record breaks and perceived exertion alongside distance.",
+        "Record the heights and assistance used.",
+        "Check fit and pressure under the orthosis protocol.",
+        "Arrange safe caregiver education and reassess the discharge plan."
+      ],
+      "answer": "Arrange safe caregiver education and reassess the discharge plan.",
+      "explanation": "The assistance available at home affects whether the plan is feasible. Arrange safe caregiver education and reassess the discharge plan."
+    },
+    {
+      "topic": "Fall-risk screen",
+      "question": "A learner reviewing Physical Therapist practice concludes, “An earlier referral resolves the relevance of subsequent falls.” Which principle corrects that conclusion?",
+      "choices": [
+        "Keeping the patient standing unsupported clarifies the symptom safely.",
+        "The therapist should choose whichever instruction permits more activity.",
+        "Progression is determined solely by the printed calendar.",
+        "Fall history adds information about hazards and functional limitations."
+      ],
+      "answer": "Fall history adds information about hazards and functional limitations.",
+      "explanation": "Fall history adds information about hazards and functional limitations. Gather the circumstances and reassess fall risk."
+    },
+    {
+      "topic": "Manual muscle testing",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: document the test position and observed movement?",
+      "choices": [
+        "A person moves the limb through its range when gravity is minimized but struggles against gravity.",
+        "A therapy team needs a standardized measure of sustained walking performance.",
+        "A clinician wants a repeatable measure of how quickly a patient walks.",
+        "The joint angle differs between visits when the patient position also changed."
+      ],
+      "answer": "A person moves the limb through its range when gravity is minimized but struggles against gravity.",
+      "explanation": "The effect of gravity is part of interpreting a manual muscle assessment. Document the test position and observed movement."
+    },
+    {
+      "topic": "Outcome interpretation",
+      "question": "In Physical Therapist practice, a reassessment score changes by one point and the team asks about meaningful change. Which topic is most directly tested by this case?",
+      "choices": [
+        "Outcome interpretation",
+        "Vestibular assessment",
+        "Functional goal setting",
+        "Exercise monitoring"
+      ],
+      "answer": "Outcome interpretation",
+      "explanation": "A small numerical difference can reflect measurement variability. Consider measurement error and the tool's interpretation guidance."
+    },
+    {
+      "topic": "Tendon loading",
+      "question": "A learner reviewing Physical Therapist practice concludes, “Progression is determined solely by the printed calendar.” Which principle corrects that conclusion?",
+      "choices": [
+        "Symptom and function trends help determine whether the load was tolerated.",
+        "A cane height selected for another patient transfers without assessment.",
+        "The therapist should choose whichever instruction permits more activity.",
+        "An earlier referral resolves the relevance of subsequent falls."
+      ],
+      "answer": "Symptom and function trends help determine whether the load was tolerated.",
+      "explanation": "Symptom and function trends help determine whether the load was tolerated. Review the response and modify the progression as appropriate."
+    },
+    {
+      "topic": "Walking endurance progression",
+      "question": "A learner reviewing Physical Therapist practice concludes, “Distance alone describes the full response to a walking session.” Which principle corrects that conclusion?",
+      "choices": [
+        "Improved passive motion demonstrates independent reach.",
+        "Equal distances can reflect different functional effort and rest requirements.",
+        "Skin inspection is unnecessary once the brace feels familiar.",
+        "A hospital demonstration replaces training for the person who will assist."
+      ],
+      "answer": "Equal distances can reflect different functional effort and rest requirements.",
+      "explanation": "Equal distances can reflect different functional effort and rest requirements. Record breaks and perceived exertion alongside distance."
+    },
+    {
+      "topic": "Goniometry",
+      "question": "A learner reviewing Physical Therapist practice concludes, “All position-related variation represents patient improvement.” Which principle corrects that conclusion?",
+      "choices": [
+        "Positioning and landmark selection affect measured range of motion.",
+        "Range against gravity can be inferred from a gravity-minimized position alone.",
+        "A different walking course each visit improves comparability.",
+        "The chair setup does not matter when the number of repetitions is recorded."
+      ],
+      "answer": "Positioning and landmark selection affect measured range of motion.",
+      "explanation": "Positioning and landmark selection affect measured range of motion. Repeat the measure using documented positioning and landmarks."
+    },
+    {
+      "topic": "Functional transfer",
+      "question": "In Physical Therapist practice, bed-to-chair transfer performance changes when the surfaces are set at different heights. Which topic is most directly tested by this case?",
+      "choices": [
+        "Walking endurance progression",
+        "Skin protection",
+        "Range versus function",
+        "Functional transfer"
+      ],
+      "answer": "Functional transfer",
+      "explanation": "Surface height alters the demands of a transfer. Record the heights and assistance used."
+    },
+    {
+      "topic": "Gait speed",
+      "question": "A learner reviewing Physical Therapist practice concludes, “A different walking course each visit improves comparability.” Which principle corrects that conclusion?",
+      "choices": [
+        "Standardized timing supports comparison of walking speed over visits.",
+        "The chair setup does not matter when the number of repetitions is recorded.",
+        "All position-related variation represents patient improvement.",
+        "Range against gravity can be inferred from a gravity-minimized position alone."
+      ],
+      "answer": "Standardized timing supports comparison of walking speed over visits.",
+      "explanation": "Standardized timing supports comparison of walking speed over visits. Time a defined distance using the same test conditions."
+    },
+    {
+      "topic": "Gait speed",
+      "question": "In Physical Therapist practice, a clinician wants a repeatable measure of how quickly a patient walks. The planned response is to time a defined distance using the same test conditions. What supports that decision?",
+      "choices": [
+        "Standardized timing supports comparison of walking speed over visits.",
+        "The effect of gravity is part of interpreting a manual muscle assessment.",
+        "Positioning and landmark selection affect measured range of motion.",
+        "Arm support changes the task demand and can affect the score."
+      ],
+      "answer": "Standardized timing supports comparison of walking speed over visits.",
+      "explanation": "Standardized timing supports comparison of walking speed over visits. Time a defined distance using the same test conditions."
+    },
+    {
+      "topic": "Fall-risk screen",
+      "question": "In Physical Therapist practice, a patient reports new falls that are absent from the referral. Which response best addresses the issue?",
+      "choices": [
+        "Review the response and modify the progression as appropriate.",
+        "Gather the circumstances and reassess fall risk.",
+        "Clarify the active restriction before progressing loading.",
+        "Assist the patient to safety and assess under local procedures."
+      ],
+      "answer": "Gather the circumstances and reassess fall risk.",
+      "explanation": "Fall history adds information about hazards and functional limitations. Gather the circumstances and reassess fall risk."
+    },
+    {
+      "topic": "Exercise monitoring",
+      "question": "In Physical Therapist practice, shortness of breath feels unusually severe to the patient during a supervised activity. The planned response is to pause and assess the response before deciding whether to resume. What supports that decision?",
+      "choices": [
+        "Timing and provoking movements help differentiate possible causes of dizziness.",
+        "Goals are more meaningful when linked to the patient's activities and measurable performance.",
+        "A small numerical difference can reflect measurement variability.",
+        "Unexpected symptoms can affect the safety of a prescribed activity."
+      ],
+      "answer": "Unexpected symptoms can affect the safety of a prescribed activity.",
+      "explanation": "Unexpected symptoms can affect the safety of a prescribed activity. Pause and assess the response before deciding whether to resume."
+    },
+    {
+      "topic": "Fall-risk screen",
+      "question": "In Physical Therapist practice, a patient reports new falls that are absent from the referral. The planned response is to gather the circumstances and reassess fall risk. What supports that decision?",
+      "choices": [
+        "Fall history adds information about hazards and functional limitations.",
+        "Symptom and function trends help determine whether the load was tolerated.",
+        "Conflicting orders can expose a healing structure to unintended load.",
+        "A position-related symptom can threaten safe mobility and needs evaluation."
+      ],
+      "answer": "Fall history adds information about hazards and functional limitations.",
+      "explanation": "Fall history adds information about hazards and functional limitations. Gather the circumstances and reassess fall risk."
+    },
+    {
+      "topic": "Gait speed",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: time a defined distance using the same test conditions?",
+      "choices": [
+        "A person moves the limb through its range when gravity is minimized but struggles against gravity.",
+        "A follow-up test uses armrests that were unavailable at baseline.",
+        "The joint angle differs between visits when the patient position also changed.",
+        "A clinician wants a repeatable measure of how quickly a patient walks."
+      ],
+      "answer": "A clinician wants a repeatable measure of how quickly a patient walks.",
+      "explanation": "Standardized timing supports comparison of walking speed over visits. Time a defined distance using the same test conditions."
+    },
+    {
+      "topic": "Walking endurance progression",
+      "question": "In Physical Therapist practice, a walking log has distance entries but omits rests and symptoms. Which topic is most directly tested by this case?",
+      "choices": [
+        "Range versus function",
+        "Walking endurance progression",
+        "Discharge planning",
+        "Skin protection"
+      ],
+      "answer": "Walking endurance progression",
+      "explanation": "Equal distances can reflect different functional effort and rest requirements. Record breaks and perceived exertion alongside distance."
+    },
+    {
+      "topic": "Manual muscle testing",
+      "question": "In Physical Therapist practice, a person moves the limb through its range when gravity is minimized but struggles against gravity. The planned response is to document the test position and observed movement. What supports that decision?",
+      "choices": [
+        "Time, assistive device, rest, and course conditions affect interpretation.",
+        "Standardized timing supports comparison of walking speed over visits.",
+        "The effect of gravity is part of interpreting a manual muscle assessment.",
+        "Positioning and landmark selection affect measured range of motion."
+      ],
+      "answer": "The effect of gravity is part of interpreting a manual muscle assessment.",
+      "explanation": "The effect of gravity is part of interpreting a manual muscle assessment. Document the test position and observed movement."
+    },
+    {
+      "topic": "Manual muscle testing",
+      "question": "In Physical Therapist practice, a person moves the limb through its range when gravity is minimized but struggles against gravity. Which response best addresses the issue?",
+      "choices": [
+        "Time a defined distance using the same test conditions.",
+        "Use the applicable walk test protocol and record distance and conditions.",
+        "Repeat the measure using documented positioning and landmarks.",
+        "Document the test position and observed movement."
+      ],
+      "answer": "Document the test position and observed movement.",
+      "explanation": "The effect of gravity is part of interpreting a manual muscle assessment. Document the test position and observed movement."
+    },
+    {
+      "topic": "Assistive device fit",
+      "question": "A learner reviewing Physical Therapist practice concludes, “A cane height selected for another patient transfers without assessment.” Which principle corrects that conclusion?",
+      "choices": [
+        "Device height can affect posture and upper-limb mechanics.",
+        "The therapist should choose whichever instruction permits more activity.",
+        "Progression is determined solely by the printed calendar.",
+        "An earlier referral resolves the relevance of subsequent falls."
+      ],
+      "answer": "Device height can affect posture and upper-limb mechanics.",
+      "explanation": "Device height can affect posture and upper-limb mechanics. Recheck cane fit and observe gait after adjustment."
+    },
+    {
+      "topic": "Skin protection",
+      "question": "In Physical Therapist practice, a patient develops persistent redness where an orthosis contacts the skin. Which response best addresses the issue?",
+      "choices": [
+        "Arrange safe caregiver education and reassess the discharge plan.",
+        "Record breaks and perceived exertion alongside distance.",
+        "Record the heights and assistance used.",
+        "Check fit and pressure under the orthosis protocol."
+      ],
+      "answer": "Check fit and pressure under the orthosis protocol.",
+      "explanation": "Persistent contact-area redness can reflect excessive pressure or friction. Check fit and pressure under the orthosis protocol."
+    },
+    {
+      "topic": "Six-minute walk",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: use the applicable walk test protocol and record distance and conditions?",
+      "choices": [
+        "A follow-up test uses armrests that were unavailable at baseline.",
+        "A person moves the limb through its range when gravity is minimized but struggles against gravity.",
+        "The joint angle differs between visits when the patient position also changed.",
+        "A therapy team needs a standardized measure of sustained walking performance."
+      ],
+      "answer": "A therapy team needs a standardized measure of sustained walking performance.",
+      "explanation": "Time, assistive device, rest, and course conditions affect interpretation. Use the applicable walk test protocol and record distance and conditions."
+    },
+    {
+      "topic": "Six-minute walk",
+      "question": "A learner reviewing Physical Therapist practice concludes, “A brief speed test provides the same measure as sustained walking.” Which principle corrects that conclusion?",
+      "choices": [
+        "The chair setup does not matter when the number of repetitions is recorded.",
+        "All position-related variation represents patient improvement.",
+        "Range against gravity can be inferred from a gravity-minimized position alone.",
+        "Time, assistive device, rest, and course conditions affect interpretation."
+      ],
+      "answer": "Time, assistive device, rest, and course conditions affect interpretation.",
+      "explanation": "Time, assistive device, rest, and course conditions affect interpretation. Use the applicable walk test protocol and record distance and conditions."
+    },
+    {
+      "topic": "Neurologic mobility",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: assess performance across relevant environments and cueing conditions?",
+      "choices": [
+        "A reassessment score changes by one point and the team asks about meaningful change.",
+        "Shortness of breath feels unusually severe to the patient during a supervised activity.",
+        "A patient practices a transfer accurately with predictable cues but freezes in a new setup.",
+        "A patient wants to negotiate the stairs needed to enter their home."
+      ],
+      "answer": "A patient practices a transfer accurately with predictable cues but freezes in a new setup.",
+      "explanation": "Transfer of a skill may differ from performance in the practiced context. Assess performance across relevant environments and cueing conditions."
+    },
+    {
+      "topic": "Tendon loading",
+      "question": "In Physical Therapist practice, a patient's symptoms and function worsen after a new exercise dose. The planned response is to review the response and modify the progression as appropriate. What supports that decision?",
+      "choices": [
+        "Symptom and function trends help determine whether the load was tolerated.",
+        "Conflicting orders can expose a healing structure to unintended load.",
+        "Fall history adds information about hazards and functional limitations.",
+        "Device height can affect posture and upper-limb mechanics."
+      ],
+      "answer": "Symptom and function trends help determine whether the load was tolerated.",
+      "explanation": "Symptom and function trends help determine whether the load was tolerated. Review the response and modify the progression as appropriate."
+    },
+    {
+      "topic": "Fall-risk screen",
+      "question": "In Physical Therapist practice, a patient reports new falls that are absent from the referral. Which topic is most directly tested by this case?",
+      "choices": [
+        "Fall-risk screen",
+        "Orthostatic symptoms",
+        "Tendon loading",
+        "Weight-bearing precautions"
+      ],
+      "answer": "Fall-risk screen",
+      "explanation": "Fall history adds information about hazards and functional limitations. Gather the circumstances and reassess fall risk."
+    },
+    {
+      "topic": "Weight-bearing precautions",
+      "question": "In Physical Therapist practice, an operative note and a therapy referral list different weight-bearing restrictions. The planned response is to clarify the active restriction before progressing loading. What supports that decision?",
+      "choices": [
+        "Fall history adds information about hazards and functional limitations.",
+        "A position-related symptom can threaten safe mobility and needs evaluation.",
+        "Device height can affect posture and upper-limb mechanics.",
+        "Conflicting orders can expose a healing structure to unintended load."
+      ],
+      "answer": "Conflicting orders can expose a healing structure to unintended load.",
+      "explanation": "Conflicting orders can expose a healing structure to unintended load. Clarify the active restriction before progressing loading."
+    },
+    {
+      "topic": "Orthostatic symptoms",
+      "question": "In Physical Therapist practice, a patient becomes lightheaded on standing during a supervised session. Which topic is most directly tested by this case?",
+      "choices": [
+        "Fall-risk screen",
+        "Orthostatic symptoms",
+        "Assistive device fit",
+        "Tendon loading"
+      ],
+      "answer": "Orthostatic symptoms",
+      "explanation": "A position-related symptom can threaten safe mobility and needs evaluation. Assist the patient to safety and assess under local procedures."
+    },
+    {
+      "topic": "Functional goal setting",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: set a measurable goal tied to the home stair task?",
+      "choices": [
+        "Shortness of breath feels unusually severe to the patient during a supervised activity.",
+        "A patient wants to negotiate the stairs needed to enter their home.",
+        "A patient practices a transfer accurately with predictable cues but freezes in a new setup.",
+        "The patient distinguishes brief spinning with head movement from general unsteadiness."
+      ],
+      "answer": "A patient wants to negotiate the stairs needed to enter their home.",
+      "explanation": "Goals are more meaningful when linked to the patient's activities and measurable performance. Set a measurable goal tied to the home stair task."
+    },
+    {
+      "topic": "Six-minute walk",
+      "question": "In Physical Therapist practice, a therapy team needs a standardized measure of sustained walking performance. The planned response is to use the applicable walk test protocol and record distance and conditions. What supports that decision?",
+      "choices": [
+        "The effect of gravity is part of interpreting a manual muscle assessment.",
+        "Arm support changes the task demand and can affect the score.",
+        "Time, assistive device, rest, and course conditions affect interpretation.",
+        "Positioning and landmark selection affect measured range of motion."
+      ],
+      "answer": "Time, assistive device, rest, and course conditions affect interpretation.",
+      "explanation": "Time, assistive device, rest, and course conditions affect interpretation. Use the applicable walk test protocol and record distance and conditions."
+    },
+    {
+      "topic": "Goniometry",
+      "question": "In Physical Therapist practice, the joint angle differs between visits when the patient position also changed. The planned response is to repeat the measure using documented positioning and landmarks. What supports that decision?",
+      "choices": [
+        "Standardized timing supports comparison of walking speed over visits.",
+        "Positioning and landmark selection affect measured range of motion.",
+        "Arm support changes the task demand and can affect the score.",
+        "The effect of gravity is part of interpreting a manual muscle assessment."
+      ],
+      "answer": "Positioning and landmark selection affect measured range of motion.",
+      "explanation": "Positioning and landmark selection affect measured range of motion. Repeat the measure using documented positioning and landmarks."
+    },
+    {
+      "topic": "Discharge planning",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: arrange safe caregiver education and reassess the discharge plan?",
+      "choices": [
+        "A patient develops persistent redness where an orthosis contacts the skin.",
+        "A walking log has distance entries but omits rests and symptoms.",
+        "Bed-to-chair transfer performance changes when the surfaces are set at different heights.",
+        "A patient's usual caregiver cannot attend the final transfer-training session."
+      ],
+      "answer": "A patient's usual caregiver cannot attend the final transfer-training session.",
+      "explanation": "The assistance available at home affects whether the plan is feasible. Arrange safe caregiver education and reassess the discharge plan."
+    },
+    {
+      "topic": "Goniometry",
+      "question": "In Physical Therapist practice, the joint angle differs between visits when the patient position also changed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Gait speed",
+        "Sit-to-stand",
+        "Manual muscle testing",
+        "Goniometry"
+      ],
+      "answer": "Goniometry",
+      "explanation": "Positioning and landmark selection affect measured range of motion. Repeat the measure using documented positioning and landmarks."
+    },
+    {
+      "topic": "Gait speed",
+      "question": "In Physical Therapist practice, a clinician wants a repeatable measure of how quickly a patient walks. Which topic is most directly tested by this case?",
+      "choices": [
+        "Gait speed",
+        "Sit-to-stand",
+        "Goniometry",
+        "Manual muscle testing"
+      ],
+      "answer": "Gait speed",
+      "explanation": "Standardized timing supports comparison of walking speed over visits. Time a defined distance using the same test conditions."
+    },
+    {
+      "topic": "Sit-to-stand",
+      "question": "In Physical Therapist practice, a follow-up test uses armrests that were unavailable at baseline. Which topic is most directly tested by this case?",
+      "choices": [
+        "Gait speed",
+        "Sit-to-stand",
+        "Goniometry",
+        "Manual muscle testing"
+      ],
+      "answer": "Sit-to-stand",
+      "explanation": "Arm support changes the task demand and can affect the score. Document the change before comparing repetition counts."
+    },
+    {
+      "topic": "Weight-bearing precautions",
+      "question": "In Physical Therapist practice, an operative note and a therapy referral list different weight-bearing restrictions. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the active restriction before progressing loading.",
+        "Gather the circumstances and reassess fall risk.",
+        "Recheck cane fit and observe gait after adjustment.",
+        "Assist the patient to safety and assess under local procedures."
+      ],
+      "answer": "Clarify the active restriction before progressing loading.",
+      "explanation": "Conflicting orders can expose a healing structure to unintended load. Clarify the active restriction before progressing loading."
+    },
+    {
+      "topic": "Assistive device fit",
+      "question": "In Physical Therapist practice, a new cane requires the patient to hike the shoulder during standing practice. Which response best addresses the issue?",
+      "choices": [
+        "Gather the circumstances and reassess fall risk.",
+        "Review the response and modify the progression as appropriate.",
+        "Recheck cane fit and observe gait after adjustment.",
+        "Clarify the active restriction before progressing loading."
+      ],
+      "answer": "Recheck cane fit and observe gait after adjustment.",
+      "explanation": "Device height can affect posture and upper-limb mechanics. Recheck cane fit and observe gait after adjustment."
+    },
+    {
+      "topic": "Neurologic mobility",
+      "question": "In Physical Therapist practice, a patient practices a transfer accurately with predictable cues but freezes in a new setup. The planned response is to assess performance across relevant environments and cueing conditions. What supports that decision?",
+      "choices": [
+        "Transfer of a skill may differ from performance in the practiced context.",
+        "Unexpected symptoms can affect the safety of a prescribed activity.",
+        "A small numerical difference can reflect measurement variability.",
+        "Goals are more meaningful when linked to the patient's activities and measurable performance."
+      ],
+      "answer": "Transfer of a skill may differ from performance in the practiced context.",
+      "explanation": "Transfer of a skill may differ from performance in the practiced context. Assess performance across relevant environments and cueing conditions."
+    },
+    {
+      "topic": "Discharge planning",
+      "question": "A learner reviewing Physical Therapist practice concludes, “A hospital demonstration replaces training for the person who will assist.” Which principle corrects that conclusion?",
+      "choices": [
+        "Skin inspection is unnecessary once the brace feels familiar.",
+        "The assistance available at home affects whether the plan is feasible.",
+        "The assistance rating is independent of the setup.",
+        "Distance alone describes the full response to a walking session."
+      ],
+      "answer": "The assistance available at home affects whether the plan is feasible.",
+      "explanation": "The assistance available at home affects whether the plan is feasible. Arrange safe caregiver education and reassess the discharge plan."
+    },
+    {
+      "topic": "Exercise monitoring",
+      "question": "A learner reviewing Physical Therapist practice concludes, “A planned exercise target takes priority over a new symptom.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every score change is a clinically important change.",
+        "All forms of dizziness warrant the same positional maneuver.",
+        "Only isolated joint angles qualify as therapy outcomes.",
+        "Unexpected symptoms can affect the safety of a prescribed activity."
+      ],
+      "answer": "Unexpected symptoms can affect the safety of a prescribed activity.",
+      "explanation": "Unexpected symptoms can affect the safety of a prescribed activity. Pause and assess the response before deciding whether to resume."
+    },
+    {
+      "topic": "Gait speed",
+      "question": "In Physical Therapist practice, a clinician wants a repeatable measure of how quickly a patient walks. Which response best addresses the issue?",
+      "choices": [
+        "Document the change before comparing repetition counts.",
+        "Document the test position and observed movement.",
+        "Time a defined distance using the same test conditions.",
+        "Repeat the measure using documented positioning and landmarks."
+      ],
+      "answer": "Time a defined distance using the same test conditions.",
+      "explanation": "Standardized timing supports comparison of walking speed over visits. Time a defined distance using the same test conditions."
+    },
+    {
+      "topic": "Skin protection",
+      "question": "In Physical Therapist practice, a patient develops persistent redness where an orthosis contacts the skin. The planned response is to check fit and pressure under the orthosis protocol. What supports that decision?",
+      "choices": [
+        "The assistance available at home affects whether the plan is feasible.",
+        "Surface height alters the demands of a transfer.",
+        "Persistent contact-area redness can reflect excessive pressure or friction.",
+        "Equal distances can reflect different functional effort and rest requirements."
+      ],
+      "answer": "Persistent contact-area redness can reflect excessive pressure or friction.",
+      "explanation": "Persistent contact-area redness can reflect excessive pressure or friction. Check fit and pressure under the orthosis protocol."
+    },
+    {
+      "topic": "Vestibular assessment",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: clarify symptom timing and triggers before choosing an assessment?",
+      "choices": [
+        "A patient practices a transfer accurately with predictable cues but freezes in a new setup.",
+        "A reassessment score changes by one point and the team asks about meaningful change.",
+        "The patient distinguishes brief spinning with head movement from general unsteadiness.",
+        "A patient wants to negotiate the stairs needed to enter their home."
+      ],
+      "answer": "The patient distinguishes brief spinning with head movement from general unsteadiness.",
+      "explanation": "Timing and provoking movements help differentiate possible causes of dizziness. Clarify symptom timing and triggers before choosing an assessment."
+    },
+    {
+      "topic": "Functional transfer",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: record the heights and assistance used?",
+      "choices": [
+        "A patient develops persistent redness where an orthosis contacts the skin.",
+        "A walking log has distance entries but omits rests and symptoms.",
+        "A patient's passive joint movement improves but a reaching task remains difficult.",
+        "Bed-to-chair transfer performance changes when the surfaces are set at different heights."
+      ],
+      "answer": "Bed-to-chair transfer performance changes when the surfaces are set at different heights.",
+      "explanation": "Surface height alters the demands of a transfer. Record the heights and assistance used."
+    },
+    {
+      "topic": "Manual muscle testing",
+      "question": "In Physical Therapist practice, a person moves the limb through its range when gravity is minimized but struggles against gravity. Which topic is most directly tested by this case?",
+      "choices": [
+        "Gait speed",
+        "Six-minute walk",
+        "Manual muscle testing",
+        "Goniometry"
+      ],
+      "answer": "Manual muscle testing",
+      "explanation": "The effect of gravity is part of interpreting a manual muscle assessment. Document the test position and observed movement."
+    },
+    {
+      "topic": "Fall-risk screen",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: gather the circumstances and reassess fall risk?",
+      "choices": [
+        "A patient reports new falls that are absent from the referral.",
+        "An operative note and a therapy referral list different weight-bearing restrictions.",
+        "A patient's symptoms and function worsen after a new exercise dose.",
+        "A patient becomes lightheaded on standing during a supervised session."
+      ],
+      "answer": "A patient reports new falls that are absent from the referral.",
+      "explanation": "Fall history adds information about hazards and functional limitations. Gather the circumstances and reassess fall risk."
+    },
+    {
+      "topic": "Tendon loading",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: review the response and modify the progression as appropriate?",
+      "choices": [
+        "A patient reports new falls that are absent from the referral.",
+        "A patient's symptoms and function worsen after a new exercise dose.",
+        "An operative note and a therapy referral list different weight-bearing restrictions.",
+        "A new cane requires the patient to hike the shoulder during standing practice."
+      ],
+      "answer": "A patient's symptoms and function worsen after a new exercise dose.",
+      "explanation": "Symptom and function trends help determine whether the load was tolerated. Review the response and modify the progression as appropriate."
+    },
+    {
+      "topic": "Orthostatic symptoms",
+      "question": "In Physical Therapist practice, a patient becomes lightheaded on standing during a supervised session. The planned response is to assist the patient to safety and assess under local procedures. What supports that decision?",
+      "choices": [
+        "Symptom and function trends help determine whether the load was tolerated.",
+        "Fall history adds information about hazards and functional limitations.",
+        "A position-related symptom can threaten safe mobility and needs evaluation.",
+        "Device height can affect posture and upper-limb mechanics."
+      ],
+      "answer": "A position-related symptom can threaten safe mobility and needs evaluation.",
+      "explanation": "A position-related symptom can threaten safe mobility and needs evaluation. Assist the patient to safety and assess under local procedures."
+    },
+    {
+      "topic": "Orthostatic symptoms",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: assist the patient to safety and assess under local procedures?",
+      "choices": [
+        "A patient reports new falls that are absent from the referral.",
+        "A patient becomes lightheaded on standing during a supervised session.",
+        "A patient's symptoms and function worsen after a new exercise dose.",
+        "A new cane requires the patient to hike the shoulder during standing practice."
+      ],
+      "answer": "A patient becomes lightheaded on standing during a supervised session.",
+      "explanation": "A position-related symptom can threaten safe mobility and needs evaluation. Assist the patient to safety and assess under local procedures."
+    },
+    {
+      "topic": "Exercise monitoring",
+      "question": "In Physical Therapist practice, shortness of breath feels unusually severe to the patient during a supervised activity. Which response best addresses the issue?",
+      "choices": [
+        "Pause and assess the response before deciding whether to resume.",
+        "Set a measurable goal tied to the home stair task.",
+        "Clarify symptom timing and triggers before choosing an assessment.",
+        "Consider measurement error and the tool's interpretation guidance."
+      ],
+      "answer": "Pause and assess the response before deciding whether to resume.",
+      "explanation": "Unexpected symptoms can affect the safety of a prescribed activity. Pause and assess the response before deciding whether to resume."
+    },
+    {
+      "topic": "Outcome interpretation",
+      "question": "A learner reviewing Physical Therapist practice concludes, “Every score change is a clinically important change.” Which principle corrects that conclusion?",
+      "choices": [
+        "All forms of dizziness warrant the same positional maneuver.",
+        "A planned exercise target takes priority over a new symptom.",
+        "Only isolated joint angles qualify as therapy outcomes.",
+        "A small numerical difference can reflect measurement variability."
+      ],
+      "answer": "A small numerical difference can reflect measurement variability.",
+      "explanation": "A small numerical difference can reflect measurement variability. Consider measurement error and the tool's interpretation guidance."
+    },
+    {
+      "topic": "Manual muscle testing",
+      "question": "A learner reviewing Physical Therapist practice concludes, “Range against gravity can be inferred from a gravity-minimized position alone.” Which principle corrects that conclusion?",
+      "choices": [
+        "The effect of gravity is part of interpreting a manual muscle assessment.",
+        "A different walking course each visit improves comparability.",
+        "A brief speed test provides the same measure as sustained walking.",
+        "All position-related variation represents patient improvement."
+      ],
+      "answer": "The effect of gravity is part of interpreting a manual muscle assessment.",
+      "explanation": "The effect of gravity is part of interpreting a manual muscle assessment. Document the test position and observed movement."
+    },
+    {
+      "topic": "Neurologic mobility",
+      "question": "In Physical Therapist practice, a patient practices a transfer accurately with predictable cues but freezes in a new setup. Which response best addresses the issue?",
+      "choices": [
+        "Set a measurable goal tied to the home stair task.",
+        "Assess performance across relevant environments and cueing conditions.",
+        "Consider measurement error and the tool's interpretation guidance.",
+        "Pause and assess the response before deciding whether to resume."
+      ],
+      "answer": "Assess performance across relevant environments and cueing conditions.",
+      "explanation": "Transfer of a skill may differ from performance in the practiced context. Assess performance across relevant environments and cueing conditions."
+    },
+    {
+      "topic": "Skin protection",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: check fit and pressure under the orthosis protocol?",
+      "choices": [
+        "A patient develops persistent redness where an orthosis contacts the skin.",
+        "A patient's usual caregiver cannot attend the final transfer-training session.",
+        "A walking log has distance entries but omits rests and symptoms.",
+        "Bed-to-chair transfer performance changes when the surfaces are set at different heights."
+      ],
+      "answer": "A patient develops persistent redness where an orthosis contacts the skin.",
+      "explanation": "Persistent contact-area redness can reflect excessive pressure or friction. Check fit and pressure under the orthosis protocol."
+    },
+    {
+      "topic": "Vestibular assessment",
+      "question": "In Physical Therapist practice, the patient distinguishes brief spinning with head movement from general unsteadiness. Which response best addresses the issue?",
+      "choices": [
+        "Set a measurable goal tied to the home stair task.",
+        "Consider measurement error and the tool's interpretation guidance.",
+        "Assess performance across relevant environments and cueing conditions.",
+        "Clarify symptom timing and triggers before choosing an assessment."
+      ],
+      "answer": "Clarify symptom timing and triggers before choosing an assessment.",
+      "explanation": "Timing and provoking movements help differentiate possible causes of dizziness. Clarify symptom timing and triggers before choosing an assessment."
+    },
+    {
+      "topic": "Vestibular assessment",
+      "question": "In Physical Therapist practice, the patient distinguishes brief spinning with head movement from general unsteadiness. Which topic is most directly tested by this case?",
+      "choices": [
+        "Vestibular assessment",
+        "Functional goal setting",
+        "Outcome interpretation",
+        "Neurologic mobility"
+      ],
+      "answer": "Vestibular assessment",
+      "explanation": "Timing and provoking movements help differentiate possible causes of dizziness. Clarify symptom timing and triggers before choosing an assessment."
+    },
+    {
+      "topic": "Exercise monitoring",
+      "question": "In Physical Therapist practice, shortness of breath feels unusually severe to the patient during a supervised activity. Which topic is most directly tested by this case?",
+      "choices": [
+        "Vestibular assessment",
+        "Functional goal setting",
+        "Exercise monitoring",
+        "Outcome interpretation"
+      ],
+      "answer": "Exercise monitoring",
+      "explanation": "Unexpected symptoms can affect the safety of a prescribed activity. Pause and assess the response before deciding whether to resume."
+    },
+    {
+      "topic": "Weight-bearing precautions",
+      "question": "In Physical Therapist practice, an operative note and a therapy referral list different weight-bearing restrictions. Which topic is most directly tested by this case?",
+      "choices": [
+        "Weight-bearing precautions",
+        "Orthostatic symptoms",
+        "Fall-risk screen",
+        "Assistive device fit"
+      ],
+      "answer": "Weight-bearing precautions",
+      "explanation": "Conflicting orders can expose a healing structure to unintended load. Clarify the active restriction before progressing loading."
+    },
+    {
+      "topic": "Assistive device fit",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: recheck cane fit and observe gait after adjustment?",
+      "choices": [
+        "A new cane requires the patient to hike the shoulder during standing practice.",
+        "A patient reports new falls that are absent from the referral.",
+        "A patient's symptoms and function worsen after a new exercise dose.",
+        "An operative note and a therapy referral list different weight-bearing restrictions."
+      ],
+      "answer": "A new cane requires the patient to hike the shoulder during standing practice.",
+      "explanation": "Device height can affect posture and upper-limb mechanics. Recheck cane fit and observe gait after adjustment."
+    },
+    {
+      "topic": "Range versus function",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: reassess active task performance and the factors limiting reach?",
+      "choices": [
+        "A patient's passive joint movement improves but a reaching task remains difficult.",
+        "Bed-to-chair transfer performance changes when the surfaces are set at different heights.",
+        "A patient's usual caregiver cannot attend the final transfer-training session.",
+        "A walking log has distance entries but omits rests and symptoms."
+      ],
+      "answer": "A patient's passive joint movement improves but a reaching task remains difficult.",
+      "explanation": "Available passive motion and functional use measure different abilities. Reassess active task performance and the factors limiting reach."
+    },
+    {
+      "topic": "Assistive device fit",
+      "question": "In Physical Therapist practice, a new cane requires the patient to hike the shoulder during standing practice. The planned response is to recheck cane fit and observe gait after adjustment. What supports that decision?",
+      "choices": [
+        "Symptom and function trends help determine whether the load was tolerated.",
+        "Device height can affect posture and upper-limb mechanics.",
+        "Conflicting orders can expose a healing structure to unintended load.",
+        "Fall history adds information about hazards and functional limitations."
+      ],
+      "answer": "Device height can affect posture and upper-limb mechanics.",
+      "explanation": "Device height can affect posture and upper-limb mechanics. Recheck cane fit and observe gait after adjustment."
+    },
+    {
+      "topic": "Sit-to-stand",
+      "question": "A learner reviewing Physical Therapist practice concludes, “The chair setup does not matter when the number of repetitions is recorded.” Which principle corrects that conclusion?",
+      "choices": [
+        "Arm support changes the task demand and can affect the score.",
+        "Range against gravity can be inferred from a gravity-minimized position alone.",
+        "All position-related variation represents patient improvement.",
+        "A different walking course each visit improves comparability."
+      ],
+      "answer": "Arm support changes the task demand and can affect the score.",
+      "explanation": "Arm support changes the task demand and can affect the score. Document the change before comparing repetition counts."
+    },
+    {
+      "topic": "Orthostatic symptoms",
+      "question": "A learner reviewing Physical Therapist practice concludes, “Keeping the patient standing unsupported clarifies the symptom safely.” Which principle corrects that conclusion?",
+      "choices": [
+        "Progression is determined solely by the printed calendar.",
+        "A position-related symptom can threaten safe mobility and needs evaluation.",
+        "A cane height selected for another patient transfers without assessment.",
+        "An earlier referral resolves the relevance of subsequent falls."
+      ],
+      "answer": "A position-related symptom can threaten safe mobility and needs evaluation.",
+      "explanation": "A position-related symptom can threaten safe mobility and needs evaluation. Assist the patient to safety and assess under local procedures."
+    },
+    {
+      "topic": "Goniometry",
+      "question": "In Physical Therapist practice, the joint angle differs between visits when the patient position also changed. Which response best addresses the issue?",
+      "choices": [
+        "Time a defined distance using the same test conditions.",
+        "Document the change before comparing repetition counts.",
+        "Document the test position and observed movement.",
+        "Repeat the measure using documented positioning and landmarks."
+      ],
+      "answer": "Repeat the measure using documented positioning and landmarks.",
+      "explanation": "Positioning and landmark selection affect measured range of motion. Repeat the measure using documented positioning and landmarks."
+    },
+    {
+      "topic": "Vestibular assessment",
+      "question": "In Physical Therapist practice, the patient distinguishes brief spinning with head movement from general unsteadiness. The planned response is to clarify symptom timing and triggers before choosing an assessment. What supports that decision?",
+      "choices": [
+        "A small numerical difference can reflect measurement variability.",
+        "Transfer of a skill may differ from performance in the practiced context.",
+        "Goals are more meaningful when linked to the patient's activities and measurable performance.",
+        "Timing and provoking movements help differentiate possible causes of dizziness."
+      ],
+      "answer": "Timing and provoking movements help differentiate possible causes of dizziness.",
+      "explanation": "Timing and provoking movements help differentiate possible causes of dizziness. Clarify symptom timing and triggers before choosing an assessment."
+    },
+    {
+      "topic": "Walking endurance progression",
+      "question": "In Physical Therapist practice, a walking log has distance entries but omits rests and symptoms. Which response best addresses the issue?",
+      "choices": [
+        "Arrange safe caregiver education and reassess the discharge plan.",
+        "Record breaks and perceived exertion alongside distance.",
+        "Check fit and pressure under the orthosis protocol.",
+        "Reassess active task performance and the factors limiting reach."
+      ],
+      "answer": "Record breaks and perceived exertion alongside distance.",
+      "explanation": "Equal distances can reflect different functional effort and rest requirements. Record breaks and perceived exertion alongside distance."
+    },
+    {
+      "topic": "Functional transfer",
+      "question": "A learner reviewing Physical Therapist practice concludes, “The assistance rating is independent of the setup.” Which principle corrects that conclusion?",
+      "choices": [
+        "Surface height alters the demands of a transfer.",
+        "Skin inspection is unnecessary once the brace feels familiar.",
+        "Distance alone describes the full response to a walking session.",
+        "Improved passive motion demonstrates independent reach."
+      ],
+      "answer": "Surface height alters the demands of a transfer.",
+      "explanation": "Surface height alters the demands of a transfer. Record the heights and assistance used."
+    },
+    {
+      "topic": "Range versus function",
+      "question": "In Physical Therapist practice, a patient's passive joint movement improves but a reaching task remains difficult. Which response best addresses the issue?",
+      "choices": [
+        "Reassess active task performance and the factors limiting reach.",
+        "Arrange safe caregiver education and reassess the discharge plan.",
+        "Record the heights and assistance used.",
+        "Record breaks and perceived exertion alongside distance."
+      ],
+      "answer": "Reassess active task performance and the factors limiting reach.",
+      "explanation": "Available passive motion and functional use measure different abilities. Reassess active task performance and the factors limiting reach."
+    },
+    {
+      "topic": "Orthostatic symptoms",
+      "question": "In Physical Therapist practice, a patient becomes lightheaded on standing during a supervised session. Which response best addresses the issue?",
+      "choices": [
+        "Gather the circumstances and reassess fall risk.",
+        "Assist the patient to safety and assess under local procedures.",
+        "Recheck cane fit and observe gait after adjustment.",
+        "Review the response and modify the progression as appropriate."
+      ],
+      "answer": "Assist the patient to safety and assess under local procedures.",
+      "explanation": "A position-related symptom can threaten safe mobility and needs evaluation. Assist the patient to safety and assess under local procedures."
+    },
+    {
+      "topic": "Skin protection",
+      "question": "In Physical Therapist practice, a patient develops persistent redness where an orthosis contacts the skin. Which topic is most directly tested by this case?",
+      "choices": [
+        "Walking endurance progression",
+        "Functional transfer",
+        "Skin protection",
+        "Discharge planning"
+      ],
+      "answer": "Skin protection",
+      "explanation": "Persistent contact-area redness can reflect excessive pressure or friction. Check fit and pressure under the orthosis protocol."
+    },
+    {
+      "topic": "Outcome interpretation",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: consider measurement error and the tool's interpretation guidance?",
+      "choices": [
+        "A reassessment score changes by one point and the team asks about meaningful change.",
+        "The patient distinguishes brief spinning with head movement from general unsteadiness.",
+        "A patient wants to negotiate the stairs needed to enter their home.",
+        "Shortness of breath feels unusually severe to the patient during a supervised activity."
+      ],
+      "answer": "A reassessment score changes by one point and the team asks about meaningful change.",
+      "explanation": "A small numerical difference can reflect measurement variability. Consider measurement error and the tool's interpretation guidance."
+    },
+    {
+      "topic": "Range versus function",
+      "question": "In Physical Therapist practice, a patient's passive joint movement improves but a reaching task remains difficult. Which topic is most directly tested by this case?",
+      "choices": [
+        "Walking endurance progression",
+        "Range versus function",
+        "Discharge planning",
+        "Functional transfer"
+      ],
+      "answer": "Range versus function",
+      "explanation": "Available passive motion and functional use measure different abilities. Reassess active task performance and the factors limiting reach."
+    },
+    {
+      "topic": "Sit-to-stand",
+      "question": "In Physical Therapist practice, a follow-up test uses armrests that were unavailable at baseline. The planned response is to document the change before comparing repetition counts. What supports that decision?",
+      "choices": [
+        "Positioning and landmark selection affect measured range of motion.",
+        "Arm support changes the task demand and can affect the score.",
+        "Standardized timing supports comparison of walking speed over visits.",
+        "The effect of gravity is part of interpreting a manual muscle assessment."
+      ],
+      "answer": "Arm support changes the task demand and can affect the score.",
+      "explanation": "Arm support changes the task demand and can affect the score. Document the change before comparing repetition counts."
+    },
+    {
+      "topic": "Tendon loading",
+      "question": "In Physical Therapist practice, a patient's symptoms and function worsen after a new exercise dose. Which response best addresses the issue?",
+      "choices": [
+        "Recheck cane fit and observe gait after adjustment.",
+        "Review the response and modify the progression as appropriate.",
+        "Clarify the active restriction before progressing loading.",
+        "Gather the circumstances and reassess fall risk."
+      ],
+      "answer": "Review the response and modify the progression as appropriate.",
+      "explanation": "Symptom and function trends help determine whether the load was tolerated. Review the response and modify the progression as appropriate."
+    },
+    {
+      "topic": "Functional goal setting",
+      "question": "In Physical Therapist practice, a patient wants to negotiate the stairs needed to enter their home. The planned response is to set a measurable goal tied to the home stair task. What supports that decision?",
+      "choices": [
+        "Transfer of a skill may differ from performance in the practiced context.",
+        "Timing and provoking movements help differentiate possible causes of dizziness.",
+        "Unexpected symptoms can affect the safety of a prescribed activity.",
+        "Goals are more meaningful when linked to the patient's activities and measurable performance."
+      ],
+      "answer": "Goals are more meaningful when linked to the patient's activities and measurable performance.",
+      "explanation": "Goals are more meaningful when linked to the patient's activities and measurable performance. Set a measurable goal tied to the home stair task."
+    },
+    {
+      "topic": "Range versus function",
+      "question": "A learner reviewing Physical Therapist practice concludes, “Improved passive motion demonstrates independent reach.” Which principle corrects that conclusion?",
+      "choices": [
+        "Available passive motion and functional use measure different abilities.",
+        "The assistance rating is independent of the setup.",
+        "A hospital demonstration replaces training for the person who will assist.",
+        "Distance alone describes the full response to a walking session."
+      ],
+      "answer": "Available passive motion and functional use measure different abilities.",
+      "explanation": "Available passive motion and functional use measure different abilities. Reassess active task performance and the factors limiting reach."
+    },
+    {
+      "topic": "Discharge planning",
+      "question": "In Physical Therapist practice, a patient's usual caregiver cannot attend the final transfer-training session. The planned response is to arrange safe caregiver education and reassess the discharge plan. What supports that decision?",
+      "choices": [
+        "Surface height alters the demands of a transfer.",
+        "Equal distances can reflect different functional effort and rest requirements.",
+        "The assistance available at home affects whether the plan is feasible.",
+        "Persistent contact-area redness can reflect excessive pressure or friction."
+      ],
+      "answer": "The assistance available at home affects whether the plan is feasible.",
+      "explanation": "The assistance available at home affects whether the plan is feasible. Arrange safe caregiver education and reassess the discharge plan."
+    },
+    {
+      "topic": "Sit-to-stand",
+      "question": "In Physical Therapist practice, a follow-up test uses armrests that were unavailable at baseline. Which response best addresses the issue?",
+      "choices": [
+        "Document the test position and observed movement.",
+        "Repeat the measure using documented positioning and landmarks.",
+        "Time a defined distance using the same test conditions.",
+        "Document the change before comparing repetition counts."
+      ],
+      "answer": "Document the change before comparing repetition counts.",
+      "explanation": "Arm support changes the task demand and can affect the score. Document the change before comparing repetition counts."
+    },
+    {
+      "topic": "Vestibular assessment",
+      "question": "A learner reviewing Physical Therapist practice concludes, “All forms of dizziness warrant the same positional maneuver.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every score change is a clinically important change.",
+        "Only isolated joint angles qualify as therapy outcomes.",
+        "Timing and provoking movements help differentiate possible causes of dizziness.",
+        "Successful practice guarantees independent performance in all settings."
+      ],
+      "answer": "Timing and provoking movements help differentiate possible causes of dizziness.",
+      "explanation": "Timing and provoking movements help differentiate possible causes of dizziness. Clarify symptom timing and triggers before choosing an assessment."
+    },
+    {
+      "topic": "Tendon loading",
+      "question": "In Physical Therapist practice, a patient's symptoms and function worsen after a new exercise dose. Which topic is most directly tested by this case?",
+      "choices": [
+        "Assistive device fit",
+        "Tendon loading",
+        "Weight-bearing precautions",
+        "Fall-risk screen"
+      ],
+      "answer": "Tendon loading",
+      "explanation": "Symptom and function trends help determine whether the load was tolerated. Review the response and modify the progression as appropriate."
+    },
+    {
+      "topic": "Sit-to-stand",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: document the change before comparing repetition counts?",
+      "choices": [
+        "A person moves the limb through its range when gravity is minimized but struggles against gravity.",
+        "The joint angle differs between visits when the patient position also changed.",
+        "A follow-up test uses armrests that were unavailable at baseline.",
+        "A clinician wants a repeatable measure of how quickly a patient walks."
+      ],
+      "answer": "A follow-up test uses armrests that were unavailable at baseline.",
+      "explanation": "Arm support changes the task demand and can affect the score. Document the change before comparing repetition counts."
+    },
+    {
+      "topic": "Functional goal setting",
+      "question": "In Physical Therapist practice, a patient wants to negotiate the stairs needed to enter their home. Which topic is most directly tested by this case?",
+      "choices": [
+        "Functional goal setting",
+        "Vestibular assessment",
+        "Neurologic mobility",
+        "Exercise monitoring"
+      ],
+      "answer": "Functional goal setting",
+      "explanation": "Goals are more meaningful when linked to the patient's activities and measurable performance. Set a measurable goal tied to the home stair task."
+    },
+    {
+      "topic": "Weight-bearing precautions",
+      "question": "Which observation most directly supports this follow-up in Physical Therapist practice: clarify the active restriction before progressing loading?",
+      "choices": [
+        "A patient becomes lightheaded on standing during a supervised session.",
+        "A patient reports new falls that are absent from the referral.",
+        "An operative note and a therapy referral list different weight-bearing restrictions.",
+        "A new cane requires the patient to hike the shoulder during standing practice."
+      ],
+      "answer": "An operative note and a therapy referral list different weight-bearing restrictions.",
+      "explanation": "Conflicting orders can expose a healing structure to unintended load. Clarify the active restriction before progressing loading."
+    },
+    {
+      "topic": "Functional goal setting",
+      "question": "A learner reviewing Physical Therapist practice concludes, “Only isolated joint angles qualify as therapy outcomes.” Which principle corrects that conclusion?",
+      "choices": [
+        "All forms of dizziness warrant the same positional maneuver.",
+        "Successful practice guarantees independent performance in all settings.",
+        "A planned exercise target takes priority over a new symptom.",
+        "Goals are more meaningful when linked to the patient's activities and measurable performance."
+      ],
+      "answer": "Goals are more meaningful when linked to the patient's activities and measurable performance.",
+      "explanation": "Goals are more meaningful when linked to the patient's activities and measurable performance. Set a measurable goal tied to the home stair task."
+    },
+    {
+      "topic": "Weight-bearing precautions",
+      "question": "A learner reviewing Physical Therapist practice concludes, “The therapist should choose whichever instruction permits more activity.” Which principle corrects that conclusion?",
+      "choices": [
+        "Conflicting orders can expose a healing structure to unintended load.",
+        "A cane height selected for another patient transfers without assessment.",
+        "Keeping the patient standing unsupported clarifies the symptom safely.",
+        "An earlier referral resolves the relevance of subsequent falls."
+      ],
+      "answer": "Conflicting orders can expose a healing structure to unintended load.",
+      "explanation": "Conflicting orders can expose a healing structure to unintended load. Clarify the active restriction before progressing loading."
+    },
+    {
+      "topic": "Functional transfer",
+      "question": "In Physical Therapist practice, bed-to-chair transfer performance changes when the surfaces are set at different heights. The planned response is to record the heights and assistance used. What supports that decision?",
+      "choices": [
+        "Persistent contact-area redness can reflect excessive pressure or friction.",
+        "Surface height alters the demands of a transfer.",
+        "Equal distances can reflect different functional effort and rest requirements.",
+        "Available passive motion and functional use measure different abilities."
+      ],
+      "answer": "Surface height alters the demands of a transfer.",
+      "explanation": "Surface height alters the demands of a transfer. Record the heights and assistance used."
+    }
+  ],
+  "source_checked": "2026-11-30"
+}

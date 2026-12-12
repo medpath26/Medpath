@@ -1,0 +1,1218 @@
+{
+  "pathway": "Physician Assistant / Associate (PA)",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 3,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.nccpa.net/become-certified/pance-blueprint/"
+  ],
+  "questions": [
+    {
+      "topic": "Gathering a patient history and examining findings",
+      "question": "A patient describes intermittent dizziness. Which history detail most helps characterize the symptom?",
+      "choices": [
+        "Whether it feels like spinning, faintness, or imbalance",
+        "The patient's preferred pharmacy",
+        "The color of the examination room",
+        "The brand of the blood pressure cuff"
+      ],
+      "answer": "Whether it feels like spinning, faintness, or imbalance",
+      "explanation": "Clarifying what the patient means by dizziness helps direct the history and examination; the term can describe different sensations with different causes."
+    },
+    {
+      "topic": "Choosing and interpreting diagnostic tests",
+      "question": "A laboratory result is unexpected and does not fit the patient's presentation. What is the most appropriate general next step?",
+      "choices": [
+        "Assess the result in clinical context and consider verification",
+        "Ignore the result without documentation",
+        "Treat the number without assessing the patient",
+        "Assume the specimen cannot be affected by collection or handling"
+      ],
+      "answer": "Assess the result in clinical context and consider verification",
+      "explanation": "Unexpected results should be interpreted alongside the clinical picture, with attention to possible collection, handling, or analytic problems and repeat testing when appropriate."
+    },
+    {
+      "topic": "Professional responsibilities",
+      "question": "A patient asks about a proposed procedure. What supports informed decision-making?",
+      "choices": [
+        "Discuss expected benefits, material risks, alternatives, and the patient's questions",
+        "Describe benefits only",
+        "Ask the patient to sign without discussion",
+        "Assume consent because the patient attended the appointment"
+      ],
+      "answer": "Discuss expected benefits, material risks, alternatives, and the patient's questions",
+      "explanation": "An informed consent discussion supports a patient's understanding and voluntary decision; applicable legal and institutional requirements also apply."
+    },
+    {
+      "topic": "Targeted examination",
+      "question": "In Physician Assistant / Associate (PA) practice, a broad concern becomes more localized during the interview. Which response best addresses the issue?",
+      "choices": [
+        "Consider pretest probability and whether the result would change care.",
+        "Clarify the event sequence and update the assessment.",
+        "Examine the relevant region and consider associated findings.",
+        "Assign explicit ownership and communicate expected follow-up."
+      ],
+      "answer": "Examine the relevant region and consider associated findings.",
+      "explanation": "An evolving history can refine examination priorities. Examine the relevant region and consider associated findings."
+    },
+    {
+      "topic": "History quality",
+      "question": "In Physician Assistant / Associate (PA) practice, the recorded onset differs from the patient's account. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the event sequence and update the assessment.",
+        "Consider pretest probability and whether the result would change care.",
+        "Reconsider the differential and next assessment.",
+        "Assign explicit ownership and communicate expected follow-up."
+      ],
+      "answer": "Clarify the event sequence and update the assessment.",
+      "explanation": "Timing can distinguish plausible explanations. Clarify the event sequence and update the assessment."
+    },
+    {
+      "topic": "Targeted examination",
+      "question": "In Physician Assistant / Associate (PA) practice, a broad concern becomes more localized during the interview. Which topic is most directly tested by this case?",
+      "choices": [
+        "History quality",
+        "Targeted examination",
+        "Test selection",
+        "Result follow-up"
+      ],
+      "answer": "Targeted examination",
+      "explanation": "An evolving history can refine examination priorities. Examine the relevant region and consider associated findings."
+    },
+    {
+      "topic": "Preventive care",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient requests a preventive test based on a social media claim. Which response best addresses the issue?",
+      "choices": [
+        "Separate observed findings from reported information.",
+        "Clarify the risks and check understanding.",
+        "Assess the individual's risk and current evidence-based eligibility.",
+        "Review the drug-specific exposure and monitoring implications."
+      ],
+      "answer": "Assess the individual's risk and current evidence-based eligibility.",
+      "explanation": "Screening benefits and harms depend on risk and context. Assess the individual's risk and current evidence-based eligibility."
+    },
+    {
+      "topic": "Diagnostic discordance",
+      "question": "In Physician Assistant / Associate (PA) practice, a new finding cannot be reconciled with the original working diagnosis. The planned response is to reconsider the differential and next assessment. What supports that decision?",
+      "choices": [
+        "A result can be missed when responsibility is unclear.",
+        "A low baseline likelihood can reduce the predictive value of a positive result.",
+        "Discordant evidence can reveal an alternate or additional process.",
+        "Timing can distinguish plausible explanations."
+      ],
+      "answer": "Discordant evidence can reveal an alternate or additional process.",
+      "explanation": "Discordant evidence can reveal an alternate or additional process. Reconsider the differential and next assessment."
+    },
+    {
+      "topic": "Allergy assessment",
+      "question": "In Physician Assistant / Associate (PA) practice, a chart label gives no description of the reaction. The planned response is to clarify the episode and record known and unknown details. What supports that decision?",
+      "choices": [
+        "Safe care depends partly on access to timely appropriate resources.",
+        "Choice can depend on the person's preferences and circumstances.",
+        "The reaction history informs medication decisions.",
+        "Nonprescription products may affect medication safety."
+      ],
+      "answer": "The reaction history informs medication decisions.",
+      "explanation": "The reaction history informs medication decisions. Clarify the episode and record known and unknown details."
+    },
+    {
+      "topic": "Preventive care",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient requests a preventive test based on a social media claim. The planned response is to assess the individual's risk and current evidence-based eligibility. What supports that decision?",
+      "choices": [
+        "Screening benefits and harms depend on risk and context.",
+        "Agreement alone does not establish informed understanding.",
+        "Changes in elimination can affect drug levels.",
+        "Attribution helps readers evaluate certainty."
+      ],
+      "answer": "Screening benefits and harms depend on risk and context.",
+      "explanation": "Screening benefits and harms depend on risk and context. Assess the individual's risk and current evidence-based eligibility."
+    },
+    {
+      "topic": "Preventive care",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “A promotion establishes that screening is appropriate for everyone.” Which principle corrects that conclusion?",
+      "choices": [
+        "Unverified statements should be charted as directly observed facts.",
+        "A signed form replaces the need to address misunderstandings.",
+        "Screening benefits and harms depend on risk and context.",
+        "The dose chosen before the change remains appropriate by default."
+      ],
+      "answer": "Screening benefits and harms depend on risk and context.",
+      "explanation": "Screening benefits and harms depend on risk and context. Assess the individual's risk and current evidence-based eligibility."
+    },
+    {
+      "topic": "Response monitoring",
+      "question": "In Physician Assistant / Associate (PA) practice, the patient began a treatment and has no defined measure of response. Which response best addresses the issue?",
+      "choices": [
+        "Arrange the indicated escalation or consultation.",
+        "Clarify the supplement and review potential interactions.",
+        "Agree on what will be reassessed and when.",
+        "Clarify the episode and record known and unknown details."
+      ],
+      "answer": "Agree on what will be reassessed and when.",
+      "explanation": "A follow-up plan supports evaluation of benefits and adverse effects. Agree on what will be reassessed and when."
+    },
+    {
+      "topic": "Language access",
+      "question": "In Physician Assistant / Associate (PA) practice, important details remain unclear despite repeated questions in the same language. Which response best addresses the issue?",
+      "choices": [
+        "Discuss barriers and available options before agreeing on a plan.",
+        "Seek appropriate consultation or referral.",
+        "Use qualified language assistance under the care process.",
+        "Discuss return concerns and a realistic follow-up plan."
+      ],
+      "answer": "Use qualified language assistance under the care process.",
+      "explanation": "Language support can improve accuracy and participation. Use qualified language assistance under the care process."
+    },
+    {
+      "topic": "Shared decision-making",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient is weighing options with differing recovery burdens. Which response best addresses the issue?",
+      "choices": [
+        "Agree on what will be reassessed and when.",
+        "Arrange the indicated escalation or consultation.",
+        "Clarify the episode and record known and unknown details.",
+        "Discuss relevant trade-offs and the patient's goals."
+      ],
+      "answer": "Discuss relevant trade-offs and the patient's goals.",
+      "explanation": "Choice can depend on the person's preferences and circumstances. Discuss relevant trade-offs and the patient's goals."
+    },
+    {
+      "topic": "Handoff",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: communicate the change, reason, and follow-up needs?",
+      "choices": [
+        "A patient requests a preventive test based on a social media claim.",
+        "A receiving clinician has not been told which treatment changed.",
+        "A patient wishes to proceed but misunderstands the material risks.",
+        "A current organ-function measure has changed substantially."
+      ],
+      "answer": "A receiving clinician has not been told which treatment changed.",
+      "explanation": "Clinical transitions create opportunities for critical details to be lost. Communicate the change, reason, and follow-up needs."
+    },
+    {
+      "topic": "Medication dose adjustment",
+      "question": "In Physician Assistant / Associate (PA) practice, a current organ-function measure has changed substantially. Which response best addresses the issue?",
+      "choices": [
+        "Separate observed findings from reported information.",
+        "Review the drug-specific exposure and monitoring implications.",
+        "Communicate the change, reason, and follow-up needs.",
+        "Clarify the risks and check understanding."
+      ],
+      "answer": "Review the drug-specific exposure and monitoring implications.",
+      "explanation": "Changes in elimination can affect drug levels. Review the drug-specific exposure and monitoring implications."
+    },
+    {
+      "topic": "Professional scope",
+      "question": "In Physician Assistant / Associate (PA) practice, an unfamiliar procedure is requested outside available training or support. The planned response is to seek appropriate consultation or referral. What supports that decision?",
+      "choices": [
+        "Practical constraints influence whether a regimen is feasible.",
+        "Baseline risk determines the absolute size of a relative change.",
+        "Safety netting addresses uncertainty after an encounter.",
+        "Competence and local scope influence safe delegation and performance."
+      ],
+      "answer": "Competence and local scope influence safe delegation and performance.",
+      "explanation": "Competence and local scope influence safe delegation and performance. Seek appropriate consultation or referral."
+    },
+    {
+      "topic": "Allergy assessment",
+      "question": "In Physician Assistant / Associate (PA) practice, a chart label gives no description of the reaction. Which topic is most directly tested by this case?",
+      "choices": [
+        "Medication interactions",
+        "Shared decision-making",
+        "Escalation and consultation",
+        "Allergy assessment"
+      ],
+      "answer": "Allergy assessment",
+      "explanation": "The reaction history informs medication decisions. Clarify the episode and record known and unknown details."
+    },
+    {
+      "topic": "Result follow-up",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: assign explicit ownership and communicate expected follow-up?",
+      "choices": [
+        "A broad concern becomes more localized during the interview.",
+        "A potentially important test is pending at the end of the encounter.",
+        "A new finding cannot be reconciled with the original working diagnosis.",
+        "A proposed test would be positive in many people with low clinical likelihood."
+      ],
+      "answer": "A potentially important test is pending at the end of the encounter.",
+      "explanation": "A result can be missed when responsibility is unclear. Assign explicit ownership and communicate expected follow-up."
+    },
+    {
+      "topic": "Patient adherence",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “Missed doses prove the patient chose to disregard care.” Which principle corrects that conclusion?",
+      "choices": [
+        "The same relative change means the same absolute difference for all baseline risks.",
+        "Being asked to perform a procedure establishes competence.",
+        "Practical constraints influence whether a regimen is feasible.",
+        "An uncertain diagnosis makes return instructions useless."
+      ],
+      "answer": "Practical constraints influence whether a regimen is feasible.",
+      "explanation": "Practical constraints influence whether a regimen is feasible. Discuss barriers and available options before agreeing on a plan."
+    },
+    {
+      "topic": "Professional scope",
+      "question": "In Physician Assistant / Associate (PA) practice, an unfamiliar procedure is requested outside available training or support. Which topic is most directly tested by this case?",
+      "choices": [
+        "Interpreting absolute effects",
+        "Patient adherence",
+        "Clinical safety net",
+        "Professional scope"
+      ],
+      "answer": "Professional scope",
+      "explanation": "Competence and local scope influence safe delegation and performance. Seek appropriate consultation or referral."
+    },
+    {
+      "topic": "Allergy assessment",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: clarify the episode and record known and unknown details?",
+      "choices": [
+        "A patient is weighing options with differing recovery burdens.",
+        "A new prescription is considered and the patient takes an undocumented supplement.",
+        "A patient's findings exceed the resources available in the setting.",
+        "A chart label gives no description of the reaction."
+      ],
+      "answer": "A chart label gives no description of the reaction.",
+      "explanation": "The reaction history informs medication decisions. Clarify the episode and record known and unknown details."
+    },
+    {
+      "topic": "Diagnostic discordance",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “An early working diagnosis should remain unchanged to ensure consistency.” Which principle corrects that conclusion?",
+      "choices": [
+        "The first history entered is automatically the most accurate.",
+        "Positive results have the same predictive value in all populations.",
+        "Discordant evidence can reveal an alternate or additional process.",
+        "Ordering a test automatically confirms someone will act on the result."
+      ],
+      "answer": "Discordant evidence can reveal an alternate or additional process.",
+      "explanation": "Discordant evidence can reveal an alternate or additional process. Reconsider the differential and next assessment."
+    },
+    {
+      "topic": "Language access",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “Speaking louder solves all language discordance.” Which principle corrects that conclusion?",
+      "choices": [
+        "An uncertain diagnosis makes return instructions useless.",
+        "Missed doses prove the patient chose to disregard care.",
+        "Language support can improve accuracy and participation.",
+        "Being asked to perform a procedure establishes competence."
+      ],
+      "answer": "Language support can improve accuracy and participation.",
+      "explanation": "Language support can improve accuracy and participation. Use qualified language assistance under the care process."
+    },
+    {
+      "topic": "Medication interactions",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “Only drugs prescribed within the clinic can interact.” Which principle corrects that conclusion?",
+      "choices": [
+        "Nonprescription products may affect medication safety.",
+        "Starting treatment is sufficient evidence that it is helping.",
+        "The same option is best regardless of recovery priorities.",
+        "Local resource limits should not affect escalation decisions."
+      ],
+      "answer": "Nonprescription products may affect medication safety.",
+      "explanation": "Nonprescription products may affect medication safety. Clarify the supplement and review potential interactions."
+    },
+    {
+      "topic": "Patient adherence",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: discuss barriers and available options before agreeing on a plan?",
+      "choices": [
+        "An unfamiliar procedure is requested outside available training or support.",
+        "A patient misses doses because work hours change unpredictably.",
+        "A report highlights a relative reduction but omits the comparator event rate.",
+        "A symptom has a provisional explanation but could change before follow-up."
+      ],
+      "answer": "A patient misses doses because work hours change unpredictably.",
+      "explanation": "Practical constraints influence whether a regimen is feasible. Discuss barriers and available options before agreeing on a plan."
+    },
+    {
+      "topic": "Medication dose adjustment",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: review the drug-specific exposure and monitoring implications?",
+      "choices": [
+        "A receiving clinician has not been told which treatment changed.",
+        "A patient wishes to proceed but misunderstands the material risks.",
+        "A note mixes direct observations and unverified reports without attribution.",
+        "A current organ-function measure has changed substantially."
+      ],
+      "answer": "A current organ-function measure has changed substantially.",
+      "explanation": "Changes in elimination can affect drug levels. Review the drug-specific exposure and monitoring implications."
+    },
+    {
+      "topic": "Targeted examination",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “A completed intake script makes further focused examination unnecessary.” Which principle corrects that conclusion?",
+      "choices": [
+        "Positive results have the same predictive value in all populations.",
+        "An evolving history can refine examination priorities.",
+        "Ordering a test automatically confirms someone will act on the result.",
+        "The first history entered is automatically the most accurate."
+      ],
+      "answer": "An evolving history can refine examination priorities.",
+      "explanation": "An evolving history can refine examination priorities. Examine the relevant region and consider associated findings."
+    },
+    {
+      "topic": "Clinical safety net",
+      "question": "In Physician Assistant / Associate (PA) practice, a symptom has a provisional explanation but could change before follow-up. The planned response is to discuss return concerns and a realistic follow-up plan. What supports that decision?",
+      "choices": [
+        "Safety netting addresses uncertainty after an encounter.",
+        "Language support can improve accuracy and participation.",
+        "Practical constraints influence whether a regimen is feasible.",
+        "Competence and local scope influence safe delegation and performance."
+      ],
+      "answer": "Safety netting addresses uncertainty after an encounter.",
+      "explanation": "Safety netting addresses uncertainty after an encounter. Discuss return concerns and a realistic follow-up plan."
+    },
+    {
+      "topic": "Patient adherence",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient misses doses because work hours change unpredictably. Which response best addresses the issue?",
+      "choices": [
+        "Discuss return concerns and a realistic follow-up plan.",
+        "Review absolute risks before explaining likely impact.",
+        "Seek appropriate consultation or referral.",
+        "Discuss barriers and available options before agreeing on a plan."
+      ],
+      "answer": "Discuss barriers and available options before agreeing on a plan.",
+      "explanation": "Practical constraints influence whether a regimen is feasible. Discuss barriers and available options before agreeing on a plan."
+    },
+    {
+      "topic": "Patient adherence",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient misses doses because work hours change unpredictably. The planned response is to discuss barriers and available options before agreeing on a plan. What supports that decision?",
+      "choices": [
+        "Safety netting addresses uncertainty after an encounter.",
+        "Baseline risk determines the absolute size of a relative change.",
+        "Competence and local scope influence safe delegation and performance.",
+        "Practical constraints influence whether a regimen is feasible."
+      ],
+      "answer": "Practical constraints influence whether a regimen is feasible.",
+      "explanation": "Practical constraints influence whether a regimen is feasible. Discuss barriers and available options before agreeing on a plan."
+    },
+    {
+      "topic": "Response monitoring",
+      "question": "In Physician Assistant / Associate (PA) practice, the patient began a treatment and has no defined measure of response. The planned response is to agree on what will be reassessed and when. What supports that decision?",
+      "choices": [
+        "A follow-up plan supports evaluation of benefits and adverse effects.",
+        "The reaction history informs medication decisions.",
+        "Safe care depends partly on access to timely appropriate resources.",
+        "Nonprescription products may affect medication safety."
+      ],
+      "answer": "A follow-up plan supports evaluation of benefits and adverse effects.",
+      "explanation": "A follow-up plan supports evaluation of benefits and adverse effects. Agree on what will be reassessed and when."
+    },
+    {
+      "topic": "Handoff",
+      "question": "In Physician Assistant / Associate (PA) practice, a receiving clinician has not been told which treatment changed. The planned response is to communicate the change, reason, and follow-up needs. What supports that decision?",
+      "choices": [
+        "Agreement alone does not establish informed understanding.",
+        "Changes in elimination can affect drug levels.",
+        "Clinical transitions create opportunities for critical details to be lost.",
+        "Screening benefits and harms depend on risk and context."
+      ],
+      "answer": "Clinical transitions create opportunities for critical details to be lost.",
+      "explanation": "Clinical transitions create opportunities for critical details to be lost. Communicate the change, reason, and follow-up needs."
+    },
+    {
+      "topic": "Preventive care",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient requests a preventive test based on a social media claim. Which topic is most directly tested by this case?",
+      "choices": [
+        "Preventive care",
+        "Clinical documentation",
+        "Consent communication",
+        "Medication dose adjustment"
+      ],
+      "answer": "Preventive care",
+      "explanation": "Screening benefits and harms depend on risk and context. Assess the individual's risk and current evidence-based eligibility."
+    },
+    {
+      "topic": "Diagnostic discordance",
+      "question": "In Physician Assistant / Associate (PA) practice, a new finding cannot be reconciled with the original working diagnosis. Which response best addresses the issue?",
+      "choices": [
+        "Reconsider the differential and next assessment.",
+        "Assign explicit ownership and communicate expected follow-up.",
+        "Consider pretest probability and whether the result would change care.",
+        "Clarify the event sequence and update the assessment."
+      ],
+      "answer": "Reconsider the differential and next assessment.",
+      "explanation": "Discordant evidence can reveal an alternate or additional process. Reconsider the differential and next assessment."
+    },
+    {
+      "topic": "Clinical safety net",
+      "question": "In Physician Assistant / Associate (PA) practice, a symptom has a provisional explanation but could change before follow-up. Which topic is most directly tested by this case?",
+      "choices": [
+        "Clinical safety net",
+        "Professional scope",
+        "Language access",
+        "Patient adherence"
+      ],
+      "answer": "Clinical safety net",
+      "explanation": "Safety netting addresses uncertainty after an encounter. Discuss return concerns and a realistic follow-up plan."
+    },
+    {
+      "topic": "Medication interactions",
+      "question": "In Physician Assistant / Associate (PA) practice, a new prescription is considered and the patient takes an undocumented supplement. The planned response is to clarify the supplement and review potential interactions. What supports that decision?",
+      "choices": [
+        "Nonprescription products may affect medication safety.",
+        "A follow-up plan supports evaluation of benefits and adverse effects.",
+        "Safe care depends partly on access to timely appropriate resources.",
+        "Choice can depend on the person's preferences and circumstances."
+      ],
+      "answer": "Nonprescription products may affect medication safety.",
+      "explanation": "Nonprescription products may affect medication safety. Clarify the supplement and review potential interactions."
+    },
+    {
+      "topic": "Shared decision-making",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “The same option is best regardless of recovery priorities.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every listed reaction has the same mechanism and implications.",
+        "Local resource limits should not affect escalation decisions.",
+        "Starting treatment is sufficient evidence that it is helping.",
+        "Choice can depend on the person's preferences and circumstances."
+      ],
+      "answer": "Choice can depend on the person's preferences and circumstances.",
+      "explanation": "Choice can depend on the person's preferences and circumstances. Discuss relevant trade-offs and the patient's goals."
+    },
+    {
+      "topic": "Escalation and consultation",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “Local resource limits should not affect escalation decisions.” Which principle corrects that conclusion?",
+      "choices": [
+        "Safe care depends partly on access to timely appropriate resources.",
+        "Every listed reaction has the same mechanism and implications.",
+        "The same option is best regardless of recovery priorities.",
+        "Starting treatment is sufficient evidence that it is helping."
+      ],
+      "answer": "Safe care depends partly on access to timely appropriate resources.",
+      "explanation": "Safe care depends partly on access to timely appropriate resources. Arrange the indicated escalation or consultation."
+    },
+    {
+      "topic": "Medication dose adjustment",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “The dose chosen before the change remains appropriate by default.” Which principle corrects that conclusion?",
+      "choices": [
+        "Changes in elimination can affect drug levels.",
+        "Unverified statements should be charted as directly observed facts.",
+        "A signed form replaces the need to address misunderstandings.",
+        "Sending a medication list explains every recent decision."
+      ],
+      "answer": "Changes in elimination can affect drug levels.",
+      "explanation": "Changes in elimination can affect drug levels. Review the drug-specific exposure and monitoring implications."
+    },
+    {
+      "topic": "Test selection",
+      "question": "In Physician Assistant / Associate (PA) practice, a proposed test would be positive in many people with low clinical likelihood. Which response best addresses the issue?",
+      "choices": [
+        "Assign explicit ownership and communicate expected follow-up.",
+        "Examine the relevant region and consider associated findings.",
+        "Reconsider the differential and next assessment.",
+        "Consider pretest probability and whether the result would change care."
+      ],
+      "answer": "Consider pretest probability and whether the result would change care.",
+      "explanation": "A low baseline likelihood can reduce the predictive value of a positive result. Consider pretest probability and whether the result would change care."
+    },
+    {
+      "topic": "Clinical documentation",
+      "question": "In Physician Assistant / Associate (PA) practice, a note mixes direct observations and unverified reports without attribution. The planned response is to separate observed findings from reported information. What supports that decision?",
+      "choices": [
+        "Screening benefits and harms depend on risk and context.",
+        "Clinical transitions create opportunities for critical details to be lost.",
+        "Attribution helps readers evaluate certainty.",
+        "Changes in elimination can affect drug levels."
+      ],
+      "answer": "Attribution helps readers evaluate certainty.",
+      "explanation": "Attribution helps readers evaluate certainty. Separate observed findings from reported information."
+    },
+    {
+      "topic": "History quality",
+      "question": "In Physician Assistant / Associate (PA) practice, the recorded onset differs from the patient's account. The planned response is to clarify the event sequence and update the assessment. What supports that decision?",
+      "choices": [
+        "A result can be missed when responsibility is unclear.",
+        "Discordant evidence can reveal an alternate or additional process.",
+        "A low baseline likelihood can reduce the predictive value of a positive result.",
+        "Timing can distinguish plausible explanations."
+      ],
+      "answer": "Timing can distinguish plausible explanations.",
+      "explanation": "Timing can distinguish plausible explanations. Clarify the event sequence and update the assessment."
+    },
+    {
+      "topic": "Interpreting absolute effects",
+      "question": "In Physician Assistant / Associate (PA) practice, a report highlights a relative reduction but omits the comparator event rate. Which topic is most directly tested by this case?",
+      "choices": [
+        "Language access",
+        "Professional scope",
+        "Interpreting absolute effects",
+        "Clinical safety net"
+      ],
+      "answer": "Interpreting absolute effects",
+      "explanation": "Baseline risk determines the absolute size of a relative change. Review absolute risks before explaining likely impact."
+    },
+    {
+      "topic": "Result follow-up",
+      "question": "In Physician Assistant / Associate (PA) practice, a potentially important test is pending at the end of the encounter. Which response best addresses the issue?",
+      "choices": [
+        "Assign explicit ownership and communicate expected follow-up.",
+        "Examine the relevant region and consider associated findings.",
+        "Consider pretest probability and whether the result would change care.",
+        "Reconsider the differential and next assessment."
+      ],
+      "answer": "Assign explicit ownership and communicate expected follow-up.",
+      "explanation": "A result can be missed when responsibility is unclear. Assign explicit ownership and communicate expected follow-up."
+    },
+    {
+      "topic": "Escalation and consultation",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient's findings exceed the resources available in the setting. The planned response is to arrange the indicated escalation or consultation. What supports that decision?",
+      "choices": [
+        "A follow-up plan supports evaluation of benefits and adverse effects.",
+        "Choice can depend on the person's preferences and circumstances.",
+        "The reaction history informs medication decisions.",
+        "Safe care depends partly on access to timely appropriate resources."
+      ],
+      "answer": "Safe care depends partly on access to timely appropriate resources.",
+      "explanation": "Safe care depends partly on access to timely appropriate resources. Arrange the indicated escalation or consultation."
+    },
+    {
+      "topic": "Response monitoring",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “Starting treatment is sufficient evidence that it is helping.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every listed reaction has the same mechanism and implications.",
+        "Only drugs prescribed within the clinic can interact.",
+        "A follow-up plan supports evaluation of benefits and adverse effects.",
+        "Local resource limits should not affect escalation decisions."
+      ],
+      "answer": "A follow-up plan supports evaluation of benefits and adverse effects.",
+      "explanation": "A follow-up plan supports evaluation of benefits and adverse effects. Agree on what will be reassessed and when."
+    },
+    {
+      "topic": "Interpreting absolute effects",
+      "question": "In Physician Assistant / Associate (PA) practice, a report highlights a relative reduction but omits the comparator event rate. Which response best addresses the issue?",
+      "choices": [
+        "Seek appropriate consultation or referral.",
+        "Use qualified language assistance under the care process.",
+        "Review absolute risks before explaining likely impact.",
+        "Discuss return concerns and a realistic follow-up plan."
+      ],
+      "answer": "Review absolute risks before explaining likely impact.",
+      "explanation": "Baseline risk determines the absolute size of a relative change. Review absolute risks before explaining likely impact."
+    },
+    {
+      "topic": "Result follow-up",
+      "question": "In Physician Assistant / Associate (PA) practice, a potentially important test is pending at the end of the encounter. Which topic is most directly tested by this case?",
+      "choices": [
+        "Test selection",
+        "Targeted examination",
+        "Diagnostic discordance",
+        "Result follow-up"
+      ],
+      "answer": "Result follow-up",
+      "explanation": "A result can be missed when responsibility is unclear. Assign explicit ownership and communicate expected follow-up."
+    },
+    {
+      "topic": "Language access",
+      "question": "In Physician Assistant / Associate (PA) practice, important details remain unclear despite repeated questions in the same language. Which topic is most directly tested by this case?",
+      "choices": [
+        "Language access",
+        "Professional scope",
+        "Clinical safety net",
+        "Patient adherence"
+      ],
+      "answer": "Language access",
+      "explanation": "Language support can improve accuracy and participation. Use qualified language assistance under the care process."
+    },
+    {
+      "topic": "Consent communication",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “A signed form replaces the need to address misunderstandings.” Which principle corrects that conclusion?",
+      "choices": [
+        "A promotion establishes that screening is appropriate for everyone.",
+        "Unverified statements should be charted as directly observed facts.",
+        "Agreement alone does not establish informed understanding.",
+        "The dose chosen before the change remains appropriate by default."
+      ],
+      "answer": "Agreement alone does not establish informed understanding.",
+      "explanation": "Agreement alone does not establish informed understanding. Clarify the risks and check understanding."
+    },
+    {
+      "topic": "Language access",
+      "question": "In Physician Assistant / Associate (PA) practice, important details remain unclear despite repeated questions in the same language. The planned response is to use qualified language assistance under the care process. What supports that decision?",
+      "choices": [
+        "Competence and local scope influence safe delegation and performance.",
+        "Safety netting addresses uncertainty after an encounter.",
+        "Practical constraints influence whether a regimen is feasible.",
+        "Language support can improve accuracy and participation."
+      ],
+      "answer": "Language support can improve accuracy and participation.",
+      "explanation": "Language support can improve accuracy and participation. Use qualified language assistance under the care process."
+    },
+    {
+      "topic": "Shared decision-making",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient is weighing options with differing recovery burdens. The planned response is to discuss relevant trade-offs and the patient's goals. What supports that decision?",
+      "choices": [
+        "A follow-up plan supports evaluation of benefits and adverse effects.",
+        "Safe care depends partly on access to timely appropriate resources.",
+        "The reaction history informs medication decisions.",
+        "Choice can depend on the person's preferences and circumstances."
+      ],
+      "answer": "Choice can depend on the person's preferences and circumstances.",
+      "explanation": "Choice can depend on the person's preferences and circumstances. Discuss relevant trade-offs and the patient's goals."
+    },
+    {
+      "topic": "Interpreting absolute effects",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: review absolute risks before explaining likely impact?",
+      "choices": [
+        "Important details remain unclear despite repeated questions in the same language.",
+        "A report highlights a relative reduction but omits the comparator event rate.",
+        "A symptom has a provisional explanation but could change before follow-up.",
+        "An unfamiliar procedure is requested outside available training or support."
+      ],
+      "answer": "A report highlights a relative reduction but omits the comparator event rate.",
+      "explanation": "Baseline risk determines the absolute size of a relative change. Review absolute risks before explaining likely impact."
+    },
+    {
+      "topic": "Diagnostic discordance",
+      "question": "In Physician Assistant / Associate (PA) practice, a new finding cannot be reconciled with the original working diagnosis. Which topic is most directly tested by this case?",
+      "choices": [
+        "Diagnostic discordance",
+        "History quality",
+        "Test selection",
+        "Result follow-up"
+      ],
+      "answer": "Diagnostic discordance",
+      "explanation": "Discordant evidence can reveal an alternate or additional process. Reconsider the differential and next assessment."
+    },
+    {
+      "topic": "History quality",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “The first history entered is automatically the most accurate.” Which principle corrects that conclusion?",
+      "choices": [
+        "An early working diagnosis should remain unchanged to ensure consistency.",
+        "Ordering a test automatically confirms someone will act on the result.",
+        "Positive results have the same predictive value in all populations.",
+        "Timing can distinguish plausible explanations."
+      ],
+      "answer": "Timing can distinguish plausible explanations.",
+      "explanation": "Timing can distinguish plausible explanations. Clarify the event sequence and update the assessment."
+    },
+    {
+      "topic": "Result follow-up",
+      "question": "In Physician Assistant / Associate (PA) practice, a potentially important test is pending at the end of the encounter. The planned response is to assign explicit ownership and communicate expected follow-up. What supports that decision?",
+      "choices": [
+        "A low baseline likelihood can reduce the predictive value of a positive result.",
+        "An evolving history can refine examination priorities.",
+        "A result can be missed when responsibility is unclear.",
+        "Discordant evidence can reveal an alternate or additional process."
+      ],
+      "answer": "A result can be missed when responsibility is unclear.",
+      "explanation": "A result can be missed when responsibility is unclear. Assign explicit ownership and communicate expected follow-up."
+    },
+    {
+      "topic": "Language access",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: use qualified language assistance under the care process?",
+      "choices": [
+        "A patient misses doses because work hours change unpredictably.",
+        "An unfamiliar procedure is requested outside available training or support.",
+        "A symptom has a provisional explanation but could change before follow-up.",
+        "Important details remain unclear despite repeated questions in the same language."
+      ],
+      "answer": "Important details remain unclear despite repeated questions in the same language.",
+      "explanation": "Language support can improve accuracy and participation. Use qualified language assistance under the care process."
+    },
+    {
+      "topic": "Allergy assessment",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “Every listed reaction has the same mechanism and implications.” Which principle corrects that conclusion?",
+      "choices": [
+        "The same option is best regardless of recovery priorities.",
+        "Only drugs prescribed within the clinic can interact.",
+        "The reaction history informs medication decisions.",
+        "Local resource limits should not affect escalation decisions."
+      ],
+      "answer": "The reaction history informs medication decisions.",
+      "explanation": "The reaction history informs medication decisions. Clarify the episode and record known and unknown details."
+    },
+    {
+      "topic": "History quality",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: clarify the event sequence and update the assessment?",
+      "choices": [
+        "A potentially important test is pending at the end of the encounter.",
+        "The recorded onset differs from the patient's account.",
+        "A new finding cannot be reconciled with the original working diagnosis.",
+        "A proposed test would be positive in many people with low clinical likelihood."
+      ],
+      "answer": "The recorded onset differs from the patient's account.",
+      "explanation": "Timing can distinguish plausible explanations. Clarify the event sequence and update the assessment."
+    },
+    {
+      "topic": "Clinical documentation",
+      "question": "In Physician Assistant / Associate (PA) practice, a note mixes direct observations and unverified reports without attribution. Which topic is most directly tested by this case?",
+      "choices": [
+        "Medication dose adjustment",
+        "Clinical documentation",
+        "Handoff",
+        "Preventive care"
+      ],
+      "answer": "Clinical documentation",
+      "explanation": "Attribution helps readers evaluate certainty. Separate observed findings from reported information."
+    },
+    {
+      "topic": "Shared decision-making",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient is weighing options with differing recovery burdens. Which topic is most directly tested by this case?",
+      "choices": [
+        "Response monitoring",
+        "Allergy assessment",
+        "Escalation and consultation",
+        "Shared decision-making"
+      ],
+      "answer": "Shared decision-making",
+      "explanation": "Choice can depend on the person's preferences and circumstances. Discuss relevant trade-offs and the patient's goals."
+    },
+    {
+      "topic": "Clinical safety net",
+      "question": "In Physician Assistant / Associate (PA) practice, a symptom has a provisional explanation but could change before follow-up. Which response best addresses the issue?",
+      "choices": [
+        "Discuss return concerns and a realistic follow-up plan.",
+        "Seek appropriate consultation or referral.",
+        "Use qualified language assistance under the care process.",
+        "Discuss barriers and available options before agreeing on a plan."
+      ],
+      "answer": "Discuss return concerns and a realistic follow-up plan.",
+      "explanation": "Safety netting addresses uncertainty after an encounter. Discuss return concerns and a realistic follow-up plan."
+    },
+    {
+      "topic": "Clinical safety net",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “An uncertain diagnosis makes return instructions useless.” Which principle corrects that conclusion?",
+      "choices": [
+        "Missed doses prove the patient chose to disregard care.",
+        "Speaking louder solves all language discordance.",
+        "Being asked to perform a procedure establishes competence.",
+        "Safety netting addresses uncertainty after an encounter."
+      ],
+      "answer": "Safety netting addresses uncertainty after an encounter.",
+      "explanation": "Safety netting addresses uncertainty after an encounter. Discuss return concerns and a realistic follow-up plan."
+    },
+    {
+      "topic": "Shared decision-making",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: discuss relevant trade-offs and the patient's goals?",
+      "choices": [
+        "A patient is weighing options with differing recovery burdens.",
+        "The patient began a treatment and has no defined measure of response.",
+        "A patient's findings exceed the resources available in the setting.",
+        "A chart label gives no description of the reaction."
+      ],
+      "answer": "A patient is weighing options with differing recovery burdens.",
+      "explanation": "Choice can depend on the person's preferences and circumstances. Discuss relevant trade-offs and the patient's goals."
+    },
+    {
+      "topic": "Medication interactions",
+      "question": "In Physician Assistant / Associate (PA) practice, a new prescription is considered and the patient takes an undocumented supplement. Which topic is most directly tested by this case?",
+      "choices": [
+        "Response monitoring",
+        "Shared decision-making",
+        "Medication interactions",
+        "Escalation and consultation"
+      ],
+      "answer": "Medication interactions",
+      "explanation": "Nonprescription products may affect medication safety. Clarify the supplement and review potential interactions."
+    },
+    {
+      "topic": "Interpreting absolute effects",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “The same relative change means the same absolute difference for all baseline risks.” Which principle corrects that conclusion?",
+      "choices": [
+        "Baseline risk determines the absolute size of a relative change.",
+        "An uncertain diagnosis makes return instructions useless.",
+        "Speaking louder solves all language discordance.",
+        "Being asked to perform a procedure establishes competence."
+      ],
+      "answer": "Baseline risk determines the absolute size of a relative change.",
+      "explanation": "Baseline risk determines the absolute size of a relative change. Review absolute risks before explaining likely impact."
+    },
+    {
+      "topic": "Professional scope",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “Being asked to perform a procedure establishes competence.” Which principle corrects that conclusion?",
+      "choices": [
+        "An uncertain diagnosis makes return instructions useless.",
+        "The same relative change means the same absolute difference for all baseline risks.",
+        "Competence and local scope influence safe delegation and performance.",
+        "Missed doses prove the patient chose to disregard care."
+      ],
+      "answer": "Competence and local scope influence safe delegation and performance.",
+      "explanation": "Competence and local scope influence safe delegation and performance. Seek appropriate consultation or referral."
+    },
+    {
+      "topic": "Clinical documentation",
+      "question": "In Physician Assistant / Associate (PA) practice, a note mixes direct observations and unverified reports without attribution. Which response best addresses the issue?",
+      "choices": [
+        "Separate observed findings from reported information.",
+        "Review the drug-specific exposure and monitoring implications.",
+        "Communicate the change, reason, and follow-up needs.",
+        "Assess the individual's risk and current evidence-based eligibility."
+      ],
+      "answer": "Separate observed findings from reported information.",
+      "explanation": "Attribution helps readers evaluate certainty. Separate observed findings from reported information."
+    },
+    {
+      "topic": "Test selection",
+      "question": "In Physician Assistant / Associate (PA) practice, a proposed test would be positive in many people with low clinical likelihood. The planned response is to consider pretest probability and whether the result would change care. What supports that decision?",
+      "choices": [
+        "Discordant evidence can reveal an alternate or additional process.",
+        "An evolving history can refine examination priorities.",
+        "A low baseline likelihood can reduce the predictive value of a positive result.",
+        "A result can be missed when responsibility is unclear."
+      ],
+      "answer": "A low baseline likelihood can reduce the predictive value of a positive result.",
+      "explanation": "A low baseline likelihood can reduce the predictive value of a positive result. Consider pretest probability and whether the result would change care."
+    },
+    {
+      "topic": "Clinical documentation",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: separate observed findings from reported information?",
+      "choices": [
+        "A current organ-function measure has changed substantially.",
+        "A receiving clinician has not been told which treatment changed.",
+        "A patient requests a preventive test based on a social media claim.",
+        "A note mixes direct observations and unverified reports without attribution."
+      ],
+      "answer": "A note mixes direct observations and unverified reports without attribution.",
+      "explanation": "Attribution helps readers evaluate certainty. Separate observed findings from reported information."
+    },
+    {
+      "topic": "Handoff",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “Sending a medication list explains every recent decision.” Which principle corrects that conclusion?",
+      "choices": [
+        "A signed form replaces the need to address misunderstandings.",
+        "A promotion establishes that screening is appropriate for everyone.",
+        "The dose chosen before the change remains appropriate by default.",
+        "Clinical transitions create opportunities for critical details to be lost."
+      ],
+      "answer": "Clinical transitions create opportunities for critical details to be lost.",
+      "explanation": "Clinical transitions create opportunities for critical details to be lost. Communicate the change, reason, and follow-up needs."
+    },
+    {
+      "topic": "Targeted examination",
+      "question": "In Physician Assistant / Associate (PA) practice, a broad concern becomes more localized during the interview. The planned response is to examine the relevant region and consider associated findings. What supports that decision?",
+      "choices": [
+        "A low baseline likelihood can reduce the predictive value of a positive result.",
+        "An evolving history can refine examination priorities.",
+        "Timing can distinguish plausible explanations.",
+        "A result can be missed when responsibility is unclear."
+      ],
+      "answer": "An evolving history can refine examination priorities.",
+      "explanation": "An evolving history can refine examination priorities. Examine the relevant region and consider associated findings."
+    },
+    {
+      "topic": "Consent communication",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: clarify the risks and check understanding?",
+      "choices": [
+        "A patient wishes to proceed but misunderstands the material risks.",
+        "A current organ-function measure has changed substantially.",
+        "A patient requests a preventive test based on a social media claim.",
+        "A note mixes direct observations and unverified reports without attribution."
+      ],
+      "answer": "A patient wishes to proceed but misunderstands the material risks.",
+      "explanation": "Agreement alone does not establish informed understanding. Clarify the risks and check understanding."
+    },
+    {
+      "topic": "Medication interactions",
+      "question": "In Physician Assistant / Associate (PA) practice, a new prescription is considered and the patient takes an undocumented supplement. Which response best addresses the issue?",
+      "choices": [
+        "Arrange the indicated escalation or consultation.",
+        "Agree on what will be reassessed and when.",
+        "Discuss relevant trade-offs and the patient's goals.",
+        "Clarify the supplement and review potential interactions."
+      ],
+      "answer": "Clarify the supplement and review potential interactions.",
+      "explanation": "Nonprescription products may affect medication safety. Clarify the supplement and review potential interactions."
+    },
+    {
+      "topic": "Escalation and consultation",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: arrange the indicated escalation or consultation?",
+      "choices": [
+        "A chart label gives no description of the reaction.",
+        "A patient's findings exceed the resources available in the setting.",
+        "A patient is weighing options with differing recovery burdens.",
+        "The patient began a treatment and has no defined measure of response."
+      ],
+      "answer": "A patient's findings exceed the resources available in the setting.",
+      "explanation": "Safe care depends partly on access to timely appropriate resources. Arrange the indicated escalation or consultation."
+    },
+    {
+      "topic": "Medication dose adjustment",
+      "question": "In Physician Assistant / Associate (PA) practice, a current organ-function measure has changed substantially. Which topic is most directly tested by this case?",
+      "choices": [
+        "Medication dose adjustment",
+        "Consent communication",
+        "Clinical documentation",
+        "Handoff"
+      ],
+      "answer": "Medication dose adjustment",
+      "explanation": "Changes in elimination can affect drug levels. Review the drug-specific exposure and monitoring implications."
+    },
+    {
+      "topic": "Consent communication",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient wishes to proceed but misunderstands the material risks. Which topic is most directly tested by this case?",
+      "choices": [
+        "Clinical documentation",
+        "Medication dose adjustment",
+        "Preventive care",
+        "Consent communication"
+      ],
+      "answer": "Consent communication",
+      "explanation": "Agreement alone does not establish informed understanding. Clarify the risks and check understanding."
+    },
+    {
+      "topic": "History quality",
+      "question": "In Physician Assistant / Associate (PA) practice, the recorded onset differs from the patient's account. Which topic is most directly tested by this case?",
+      "choices": [
+        "History quality",
+        "Test selection",
+        "Result follow-up",
+        "Diagnostic discordance"
+      ],
+      "answer": "History quality",
+      "explanation": "Timing can distinguish plausible explanations. Clarify the event sequence and update the assessment."
+    },
+    {
+      "topic": "Test selection",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “Positive results have the same predictive value in all populations.” Which principle corrects that conclusion?",
+      "choices": [
+        "An early working diagnosis should remain unchanged to ensure consistency.",
+        "A low baseline likelihood can reduce the predictive value of a positive result.",
+        "A completed intake script makes further focused examination unnecessary.",
+        "Ordering a test automatically confirms someone will act on the result."
+      ],
+      "answer": "A low baseline likelihood can reduce the predictive value of a positive result.",
+      "explanation": "A low baseline likelihood can reduce the predictive value of a positive result. Consider pretest probability and whether the result would change care."
+    },
+    {
+      "topic": "Escalation and consultation",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient's findings exceed the resources available in the setting. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the episode and record known and unknown details.",
+        "Discuss relevant trade-offs and the patient's goals.",
+        "Agree on what will be reassessed and when.",
+        "Arrange the indicated escalation or consultation."
+      ],
+      "answer": "Arrange the indicated escalation or consultation.",
+      "explanation": "Safe care depends partly on access to timely appropriate resources. Arrange the indicated escalation or consultation."
+    },
+    {
+      "topic": "Handoff",
+      "question": "In Physician Assistant / Associate (PA) practice, a receiving clinician has not been told which treatment changed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Preventive care",
+        "Medication dose adjustment",
+        "Handoff",
+        "Consent communication"
+      ],
+      "answer": "Handoff",
+      "explanation": "Clinical transitions create opportunities for critical details to be lost. Communicate the change, reason, and follow-up needs."
+    },
+    {
+      "topic": "Diagnostic discordance",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: reconsider the differential and next assessment?",
+      "choices": [
+        "The recorded onset differs from the patient's account.",
+        "A new finding cannot be reconciled with the original working diagnosis.",
+        "A proposed test would be positive in many people with low clinical likelihood.",
+        "A potentially important test is pending at the end of the encounter."
+      ],
+      "answer": "A new finding cannot be reconciled with the original working diagnosis.",
+      "explanation": "Discordant evidence can reveal an alternate or additional process. Reconsider the differential and next assessment."
+    },
+    {
+      "topic": "Consent communication",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient wishes to proceed but misunderstands the material risks. The planned response is to clarify the risks and check understanding. What supports that decision?",
+      "choices": [
+        "Attribution helps readers evaluate certainty.",
+        "Changes in elimination can affect drug levels.",
+        "Agreement alone does not establish informed understanding.",
+        "Screening benefits and harms depend on risk and context."
+      ],
+      "answer": "Agreement alone does not establish informed understanding.",
+      "explanation": "Agreement alone does not establish informed understanding. Clarify the risks and check understanding."
+    },
+    {
+      "topic": "Clinical safety net",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: discuss return concerns and a realistic follow-up plan?",
+      "choices": [
+        "A patient misses doses because work hours change unpredictably.",
+        "Important details remain unclear despite repeated questions in the same language.",
+        "An unfamiliar procedure is requested outside available training or support.",
+        "A symptom has a provisional explanation but could change before follow-up."
+      ],
+      "answer": "A symptom has a provisional explanation but could change before follow-up.",
+      "explanation": "Safety netting addresses uncertainty after an encounter. Discuss return concerns and a realistic follow-up plan."
+    },
+    {
+      "topic": "Preventive care",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: assess the individual's risk and current evidence-based eligibility?",
+      "choices": [
+        "A patient requests a preventive test based on a social media claim.",
+        "A patient wishes to proceed but misunderstands the material risks.",
+        "A note mixes direct observations and unverified reports without attribution.",
+        "A current organ-function measure has changed substantially."
+      ],
+      "answer": "A patient requests a preventive test based on a social media claim.",
+      "explanation": "Screening benefits and harms depend on risk and context. Assess the individual's risk and current evidence-based eligibility."
+    },
+    {
+      "topic": "Response monitoring",
+      "question": "In Physician Assistant / Associate (PA) practice, the patient began a treatment and has no defined measure of response. Which topic is most directly tested by this case?",
+      "choices": [
+        "Medication interactions",
+        "Escalation and consultation",
+        "Allergy assessment",
+        "Response monitoring"
+      ],
+      "answer": "Response monitoring",
+      "explanation": "A follow-up plan supports evaluation of benefits and adverse effects. Agree on what will be reassessed and when."
+    },
+    {
+      "topic": "Result follow-up",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “Ordering a test automatically confirms someone will act on the result.” Which principle corrects that conclusion?",
+      "choices": [
+        "Positive results have the same predictive value in all populations.",
+        "An early working diagnosis should remain unchanged to ensure consistency.",
+        "A result can be missed when responsibility is unclear.",
+        "A completed intake script makes further focused examination unnecessary."
+      ],
+      "answer": "A result can be missed when responsibility is unclear.",
+      "explanation": "A result can be missed when responsibility is unclear. Assign explicit ownership and communicate expected follow-up."
+    },
+    {
+      "topic": "Clinical documentation",
+      "question": "A learner reviewing Physician Assistant / Associate (PA) practice concludes, “Unverified statements should be charted as directly observed facts.” Which principle corrects that conclusion?",
+      "choices": [
+        "A promotion establishes that screening is appropriate for everyone.",
+        "The dose chosen before the change remains appropriate by default.",
+        "Sending a medication list explains every recent decision.",
+        "Attribution helps readers evaluate certainty."
+      ],
+      "answer": "Attribution helps readers evaluate certainty.",
+      "explanation": "Attribution helps readers evaluate certainty. Separate observed findings from reported information."
+    },
+    {
+      "topic": "Handoff",
+      "question": "In Physician Assistant / Associate (PA) practice, a receiving clinician has not been told which treatment changed. Which response best addresses the issue?",
+      "choices": [
+        "Review the drug-specific exposure and monitoring implications.",
+        "Assess the individual's risk and current evidence-based eligibility.",
+        "Clarify the risks and check understanding.",
+        "Communicate the change, reason, and follow-up needs."
+      ],
+      "answer": "Communicate the change, reason, and follow-up needs.",
+      "explanation": "Clinical transitions create opportunities for critical details to be lost. Communicate the change, reason, and follow-up needs."
+    },
+    {
+      "topic": "Targeted examination",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: examine the relevant region and consider associated findings?",
+      "choices": [
+        "A proposed test would be positive in many people with low clinical likelihood.",
+        "A potentially important test is pending at the end of the encounter.",
+        "A broad concern becomes more localized during the interview.",
+        "The recorded onset differs from the patient's account."
+      ],
+      "answer": "A broad concern becomes more localized during the interview.",
+      "explanation": "An evolving history can refine examination priorities. Examine the relevant region and consider associated findings."
+    },
+    {
+      "topic": "Medication dose adjustment",
+      "question": "In Physician Assistant / Associate (PA) practice, a current organ-function measure has changed substantially. The planned response is to review the drug-specific exposure and monitoring implications. What supports that decision?",
+      "choices": [
+        "Attribution helps readers evaluate certainty.",
+        "Changes in elimination can affect drug levels.",
+        "Agreement alone does not establish informed understanding.",
+        "Clinical transitions create opportunities for critical details to be lost."
+      ],
+      "answer": "Changes in elimination can affect drug levels.",
+      "explanation": "Changes in elimination can affect drug levels. Review the drug-specific exposure and monitoring implications."
+    },
+    {
+      "topic": "Escalation and consultation",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient's findings exceed the resources available in the setting. Which topic is most directly tested by this case?",
+      "choices": [
+        "Shared decision-making",
+        "Response monitoring",
+        "Escalation and consultation",
+        "Allergy assessment"
+      ],
+      "answer": "Escalation and consultation",
+      "explanation": "Safe care depends partly on access to timely appropriate resources. Arrange the indicated escalation or consultation."
+    },
+    {
+      "topic": "Medication interactions",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: clarify the supplement and review potential interactions?",
+      "choices": [
+        "A patient's findings exceed the resources available in the setting.",
+        "A patient is weighing options with differing recovery burdens.",
+        "The patient began a treatment and has no defined measure of response.",
+        "A new prescription is considered and the patient takes an undocumented supplement."
+      ],
+      "answer": "A new prescription is considered and the patient takes an undocumented supplement.",
+      "explanation": "Nonprescription products may affect medication safety. Clarify the supplement and review potential interactions."
+    },
+    {
+      "topic": "Test selection",
+      "question": "In Physician Assistant / Associate (PA) practice, a proposed test would be positive in many people with low clinical likelihood. Which topic is most directly tested by this case?",
+      "choices": [
+        "Diagnostic discordance",
+        "Targeted examination",
+        "Test selection",
+        "Result follow-up"
+      ],
+      "answer": "Test selection",
+      "explanation": "A low baseline likelihood can reduce the predictive value of a positive result. Consider pretest probability and whether the result would change care."
+    },
+    {
+      "topic": "Allergy assessment",
+      "question": "In Physician Assistant / Associate (PA) practice, a chart label gives no description of the reaction. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the episode and record known and unknown details.",
+        "Arrange the indicated escalation or consultation.",
+        "Clarify the supplement and review potential interactions.",
+        "Discuss relevant trade-offs and the patient's goals."
+      ],
+      "answer": "Clarify the episode and record known and unknown details.",
+      "explanation": "The reaction history informs medication decisions. Clarify the episode and record known and unknown details."
+    },
+    {
+      "topic": "Consent communication",
+      "question": "In Physician Assistant / Associate (PA) practice, a patient wishes to proceed but misunderstands the material risks. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the risks and check understanding.",
+        "Assess the individual's risk and current evidence-based eligibility.",
+        "Review the drug-specific exposure and monitoring implications.",
+        "Separate observed findings from reported information."
+      ],
+      "answer": "Clarify the risks and check understanding.",
+      "explanation": "Agreement alone does not establish informed understanding. Clarify the risks and check understanding."
+    },
+    {
+      "topic": "Professional scope",
+      "question": "In Physician Assistant / Associate (PA) practice, an unfamiliar procedure is requested outside available training or support. Which response best addresses the issue?",
+      "choices": [
+        "Discuss return concerns and a realistic follow-up plan.",
+        "Review absolute risks before explaining likely impact.",
+        "Discuss barriers and available options before agreeing on a plan.",
+        "Seek appropriate consultation or referral."
+      ],
+      "answer": "Seek appropriate consultation or referral.",
+      "explanation": "Competence and local scope influence safe delegation and performance. Seek appropriate consultation or referral."
+    },
+    {
+      "topic": "Response monitoring",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: agree on what will be reassessed and when?",
+      "choices": [
+        "A new prescription is considered and the patient takes an undocumented supplement.",
+        "A patient's findings exceed the resources available in the setting.",
+        "The patient began a treatment and has no defined measure of response.",
+        "A chart label gives no description of the reaction."
+      ],
+      "answer": "The patient began a treatment and has no defined measure of response.",
+      "explanation": "A follow-up plan supports evaluation of benefits and adverse effects. Agree on what will be reassessed and when."
+    },
+    {
+      "topic": "Test selection",
+      "question": "Which observation most directly supports this follow-up in Physician Assistant / Associate (PA) practice: consider pretest probability and whether the result would change care?",
+      "choices": [
+        "A new finding cannot be reconciled with the original working diagnosis.",
+        "A proposed test would be positive in many people with low clinical likelihood.",
+        "A broad concern becomes more localized during the interview.",
+        "A potentially important test is pending at the end of the encounter."
+      ],
+      "answer": "A proposed test would be positive in many people with low clinical likelihood.",
+      "explanation": "A low baseline likelihood can reduce the predictive value of a positive result. Consider pretest probability and whether the result would change care."
+    }
+  ],
+  "credential": "NCCPA PANCE",
+  "outline_checked": "2026-11-30"
+}

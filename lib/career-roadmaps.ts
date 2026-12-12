@@ -6,6 +6,69 @@ export type CareerRoadmap = {
 };
 export const careerRoadmaps: CareerRoadmap[] = [
   {
+    title: "Registered Nurse (RN)",
+    steps: [
+      { heading: "Compare nursing programs", detail: "Review approved nursing programs, admission prerequisites, clinical placements, and the requirements of the state where you plan to practice." },
+      { heading: "Complete nursing education", detail: "Complete an eligible nursing program and required supervised clinical education." },
+      { heading: "Meet licensing requirements", detail: "Apply to the relevant nursing board, meet its requirements, and complete the NCLEX-RN as required." },
+      { heading: "Develop your nursing career", detail: "Build experience in a practice setting and pursue further education or specialty credentials when eligible." }
+    ], specialties: ["Medical-surgical nursing", "Emergency nursing", "Community health"]
+  },
+  {
+    title: "Respiratory Therapist",
+    steps: [
+      { heading: "Prepare for training", detail: "Compare respiratory therapy programs, prerequisites, accreditation, and supervised clinical opportunities." },
+      { heading: "Complete respiratory education", detail: "Complete a qualifying respiratory therapy program and supervised clinical experience." },
+      { heading: "Meet credential and state requirements", detail: "Review current NBRC examination options and your state's licensure requirements; examination routes change over time." },
+      { heading: "Build experience", detail: "Develop experience in your chosen care setting and explore additional credentials when eligible." }
+    ], specialties: ["Adult critical care", "Neonatal and pediatric care", "Pulmonary function testing"]
+  },
+  {
+    title: "Physical Therapist",
+    steps: [
+      { heading: "Prepare for admission", detail: "Compare Doctor of Physical Therapy programs and complete their individual prerequisites and application requirements." },
+      { heading: "Complete physical therapy education", detail: "Complete an accredited DPT program, including supervised clinical education." },
+      { heading: "Meet licensing requirements", detail: "Meet the applicable jurisdiction's requirements, including the NPTE-PT and any additional state requirements." },
+      { heading: "Develop your practice", detail: "Build experience in a practice setting and consider advanced training or specialty certification when eligible." }
+    ], specialties: ["Orthopedics", "Neurologic rehabilitation", "Pediatrics"]
+  },
+  {
+    title: "Occupational Therapist",
+    steps: [
+      { heading: "Explore programs", detail: "Compare accredited occupational therapy programs, admission prerequisites, and fieldwork opportunities." },
+      { heading: "Complete occupational therapy education", detail: "Complete a qualifying graduate program and required supervised fieldwork." },
+      { heading: "Meet certification and state requirements", detail: "Review NBCOT OTR examination eligibility and the licensing requirements of the state where you plan to practice." },
+      { heading: "Choose a practice direction", detail: "Build experience supporting participation in daily activities and consider additional training in your area of interest." }
+    ], specialties: ["Pediatrics", "Physical rehabilitation", "Mental health"]
+  },
+  {
+    title: "Paramedic",
+    steps: [
+      { heading: "Review prerequisites", detail: "Check the EMT and other prerequisites for state-approved paramedic programs in your jurisdiction." },
+      { heading: "Complete paramedic education", detail: "Complete an eligible paramedic program and supervised clinical and field experiences." },
+      { heading: "Meet certification and licensing requirements", detail: "Check National Registry examination eligibility and your state EMS office's licensing requirements." },
+      { heading: "Develop field practice", detail: "Work within local medical direction and protocols; pursue specialty or leadership training as eligible." }
+    ], specialties: ["Emergency medical services", "Critical care transport", "EMS education"]
+  },
+  {
+    title: "Medical Laboratory Technician",
+    steps: [
+      { heading: "Compare training routes", detail: "Review accredited medical laboratory technician programs, prerequisites, and clinical placement requirements." },
+      { heading: "Complete laboratory education", detail: "Complete an eligible program and supervised laboratory training in the relevant disciplines." },
+      { heading: "Check credentials", detail: "Review ASCP MLT eligibility routes and any applicable state laboratory personnel licensing requirements." },
+      { heading: "Grow your laboratory career", detail: "Develop experience in laboratory testing and quality practices; further education may be required for advancement." }
+    ], specialties: ["Hematology", "Clinical chemistry", "Microbiology"]
+  },
+  {
+    title: "Dental Hygienist",
+    steps: [
+      { heading: "Explore dental hygiene programs", detail: "Compare accredited programs, admission prerequisites, clinical education, and state requirements." },
+      { heading: "Complete dental hygiene education", detail: "Complete an eligible dental hygiene program and supervised clinical training." },
+      { heading: "Meet examination and licensing requirements", detail: "Review NBDHE eligibility and the clinical examination and licensing requirements of your state." },
+      { heading: "Build your practice", detail: "Develop patient education and preventive-care experience within your state's scope of practice." }
+    ], specialties: ["Community oral health", "Periodontal care", "Dental hygiene education"]
+  },
+  {
     title: "Doctor of Medicine (MD)",
     steps: [
       { heading: "Undergraduate and prerequisites", detail: "Complete a bachelor's degree and each target medical school's required courses; gain clinical exposure and service experience." },
