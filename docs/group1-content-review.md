@@ -4,11 +4,15 @@ The exam provider links in `lib/exam-resources.ts` are references for identifyin
 
 ## Review status
 
-- The EMT, PANCE, PTCE, and NCLEX-RN questions in `content/review/group1-practice-drafts.json` were newly drafted in this project from general concepts; they are not connected to learner-facing practice. Their source links identify the outline consulted for topic selection, not a source for question text. Qualified clinical and intellectual-property review is still required. Similarity checks cannot establish originality with certainty.
+- `content/review/practice-banks/` contains one review file per registered pathway. Each of the 25 files contains 100 four-choice draft items with an answer and rationale. The prior 60 review-only items are retained in their corresponding banks.
+- The new drafts use 20 original case topics per pathway, with related items that ask learners to choose a response, support a decision, identify a concept, match a supporting observation, or correct a misconception. Treat related items as variants of the same case when reviewing breadth or assembling an assessment. Bank references are starting points for topic and terminology review.
+- The app does not import the review banks. Qualified clinical and intellectual-property review is required before a separate learner-facing integration. Automated checks cover count, pathway mapping, wording duplication, and answer structure. Reviewers still need to assess whether each item has one defensible best answer and whether alternatives are plausible and meaningfully different.
 - The existing TS-C, CST, Medical Assistant, and Sterile Processing banks in `components/MedPathComponents.tsx` predate this review. Their authorship and source history have not been established. Do not describe those banks as verified original until a question-by-question provenance and similarity review is complete. Some commonplace safety scenarios resemble material found elsewhere; that alone does not establish copying.
 - The existing pathway lessons, flashcards, terminology, and other learning material also require a separate provenance and accuracy audit before any claim that all MedPath content is original. This document does not certify them.
 
 For every bank, record the author, date, public source links used only for concepts, an independent wording review, and qualified reviewer approval. Check source terms before reproducing anything, keep citations where appropriate, and resolve uncertain provenance with replacement or permission. Exam names identify study targets only; the app is not represented as endorsed by credential owners. Retain the draft PR and launch restrictions until review is complete.
+
+For each case topic, review the stem, all four choices, the keyed answer, and the rationale together. Confirm current clinical and scope-of-practice guidance, check for a second defensible answer, and check whether a related variant gives away the answer. Review the completed bank against the intended study scope before approving it for learners.
 
 ## Search findings (2026-11-30)
 

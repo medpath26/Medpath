@@ -1,0 +1,1218 @@
+{
+  "pathway": "Pharmacy Technician",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 3,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://ptcb.org/wp-content/uploads/2025/07/PTCE-Content-Outline.pdf"
+  ],
+  "questions": [
+    {
+      "topic": "Preventing and reporting medication errors",
+      "question": "A patient asks a pharmacy technician whether a newly prescribed medication is safe to take with their other medicines. What should the technician do?",
+      "choices": [
+        "Refer the clinical question to the pharmacist",
+        "Assure the patient that all prescribed medicines are safe together",
+        "Recommend that the patient stop one medication",
+        "Guess based on the medication names"
+      ],
+      "answer": "Refer the clinical question to the pharmacist",
+      "explanation": "Questions about interactions and medication safety require pharmacist assessment rather than a technician guessing or recommending a change."
+    },
+    {
+      "topic": "Prescription processing and calculations",
+      "question": "A prescription calls for 30 tablets, with directions to take one tablet twice daily. What is the intended days supply?",
+      "choices": [
+        "15 days",
+        "30 days",
+        "60 days",
+        "10 days"
+      ],
+      "answer": "15 days",
+      "explanation": "At two tablets per day, 30 tablets supply 15 days. Check the complete order and applicable pharmacy procedures."
+    },
+    {
+      "topic": "Preventing and reporting medication errors",
+      "question": "A technician notices that two products with similar names are stored together. What is the appropriate action?",
+      "choices": [
+        "Alert the pharmacist and follow the pharmacy’s error-prevention procedure",
+        "Assume the products are interchangeable",
+        "Remove both labels",
+        "Dispense either product without checking"
+      ],
+      "answer": "Alert the pharmacist and follow the pharmacy’s error-prevention procedure",
+      "explanation": "Look-alike and sound-alike products can cause selection errors; staff should follow their pharmacy’s procedures for identifying and reducing the risk."
+    },
+    {
+      "topic": "High-alert handling",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: follow the required verification workflow?",
+      "choices": [
+        "A claim rejects because the submitted plan identifier differs from the verified record.",
+        "A wrong strength was selected and caught before it reached the patient.",
+        "A high-alert item is selected for an applicable independent check.",
+        "The storage conditions of a returned product are unknown."
+      ],
+      "answer": "A high-alert item is selected for an applicable independent check.",
+      "explanation": "An additional check can help detect consequential errors. Follow the required verification workflow."
+    },
+    {
+      "topic": "Expiration and beyond-use dates",
+      "question": "In Pharmacy Technician practice, a prepared item has a shorter assigned use period than an unopened component. Which response best addresses the issue?",
+      "choices": [
+        "Compare stock against the identified lots and follow the recall process.",
+        "Quarantine it and consult applicable stability instructions.",
+        "Follow the applicable assigned beyond-use date for the prepared item.",
+        "Select stock according to the facility's expiration rotation process."
+      ],
+      "answer": "Follow the applicable assigned beyond-use date for the prepared item.",
+      "explanation": "A prepared item's use period can differ from component expiration. Follow the applicable assigned beyond-use date for the prepared item."
+    },
+    {
+      "topic": "Days supply",
+      "question": "In Pharmacy Technician practice, a label exercise uses 30 tablets and two tablets per day. Which topic is most directly tested by this case?",
+      "choices": [
+        "Days supply",
+        "Strength selection",
+        "Concentration arithmetic",
+        "Unit conversion"
+      ],
+      "answer": "Days supply",
+      "explanation": "Days supply divides quantity by daily use for a fixed schedule. Calculate a 15-day supply."
+    },
+    {
+      "topic": "Confidential communication",
+      "question": "In Pharmacy Technician practice, a caller requests a patient's medication history without verified authority. Which response best addresses the issue?",
+      "choices": [
+        "Follow privacy and verification procedures.",
+        "Route the alert to the pharmacist for evaluation.",
+        "Follow verification procedures and notify the pharmacist.",
+        "Escalate the discrepancy before dispensing."
+      ],
+      "answer": "Follow privacy and verification procedures.",
+      "explanation": "Medication records contain protected information. Follow privacy and verification procedures."
+    },
+    {
+      "topic": "Days supply",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: calculate a 15-day supply?",
+      "choices": [
+        "A label describes 100 mg in 5 mL and a calculation exercise asks for the concentration.",
+        "A stocked tablet has a different strength from the entered prescription.",
+        "A label exercise uses 30 tablets and two tablets per day.",
+        "An exercise asks for the number of milligrams in 0.25 grams."
+      ],
+      "answer": "A label exercise uses 30 tablets and two tablets per day.",
+      "explanation": "Days supply divides quantity by daily use for a fixed schedule. Calculate a 15-day supply."
+    },
+    {
+      "topic": "Expiration and beyond-use dates",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: follow the applicable assigned beyond-use date for the prepared item?",
+      "choices": [
+        "A recall notice identifies specific lot numbers.",
+        "A prepared item has a shorter assigned use period than an unopened component.",
+        "A product arrives after a potential temperature excursion.",
+        "Two eligible stocks have different expiration dates."
+      ],
+      "answer": "A prepared item has a shorter assigned use period than an unopened component.",
+      "explanation": "A prepared item's use period can differ from component expiration. Follow the applicable assigned beyond-use date for the prepared item."
+    },
+    {
+      "topic": "High-alert handling",
+      "question": "In Pharmacy Technician practice, a high-alert item is selected for an applicable independent check. Which topic is most directly tested by this case?",
+      "choices": [
+        "Near-miss reporting",
+        "Claim data discrepancy",
+        "High-alert handling",
+        "Returned stock"
+      ],
+      "answer": "High-alert handling",
+      "explanation": "An additional check can help detect consequential errors. Follow the required verification workflow."
+    },
+    {
+      "topic": "Days supply",
+      "question": "In Pharmacy Technician practice, a label exercise uses 30 tablets and two tablets per day. Which response best addresses the issue?",
+      "choices": [
+        "Convert the quantity to 250 milligrams.",
+        "Resolve the strength discrepancy with the pharmacist.",
+        "Calculate a 15-day supply.",
+        "Calculate 20 mg per mL."
+      ],
+      "answer": "Calculate a 15-day supply.",
+      "explanation": "Days supply divides quantity by daily use for a fixed schedule. Calculate a 15-day supply."
+    },
+    {
+      "topic": "Unit conversion",
+      "question": "In Pharmacy Technician practice, an exercise asks for the number of milligrams in 0.25 grams. Which topic is most directly tested by this case?",
+      "choices": [
+        "Concentration arithmetic",
+        "Look-alike products",
+        "Unit conversion",
+        "Days supply"
+      ],
+      "answer": "Unit conversion",
+      "explanation": "One gram equals one thousand milligrams. Convert the quantity to 250 milligrams."
+    },
+    {
+      "topic": "Look-alike products",
+      "question": "In Pharmacy Technician practice, two nearby packages have similar names and different active ingredients. Which response best addresses the issue?",
+      "choices": [
+        "Check the product identifier against the prescription record.",
+        "Calculate 20 mg per mL.",
+        "Convert the quantity to 250 milligrams.",
+        "Resolve the strength discrepancy with the pharmacist."
+      ],
+      "answer": "Check the product identifier against the prescription record.",
+      "explanation": "Package resemblance can lead to selection errors. Check the product identifier against the prescription record."
+    },
+    {
+      "topic": "Concentration arithmetic",
+      "question": "In Pharmacy Technician practice, a label describes 100 mg in 5 mL and a calculation exercise asks for the concentration. Which topic is most directly tested by this case?",
+      "choices": [
+        "Concentration arithmetic",
+        "Days supply",
+        "Look-alike products",
+        "Unit conversion"
+      ],
+      "answer": "Concentration arithmetic",
+      "explanation": "Concentration divides drug amount by its volume. Calculate 20 mg per mL."
+    },
+    {
+      "topic": "Label directions",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “Directions can differ whenever the tablet count matches.” Which principle corrects that conclusion?",
+      "choices": [
+        "Different package designs rule out duplication.",
+        "Knowing the drug name gives the caller authorization.",
+        "A familiar patient name establishes prescription authenticity.",
+        "Label text must accurately communicate the verified directions."
+      ],
+      "answer": "Label text must accurately communicate the verified directions.",
+      "explanation": "Label text must accurately communicate the verified directions. Escalate the discrepancy before dispensing."
+    },
+    {
+      "topic": "Look-alike products",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: check the product identifier against the prescription record?",
+      "choices": [
+        "A stocked tablet has a different strength from the entered prescription.",
+        "Two nearby packages have similar names and different active ingredients.",
+        "A label describes 100 mg in 5 mL and a calculation exercise asks for the concentration.",
+        "An exercise asks for the number of milligrams in 0.25 grams."
+      ],
+      "answer": "Two nearby packages have similar names and different active ingredients.",
+      "explanation": "Package resemblance can lead to selection errors. Check the product identifier against the prescription record."
+    },
+    {
+      "topic": "Look-alike products",
+      "question": "In Pharmacy Technician practice, two nearby packages have similar names and different active ingredients. The planned response is to check the product identifier against the prescription record. What supports that decision?",
+      "choices": [
+        "One gram equals one thousand milligrams.",
+        "Package resemblance can lead to selection errors.",
+        "Drug name alone does not establish the correct strength.",
+        "Concentration divides drug amount by its volume."
+      ],
+      "answer": "Package resemblance can lead to selection errors.",
+      "explanation": "Package resemblance can lead to selection errors. Check the product identifier against the prescription record."
+    },
+    {
+      "topic": "Prescription authenticity",
+      "question": "In Pharmacy Technician practice, an order has an unresolved authenticity concern. Which response best addresses the issue?",
+      "choices": [
+        "Route the alert to the pharmacist for evaluation.",
+        "Follow privacy and verification procedures.",
+        "Follow verification procedures and notify the pharmacist.",
+        "Escalate the discrepancy before dispensing."
+      ],
+      "answer": "Follow verification procedures and notify the pharmacist.",
+      "explanation": "Unverified orders can present patient safety and legal concerns. Follow verification procedures and notify the pharmacist."
+    },
+    {
+      "topic": "Partial fill documentation",
+      "question": "In Pharmacy Technician practice, the amount available is less than the quantity on an order. Which topic is most directly tested by this case?",
+      "choices": [
+        "Partial fill documentation",
+        "Expiration and beyond-use dates",
+        "Product recall",
+        "Refrigerated storage"
+      ],
+      "answer": "Partial fill documentation",
+      "explanation": "Records must distinguish dispensed and remaining amounts. Use the authorized partial-fill workflow and document the amount supplied."
+    },
+    {
+      "topic": "Allergy alert",
+      "question": "In Pharmacy Technician practice, the pharmacy system flags a documented allergy during processing. Which response best addresses the issue?",
+      "choices": [
+        "Escalate the discrepancy before dispensing.",
+        "Follow verification procedures and notify the pharmacist.",
+        "Route the alert to the pharmacist for evaluation.",
+        "Bring the flag and relevant information to the pharmacist."
+      ],
+      "answer": "Route the alert to the pharmacist for evaluation.",
+      "explanation": "An alert requires appropriate clinical review. Route the alert to the pharmacist for evaluation."
+    },
+    {
+      "topic": "Label directions",
+      "question": "In Pharmacy Technician practice, the printed label directions differ from the verified prescription record. Which response best addresses the issue?",
+      "choices": [
+        "Bring the flag and relevant information to the pharmacist.",
+        "Follow privacy and verification procedures.",
+        "Escalate the discrepancy before dispensing.",
+        "Follow verification procedures and notify the pharmacist."
+      ],
+      "answer": "Escalate the discrepancy before dispensing.",
+      "explanation": "Label text must accurately communicate the verified directions. Escalate the discrepancy before dispensing."
+    },
+    {
+      "topic": "Partial fill documentation",
+      "question": "In Pharmacy Technician practice, the amount available is less than the quantity on an order. The planned response is to use the authorized partial-fill workflow and document the amount supplied. What supports that decision?",
+      "choices": [
+        "A prepared item's use period can differ from component expiration.",
+        "A temperature excursion may affect whether the product remains usable.",
+        "Recalls may be limited to particular lots or presentations.",
+        "Records must distinguish dispensed and remaining amounts."
+      ],
+      "answer": "Records must distinguish dispensed and remaining amounts.",
+      "explanation": "Records must distinguish dispensed and remaining amounts. Use the authorized partial-fill workflow and document the amount supplied."
+    },
+    {
+      "topic": "Claim data discrepancy",
+      "question": "In Pharmacy Technician practice, a claim rejects because the submitted plan identifier differs from the verified record. The planned response is to confirm the correct payer data before resubmission. What supports that decision?",
+      "choices": [
+        "A processing rejection may reflect data that must be corrected.",
+        "Clinical counseling requires appropriate professional judgment.",
+        "Unverified handling may affect medication quality.",
+        "Near misses can reveal system risks even without patient harm."
+      ],
+      "answer": "A processing rejection may reflect data that must be corrected.",
+      "explanation": "A processing rejection may reflect data that must be corrected. Confirm the correct payer data before resubmission."
+    },
+    {
+      "topic": "Unit conversion",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “A quarter gram equals 25 milligrams.” Which principle corrects that conclusion?",
+      "choices": [
+        "The concentration is 500 mg per mL.",
+        "One gram equals one thousand milligrams.",
+        "This fixed schedule provides 30 days because the quantity is 30.",
+        "A nearly identical brand name confirms the active ingredient."
+      ],
+      "answer": "One gram equals one thousand milligrams.",
+      "explanation": "One gram equals one thousand milligrams. Convert the quantity to 250 milligrams."
+    },
+    {
+      "topic": "Prescription authenticity",
+      "question": "In Pharmacy Technician practice, an order has an unresolved authenticity concern. The planned response is to follow verification procedures and notify the pharmacist. What supports that decision?",
+      "choices": [
+        "An alert requires appropriate clinical review.",
+        "Medication records contain protected information.",
+        "Unverified orders can present patient safety and legal concerns.",
+        "Label text must accurately communicate the verified directions."
+      ],
+      "answer": "Unverified orders can present patient safety and legal concerns.",
+      "explanation": "Unverified orders can present patient safety and legal concerns. Follow verification procedures and notify the pharmacist."
+    },
+    {
+      "topic": "Strength selection",
+      "question": "In Pharmacy Technician practice, a stocked tablet has a different strength from the entered prescription. The planned response is to resolve the strength discrepancy with the pharmacist. What supports that decision?",
+      "choices": [
+        "Concentration divides drug amount by its volume.",
+        "Drug name alone does not establish the correct strength.",
+        "Days supply divides quantity by daily use for a fixed schedule.",
+        "One gram equals one thousand milligrams."
+      ],
+      "answer": "Drug name alone does not establish the correct strength.",
+      "explanation": "Drug name alone does not establish the correct strength. Resolve the strength discrepancy with the pharmacist."
+    },
+    {
+      "topic": "Days supply",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “This fixed schedule provides 30 days because the quantity is 30.” Which principle corrects that conclusion?",
+      "choices": [
+        "Days supply divides quantity by daily use for a fixed schedule.",
+        "The concentration is 500 mg per mL.",
+        "A quarter gram equals 25 milligrams.",
+        "Matching the drug name is sufficient for selection."
+      ],
+      "answer": "Days supply divides quantity by daily use for a fixed schedule.",
+      "explanation": "Days supply divides quantity by daily use for a fixed schedule. Calculate a 15-day supply."
+    },
+    {
+      "topic": "Confidential communication",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: follow privacy and verification procedures?",
+      "choices": [
+        "The printed label directions differ from the verified prescription record.",
+        "The pharmacy system flags a documented allergy during processing.",
+        "A caller requests a patient's medication history without verified authority.",
+        "An order has an unresolved authenticity concern."
+      ],
+      "answer": "A caller requests a patient's medication history without verified authority.",
+      "explanation": "Medication records contain protected information. Follow privacy and verification procedures."
+    },
+    {
+      "topic": "Confidential communication",
+      "question": "In Pharmacy Technician practice, a caller requests a patient's medication history without verified authority. Which topic is most directly tested by this case?",
+      "choices": [
+        "Label directions",
+        "Prescription authenticity",
+        "Allergy alert",
+        "Confidential communication"
+      ],
+      "answer": "Confidential communication",
+      "explanation": "Medication records contain protected information. Follow privacy and verification procedures."
+    },
+    {
+      "topic": "Refrigerated storage",
+      "question": "In Pharmacy Technician practice, a product arrives after a potential temperature excursion. The planned response is to quarantine it and consult applicable stability instructions. What supports that decision?",
+      "choices": [
+        "A temperature excursion may affect whether the product remains usable.",
+        "A prepared item's use period can differ from component expiration.",
+        "Records must distinguish dispensed and remaining amounts.",
+        "Recalls may be limited to particular lots or presentations."
+      ],
+      "answer": "A temperature excursion may affect whether the product remains usable.",
+      "explanation": "A temperature excursion may affect whether the product remains usable. Quarantine it and consult applicable stability instructions."
+    },
+    {
+      "topic": "Refrigerated storage",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “Normal package appearance confirms storage stability.” Which principle corrects that conclusion?",
+      "choices": [
+        "Recording the full ordered amount as supplied is appropriate.",
+        "Checking the brand name alone identifies all affected packages.",
+        "The latest component expiration always controls a prepared preparation.",
+        "A temperature excursion may affect whether the product remains usable."
+      ],
+      "answer": "A temperature excursion may affect whether the product remains usable.",
+      "explanation": "A temperature excursion may affect whether the product remains usable. Quarantine it and consult applicable stability instructions."
+    },
+    {
+      "topic": "Near-miss reporting",
+      "question": "In Pharmacy Technician practice, a wrong strength was selected and caught before it reached the patient. Which topic is most directly tested by this case?",
+      "choices": [
+        "Near-miss reporting",
+        "Returned stock",
+        "Claim data discrepancy",
+        "High-alert handling"
+      ],
+      "answer": "Near-miss reporting",
+      "explanation": "Near misses can reveal system risks even without patient harm. Record the near miss through the safety process."
+    },
+    {
+      "topic": "Concentration arithmetic",
+      "question": "In Pharmacy Technician practice, a label describes 100 mg in 5 mL and a calculation exercise asks for the concentration. The planned response is to calculate 20 mg per mL. What supports that decision?",
+      "choices": [
+        "Package resemblance can lead to selection errors.",
+        "Concentration divides drug amount by its volume.",
+        "One gram equals one thousand milligrams.",
+        "Days supply divides quantity by daily use for a fixed schedule."
+      ],
+      "answer": "Concentration divides drug amount by its volume.",
+      "explanation": "Concentration divides drug amount by its volume. Calculate 20 mg per mL."
+    },
+    {
+      "topic": "Strength selection",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: resolve the strength discrepancy with the pharmacist?",
+      "choices": [
+        "An exercise asks for the number of milligrams in 0.25 grams.",
+        "A label exercise uses 30 tablets and two tablets per day.",
+        "A stocked tablet has a different strength from the entered prescription.",
+        "A label describes 100 mg in 5 mL and a calculation exercise asks for the concentration."
+      ],
+      "answer": "A stocked tablet has a different strength from the entered prescription.",
+      "explanation": "Drug name alone does not establish the correct strength. Resolve the strength discrepancy with the pharmacist."
+    },
+    {
+      "topic": "Refrigerated storage",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: quarantine it and consult applicable stability instructions?",
+      "choices": [
+        "A prepared item has a shorter assigned use period than an unopened component.",
+        "A product arrives after a potential temperature excursion.",
+        "The amount available is less than the quantity on an order.",
+        "A recall notice identifies specific lot numbers."
+      ],
+      "answer": "A product arrives after a potential temperature excursion.",
+      "explanation": "A temperature excursion may affect whether the product remains usable. Quarantine it and consult applicable stability instructions."
+    },
+    {
+      "topic": "Claim data discrepancy",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: confirm the correct payer data before resubmission?",
+      "choices": [
+        "A claim rejects because the submitted plan identifier differs from the verified record.",
+        "A person asks how to respond to a new adverse effect.",
+        "The storage conditions of a returned product are unknown.",
+        "A wrong strength was selected and caught before it reached the patient."
+      ],
+      "answer": "A claim rejects because the submitted plan identifier differs from the verified record.",
+      "explanation": "A processing rejection may reflect data that must be corrected. Confirm the correct payer data before resubmission."
+    },
+    {
+      "topic": "Unit conversion",
+      "question": "In Pharmacy Technician practice, an exercise asks for the number of milligrams in 0.25 grams. Which response best addresses the issue?",
+      "choices": [
+        "Check the product identifier against the prescription record.",
+        "Convert the quantity to 250 milligrams.",
+        "Calculate a 15-day supply.",
+        "Calculate 20 mg per mL."
+      ],
+      "answer": "Convert the quantity to 250 milligrams.",
+      "explanation": "One gram equals one thousand milligrams. Convert the quantity to 250 milligrams."
+    },
+    {
+      "topic": "Strength selection",
+      "question": "In Pharmacy Technician practice, a stocked tablet has a different strength from the entered prescription. Which topic is most directly tested by this case?",
+      "choices": [
+        "Concentration arithmetic",
+        "Strength selection",
+        "Unit conversion",
+        "Days supply"
+      ],
+      "answer": "Strength selection",
+      "explanation": "Drug name alone does not establish the correct strength. Resolve the strength discrepancy with the pharmacist."
+    },
+    {
+      "topic": "Concentration arithmetic",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “The concentration is 500 mg per mL.” Which principle corrects that conclusion?",
+      "choices": [
+        "A quarter gram equals 25 milligrams.",
+        "Concentration divides drug amount by its volume.",
+        "This fixed schedule provides 30 days because the quantity is 30.",
+        "A nearly identical brand name confirms the active ingredient."
+      ],
+      "answer": "Concentration divides drug amount by its volume.",
+      "explanation": "Concentration divides drug amount by its volume. Calculate 20 mg per mL."
+    },
+    {
+      "topic": "Look-alike products",
+      "question": "In Pharmacy Technician practice, two nearby packages have similar names and different active ingredients. Which topic is most directly tested by this case?",
+      "choices": [
+        "Unit conversion",
+        "Strength selection",
+        "Concentration arithmetic",
+        "Look-alike products"
+      ],
+      "answer": "Look-alike products",
+      "explanation": "Package resemblance can lead to selection errors. Check the product identifier against the prescription record."
+    },
+    {
+      "topic": "High-alert handling",
+      "question": "In Pharmacy Technician practice, a high-alert item is selected for an applicable independent check. The planned response is to follow the required verification workflow. What supports that decision?",
+      "choices": [
+        "Unverified handling may affect medication quality.",
+        "A processing rejection may reflect data that must be corrected.",
+        "Near misses can reveal system risks even without patient harm.",
+        "An additional check can help detect consequential errors."
+      ],
+      "answer": "An additional check can help detect consequential errors.",
+      "explanation": "An additional check can help detect consequential errors. Follow the required verification workflow."
+    },
+    {
+      "topic": "Unit conversion",
+      "question": "In Pharmacy Technician practice, an exercise asks for the number of milligrams in 0.25 grams. The planned response is to convert the quantity to 250 milligrams. What supports that decision?",
+      "choices": [
+        "One gram equals one thousand milligrams.",
+        "Days supply divides quantity by daily use for a fixed schedule.",
+        "Package resemblance can lead to selection errors.",
+        "Concentration divides drug amount by its volume."
+      ],
+      "answer": "One gram equals one thousand milligrams.",
+      "explanation": "One gram equals one thousand milligrams. Convert the quantity to 250 milligrams."
+    },
+    {
+      "topic": "Days supply",
+      "question": "In Pharmacy Technician practice, a label exercise uses 30 tablets and two tablets per day. The planned response is to calculate a 15-day supply. What supports that decision?",
+      "choices": [
+        "Days supply divides quantity by daily use for a fixed schedule.",
+        "One gram equals one thousand milligrams.",
+        "Drug name alone does not establish the correct strength.",
+        "Concentration divides drug amount by its volume."
+      ],
+      "answer": "Days supply divides quantity by daily use for a fixed schedule.",
+      "explanation": "Days supply divides quantity by daily use for a fixed schedule. Calculate a 15-day supply."
+    },
+    {
+      "topic": "Partial fill documentation",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “Recording the full ordered amount as supplied is appropriate.” Which principle corrects that conclusion?",
+      "choices": [
+        "The latest component expiration always controls a prepared preparation.",
+        "Normal package appearance confirms storage stability.",
+        "Records must distinguish dispensed and remaining amounts.",
+        "Checking the brand name alone identifies all affected packages."
+      ],
+      "answer": "Records must distinguish dispensed and remaining amounts.",
+      "explanation": "Records must distinguish dispensed and remaining amounts. Use the authorized partial-fill workflow and document the amount supplied."
+    },
+    {
+      "topic": "Label directions",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: escalate the discrepancy before dispensing?",
+      "choices": [
+        "Two records suggest potentially overlapping therapy.",
+        "The printed label directions differ from the verified prescription record.",
+        "A caller requests a patient's medication history without verified authority.",
+        "An order has an unresolved authenticity concern."
+      ],
+      "answer": "The printed label directions differ from the verified prescription record.",
+      "explanation": "Label text must accurately communicate the verified directions. Escalate the discrepancy before dispensing."
+    },
+    {
+      "topic": "Inventory rotation",
+      "question": "In Pharmacy Technician practice, two eligible stocks have different expiration dates. Which response best addresses the issue?",
+      "choices": [
+        "Use the authorized partial-fill workflow and document the amount supplied.",
+        "Select stock according to the facility's expiration rotation process.",
+        "Follow the applicable assigned beyond-use date for the prepared item.",
+        "Compare stock against the identified lots and follow the recall process."
+      ],
+      "answer": "Select stock according to the facility's expiration rotation process.",
+      "explanation": "Earlier expiry stock may be prioritized when suitable. Select stock according to the facility's expiration rotation process."
+    },
+    {
+      "topic": "Concentration arithmetic",
+      "question": "In Pharmacy Technician practice, a label describes 100 mg in 5 mL and a calculation exercise asks for the concentration. Which response best addresses the issue?",
+      "choices": [
+        "Calculate 20 mg per mL.",
+        "Convert the quantity to 250 milligrams.",
+        "Calculate a 15-day supply.",
+        "Check the product identifier against the prescription record."
+      ],
+      "answer": "Calculate 20 mg per mL.",
+      "explanation": "Concentration divides drug amount by its volume. Calculate 20 mg per mL."
+    },
+    {
+      "topic": "Patient counseling request",
+      "question": "In Pharmacy Technician practice, a person asks how to respond to a new adverse effect. Which topic is most directly tested by this case?",
+      "choices": [
+        "Claim data discrepancy",
+        "High-alert handling",
+        "Patient counseling request",
+        "Returned stock"
+      ],
+      "answer": "Patient counseling request",
+      "explanation": "Clinical counseling requires appropriate professional judgment. Refer the question promptly to the pharmacist."
+    },
+    {
+      "topic": "Claim data discrepancy",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “Repeatedly submitting unchanged data reliably resolves a mismatch.” Which principle corrects that conclusion?",
+      "choices": [
+        "A sealed bottle makes unknown storage conditions irrelevant.",
+        "A processing rejection may reflect data that must be corrected.",
+        "An intercepted error is never relevant to quality improvement.",
+        "A technician should choose a treatment change independently."
+      ],
+      "answer": "A processing rejection may reflect data that must be corrected.",
+      "explanation": "A processing rejection may reflect data that must be corrected. Confirm the correct payer data before resubmission."
+    },
+    {
+      "topic": "Returned stock",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: apply the approved disposition policy?",
+      "choices": [
+        "A high-alert item is selected for an applicable independent check.",
+        "The storage conditions of a returned product are unknown.",
+        "A wrong strength was selected and caught before it reached the patient.",
+        "A person asks how to respond to a new adverse effect."
+      ],
+      "answer": "The storage conditions of a returned product are unknown.",
+      "explanation": "Unverified handling may affect medication quality. Apply the approved disposition policy."
+    },
+    {
+      "topic": "Duplicate therapy flag",
+      "question": "In Pharmacy Technician practice, two records suggest potentially overlapping therapy. Which topic is most directly tested by this case?",
+      "choices": [
+        "Allergy alert",
+        "Duplicate therapy flag",
+        "Label directions",
+        "Prescription authenticity"
+      ],
+      "answer": "Duplicate therapy flag",
+      "explanation": "Clinical assessment may be needed to distinguish duplication from intentional therapy. Bring the flag and relevant information to the pharmacist."
+    },
+    {
+      "topic": "Patient counseling request",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: refer the question promptly to the pharmacist?",
+      "choices": [
+        "The storage conditions of a returned product are unknown.",
+        "A person asks how to respond to a new adverse effect.",
+        "A claim rejects because the submitted plan identifier differs from the verified record.",
+        "A high-alert item is selected for an applicable independent check."
+      ],
+      "answer": "A person asks how to respond to a new adverse effect.",
+      "explanation": "Clinical counseling requires appropriate professional judgment. Refer the question promptly to the pharmacist."
+    },
+    {
+      "topic": "Unit conversion",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: convert the quantity to 250 milligrams?",
+      "choices": [
+        "Two nearby packages have similar names and different active ingredients.",
+        "A label describes 100 mg in 5 mL and a calculation exercise asks for the concentration.",
+        "An exercise asks for the number of milligrams in 0.25 grams.",
+        "A label exercise uses 30 tablets and two tablets per day."
+      ],
+      "answer": "An exercise asks for the number of milligrams in 0.25 grams.",
+      "explanation": "One gram equals one thousand milligrams. Convert the quantity to 250 milligrams."
+    },
+    {
+      "topic": "Product recall",
+      "question": "In Pharmacy Technician practice, a recall notice identifies specific lot numbers. Which topic is most directly tested by this case?",
+      "choices": [
+        "Product recall",
+        "Refrigerated storage",
+        "Inventory rotation",
+        "Expiration and beyond-use dates"
+      ],
+      "answer": "Product recall",
+      "explanation": "Recalls may be limited to particular lots or presentations. Compare stock against the identified lots and follow the recall process."
+    },
+    {
+      "topic": "Duplicate therapy flag",
+      "question": "In Pharmacy Technician practice, two records suggest potentially overlapping therapy. The planned response is to bring the flag and relevant information to the pharmacist. What supports that decision?",
+      "choices": [
+        "Unverified orders can present patient safety and legal concerns.",
+        "Label text must accurately communicate the verified directions.",
+        "Clinical assessment may be needed to distinguish duplication from intentional therapy.",
+        "An alert requires appropriate clinical review."
+      ],
+      "answer": "Clinical assessment may be needed to distinguish duplication from intentional therapy.",
+      "explanation": "Clinical assessment may be needed to distinguish duplication from intentional therapy. Bring the flag and relevant information to the pharmacist."
+    },
+    {
+      "topic": "Refrigerated storage",
+      "question": "In Pharmacy Technician practice, a product arrives after a potential temperature excursion. Which response best addresses the issue?",
+      "choices": [
+        "Follow the applicable assigned beyond-use date for the prepared item.",
+        "Use the authorized partial-fill workflow and document the amount supplied.",
+        "Quarantine it and consult applicable stability instructions.",
+        "Compare stock against the identified lots and follow the recall process."
+      ],
+      "answer": "Quarantine it and consult applicable stability instructions.",
+      "explanation": "A temperature excursion may affect whether the product remains usable. Quarantine it and consult applicable stability instructions."
+    },
+    {
+      "topic": "Near-miss reporting",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “An intercepted error is never relevant to quality improvement.” Which principle corrects that conclusion?",
+      "choices": [
+        "Barcode availability removes all required verification steps.",
+        "A sealed bottle makes unknown storage conditions irrelevant.",
+        "Repeatedly submitting unchanged data reliably resolves a mismatch.",
+        "Near misses can reveal system risks even without patient harm."
+      ],
+      "answer": "Near misses can reveal system risks even without patient harm.",
+      "explanation": "Near misses can reveal system risks even without patient harm. Record the near miss through the safety process."
+    },
+    {
+      "topic": "Patient counseling request",
+      "question": "In Pharmacy Technician practice, a person asks how to respond to a new adverse effect. The planned response is to refer the question promptly to the pharmacist. What supports that decision?",
+      "choices": [
+        "A processing rejection may reflect data that must be corrected.",
+        "An additional check can help detect consequential errors.",
+        "Clinical counseling requires appropriate professional judgment.",
+        "Unverified handling may affect medication quality."
+      ],
+      "answer": "Clinical counseling requires appropriate professional judgment.",
+      "explanation": "Clinical counseling requires appropriate professional judgment. Refer the question promptly to the pharmacist."
+    },
+    {
+      "topic": "Returned stock",
+      "question": "In Pharmacy Technician practice, the storage conditions of a returned product are unknown. Which response best addresses the issue?",
+      "choices": [
+        "Apply the approved disposition policy.",
+        "Follow the required verification workflow.",
+        "Refer the question promptly to the pharmacist.",
+        "Record the near miss through the safety process."
+      ],
+      "answer": "Apply the approved disposition policy.",
+      "explanation": "Unverified handling may affect medication quality. Apply the approved disposition policy."
+    },
+    {
+      "topic": "Product recall",
+      "question": "In Pharmacy Technician practice, a recall notice identifies specific lot numbers. The planned response is to compare stock against the identified lots and follow the recall process. What supports that decision?",
+      "choices": [
+        "Recalls may be limited to particular lots or presentations.",
+        "Earlier expiry stock may be prioritized when suitable.",
+        "A prepared item's use period can differ from component expiration.",
+        "A temperature excursion may affect whether the product remains usable."
+      ],
+      "answer": "Recalls may be limited to particular lots or presentations.",
+      "explanation": "Recalls may be limited to particular lots or presentations. Compare stock against the identified lots and follow the recall process."
+    },
+    {
+      "topic": "Partial fill documentation",
+      "question": "In Pharmacy Technician practice, the amount available is less than the quantity on an order. Which response best addresses the issue?",
+      "choices": [
+        "Compare stock against the identified lots and follow the recall process.",
+        "Use the authorized partial-fill workflow and document the amount supplied.",
+        "Quarantine it and consult applicable stability instructions.",
+        "Follow the applicable assigned beyond-use date for the prepared item."
+      ],
+      "answer": "Use the authorized partial-fill workflow and document the amount supplied.",
+      "explanation": "Records must distinguish dispensed and remaining amounts. Use the authorized partial-fill workflow and document the amount supplied."
+    },
+    {
+      "topic": "Strength selection",
+      "question": "In Pharmacy Technician practice, a stocked tablet has a different strength from the entered prescription. Which response best addresses the issue?",
+      "choices": [
+        "Convert the quantity to 250 milligrams.",
+        "Calculate 20 mg per mL.",
+        "Calculate a 15-day supply.",
+        "Resolve the strength discrepancy with the pharmacist."
+      ],
+      "answer": "Resolve the strength discrepancy with the pharmacist.",
+      "explanation": "Drug name alone does not establish the correct strength. Resolve the strength discrepancy with the pharmacist."
+    },
+    {
+      "topic": "Inventory rotation",
+      "question": "In Pharmacy Technician practice, two eligible stocks have different expiration dates. Which topic is most directly tested by this case?",
+      "choices": [
+        "Partial fill documentation",
+        "Expiration and beyond-use dates",
+        "Product recall",
+        "Inventory rotation"
+      ],
+      "answer": "Inventory rotation",
+      "explanation": "Earlier expiry stock may be prioritized when suitable. Select stock according to the facility's expiration rotation process."
+    },
+    {
+      "topic": "Expiration and beyond-use dates",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “The latest component expiration always controls a prepared preparation.” Which principle corrects that conclusion?",
+      "choices": [
+        "Normal package appearance confirms storage stability.",
+        "The newest lot must always be used first.",
+        "Checking the brand name alone identifies all affected packages.",
+        "A prepared item's use period can differ from component expiration."
+      ],
+      "answer": "A prepared item's use period can differ from component expiration.",
+      "explanation": "A prepared item's use period can differ from component expiration. Follow the applicable assigned beyond-use date for the prepared item."
+    },
+    {
+      "topic": "Expiration and beyond-use dates",
+      "question": "In Pharmacy Technician practice, a prepared item has a shorter assigned use period than an unopened component. The planned response is to follow the applicable assigned beyond-use date for the prepared item. What supports that decision?",
+      "choices": [
+        "A temperature excursion may affect whether the product remains usable.",
+        "Earlier expiry stock may be prioritized when suitable.",
+        "A prepared item's use period can differ from component expiration.",
+        "Recalls may be limited to particular lots or presentations."
+      ],
+      "answer": "A prepared item's use period can differ from component expiration.",
+      "explanation": "A prepared item's use period can differ from component expiration. Follow the applicable assigned beyond-use date for the prepared item."
+    },
+    {
+      "topic": "Allergy alert",
+      "question": "In Pharmacy Technician practice, the pharmacy system flags a documented allergy during processing. The planned response is to route the alert to the pharmacist for evaluation. What supports that decision?",
+      "choices": [
+        "Clinical assessment may be needed to distinguish duplication from intentional therapy.",
+        "Unverified orders can present patient safety and legal concerns.",
+        "Label text must accurately communicate the verified directions.",
+        "An alert requires appropriate clinical review."
+      ],
+      "answer": "An alert requires appropriate clinical review.",
+      "explanation": "An alert requires appropriate clinical review. Route the alert to the pharmacist for evaluation."
+    },
+    {
+      "topic": "Inventory rotation",
+      "question": "In Pharmacy Technician practice, two eligible stocks have different expiration dates. The planned response is to select stock according to the facility's expiration rotation process. What supports that decision?",
+      "choices": [
+        "Recalls may be limited to particular lots or presentations.",
+        "A prepared item's use period can differ from component expiration.",
+        "Records must distinguish dispensed and remaining amounts.",
+        "Earlier expiry stock may be prioritized when suitable."
+      ],
+      "answer": "Earlier expiry stock may be prioritized when suitable.",
+      "explanation": "Earlier expiry stock may be prioritized when suitable. Select stock according to the facility's expiration rotation process."
+    },
+    {
+      "topic": "Claim data discrepancy",
+      "question": "In Pharmacy Technician practice, a claim rejects because the submitted plan identifier differs from the verified record. Which response best addresses the issue?",
+      "choices": [
+        "Record the near miss through the safety process.",
+        "Confirm the correct payer data before resubmission.",
+        "Refer the question promptly to the pharmacist.",
+        "Apply the approved disposition policy."
+      ],
+      "answer": "Confirm the correct payer data before resubmission.",
+      "explanation": "A processing rejection may reflect data that must be corrected. Confirm the correct payer data before resubmission."
+    },
+    {
+      "topic": "Prescription authenticity",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: follow verification procedures and notify the pharmacist?",
+      "choices": [
+        "The printed label directions differ from the verified prescription record.",
+        "The pharmacy system flags a documented allergy during processing.",
+        "A caller requests a patient's medication history without verified authority.",
+        "An order has an unresolved authenticity concern."
+      ],
+      "answer": "An order has an unresolved authenticity concern.",
+      "explanation": "Unverified orders can present patient safety and legal concerns. Follow verification procedures and notify the pharmacist."
+    },
+    {
+      "topic": "Confidential communication",
+      "question": "In Pharmacy Technician practice, a caller requests a patient's medication history without verified authority. The planned response is to follow privacy and verification procedures. What supports that decision?",
+      "choices": [
+        "Medication records contain protected information.",
+        "An alert requires appropriate clinical review.",
+        "Unverified orders can present patient safety and legal concerns.",
+        "Label text must accurately communicate the verified directions."
+      ],
+      "answer": "Medication records contain protected information.",
+      "explanation": "Medication records contain protected information. Follow privacy and verification procedures."
+    },
+    {
+      "topic": "Duplicate therapy flag",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “Different package designs rule out duplication.” Which principle corrects that conclusion?",
+      "choices": [
+        "Clinical assessment may be needed to distinguish duplication from intentional therapy.",
+        "A familiar patient name establishes prescription authenticity.",
+        "Technicians can clear allergy alerts based solely on patient age.",
+        "Directions can differ whenever the tablet count matches."
+      ],
+      "answer": "Clinical assessment may be needed to distinguish duplication from intentional therapy.",
+      "explanation": "Clinical assessment may be needed to distinguish duplication from intentional therapy. Bring the flag and relevant information to the pharmacist."
+    },
+    {
+      "topic": "Confidential communication",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “Knowing the drug name gives the caller authorization.” Which principle corrects that conclusion?",
+      "choices": [
+        "Medication records contain protected information.",
+        "Directions can differ whenever the tablet count matches.",
+        "Technicians can clear allergy alerts based solely on patient age.",
+        "A familiar patient name establishes prescription authenticity."
+      ],
+      "answer": "Medication records contain protected information.",
+      "explanation": "Medication records contain protected information. Follow privacy and verification procedures."
+    },
+    {
+      "topic": "Label directions",
+      "question": "In Pharmacy Technician practice, the printed label directions differ from the verified prescription record. The planned response is to escalate the discrepancy before dispensing. What supports that decision?",
+      "choices": [
+        "Medication records contain protected information.",
+        "Unverified orders can present patient safety and legal concerns.",
+        "Clinical assessment may be needed to distinguish duplication from intentional therapy.",
+        "Label text must accurately communicate the verified directions."
+      ],
+      "answer": "Label text must accurately communicate the verified directions.",
+      "explanation": "Label text must accurately communicate the verified directions. Escalate the discrepancy before dispensing."
+    },
+    {
+      "topic": "High-alert handling",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “Barcode availability removes all required verification steps.” Which principle corrects that conclusion?",
+      "choices": [
+        "An intercepted error is never relevant to quality improvement.",
+        "Repeatedly submitting unchanged data reliably resolves a mismatch.",
+        "An additional check can help detect consequential errors.",
+        "A sealed bottle makes unknown storage conditions irrelevant."
+      ],
+      "answer": "An additional check can help detect consequential errors.",
+      "explanation": "An additional check can help detect consequential errors. Follow the required verification workflow."
+    },
+    {
+      "topic": "Inventory rotation",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “The newest lot must always be used first.” Which principle corrects that conclusion?",
+      "choices": [
+        "The latest component expiration always controls a prepared preparation.",
+        "Earlier expiry stock may be prioritized when suitable.",
+        "Checking the brand name alone identifies all affected packages.",
+        "Recording the full ordered amount as supplied is appropriate."
+      ],
+      "answer": "Earlier expiry stock may be prioritized when suitable.",
+      "explanation": "Earlier expiry stock may be prioritized when suitable. Select stock according to the facility's expiration rotation process."
+    },
+    {
+      "topic": "Prescription authenticity",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “A familiar patient name establishes prescription authenticity.” Which principle corrects that conclusion?",
+      "choices": [
+        "Technicians can clear allergy alerts based solely on patient age.",
+        "Directions can differ whenever the tablet count matches.",
+        "Unverified orders can present patient safety and legal concerns.",
+        "Knowing the drug name gives the caller authorization."
+      ],
+      "answer": "Unverified orders can present patient safety and legal concerns.",
+      "explanation": "Unverified orders can present patient safety and legal concerns. Follow verification procedures and notify the pharmacist."
+    },
+    {
+      "topic": "Product recall",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: compare stock against the identified lots and follow the recall process?",
+      "choices": [
+        "A prepared item has a shorter assigned use period than an unopened component.",
+        "Two eligible stocks have different expiration dates.",
+        "A product arrives after a potential temperature excursion.",
+        "A recall notice identifies specific lot numbers."
+      ],
+      "answer": "A recall notice identifies specific lot numbers.",
+      "explanation": "Recalls may be limited to particular lots or presentations. Compare stock against the identified lots and follow the recall process."
+    },
+    {
+      "topic": "Patient counseling request",
+      "question": "In Pharmacy Technician practice, a person asks how to respond to a new adverse effect. Which response best addresses the issue?",
+      "choices": [
+        "Refer the question promptly to the pharmacist.",
+        "Confirm the correct payer data before resubmission.",
+        "Apply the approved disposition policy.",
+        "Follow the required verification workflow."
+      ],
+      "answer": "Refer the question promptly to the pharmacist.",
+      "explanation": "Clinical counseling requires appropriate professional judgment. Refer the question promptly to the pharmacist."
+    },
+    {
+      "topic": "Returned stock",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “A sealed bottle makes unknown storage conditions irrelevant.” Which principle corrects that conclusion?",
+      "choices": [
+        "A technician should choose a treatment change independently.",
+        "Unverified handling may affect medication quality.",
+        "Barcode availability removes all required verification steps.",
+        "An intercepted error is never relevant to quality improvement."
+      ],
+      "answer": "Unverified handling may affect medication quality.",
+      "explanation": "Unverified handling may affect medication quality. Apply the approved disposition policy."
+    },
+    {
+      "topic": "Near-miss reporting",
+      "question": "In Pharmacy Technician practice, a wrong strength was selected and caught before it reached the patient. Which response best addresses the issue?",
+      "choices": [
+        "Confirm the correct payer data before resubmission.",
+        "Apply the approved disposition policy.",
+        "Follow the required verification workflow.",
+        "Record the near miss through the safety process."
+      ],
+      "answer": "Record the near miss through the safety process.",
+      "explanation": "Near misses can reveal system risks even without patient harm. Record the near miss through the safety process."
+    },
+    {
+      "topic": "Patient counseling request",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “A technician should choose a treatment change independently.” Which principle corrects that conclusion?",
+      "choices": [
+        "Barcode availability removes all required verification steps.",
+        "A sealed bottle makes unknown storage conditions irrelevant.",
+        "Repeatedly submitting unchanged data reliably resolves a mismatch.",
+        "Clinical counseling requires appropriate professional judgment."
+      ],
+      "answer": "Clinical counseling requires appropriate professional judgment.",
+      "explanation": "Clinical counseling requires appropriate professional judgment. Refer the question promptly to the pharmacist."
+    },
+    {
+      "topic": "Prescription authenticity",
+      "question": "In Pharmacy Technician practice, an order has an unresolved authenticity concern. Which topic is most directly tested by this case?",
+      "choices": [
+        "Prescription authenticity",
+        "Confidential communication",
+        "Allergy alert",
+        "Label directions"
+      ],
+      "answer": "Prescription authenticity",
+      "explanation": "Unverified orders can present patient safety and legal concerns. Follow verification procedures and notify the pharmacist."
+    },
+    {
+      "topic": "Near-miss reporting",
+      "question": "In Pharmacy Technician practice, a wrong strength was selected and caught before it reached the patient. The planned response is to record the near miss through the safety process. What supports that decision?",
+      "choices": [
+        "A processing rejection may reflect data that must be corrected.",
+        "Unverified handling may affect medication quality.",
+        "Near misses can reveal system risks even without patient harm.",
+        "An additional check can help detect consequential errors."
+      ],
+      "answer": "Near misses can reveal system risks even without patient harm.",
+      "explanation": "Near misses can reveal system risks even without patient harm. Record the near miss through the safety process."
+    },
+    {
+      "topic": "Product recall",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “Checking the brand name alone identifies all affected packages.” Which principle corrects that conclusion?",
+      "choices": [
+        "The latest component expiration always controls a prepared preparation.",
+        "The newest lot must always be used first.",
+        "Normal package appearance confirms storage stability.",
+        "Recalls may be limited to particular lots or presentations."
+      ],
+      "answer": "Recalls may be limited to particular lots or presentations.",
+      "explanation": "Recalls may be limited to particular lots or presentations. Compare stock against the identified lots and follow the recall process."
+    },
+    {
+      "topic": "Expiration and beyond-use dates",
+      "question": "In Pharmacy Technician practice, a prepared item has a shorter assigned use period than an unopened component. Which topic is most directly tested by this case?",
+      "choices": [
+        "Inventory rotation",
+        "Expiration and beyond-use dates",
+        "Refrigerated storage",
+        "Product recall"
+      ],
+      "answer": "Expiration and beyond-use dates",
+      "explanation": "A prepared item's use period can differ from component expiration. Follow the applicable assigned beyond-use date for the prepared item."
+    },
+    {
+      "topic": "Allergy alert",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: route the alert to the pharmacist for evaluation?",
+      "choices": [
+        "Two records suggest potentially overlapping therapy.",
+        "An order has an unresolved authenticity concern.",
+        "The pharmacy system flags a documented allergy during processing.",
+        "The printed label directions differ from the verified prescription record."
+      ],
+      "answer": "The pharmacy system flags a documented allergy during processing.",
+      "explanation": "An alert requires appropriate clinical review. Route the alert to the pharmacist for evaluation."
+    },
+    {
+      "topic": "Look-alike products",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “A nearly identical brand name confirms the active ingredient.” Which principle corrects that conclusion?",
+      "choices": [
+        "The concentration is 500 mg per mL.",
+        "Package resemblance can lead to selection errors.",
+        "Matching the drug name is sufficient for selection.",
+        "A quarter gram equals 25 milligrams."
+      ],
+      "answer": "Package resemblance can lead to selection errors.",
+      "explanation": "Package resemblance can lead to selection errors. Check the product identifier against the prescription record."
+    },
+    {
+      "topic": "Concentration arithmetic",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: calculate 20 mg per mL?",
+      "choices": [
+        "A label describes 100 mg in 5 mL and a calculation exercise asks for the concentration.",
+        "An exercise asks for the number of milligrams in 0.25 grams.",
+        "Two nearby packages have similar names and different active ingredients.",
+        "A label exercise uses 30 tablets and two tablets per day."
+      ],
+      "answer": "A label describes 100 mg in 5 mL and a calculation exercise asks for the concentration.",
+      "explanation": "Concentration divides drug amount by its volume. Calculate 20 mg per mL."
+    },
+    {
+      "topic": "Returned stock",
+      "question": "In Pharmacy Technician practice, the storage conditions of a returned product are unknown. Which topic is most directly tested by this case?",
+      "choices": [
+        "Returned stock",
+        "Near-miss reporting",
+        "Patient counseling request",
+        "High-alert handling"
+      ],
+      "answer": "Returned stock",
+      "explanation": "Unverified handling may affect medication quality. Apply the approved disposition policy."
+    },
+    {
+      "topic": "Product recall",
+      "question": "In Pharmacy Technician practice, a recall notice identifies specific lot numbers. Which response best addresses the issue?",
+      "choices": [
+        "Select stock according to the facility's expiration rotation process.",
+        "Quarantine it and consult applicable stability instructions.",
+        "Compare stock against the identified lots and follow the recall process.",
+        "Follow the applicable assigned beyond-use date for the prepared item."
+      ],
+      "answer": "Compare stock against the identified lots and follow the recall process.",
+      "explanation": "Recalls may be limited to particular lots or presentations. Compare stock against the identified lots and follow the recall process."
+    },
+    {
+      "topic": "Allergy alert",
+      "question": "In Pharmacy Technician practice, the pharmacy system flags a documented allergy during processing. Which topic is most directly tested by this case?",
+      "choices": [
+        "Allergy alert",
+        "Prescription authenticity",
+        "Duplicate therapy flag",
+        "Label directions"
+      ],
+      "answer": "Allergy alert",
+      "explanation": "An alert requires appropriate clinical review. Route the alert to the pharmacist for evaluation."
+    },
+    {
+      "topic": "Duplicate therapy flag",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: bring the flag and relevant information to the pharmacist?",
+      "choices": [
+        "The printed label directions differ from the verified prescription record.",
+        "An order has an unresolved authenticity concern.",
+        "The pharmacy system flags a documented allergy during processing.",
+        "Two records suggest potentially overlapping therapy."
+      ],
+      "answer": "Two records suggest potentially overlapping therapy.",
+      "explanation": "Clinical assessment may be needed to distinguish duplication from intentional therapy. Bring the flag and relevant information to the pharmacist."
+    },
+    {
+      "topic": "High-alert handling",
+      "question": "In Pharmacy Technician practice, a high-alert item is selected for an applicable independent check. Which response best addresses the issue?",
+      "choices": [
+        "Apply the approved disposition policy.",
+        "Follow the required verification workflow.",
+        "Record the near miss through the safety process.",
+        "Confirm the correct payer data before resubmission."
+      ],
+      "answer": "Follow the required verification workflow.",
+      "explanation": "An additional check can help detect consequential errors. Follow the required verification workflow."
+    },
+    {
+      "topic": "Strength selection",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “Matching the drug name is sufficient for selection.” Which principle corrects that conclusion?",
+      "choices": [
+        "The concentration is 500 mg per mL.",
+        "A quarter gram equals 25 milligrams.",
+        "Drug name alone does not establish the correct strength.",
+        "This fixed schedule provides 30 days because the quantity is 30."
+      ],
+      "answer": "Drug name alone does not establish the correct strength.",
+      "explanation": "Drug name alone does not establish the correct strength. Resolve the strength discrepancy with the pharmacist."
+    },
+    {
+      "topic": "Refrigerated storage",
+      "question": "In Pharmacy Technician practice, a product arrives after a potential temperature excursion. Which topic is most directly tested by this case?",
+      "choices": [
+        "Refrigerated storage",
+        "Expiration and beyond-use dates",
+        "Partial fill documentation",
+        "Product recall"
+      ],
+      "answer": "Refrigerated storage",
+      "explanation": "A temperature excursion may affect whether the product remains usable. Quarantine it and consult applicable stability instructions."
+    },
+    {
+      "topic": "Inventory rotation",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: select stock according to the facility's expiration rotation process?",
+      "choices": [
+        "The amount available is less than the quantity on an order.",
+        "A recall notice identifies specific lot numbers.",
+        "A prepared item has a shorter assigned use period than an unopened component.",
+        "Two eligible stocks have different expiration dates."
+      ],
+      "answer": "Two eligible stocks have different expiration dates.",
+      "explanation": "Earlier expiry stock may be prioritized when suitable. Select stock according to the facility's expiration rotation process."
+    },
+    {
+      "topic": "Partial fill documentation",
+      "question": "Which observation most directly supports this follow-up in Pharmacy Technician practice: use the authorized partial-fill workflow and document the amount supplied?",
+      "choices": [
+        "A prepared item has a shorter assigned use period than an unopened component.",
+        "A recall notice identifies specific lot numbers.",
+        "A product arrives after a potential temperature excursion.",
+        "The amount available is less than the quantity on an order."
+      ],
+      "answer": "The amount available is less than the quantity on an order.",
+      "explanation": "Records must distinguish dispensed and remaining amounts. Use the authorized partial-fill workflow and document the amount supplied."
+    },
+    {
+      "topic": "Duplicate therapy flag",
+      "question": "In Pharmacy Technician practice, two records suggest potentially overlapping therapy. Which response best addresses the issue?",
+      "choices": [
+        "Escalate the discrepancy before dispensing.",
+        "Follow verification procedures and notify the pharmacist.",
+        "Route the alert to the pharmacist for evaluation.",
+        "Bring the flag and relevant information to the pharmacist."
+      ],
+      "answer": "Bring the flag and relevant information to the pharmacist.",
+      "explanation": "Clinical assessment may be needed to distinguish duplication from intentional therapy. Bring the flag and relevant information to the pharmacist."
+    },
+    {
+      "topic": "Label directions",
+      "question": "In Pharmacy Technician practice, the printed label directions differ from the verified prescription record. Which topic is most directly tested by this case?",
+      "choices": [
+        "Duplicate therapy flag",
+        "Label directions",
+        "Prescription authenticity",
+        "Confidential communication"
+      ],
+      "answer": "Label directions",
+      "explanation": "Label text must accurately communicate the verified directions. Escalate the discrepancy before dispensing."
+    },
+    {
+      "topic": "Allergy alert",
+      "question": "A learner reviewing Pharmacy Technician practice concludes, “Technicians can clear allergy alerts based solely on patient age.” Which principle corrects that conclusion?",
+      "choices": [
+        "Different package designs rule out duplication.",
+        "Directions can differ whenever the tablet count matches.",
+        "An alert requires appropriate clinical review.",
+        "A familiar patient name establishes prescription authenticity."
+      ],
+      "answer": "An alert requires appropriate clinical review.",
+      "explanation": "An alert requires appropriate clinical review. Route the alert to the pharmacist for evaluation."
+    }
+  ],
+  "credential": "PTCB PTCE",
+  "outline_checked": "2026-11-30"
+}

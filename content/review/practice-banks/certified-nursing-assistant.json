@@ -1,0 +1,1216 @@
+{
+  "pathway": "Certified Nursing Assistant",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.ncsbn.org/exams/nnaap-and-mace.page"
+  ],
+  "questions": [
+    {
+      "topic": "Two identifiers",
+      "question": "In Certified Nursing Assistant practice, two residents share a surname on the care assignment. The planned response is to verify approved identifiers before beginning care. What supports that decision?",
+      "choices": [
+        "Timely reporting permits assessment and prevention planning.",
+        "An injury may be present even if it is not immediately visible.",
+        "Shared names can lead to wrong-person care.",
+        "Sliding can increase friction and compromise posture."
+      ],
+      "answer": "Shared names can lead to wrong-person care.",
+      "explanation": "Shared names can lead to wrong-person care. Verify approved identifiers before beginning care."
+    },
+    {
+      "topic": "Privacy during care",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: ask the resident how to handle visitors and protect privacy?",
+      "choices": [
+        "A pulse seems irregular during routine vital signs.",
+        "A resident declines a scheduled bath.",
+        "Visitors are present when a resident needs personal care.",
+        "A resident repeatedly misses instructions given from behind."
+      ],
+      "answer": "Visitors are present when a resident needs personal care.",
+      "explanation": "Respectful care includes consent and protection of dignity. Ask the resident how to handle visitors and protect privacy."
+    },
+    {
+      "topic": "Reporting a change",
+      "question": "In Certified Nursing Assistant practice, a resident who normally answers quickly is newly difficult to engage. The planned response is to report the observed change and time promptly. What supports that decision?",
+      "choices": [
+        "A difference from baseline may warrant clinical evaluation.",
+        "An irregular rhythm can make short counts less representative.",
+        "Refusal can reflect preferences or a concern that needs follow-up.",
+        "Respectful care includes consent and protection of dignity."
+      ],
+      "answer": "A difference from baseline may warrant clinical evaluation.",
+      "explanation": "A difference from baseline may warrant clinical evaluation. Report the observed change and time promptly."
+    },
+    {
+      "topic": "Assistance level",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: arrange the specified help and equipment before transferring?",
+      "choices": [
+        "The current care plan lists a two-person transfer.",
+        "A resident is found on the floor after an unwitnessed event.",
+        "Two residents share a surname on the care assignment.",
+        "A resident repeatedly slides downward while seated."
+      ],
+      "answer": "The current care plan lists a two-person transfer.",
+      "explanation": "The planned level of assistance supports safe movement. Arrange the specified help and equipment before transferring."
+    },
+    {
+      "topic": "Objective charting",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “A character label is a substitute for recording the event.” Which principle corrects that conclusion?",
+      "choices": [
+        "A recent value is appropriate when today's result is unavailable.",
+        "Mouth discomfort is relevant only if visible bleeding occurs.",
+        "Observable details are more informative than judgments.",
+        "A familiar hallway makes vision irrelevant."
+      ],
+      "answer": "Observable details are more informative than judgments.",
+      "explanation": "Observable details are more informative than judgments. Record the behavior, words, and care offered objectively."
+    },
+    {
+      "topic": "Privacy during care",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “An open door is acceptable whenever visitors are relatives.” Which principle corrects that conclusion?",
+      "choices": [
+        "An average rate automatically means the rhythm is regular.",
+        "A scheduled task can be performed without consent.",
+        "Respectful care includes consent and protection of dignity.",
+        "Speaking from behind at a higher volume is equivalent to facing the resident."
+      ],
+      "answer": "Respectful care includes consent and protection of dignity.",
+      "explanation": "Respectful care includes consent and protection of dignity. Ask the resident how to handle visitors and protect privacy."
+    },
+    {
+      "topic": "Meal positioning",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: set up and maintain the prescribed position during assistance?",
+      "choices": [
+        "The care plan lists a specific position for assisted eating.",
+        "Two containers with different sizes were used during a shift.",
+        "Soiled bedding must be removed from a resident's room.",
+        "A care task ends and gloves are removed."
+      ],
+      "answer": "The care plan lists a specific position for assisted eating.",
+      "explanation": "Positioning can affect comfort and swallowing safety. Set up and maintain the prescribed position during assistance."
+    },
+    {
+      "topic": "Pulse measurement",
+      "question": "In Certified Nursing Assistant practice, a pulse seems irregular during routine vital signs. Which topic is most directly tested by this case?",
+      "choices": [
+        "Care refusal",
+        "Reporting a change",
+        "Pulse measurement",
+        "Privacy during care"
+      ],
+      "answer": "Pulse measurement",
+      "explanation": "An irregular rhythm can make short counts less representative. Follow the measurement and reporting procedure for irregular findings."
+    },
+    {
+      "topic": "Hearing access",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “Speaking from behind at a higher volume is equivalent to facing the resident.” Which principle corrects that conclusion?",
+      "choices": [
+        "A scheduled task can be performed without consent.",
+        "Visual cues and an accessible position can improve understanding.",
+        "An average rate automatically means the rhythm is regular.",
+        "A previous normal observation rules out a new change."
+      ],
+      "answer": "Visual cues and an accessible position can improve understanding.",
+      "explanation": "Visual cues and an accessible position can improve understanding. Face the resident and check communication preferences."
+    },
+    {
+      "topic": "Oral care observation",
+      "question": "In Certified Nursing Assistant practice, new mouth soreness limits a resident's usual oral care. Which response best addresses the issue?",
+      "choices": [
+        "Place the call control within reach before leaving.",
+        "Report the symptom and follow the oral care plan.",
+        "Check the resident's visual needs and arrange safe assistance.",
+        "Verify the current measurement and correct documentation as directed."
+      ],
+      "answer": "Report the symptom and follow the oral care plan.",
+      "explanation": "Changes can affect comfort, intake, and willingness to participate. Report the symptom and follow the oral care plan."
+    },
+    {
+      "topic": "Meal positioning",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “Food texture makes positioning directions optional.” Which principle corrects that conclusion?",
+      "choices": [
+        "Positioning can affect comfort and swallowing safety.",
+        "Removing gloves eliminates the need for hand hygiene.",
+        "Shaking out linen is necessary before containment.",
+        "Every cup represents the same intake volume."
+      ],
+      "answer": "Positioning can affect comfort and swallowing safety.",
+      "explanation": "Positioning can affect comfort and swallowing safety. Set up and maintain the prescribed position during assistance."
+    },
+    {
+      "topic": "Oral care observation",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: report the symptom and follow the oral care plan?",
+      "choices": [
+        "A resident is repositioned and can no longer reach the call light.",
+        "An output entry was copied from the prior shift.",
+        "A resident's glasses are missing before a planned walk.",
+        "New mouth soreness limits a resident's usual oral care."
+      ],
+      "answer": "New mouth soreness limits a resident's usual oral care.",
+      "explanation": "Changes can affect comfort, intake, and willingness to participate. Report the symptom and follow the oral care plan."
+    },
+    {
+      "topic": "Skin observation",
+      "question": "In Certified Nursing Assistant practice, persistent redness appears during hygiene care. Which response best addresses the issue?",
+      "choices": [
+        "Arrange the specified help and equipment before transferring.",
+        "Verify approved identifiers before beginning care.",
+        "Call for help and follow the facility's fall response.",
+        "Describe and report the skin finding promptly."
+      ],
+      "answer": "Describe and report the skin finding promptly.",
+      "explanation": "Timely reporting permits assessment and prevention planning. Describe and report the skin finding promptly."
+    },
+    {
+      "topic": "Call-light access",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: place the call control within reach before leaving?",
+      "choices": [
+        "A resident's glasses are missing before a planned walk.",
+        "A resident is repositioned and can no longer reach the call light.",
+        "A care note calls a resident uncooperative after one declined activity.",
+        "New mouth soreness limits a resident's usual oral care."
+      ],
+      "answer": "A resident is repositioned and can no longer reach the call light.",
+      "explanation": "A resident needs a reliable way to request assistance. Place the call control within reach before leaving."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “A scheduled task can be performed without consent.” Which principle corrects that conclusion?",
+      "choices": [
+        "An open door is acceptable whenever visitors are relatives.",
+        "An average rate automatically means the rhythm is regular.",
+        "A previous normal observation rules out a new change.",
+        "Refusal can reflect preferences or a concern that needs follow-up."
+      ],
+      "answer": "Refusal can reflect preferences or a concern that needs follow-up.",
+      "explanation": "Refusal can reflect preferences or a concern that needs follow-up. Respect the refusal and report it according to the care plan."
+    },
+    {
+      "topic": "Hand hygiene",
+      "question": "In Certified Nursing Assistant practice, a care task ends and gloves are removed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Recording intake",
+        "Hand hygiene",
+        "Meal positioning",
+        "Fluid measurement"
+      ],
+      "answer": "Hand hygiene",
+      "explanation": "Hands can be contaminated during glove removal. Perform hand hygiene before moving to the next task."
+    },
+    {
+      "topic": "Fluid measurement",
+      "question": "In Certified Nursing Assistant practice, two containers with different sizes were used during a shift. Which topic is most directly tested by this case?",
+      "choices": [
+        "Recording intake",
+        "Fluid measurement",
+        "Linen handling",
+        "Meal positioning"
+      ],
+      "answer": "Fluid measurement",
+      "explanation": "Container counts alone do not provide a meaningful volume. Use measured amounts when totaling fluid intake."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: respect the refusal and report it according to the care plan?",
+      "choices": [
+        "A resident who normally answers quickly is newly difficult to engage.",
+        "A pulse seems irregular during routine vital signs.",
+        "Visitors are present when a resident needs personal care.",
+        "A resident declines a scheduled bath."
+      ],
+      "answer": "A resident declines a scheduled bath.",
+      "explanation": "Refusal can reflect preferences or a concern that needs follow-up. Respect the refusal and report it according to the care plan."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "In Certified Nursing Assistant practice, a resident declines a scheduled bath. The planned response is to respect the refusal and report it according to the care plan. What supports that decision?",
+      "choices": [
+        "An irregular rhythm can make short counts less representative.",
+        "Respectful care includes consent and protection of dignity.",
+        "A difference from baseline may warrant clinical evaluation.",
+        "Refusal can reflect preferences or a concern that needs follow-up."
+      ],
+      "answer": "Refusal can reflect preferences or a concern that needs follow-up.",
+      "explanation": "Refusal can reflect preferences or a concern that needs follow-up. Respect the refusal and report it according to the care plan."
+    },
+    {
+      "topic": "Recording intake",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “Delivery of a tray demonstrates that its contents were consumed.” Which principle corrects that conclusion?",
+      "choices": [
+        "Intake records support nutrition and hydration monitoring.",
+        "Shaking out linen is necessary before containment.",
+        "Food texture makes positioning directions optional.",
+        "Every cup represents the same intake volume."
+      ],
+      "answer": "Intake records support nutrition and hydration monitoring.",
+      "explanation": "Intake records support nutrition and hydration monitoring. Record observed intake and clarify any uncertainty."
+    },
+    {
+      "topic": "Reporting a change",
+      "question": "In Certified Nursing Assistant practice, a resident who normally answers quickly is newly difficult to engage. Which response best addresses the issue?",
+      "choices": [
+        "Respect the refusal and report it according to the care plan.",
+        "Ask the resident how to handle visitors and protect privacy.",
+        "Follow the measurement and reporting procedure for irregular findings.",
+        "Report the observed change and time promptly."
+      ],
+      "answer": "Report the observed change and time promptly.",
+      "explanation": "A difference from baseline may warrant clinical evaluation. Report the observed change and time promptly."
+    },
+    {
+      "topic": "Recording intake",
+      "question": "In Certified Nursing Assistant practice, a tray is removed before the amount eaten is recorded. Which topic is most directly tested by this case?",
+      "choices": [
+        "Meal positioning",
+        "Recording intake",
+        "Fluid measurement",
+        "Linen handling"
+      ],
+      "answer": "Recording intake",
+      "explanation": "Intake records support nutrition and hydration monitoring. Record observed intake and clarify any uncertainty."
+    },
+    {
+      "topic": "Privacy during care",
+      "question": "In Certified Nursing Assistant practice, visitors are present when a resident needs personal care. The planned response is to ask the resident how to handle visitors and protect privacy. What supports that decision?",
+      "choices": [
+        "Refusal can reflect preferences or a concern that needs follow-up.",
+        "Visual cues and an accessible position can improve understanding.",
+        "Respectful care includes consent and protection of dignity.",
+        "An irregular rhythm can make short counts less representative."
+      ],
+      "answer": "Respectful care includes consent and protection of dignity.",
+      "explanation": "Respectful care includes consent and protection of dignity. Ask the resident how to handle visitors and protect privacy."
+    },
+    {
+      "topic": "Skin observation",
+      "question": "In Certified Nursing Assistant practice, persistent redness appears during hygiene care. The planned response is to describe and report the skin finding promptly. What supports that decision?",
+      "choices": [
+        "The planned level of assistance supports safe movement.",
+        "An injury may be present even if it is not immediately visible.",
+        "Shared names can lead to wrong-person care.",
+        "Timely reporting permits assessment and prevention planning."
+      ],
+      "answer": "Timely reporting permits assessment and prevention planning.",
+      "explanation": "Timely reporting permits assessment and prevention planning. Describe and report the skin finding promptly."
+    },
+    {
+      "topic": "Fall response",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “A resident who speaks normally should be lifted without assessment.” Which principle corrects that conclusion?",
+      "choices": [
+        "Knowing the bed number is sufficient identification.",
+        "One helper may substitute when the route is short.",
+        "Pulling the resident upward by the arms addresses the underlying issue.",
+        "An injury may be present even if it is not immediately visible."
+      ],
+      "answer": "An injury may be present even if it is not immediately visible.",
+      "explanation": "An injury may be present even if it is not immediately visible. Call for help and follow the facility's fall response."
+    },
+    {
+      "topic": "Hand hygiene",
+      "question": "In Certified Nursing Assistant practice, a care task ends and gloves are removed. Which response best addresses the issue?",
+      "choices": [
+        "Use measured amounts when totaling fluid intake.",
+        "Perform hand hygiene before moving to the next task.",
+        "Record observed intake and clarify any uncertainty.",
+        "Set up and maintain the prescribed position during assistance."
+      ],
+      "answer": "Perform hand hygiene before moving to the next task.",
+      "explanation": "Hands can be contaminated during glove removal. Perform hand hygiene before moving to the next task."
+    },
+    {
+      "topic": "Meal positioning",
+      "question": "In Certified Nursing Assistant practice, the care plan lists a specific position for assisted eating. Which topic is most directly tested by this case?",
+      "choices": [
+        "Meal positioning",
+        "Linen handling",
+        "Fluid measurement",
+        "Hand hygiene"
+      ],
+      "answer": "Meal positioning",
+      "explanation": "Positioning can affect comfort and swallowing safety. Set up and maintain the prescribed position during assistance."
+    },
+    {
+      "topic": "Oral care observation",
+      "question": "In Certified Nursing Assistant practice, new mouth soreness limits a resident's usual oral care. The planned response is to report the symptom and follow the oral care plan. What supports that decision?",
+      "choices": [
+        "Changes can affect comfort, intake, and willingness to participate.",
+        "Values should represent the care period in which they were measured.",
+        "Vision can affect obstacle detection and mobility.",
+        "A resident needs a reliable way to request assistance."
+      ],
+      "answer": "Changes can affect comfort, intake, and willingness to participate.",
+      "explanation": "Changes can affect comfort, intake, and willingness to participate. Report the symptom and follow the oral care plan."
+    },
+    {
+      "topic": "Linen handling",
+      "question": "In Certified Nursing Assistant practice, soiled bedding must be removed from a resident's room. Which response best addresses the issue?",
+      "choices": [
+        "Perform hand hygiene before moving to the next task.",
+        "Record observed intake and clarify any uncertainty.",
+        "Contain the linen at the point of use as directed.",
+        "Set up and maintain the prescribed position during assistance."
+      ],
+      "answer": "Contain the linen at the point of use as directed.",
+      "explanation": "Handling contaminated linen can expose surfaces and workers. Contain the linen at the point of use as directed."
+    },
+    {
+      "topic": "Two identifiers",
+      "question": "In Certified Nursing Assistant practice, two residents share a surname on the care assignment. Which topic is most directly tested by this case?",
+      "choices": [
+        "Skin observation",
+        "Fall response",
+        "Two identifiers",
+        "Positioning"
+      ],
+      "answer": "Two identifiers",
+      "explanation": "Shared names can lead to wrong-person care. Verify approved identifiers before beginning care."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "In Certified Nursing Assistant practice, a resident declines a scheduled bath. Which response best addresses the issue?",
+      "choices": [
+        "Respect the refusal and report it according to the care plan.",
+        "Follow the measurement and reporting procedure for irregular findings.",
+        "Ask the resident how to handle visitors and protect privacy.",
+        "Report the observed change and time promptly."
+      ],
+      "answer": "Respect the refusal and report it according to the care plan.",
+      "explanation": "Refusal can reflect preferences or a concern that needs follow-up. Respect the refusal and report it according to the care plan."
+    },
+    {
+      "topic": "Hand hygiene",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “Removing gloves eliminates the need for hand hygiene.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every cup represents the same intake volume.",
+        "Delivery of a tray demonstrates that its contents were consumed.",
+        "Hands can be contaminated during glove removal.",
+        "Food texture makes positioning directions optional."
+      ],
+      "answer": "Hands can be contaminated during glove removal.",
+      "explanation": "Hands can be contaminated during glove removal. Perform hand hygiene before moving to the next task."
+    },
+    {
+      "topic": "Pulse measurement",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: follow the measurement and reporting procedure for irregular findings?",
+      "choices": [
+        "A resident who normally answers quickly is newly difficult to engage.",
+        "A resident declines a scheduled bath.",
+        "Visitors are present when a resident needs personal care.",
+        "A pulse seems irregular during routine vital signs."
+      ],
+      "answer": "A pulse seems irregular during routine vital signs.",
+      "explanation": "An irregular rhythm can make short counts less representative. Follow the measurement and reporting procedure for irregular findings."
+    },
+    {
+      "topic": "Oral care observation",
+      "question": "In Certified Nursing Assistant practice, new mouth soreness limits a resident's usual oral care. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oral care observation",
+        "Urine output",
+        "Call-light access",
+        "Glasses and mobility"
+      ],
+      "answer": "Oral care observation",
+      "explanation": "Changes can affect comfort, intake, and willingness to participate. Report the symptom and follow the oral care plan."
+    },
+    {
+      "topic": "Positioning",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “Pulling the resident upward by the arms addresses the underlying issue.” Which principle corrects that conclusion?",
+      "choices": [
+        "Sliding can increase friction and compromise posture.",
+        "A resident who speaks normally should be lifted without assessment.",
+        "Knowing the bed number is sufficient identification.",
+        "One helper may substitute when the route is short."
+      ],
+      "answer": "Sliding can increase friction and compromise posture.",
+      "explanation": "Sliding can increase friction and compromise posture. Report the concern and check approved positioning supports."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "In Certified Nursing Assistant practice, a resident declines a scheduled bath. Which topic is most directly tested by this case?",
+      "choices": [
+        "Pulse measurement",
+        "Care refusal",
+        "Privacy during care",
+        "Reporting a change"
+      ],
+      "answer": "Care refusal",
+      "explanation": "Refusal can reflect preferences or a concern that needs follow-up. Respect the refusal and report it according to the care plan."
+    },
+    {
+      "topic": "Hearing access",
+      "question": "In Certified Nursing Assistant practice, a resident repeatedly misses instructions given from behind. Which response best addresses the issue?",
+      "choices": [
+        "Face the resident and check communication preferences.",
+        "Respect the refusal and report it according to the care plan.",
+        "Report the observed change and time promptly.",
+        "Follow the measurement and reporting procedure for irregular findings."
+      ],
+      "answer": "Face the resident and check communication preferences.",
+      "explanation": "Visual cues and an accessible position can improve understanding. Face the resident and check communication preferences."
+    },
+    {
+      "topic": "Reporting a change",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “A previous normal observation rules out a new change.” Which principle corrects that conclusion?",
+      "choices": [
+        "A scheduled task can be performed without consent.",
+        "A difference from baseline may warrant clinical evaluation.",
+        "An average rate automatically means the rhythm is regular.",
+        "An open door is acceptable whenever visitors are relatives."
+      ],
+      "answer": "A difference from baseline may warrant clinical evaluation.",
+      "explanation": "A difference from baseline may warrant clinical evaluation. Report the observed change and time promptly."
+    },
+    {
+      "topic": "Pulse measurement",
+      "question": "In Certified Nursing Assistant practice, a pulse seems irregular during routine vital signs. The planned response is to follow the measurement and reporting procedure for irregular findings. What supports that decision?",
+      "choices": [
+        "A difference from baseline may warrant clinical evaluation.",
+        "Respectful care includes consent and protection of dignity.",
+        "Refusal can reflect preferences or a concern that needs follow-up.",
+        "An irregular rhythm can make short counts less representative."
+      ],
+      "answer": "An irregular rhythm can make short counts less representative.",
+      "explanation": "An irregular rhythm can make short counts less representative. Follow the measurement and reporting procedure for irregular findings."
+    },
+    {
+      "topic": "Linen handling",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: contain the linen at the point of use as directed?",
+      "choices": [
+        "The care plan lists a specific position for assisted eating.",
+        "A care task ends and gloves are removed.",
+        "A tray is removed before the amount eaten is recorded.",
+        "Soiled bedding must be removed from a resident's room."
+      ],
+      "answer": "Soiled bedding must be removed from a resident's room.",
+      "explanation": "Handling contaminated linen can expose surfaces and workers. Contain the linen at the point of use as directed."
+    },
+    {
+      "topic": "Pulse measurement",
+      "question": "In Certified Nursing Assistant practice, a pulse seems irregular during routine vital signs. Which response best addresses the issue?",
+      "choices": [
+        "Respect the refusal and report it according to the care plan.",
+        "Ask the resident how to handle visitors and protect privacy.",
+        "Report the observed change and time promptly.",
+        "Follow the measurement and reporting procedure for irregular findings."
+      ],
+      "answer": "Follow the measurement and reporting procedure for irregular findings.",
+      "explanation": "An irregular rhythm can make short counts less representative. Follow the measurement and reporting procedure for irregular findings."
+    },
+    {
+      "topic": "Glasses and mobility",
+      "question": "In Certified Nursing Assistant practice, a resident's glasses are missing before a planned walk. The planned response is to check the resident's visual needs and arrange safe assistance. What supports that decision?",
+      "choices": [
+        "Observable details are more informative than judgments.",
+        "Vision can affect obstacle detection and mobility.",
+        "A resident needs a reliable way to request assistance.",
+        "Changes can affect comfort, intake, and willingness to participate."
+      ],
+      "answer": "Vision can affect obstacle detection and mobility.",
+      "explanation": "Vision can affect obstacle detection and mobility. Check the resident's visual needs and arrange safe assistance."
+    },
+    {
+      "topic": "Objective charting",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: record the behavior, words, and care offered objectively?",
+      "choices": [
+        "An output entry was copied from the prior shift.",
+        "A care note calls a resident uncooperative after one declined activity.",
+        "New mouth soreness limits a resident's usual oral care.",
+        "A resident's glasses are missing before a planned walk."
+      ],
+      "answer": "A care note calls a resident uncooperative after one declined activity.",
+      "explanation": "Observable details are more informative than judgments. Record the behavior, words, and care offered objectively."
+    },
+    {
+      "topic": "Hand hygiene",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: perform hand hygiene before moving to the next task?",
+      "choices": [
+        "A tray is removed before the amount eaten is recorded.",
+        "The care plan lists a specific position for assisted eating.",
+        "Two containers with different sizes were used during a shift.",
+        "A care task ends and gloves are removed."
+      ],
+      "answer": "A care task ends and gloves are removed.",
+      "explanation": "Hands can be contaminated during glove removal. Perform hand hygiene before moving to the next task."
+    },
+    {
+      "topic": "Fluid measurement",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: use measured amounts when totaling fluid intake?",
+      "choices": [
+        "Two containers with different sizes were used during a shift.",
+        "The care plan lists a specific position for assisted eating.",
+        "A tray is removed before the amount eaten is recorded.",
+        "Soiled bedding must be removed from a resident's room."
+      ],
+      "answer": "Two containers with different sizes were used during a shift.",
+      "explanation": "Container counts alone do not provide a meaningful volume. Use measured amounts when totaling fluid intake."
+    },
+    {
+      "topic": "Glasses and mobility",
+      "question": "In Certified Nursing Assistant practice, a resident's glasses are missing before a planned walk. Which topic is most directly tested by this case?",
+      "choices": [
+        "Glasses and mobility",
+        "Call-light access",
+        "Oral care observation",
+        "Objective charting"
+      ],
+      "answer": "Glasses and mobility",
+      "explanation": "Vision can affect obstacle detection and mobility. Check the resident's visual needs and arrange safe assistance."
+    },
+    {
+      "topic": "Urine output",
+      "question": "In Certified Nursing Assistant practice, an output entry was copied from the prior shift. Which topic is most directly tested by this case?",
+      "choices": [
+        "Urine output",
+        "Glasses and mobility",
+        "Call-light access",
+        "Oral care observation"
+      ],
+      "answer": "Urine output",
+      "explanation": "Values should represent the care period in which they were measured. Verify the current measurement and correct documentation as directed."
+    },
+    {
+      "topic": "Call-light access",
+      "question": "In Certified Nursing Assistant practice, a resident is repositioned and can no longer reach the call light. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oral care observation",
+        "Glasses and mobility",
+        "Objective charting",
+        "Call-light access"
+      ],
+      "answer": "Call-light access",
+      "explanation": "A resident needs a reliable way to request assistance. Place the call control within reach before leaving."
+    },
+    {
+      "topic": "Fluid measurement",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “Every cup represents the same intake volume.” Which principle corrects that conclusion?",
+      "choices": [
+        "Food texture makes positioning directions optional.",
+        "Delivery of a tray demonstrates that its contents were consumed.",
+        "Container counts alone do not provide a meaningful volume.",
+        "Shaking out linen is necessary before containment."
+      ],
+      "answer": "Container counts alone do not provide a meaningful volume.",
+      "explanation": "Container counts alone do not provide a meaningful volume. Use measured amounts when totaling fluid intake."
+    },
+    {
+      "topic": "Call-light access",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “A regularly scheduled round removes the need for an accessible call light.” Which principle corrects that conclusion?",
+      "choices": [
+        "A familiar hallway makes vision irrelevant.",
+        "A character label is a substitute for recording the event.",
+        "A resident needs a reliable way to request assistance.",
+        "Mouth discomfort is relevant only if visible bleeding occurs."
+      ],
+      "answer": "A resident needs a reliable way to request assistance.",
+      "explanation": "A resident needs a reliable way to request assistance. Place the call control within reach before leaving."
+    },
+    {
+      "topic": "Urine output",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: verify the current measurement and correct documentation as directed?",
+      "choices": [
+        "A resident's glasses are missing before a planned walk.",
+        "New mouth soreness limits a resident's usual oral care.",
+        "An output entry was copied from the prior shift.",
+        "A resident is repositioned and can no longer reach the call light."
+      ],
+      "answer": "An output entry was copied from the prior shift.",
+      "explanation": "Values should represent the care period in which they were measured. Verify the current measurement and correct documentation as directed."
+    },
+    {
+      "topic": "Linen handling",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “Shaking out linen is necessary before containment.” Which principle corrects that conclusion?",
+      "choices": [
+        "Handling contaminated linen can expose surfaces and workers.",
+        "Food texture makes positioning directions optional.",
+        "Removing gloves eliminates the need for hand hygiene.",
+        "Delivery of a tray demonstrates that its contents were consumed."
+      ],
+      "answer": "Handling contaminated linen can expose surfaces and workers.",
+      "explanation": "Handling contaminated linen can expose surfaces and workers. Contain the linen at the point of use as directed."
+    },
+    {
+      "topic": "Oral care observation",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “Mouth discomfort is relevant only if visible bleeding occurs.” Which principle corrects that conclusion?",
+      "choices": [
+        "A regularly scheduled round removes the need for an accessible call light.",
+        "Changes can affect comfort, intake, and willingness to participate.",
+        "A recent value is appropriate when today's result is unavailable.",
+        "A familiar hallway makes vision irrelevant."
+      ],
+      "answer": "Changes can affect comfort, intake, and willingness to participate.",
+      "explanation": "Changes can affect comfort, intake, and willingness to participate. Report the symptom and follow the oral care plan."
+    },
+    {
+      "topic": "Positioning",
+      "question": "In Certified Nursing Assistant practice, a resident repeatedly slides downward while seated. Which response best addresses the issue?",
+      "choices": [
+        "Arrange the specified help and equipment before transferring.",
+        "Verify approved identifiers before beginning care.",
+        "Report the concern and check approved positioning supports.",
+        "Call for help and follow the facility's fall response."
+      ],
+      "answer": "Report the concern and check approved positioning supports.",
+      "explanation": "Sliding can increase friction and compromise posture. Report the concern and check approved positioning supports."
+    },
+    {
+      "topic": "Two identifiers",
+      "question": "In Certified Nursing Assistant practice, two residents share a surname on the care assignment. Which response best addresses the issue?",
+      "choices": [
+        "Call for help and follow the facility's fall response.",
+        "Describe and report the skin finding promptly.",
+        "Report the concern and check approved positioning supports.",
+        "Verify approved identifiers before beginning care."
+      ],
+      "answer": "Verify approved identifiers before beginning care.",
+      "explanation": "Shared names can lead to wrong-person care. Verify approved identifiers before beginning care."
+    },
+    {
+      "topic": "Meal positioning",
+      "question": "In Certified Nursing Assistant practice, the care plan lists a specific position for assisted eating. Which response best addresses the issue?",
+      "choices": [
+        "Use measured amounts when totaling fluid intake.",
+        "Contain the linen at the point of use as directed.",
+        "Perform hand hygiene before moving to the next task.",
+        "Set up and maintain the prescribed position during assistance."
+      ],
+      "answer": "Set up and maintain the prescribed position during assistance.",
+      "explanation": "Positioning can affect comfort and swallowing safety. Set up and maintain the prescribed position during assistance."
+    },
+    {
+      "topic": "Two identifiers",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: verify approved identifiers before beginning care?",
+      "choices": [
+        "A resident is found on the floor after an unwitnessed event.",
+        "Two residents share a surname on the care assignment.",
+        "Persistent redness appears during hygiene care.",
+        "A resident repeatedly slides downward while seated."
+      ],
+      "answer": "Two residents share a surname on the care assignment.",
+      "explanation": "Shared names can lead to wrong-person care. Verify approved identifiers before beginning care."
+    },
+    {
+      "topic": "Two identifiers",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “Knowing the bed number is sufficient identification.” Which principle corrects that conclusion?",
+      "choices": [
+        "Shared names can lead to wrong-person care.",
+        "Pulling the resident upward by the arms addresses the underlying issue.",
+        "A resident who speaks normally should be lifted without assessment.",
+        "Redness on pressure-prone skin is too routine to report."
+      ],
+      "answer": "Shared names can lead to wrong-person care.",
+      "explanation": "Shared names can lead to wrong-person care. Verify approved identifiers before beginning care."
+    },
+    {
+      "topic": "Glasses and mobility",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: check the resident's visual needs and arrange safe assistance?",
+      "choices": [
+        "A care note calls a resident uncooperative after one declined activity.",
+        "A resident is repositioned and can no longer reach the call light.",
+        "New mouth soreness limits a resident's usual oral care.",
+        "A resident's glasses are missing before a planned walk."
+      ],
+      "answer": "A resident's glasses are missing before a planned walk.",
+      "explanation": "Vision can affect obstacle detection and mobility. Check the resident's visual needs and arrange safe assistance."
+    },
+    {
+      "topic": "Skin observation",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “Redness on pressure-prone skin is too routine to report.” Which principle corrects that conclusion?",
+      "choices": [
+        "Knowing the bed number is sufficient identification.",
+        "A resident who speaks normally should be lifted without assessment.",
+        "One helper may substitute when the route is short.",
+        "Timely reporting permits assessment and prevention planning."
+      ],
+      "answer": "Timely reporting permits assessment and prevention planning.",
+      "explanation": "Timely reporting permits assessment and prevention planning. Describe and report the skin finding promptly."
+    },
+    {
+      "topic": "Fall response",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: call for help and follow the facility's fall response?",
+      "choices": [
+        "Two residents share a surname on the care assignment.",
+        "A resident repeatedly slides downward while seated.",
+        "A resident is found on the floor after an unwitnessed event.",
+        "The current care plan lists a two-person transfer."
+      ],
+      "answer": "A resident is found on the floor after an unwitnessed event.",
+      "explanation": "An injury may be present even if it is not immediately visible. Call for help and follow the facility's fall response."
+    },
+    {
+      "topic": "Call-light access",
+      "question": "In Certified Nursing Assistant practice, a resident is repositioned and can no longer reach the call light. The planned response is to place the call control within reach before leaving. What supports that decision?",
+      "choices": [
+        "A resident needs a reliable way to request assistance.",
+        "Changes can affect comfort, intake, and willingness to participate.",
+        "Observable details are more informative than judgments.",
+        "Vision can affect obstacle detection and mobility."
+      ],
+      "answer": "A resident needs a reliable way to request assistance.",
+      "explanation": "A resident needs a reliable way to request assistance. Place the call control within reach before leaving."
+    },
+    {
+      "topic": "Privacy during care",
+      "question": "In Certified Nursing Assistant practice, visitors are present when a resident needs personal care. Which topic is most directly tested by this case?",
+      "choices": [
+        "Privacy during care",
+        "Hearing access",
+        "Pulse measurement",
+        "Care refusal"
+      ],
+      "answer": "Privacy during care",
+      "explanation": "Respectful care includes consent and protection of dignity. Ask the resident how to handle visitors and protect privacy."
+    },
+    {
+      "topic": "Meal positioning",
+      "question": "In Certified Nursing Assistant practice, the care plan lists a specific position for assisted eating. The planned response is to set up and maintain the prescribed position during assistance. What supports that decision?",
+      "choices": [
+        "Handling contaminated linen can expose surfaces and workers.",
+        "Container counts alone do not provide a meaningful volume.",
+        "Positioning can affect comfort and swallowing safety.",
+        "Hands can be contaminated during glove removal."
+      ],
+      "answer": "Positioning can affect comfort and swallowing safety.",
+      "explanation": "Positioning can affect comfort and swallowing safety. Set up and maintain the prescribed position during assistance."
+    },
+    {
+      "topic": "Objective charting",
+      "question": "In Certified Nursing Assistant practice, a care note calls a resident uncooperative after one declined activity. Which topic is most directly tested by this case?",
+      "choices": [
+        "Glasses and mobility",
+        "Oral care observation",
+        "Urine output",
+        "Objective charting"
+      ],
+      "answer": "Objective charting",
+      "explanation": "Observable details are more informative than judgments. Record the behavior, words, and care offered objectively."
+    },
+    {
+      "topic": "Linen handling",
+      "question": "In Certified Nursing Assistant practice, soiled bedding must be removed from a resident's room. Which topic is most directly tested by this case?",
+      "choices": [
+        "Meal positioning",
+        "Linen handling",
+        "Recording intake",
+        "Hand hygiene"
+      ],
+      "answer": "Linen handling",
+      "explanation": "Handling contaminated linen can expose surfaces and workers. Contain the linen at the point of use as directed."
+    },
+    {
+      "topic": "Objective charting",
+      "question": "In Certified Nursing Assistant practice, a care note calls a resident uncooperative after one declined activity. Which response best addresses the issue?",
+      "choices": [
+        "Report the symptom and follow the oral care plan.",
+        "Record the behavior, words, and care offered objectively.",
+        "Check the resident's visual needs and arrange safe assistance.",
+        "Verify the current measurement and correct documentation as directed."
+      ],
+      "answer": "Record the behavior, words, and care offered objectively.",
+      "explanation": "Observable details are more informative than judgments. Record the behavior, words, and care offered objectively."
+    },
+    {
+      "topic": "Linen handling",
+      "question": "In Certified Nursing Assistant practice, soiled bedding must be removed from a resident's room. The planned response is to contain the linen at the point of use as directed. What supports that decision?",
+      "choices": [
+        "Intake records support nutrition and hydration monitoring.",
+        "Handling contaminated linen can expose surfaces and workers.",
+        "Hands can be contaminated during glove removal.",
+        "Positioning can affect comfort and swallowing safety."
+      ],
+      "answer": "Handling contaminated linen can expose surfaces and workers.",
+      "explanation": "Handling contaminated linen can expose surfaces and workers. Contain the linen at the point of use as directed."
+    },
+    {
+      "topic": "Hearing access",
+      "question": "In Certified Nursing Assistant practice, a resident repeatedly misses instructions given from behind. The planned response is to face the resident and check communication preferences. What supports that decision?",
+      "choices": [
+        "Visual cues and an accessible position can improve understanding.",
+        "An irregular rhythm can make short counts less representative.",
+        "A difference from baseline may warrant clinical evaluation.",
+        "Refusal can reflect preferences or a concern that needs follow-up."
+      ],
+      "answer": "Visual cues and an accessible position can improve understanding.",
+      "explanation": "Visual cues and an accessible position can improve understanding. Face the resident and check communication preferences."
+    },
+    {
+      "topic": "Call-light access",
+      "question": "In Certified Nursing Assistant practice, a resident is repositioned and can no longer reach the call light. Which response best addresses the issue?",
+      "choices": [
+        "Report the symptom and follow the oral care plan.",
+        "Record the behavior, words, and care offered objectively.",
+        "Place the call control within reach before leaving.",
+        "Check the resident's visual needs and arrange safe assistance."
+      ],
+      "answer": "Place the call control within reach before leaving.",
+      "explanation": "A resident needs a reliable way to request assistance. Place the call control within reach before leaving."
+    },
+    {
+      "topic": "Hearing access",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: face the resident and check communication preferences?",
+      "choices": [
+        "A resident who normally answers quickly is newly difficult to engage.",
+        "A pulse seems irregular during routine vital signs.",
+        "A resident declines a scheduled bath.",
+        "A resident repeatedly misses instructions given from behind."
+      ],
+      "answer": "A resident repeatedly misses instructions given from behind.",
+      "explanation": "Visual cues and an accessible position can improve understanding. Face the resident and check communication preferences."
+    },
+    {
+      "topic": "Fall response",
+      "question": "In Certified Nursing Assistant practice, a resident is found on the floor after an unwitnessed event. Which response best addresses the issue?",
+      "choices": [
+        "Call for help and follow the facility's fall response.",
+        "Verify approved identifiers before beginning care.",
+        "Report the concern and check approved positioning supports.",
+        "Arrange the specified help and equipment before transferring."
+      ],
+      "answer": "Call for help and follow the facility's fall response.",
+      "explanation": "An injury may be present even if it is not immediately visible. Call for help and follow the facility's fall response."
+    },
+    {
+      "topic": "Urine output",
+      "question": "In Certified Nursing Assistant practice, an output entry was copied from the prior shift. The planned response is to verify the current measurement and correct documentation as directed. What supports that decision?",
+      "choices": [
+        "A resident needs a reliable way to request assistance.",
+        "Values should represent the care period in which they were measured.",
+        "Changes can affect comfort, intake, and willingness to participate.",
+        "Vision can affect obstacle detection and mobility."
+      ],
+      "answer": "Values should represent the care period in which they were measured.",
+      "explanation": "Values should represent the care period in which they were measured. Verify the current measurement and correct documentation as directed."
+    },
+    {
+      "topic": "Assistance level",
+      "question": "In Certified Nursing Assistant practice, the current care plan lists a two-person transfer. The planned response is to arrange the specified help and equipment before transferring. What supports that decision?",
+      "choices": [
+        "Shared names can lead to wrong-person care.",
+        "The planned level of assistance supports safe movement.",
+        "An injury may be present even if it is not immediately visible.",
+        "Sliding can increase friction and compromise posture."
+      ],
+      "answer": "The planned level of assistance supports safe movement.",
+      "explanation": "The planned level of assistance supports safe movement. Arrange the specified help and equipment before transferring."
+    },
+    {
+      "topic": "Urine output",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “A recent value is appropriate when today's result is unavailable.” Which principle corrects that conclusion?",
+      "choices": [
+        "A familiar hallway makes vision irrelevant.",
+        "Values should represent the care period in which they were measured.",
+        "A regularly scheduled round removes the need for an accessible call light.",
+        "Mouth discomfort is relevant only if visible bleeding occurs."
+      ],
+      "answer": "Values should represent the care period in which they were measured.",
+      "explanation": "Values should represent the care period in which they were measured. Verify the current measurement and correct documentation as directed."
+    },
+    {
+      "topic": "Positioning",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: report the concern and check approved positioning supports?",
+      "choices": [
+        "The current care plan lists a two-person transfer.",
+        "Two residents share a surname on the care assignment.",
+        "A resident is found on the floor after an unwitnessed event.",
+        "A resident repeatedly slides downward while seated."
+      ],
+      "answer": "A resident repeatedly slides downward while seated.",
+      "explanation": "Sliding can increase friction and compromise posture. Report the concern and check approved positioning supports."
+    },
+    {
+      "topic": "Positioning",
+      "question": "In Certified Nursing Assistant practice, a resident repeatedly slides downward while seated. The planned response is to report the concern and check approved positioning supports. What supports that decision?",
+      "choices": [
+        "The planned level of assistance supports safe movement.",
+        "Shared names can lead to wrong-person care.",
+        "Sliding can increase friction and compromise posture.",
+        "An injury may be present even if it is not immediately visible."
+      ],
+      "answer": "Sliding can increase friction and compromise posture.",
+      "explanation": "Sliding can increase friction and compromise posture. Report the concern and check approved positioning supports."
+    },
+    {
+      "topic": "Fall response",
+      "question": "In Certified Nursing Assistant practice, a resident is found on the floor after an unwitnessed event. Which topic is most directly tested by this case?",
+      "choices": [
+        "Assistance level",
+        "Two identifiers",
+        "Positioning",
+        "Fall response"
+      ],
+      "answer": "Fall response",
+      "explanation": "An injury may be present even if it is not immediately visible. Call for help and follow the facility's fall response."
+    },
+    {
+      "topic": "Glasses and mobility",
+      "question": "In Certified Nursing Assistant practice, a resident's glasses are missing before a planned walk. Which response best addresses the issue?",
+      "choices": [
+        "Place the call control within reach before leaving.",
+        "Record the behavior, words, and care offered objectively.",
+        "Report the symptom and follow the oral care plan.",
+        "Check the resident's visual needs and arrange safe assistance."
+      ],
+      "answer": "Check the resident's visual needs and arrange safe assistance.",
+      "explanation": "Vision can affect obstacle detection and mobility. Check the resident's visual needs and arrange safe assistance."
+    },
+    {
+      "topic": "Reporting a change",
+      "question": "In Certified Nursing Assistant practice, a resident who normally answers quickly is newly difficult to engage. Which topic is most directly tested by this case?",
+      "choices": [
+        "Pulse measurement",
+        "Privacy during care",
+        "Care refusal",
+        "Reporting a change"
+      ],
+      "answer": "Reporting a change",
+      "explanation": "A difference from baseline may warrant clinical evaluation. Report the observed change and time promptly."
+    },
+    {
+      "topic": "Positioning",
+      "question": "In Certified Nursing Assistant practice, a resident repeatedly slides downward while seated. Which topic is most directly tested by this case?",
+      "choices": [
+        "Positioning",
+        "Two identifiers",
+        "Fall response",
+        "Assistance level"
+      ],
+      "answer": "Positioning",
+      "explanation": "Sliding can increase friction and compromise posture. Report the concern and check approved positioning supports."
+    },
+    {
+      "topic": "Fall response",
+      "question": "In Certified Nursing Assistant practice, a resident is found on the floor after an unwitnessed event. The planned response is to call for help and follow the facility's fall response. What supports that decision?",
+      "choices": [
+        "Sliding can increase friction and compromise posture.",
+        "Shared names can lead to wrong-person care.",
+        "The planned level of assistance supports safe movement.",
+        "An injury may be present even if it is not immediately visible."
+      ],
+      "answer": "An injury may be present even if it is not immediately visible.",
+      "explanation": "An injury may be present even if it is not immediately visible. Call for help and follow the facility's fall response."
+    },
+    {
+      "topic": "Fluid measurement",
+      "question": "In Certified Nursing Assistant practice, two containers with different sizes were used during a shift. Which response best addresses the issue?",
+      "choices": [
+        "Set up and maintain the prescribed position during assistance.",
+        "Record observed intake and clarify any uncertainty.",
+        "Use measured amounts when totaling fluid intake.",
+        "Contain the linen at the point of use as directed."
+      ],
+      "answer": "Use measured amounts when totaling fluid intake.",
+      "explanation": "Container counts alone do not provide a meaningful volume. Use measured amounts when totaling fluid intake."
+    },
+    {
+      "topic": "Recording intake",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: record observed intake and clarify any uncertainty?",
+      "choices": [
+        "Soiled bedding must be removed from a resident's room.",
+        "A tray is removed before the amount eaten is recorded.",
+        "The care plan lists a specific position for assisted eating.",
+        "Two containers with different sizes were used during a shift."
+      ],
+      "answer": "A tray is removed before the amount eaten is recorded.",
+      "explanation": "Intake records support nutrition and hydration monitoring. Record observed intake and clarify any uncertainty."
+    },
+    {
+      "topic": "Hand hygiene",
+      "question": "In Certified Nursing Assistant practice, a care task ends and gloves are removed. The planned response is to perform hand hygiene before moving to the next task. What supports that decision?",
+      "choices": [
+        "Positioning can affect comfort and swallowing safety.",
+        "Container counts alone do not provide a meaningful volume.",
+        "Hands can be contaminated during glove removal.",
+        "Intake records support nutrition and hydration monitoring."
+      ],
+      "answer": "Hands can be contaminated during glove removal.",
+      "explanation": "Hands can be contaminated during glove removal. Perform hand hygiene before moving to the next task."
+    },
+    {
+      "topic": "Objective charting",
+      "question": "In Certified Nursing Assistant practice, a care note calls a resident uncooperative after one declined activity. The planned response is to record the behavior, words, and care offered objectively. What supports that decision?",
+      "choices": [
+        "Vision can affect obstacle detection and mobility.",
+        "Changes can affect comfort, intake, and willingness to participate.",
+        "Observable details are more informative than judgments.",
+        "Values should represent the care period in which they were measured."
+      ],
+      "answer": "Observable details are more informative than judgments.",
+      "explanation": "Observable details are more informative than judgments. Record the behavior, words, and care offered objectively."
+    },
+    {
+      "topic": "Hearing access",
+      "question": "In Certified Nursing Assistant practice, a resident repeatedly misses instructions given from behind. Which topic is most directly tested by this case?",
+      "choices": [
+        "Pulse measurement",
+        "Reporting a change",
+        "Care refusal",
+        "Hearing access"
+      ],
+      "answer": "Hearing access",
+      "explanation": "Visual cues and an accessible position can improve understanding. Face the resident and check communication preferences."
+    },
+    {
+      "topic": "Reporting a change",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: report the observed change and time promptly?",
+      "choices": [
+        "Visitors are present when a resident needs personal care.",
+        "A pulse seems irregular during routine vital signs.",
+        "A resident declines a scheduled bath.",
+        "A resident who normally answers quickly is newly difficult to engage."
+      ],
+      "answer": "A resident who normally answers quickly is newly difficult to engage.",
+      "explanation": "A difference from baseline may warrant clinical evaluation. Report the observed change and time promptly."
+    },
+    {
+      "topic": "Skin observation",
+      "question": "Which observation most directly supports this follow-up in Certified Nursing Assistant practice: describe and report the skin finding promptly?",
+      "choices": [
+        "Persistent redness appears during hygiene care.",
+        "The current care plan lists a two-person transfer.",
+        "A resident is found on the floor after an unwitnessed event.",
+        "Two residents share a surname on the care assignment."
+      ],
+      "answer": "Persistent redness appears during hygiene care.",
+      "explanation": "Timely reporting permits assessment and prevention planning. Describe and report the skin finding promptly."
+    },
+    {
+      "topic": "Assistance level",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “One helper may substitute when the route is short.” Which principle corrects that conclusion?",
+      "choices": [
+        "Knowing the bed number is sufficient identification.",
+        "A resident who speaks normally should be lifted without assessment.",
+        "The planned level of assistance supports safe movement.",
+        "Pulling the resident upward by the arms addresses the underlying issue."
+      ],
+      "answer": "The planned level of assistance supports safe movement.",
+      "explanation": "The planned level of assistance supports safe movement. Arrange the specified help and equipment before transferring."
+    },
+    {
+      "topic": "Fluid measurement",
+      "question": "In Certified Nursing Assistant practice, two containers with different sizes were used during a shift. The planned response is to use measured amounts when totaling fluid intake. What supports that decision?",
+      "choices": [
+        "Positioning can affect comfort and swallowing safety.",
+        "Intake records support nutrition and hydration monitoring.",
+        "Container counts alone do not provide a meaningful volume.",
+        "Handling contaminated linen can expose surfaces and workers."
+      ],
+      "answer": "Container counts alone do not provide a meaningful volume.",
+      "explanation": "Container counts alone do not provide a meaningful volume. Use measured amounts when totaling fluid intake."
+    },
+    {
+      "topic": "Glasses and mobility",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “A familiar hallway makes vision irrelevant.” Which principle corrects that conclusion?",
+      "choices": [
+        "A regularly scheduled round removes the need for an accessible call light.",
+        "Vision can affect obstacle detection and mobility.",
+        "A character label is a substitute for recording the event.",
+        "Mouth discomfort is relevant only if visible bleeding occurs."
+      ],
+      "answer": "Vision can affect obstacle detection and mobility.",
+      "explanation": "Vision can affect obstacle detection and mobility. Check the resident's visual needs and arrange safe assistance."
+    },
+    {
+      "topic": "Recording intake",
+      "question": "In Certified Nursing Assistant practice, a tray is removed before the amount eaten is recorded. The planned response is to record observed intake and clarify any uncertainty. What supports that decision?",
+      "choices": [
+        "Container counts alone do not provide a meaningful volume.",
+        "Positioning can affect comfort and swallowing safety.",
+        "Intake records support nutrition and hydration monitoring.",
+        "Handling contaminated linen can expose surfaces and workers."
+      ],
+      "answer": "Intake records support nutrition and hydration monitoring.",
+      "explanation": "Intake records support nutrition and hydration monitoring. Record observed intake and clarify any uncertainty."
+    },
+    {
+      "topic": "Assistance level",
+      "question": "In Certified Nursing Assistant practice, the current care plan lists a two-person transfer. Which response best addresses the issue?",
+      "choices": [
+        "Arrange the specified help and equipment before transferring.",
+        "Report the concern and check approved positioning supports.",
+        "Verify approved identifiers before beginning care.",
+        "Call for help and follow the facility's fall response."
+      ],
+      "answer": "Arrange the specified help and equipment before transferring.",
+      "explanation": "The planned level of assistance supports safe movement. Arrange the specified help and equipment before transferring."
+    },
+    {
+      "topic": "Pulse measurement",
+      "question": "A learner reviewing Certified Nursing Assistant practice concludes, “An average rate automatically means the rhythm is regular.” Which principle corrects that conclusion?",
+      "choices": [
+        "A scheduled task can be performed without consent.",
+        "An irregular rhythm can make short counts less representative.",
+        "A previous normal observation rules out a new change.",
+        "An open door is acceptable whenever visitors are relatives."
+      ],
+      "answer": "An irregular rhythm can make short counts less representative.",
+      "explanation": "An irregular rhythm can make short counts less representative. Follow the measurement and reporting procedure for irregular findings."
+    },
+    {
+      "topic": "Recording intake",
+      "question": "In Certified Nursing Assistant practice, a tray is removed before the amount eaten is recorded. Which response best addresses the issue?",
+      "choices": [
+        "Contain the linen at the point of use as directed.",
+        "Set up and maintain the prescribed position during assistance.",
+        "Use measured amounts when totaling fluid intake.",
+        "Record observed intake and clarify any uncertainty."
+      ],
+      "answer": "Record observed intake and clarify any uncertainty.",
+      "explanation": "Intake records support nutrition and hydration monitoring. Record observed intake and clarify any uncertainty."
+    },
+    {
+      "topic": "Urine output",
+      "question": "In Certified Nursing Assistant practice, an output entry was copied from the prior shift. Which response best addresses the issue?",
+      "choices": [
+        "Report the symptom and follow the oral care plan.",
+        "Check the resident's visual needs and arrange safe assistance.",
+        "Place the call control within reach before leaving.",
+        "Verify the current measurement and correct documentation as directed."
+      ],
+      "answer": "Verify the current measurement and correct documentation as directed.",
+      "explanation": "Values should represent the care period in which they were measured. Verify the current measurement and correct documentation as directed."
+    },
+    {
+      "topic": "Skin observation",
+      "question": "In Certified Nursing Assistant practice, persistent redness appears during hygiene care. Which topic is most directly tested by this case?",
+      "choices": [
+        "Skin observation",
+        "Assistance level",
+        "Two identifiers",
+        "Fall response"
+      ],
+      "answer": "Skin observation",
+      "explanation": "Timely reporting permits assessment and prevention planning. Describe and report the skin finding promptly."
+    },
+    {
+      "topic": "Privacy during care",
+      "question": "In Certified Nursing Assistant practice, visitors are present when a resident needs personal care. Which response best addresses the issue?",
+      "choices": [
+        "Face the resident and check communication preferences.",
+        "Respect the refusal and report it according to the care plan.",
+        "Follow the measurement and reporting procedure for irregular findings.",
+        "Ask the resident how to handle visitors and protect privacy."
+      ],
+      "answer": "Ask the resident how to handle visitors and protect privacy.",
+      "explanation": "Respectful care includes consent and protection of dignity. Ask the resident how to handle visitors and protect privacy."
+    },
+    {
+      "topic": "Assistance level",
+      "question": "In Certified Nursing Assistant practice, the current care plan lists a two-person transfer. Which topic is most directly tested by this case?",
+      "choices": [
+        "Positioning",
+        "Two identifiers",
+        "Fall response",
+        "Assistance level"
+      ],
+      "answer": "Assistance level",
+      "explanation": "The planned level of assistance supports safe movement. Arrange the specified help and equipment before transferring."
+    }
+  ]
+}

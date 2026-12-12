@@ -1,0 +1,1219 @@
+{
+  "pathway": "Emergency Medical Technician",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 3,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.nremt.org/Handbooks/EMT/Cognitive-Exam",
+    "https://nremt.org/Handbooks/EMT/Cognitive-Exam"
+  ],
+  "questions": [
+    {
+      "topic": "Recognizing hazards before patient contact",
+      "question": "An EMT arrives at a collision and sees an energized power line across the vehicle. What is the safest initial action?",
+      "choices": [
+        "Stay clear and request the appropriate utility response",
+        "Move the wire with a dry object",
+        "Enter the vehicle immediately",
+        "Ask a bystander to move the wire"
+      ],
+      "answer": "Stay clear and request the appropriate utility response",
+      "explanation": "An energized line creates a hazard to rescuers and patients. Keep people clear and request the appropriate response before approaching, following local procedures."
+    },
+    {
+      "topic": "Identifying immediate threats to life",
+      "question": "During the initial assessment, a patient is unable to speak and appears to have severe breathing difficulty. What should the EMT prioritize?",
+      "choices": [
+        "Assess and support airway and breathing within training and local protocol",
+        "Complete a detailed past medical history first",
+        "Delay assessment until transport is finished",
+        "Obtain a full list of medications before assessing breathing"
+      ],
+      "answer": "Assess and support airway and breathing within training and local protocol",
+      "explanation": "Primary assessment addresses immediate threats to airway and breathing before a detailed history. Interventions depend on training and local protocol."
+    },
+    {
+      "topic": "Communication and field operations",
+      "question": "When giving a patient handoff to the receiving team, which approach best supports continuity?",
+      "choices": [
+        "Communicate assessment findings, care provided, and changes during transport",
+        "Omit reassessment findings to save time",
+        "Share only the patient's name",
+        "Leave without identifying a receiving clinician"
+      ],
+      "answer": "Communicate assessment findings, care provided, and changes during transport",
+      "explanation": "A structured handoff communicates the patient's condition, relevant findings, interventions, and response to the receiving team."
+    },
+    {
+      "topic": "Equipment readiness",
+      "question": "In Emergency Medical Technician practice, a disposable accessory is missing from a checked response kit. The planned response is to replace the accessory and verify readiness. What supports that decision?",
+      "choices": [
+        "Precaution selection depends on anticipated exposure.",
+        "Supply needs depend on use and foreseeable delays.",
+        "A checklist should reflect functional supplies.",
+        "Last known well and time found are different timeline facts."
+      ],
+      "answer": "A checklist should reflect functional supplies.",
+      "explanation": "A checklist should reflect functional supplies. Replace the accessory and verify readiness."
+    },
+    {
+      "topic": "Refusal process",
+      "question": "In Emergency Medical Technician practice, a patient declines transport after a discussion they seem unable to explain. Which response best addresses the issue?",
+      "choices": [
+        "Document the sequence and actual findings.",
+        "Assess the patient and communicate the change.",
+        "Relay the intervention, time, and observed response.",
+        "Follow local refusal and escalation procedures."
+      ],
+      "answer": "Follow local refusal and escalation procedures.",
+      "explanation": "Understanding and decision-making context matter in refusal management. Follow local refusal and escalation procedures."
+    },
+    {
+      "topic": "Handoff",
+      "question": "In Emergency Medical Technician practice, a crew observed a change after an intervention before arrival. Which response best addresses the issue?",
+      "choices": [
+        "Use age-appropriate communication and caregiver assistance when appropriate.",
+        "Document the sequence and actual findings.",
+        "Assess the patient and communicate the change.",
+        "Relay the intervention, time, and observed response."
+      ],
+      "answer": "Relay the intervention, time, and observed response.",
+      "explanation": "Response information helps the next team continue assessment. Relay the intervention, time, and observed response."
+    },
+    {
+      "topic": "Oxygen transport planning",
+      "question": "In Emergency Medical Technician practice, a transfer may last longer than initially estimated. The planned response is to verify adequate oxygen supply under the transport plan. What supports that decision?",
+      "choices": [
+        "Precaution selection depends on anticipated exposure.",
+        "Last known well and time found are different timeline facts.",
+        "Supply needs depend on use and foreseeable delays.",
+        "Closed-loop communication helps prevent misunderstandings."
+      ],
+      "answer": "Supply needs depend on use and foreseeable delays.",
+      "explanation": "Supply needs depend on use and foreseeable delays. Verify adequate oxygen supply under the transport plan."
+    },
+    {
+      "topic": "Oxygen transport planning",
+      "question": "In Emergency Medical Technician practice, a transfer may last longer than initially estimated. Which topic is most directly tested by this case?",
+      "choices": [
+        "Radio communication",
+        "Oxygen transport planning",
+        "Stroke timeline",
+        "Infection prevention"
+      ],
+      "answer": "Oxygen transport planning",
+      "explanation": "Supply needs depend on use and foreseeable delays. Verify adequate oxygen supply under the transport plan."
+    },
+    {
+      "topic": "Medication history",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “Having a drug name confirms the time of the last dose.” Which principle corrects that conclusion?",
+      "choices": [
+        "A list alone may not show what was actually taken.",
+        "The shortest route is always the safest route.",
+        "Initial findings remain valid throughout transport.",
+        "The current severity is a complete symptom history."
+      ],
+      "answer": "A list alone may not show what was actually taken.",
+      "explanation": "A list alone may not show what was actually taken. Clarify reported use and document uncertainties."
+    },
+    {
+      "topic": "Scene hazards",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “A medical call makes an unsecured roadway safe.” Which principle corrects that conclusion?",
+      "choices": [
+        "Respiratory rate is the only relevant observation of breathing.",
+        "The rest of the history has priority over new unresponsiveness.",
+        "Additional help should be requested only after every assessment is finished.",
+        "Responder safety affects whether patient access is possible."
+      ],
+      "answer": "Responder safety affects whether patient access is possible.",
+      "explanation": "Responder safety affects whether patient access is possible. Wait for a safe approach and coordinate scene protection."
+    },
+    {
+      "topic": "Infection prevention",
+      "question": "In Emergency Medical Technician practice, the team prepares to contact a patient with possible exposure to body fluids. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oxygen transport planning",
+        "Infection prevention",
+        "Radio communication",
+        "Equipment readiness"
+      ],
+      "answer": "Infection prevention",
+      "explanation": "Precaution selection depends on anticipated exposure. Use the appropriate standard precautions for the task."
+    },
+    {
+      "topic": "Medication history",
+      "question": "In Emergency Medical Technician practice, a bystander provides a medication list with no indication of last use. Which topic is most directly tested by this case?",
+      "choices": [
+        "History timing",
+        "Repeat assessment",
+        "Patient movement",
+        "Medication history"
+      ],
+      "answer": "Medication history",
+      "explanation": "A list alone may not show what was actually taken. Clarify reported use and document uncertainties."
+    },
+    {
+      "topic": "Pediatric communication",
+      "question": "In Emergency Medical Technician practice, a child is distressed by several unfamiliar responders asking questions. Which response best addresses the issue?",
+      "choices": [
+        "Follow local refusal and escalation procedures.",
+        "Document the sequence and actual findings.",
+        "Assess the patient and communicate the change.",
+        "Use age-appropriate communication and caregiver assistance when appropriate."
+      ],
+      "answer": "Use age-appropriate communication and caregiver assistance when appropriate.",
+      "explanation": "Development and familiar support can influence cooperation. Use age-appropriate communication and caregiver assistance when appropriate."
+    },
+    {
+      "topic": "Allergy clarification",
+      "question": "In Emergency Medical Technician practice, a patient lists an allergy but cannot remember the reaction. Which topic is most directly tested by this case?",
+      "choices": [
+        "Medication history",
+        "Repeat assessment",
+        "Allergy clarification",
+        "History timing"
+      ],
+      "answer": "Allergy clarification",
+      "explanation": "Accurate documentation distinguishes known from unknown details. Report the named allergy and uncertainty about the reaction."
+    },
+    {
+      "topic": "Radio communication",
+      "question": "In Emergency Medical Technician practice, dispatch receives two inconsistent locations for a rendezvous. Which response best addresses the issue?",
+      "choices": [
+        "Use the appropriate standard precautions for the task.",
+        "Replace the accessory and verify readiness.",
+        "Read back and clarify the agreed location.",
+        "Verify adequate oxygen supply under the transport plan."
+      ],
+      "answer": "Read back and clarify the agreed location.",
+      "explanation": "Closed-loop communication helps prevent misunderstandings. Read back and clarify the agreed location."
+    },
+    {
+      "topic": "Scene hazards",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: wait for a safe approach and coordinate scene protection?",
+      "choices": [
+        "The approach to a patient crosses moving traffic.",
+        "A patient stops responding normally during an interview.",
+        "Several people at a scene appear to need assessment.",
+        "A patient speaks in shorter phrases and visibly works harder to breathe."
+      ],
+      "answer": "The approach to a patient crosses moving traffic.",
+      "explanation": "Responder safety affects whether patient access is possible. Wait for a safe approach and coordinate scene protection."
+    },
+    {
+      "topic": "History timing",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: clarify onset and changes in context?",
+      "choices": [
+        "A bystander provides a medication list with no indication of last use.",
+        "A symptom first appeared after a recent activity and later returned at rest.",
+        "The usual route to the ambulance requires an unstable stair approach.",
+        "A patient lists an allergy but cannot remember the reaction."
+      ],
+      "answer": "A symptom first appeared after a recent activity and later returned at rest.",
+      "explanation": "Timing and provoking factors support useful handoff. Clarify onset and changes in context."
+    },
+    {
+      "topic": "Repeat assessment",
+      "question": "In Emergency Medical Technician practice, a patient's condition changes shortly after initial assessment. The planned response is to repeat relevant observations and compare findings. What supports that decision?",
+      "choices": [
+        "A list alone may not show what was actually taken.",
+        "Timing and provoking factors support useful handoff.",
+        "Environmental constraints can change safe patient movement.",
+        "Serial assessment detects deterioration or response."
+      ],
+      "answer": "Serial assessment detects deterioration or response.",
+      "explanation": "Serial assessment detects deterioration or response. Repeat relevant observations and compare findings."
+    },
+    {
+      "topic": "Handoff",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: relay the intervention, time, and observed response?",
+      "choices": [
+        "A patient reports new symptoms while restraints stay secure.",
+        "A child is distressed by several unfamiliar responders asking questions.",
+        "An impression was later corrected by a repeat observation.",
+        "A crew observed a change after an intervention before arrival."
+      ],
+      "answer": "A crew observed a change after an intervention before arrival.",
+      "explanation": "Response information helps the next team continue assessment. Relay the intervention, time, and observed response."
+    },
+    {
+      "topic": "Equipment readiness",
+      "question": "In Emergency Medical Technician practice, a disposable accessory is missing from a checked response kit. Which response best addresses the issue?",
+      "choices": [
+        "Verify adequate oxygen supply under the transport plan.",
+        "Replace the accessory and verify readiness.",
+        "Document and report that time separately from discovery.",
+        "Use the appropriate standard precautions for the task."
+      ],
+      "answer": "Replace the accessory and verify readiness.",
+      "explanation": "A checklist should reflect functional supplies. Replace the accessory and verify readiness."
+    },
+    {
+      "topic": "Bleeding recognition",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “A detailed medical history should precede recognition of serious bleeding.” Which principle corrects that conclusion?",
+      "choices": [
+        "A medical call makes an unsecured roadway safe.",
+        "Respiratory rate is the only relevant observation of breathing.",
+        "Visible blood loss can require attention during the primary survey.",
+        "Additional help should be requested only after every assessment is finished."
+      ],
+      "answer": "Visible blood loss can require attention during the primary survey.",
+      "explanation": "Visible blood loss can require attention during the primary survey. Recognize potentially serious bleeding and act within the bleeding protocol."
+    },
+    {
+      "topic": "Oxygen transport planning",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “The route length has no effect on supply planning.” Which principle corrects that conclusion?",
+      "choices": [
+        "Supply needs depend on use and foreseeable delays.",
+        "The first call to dispatch always establishes onset.",
+        "Precautions should wait for a confirmed diagnosis.",
+        "Repeating only the unit number verifies the destination."
+      ],
+      "answer": "Supply needs depend on use and foreseeable delays.",
+      "explanation": "Supply needs depend on use and foreseeable delays. Verify adequate oxygen supply under the transport plan."
+    },
+    {
+      "topic": "Medication history",
+      "question": "In Emergency Medical Technician practice, a bystander provides a medication list with no indication of last use. Which response best addresses the issue?",
+      "choices": [
+        "Repeat relevant observations and compare findings.",
+        "Clarify onset and changes in context.",
+        "Clarify reported use and document uncertainties.",
+        "Reassess safe movement resources and route."
+      ],
+      "answer": "Clarify reported use and document uncertainties.",
+      "explanation": "A list alone may not show what was actually taken. Clarify reported use and document uncertainties."
+    },
+    {
+      "topic": "Radio communication",
+      "question": "In Emergency Medical Technician practice, dispatch receives two inconsistent locations for a rendezvous. The planned response is to read back and clarify the agreed location. What supports that decision?",
+      "choices": [
+        "Supply needs depend on use and foreseeable delays.",
+        "Precaution selection depends on anticipated exposure.",
+        "Closed-loop communication helps prevent misunderstandings.",
+        "A checklist should reflect functional supplies."
+      ],
+      "answer": "Closed-loop communication helps prevent misunderstandings.",
+      "explanation": "Closed-loop communication helps prevent misunderstandings. Read back and clarify the agreed location."
+    },
+    {
+      "topic": "Allergy clarification",
+      "question": "In Emergency Medical Technician practice, a patient lists an allergy but cannot remember the reaction. The planned response is to report the named allergy and uncertainty about the reaction. What supports that decision?",
+      "choices": [
+        "Serial assessment detects deterioration or response.",
+        "Timing and provoking factors support useful handoff.",
+        "A list alone may not show what was actually taken.",
+        "Accurate documentation distinguishes known from unknown details."
+      ],
+      "answer": "Accurate documentation distinguishes known from unknown details.",
+      "explanation": "Accurate documentation distinguishes known from unknown details. Report the named allergy and uncertainty about the reaction."
+    },
+    {
+      "topic": "Transport reassessment",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: assess the patient and communicate the change?",
+      "choices": [
+        "A patient reports new symptoms while restraints stay secure.",
+        "A crew observed a change after an intervention before arrival.",
+        "A patient declines transport after a discussion they seem unable to explain.",
+        "A child is distressed by several unfamiliar responders asking questions."
+      ],
+      "answer": "A patient reports new symptoms while restraints stay secure.",
+      "explanation": "Equipment security does not measure patient status. Assess the patient and communicate the change."
+    },
+    {
+      "topic": "Stroke timeline",
+      "question": "In Emergency Medical Technician practice, a witness knows when the patient was last without the observed findings. Which topic is most directly tested by this case?",
+      "choices": [
+        "Radio communication",
+        "Oxygen transport planning",
+        "Stroke timeline",
+        "Infection prevention"
+      ],
+      "answer": "Stroke timeline",
+      "explanation": "Last known well and time found are different timeline facts. Document and report that time separately from discovery."
+    },
+    {
+      "topic": "Responsiveness",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “The rest of the history has priority over new unresponsiveness.” Which principle corrects that conclusion?",
+      "choices": [
+        "A medical call makes an unsecured roadway safe.",
+        "A change in responsiveness can change assessment priorities.",
+        "Additional help should be requested only after every assessment is finished.",
+        "Respiratory rate is the only relevant observation of breathing."
+      ],
+      "answer": "A change in responsiveness can change assessment priorities.",
+      "explanation": "A change in responsiveness can change assessment priorities. Reassess responsiveness and immediate threats."
+    },
+    {
+      "topic": "Bleeding recognition",
+      "question": "In Emergency Medical Technician practice, clothing rapidly becomes soaked around an extremity wound. The planned response is to recognize potentially serious bleeding and act within the bleeding protocol. What supports that decision?",
+      "choices": [
+        "Resource needs can exceed the capacity of the first crew.",
+        "Effort and speech can add information beyond a count.",
+        "Responder safety affects whether patient access is possible.",
+        "Visible blood loss can require attention during the primary survey."
+      ],
+      "answer": "Visible blood loss can require attention during the primary survey.",
+      "explanation": "Visible blood loss can require attention during the primary survey. Recognize potentially serious bleeding and act within the bleeding protocol."
+    },
+    {
+      "topic": "Work of breathing",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “Respiratory rate is the only relevant observation of breathing.” Which principle corrects that conclusion?",
+      "choices": [
+        "Effort and speech can add information beyond a count.",
+        "Additional help should be requested only after every assessment is finished.",
+        "A medical call makes an unsecured roadway safe.",
+        "A detailed medical history should precede recognition of serious bleeding."
+      ],
+      "answer": "Effort and speech can add information beyond a count.",
+      "explanation": "Effort and speech can add information beyond a count. Assess breathing and escalate according to protocol."
+    },
+    {
+      "topic": "Patient movement",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: reassess safe movement resources and route?",
+      "choices": [
+        "The usual route to the ambulance requires an unstable stair approach.",
+        "A patient lists an allergy but cannot remember the reaction.",
+        "A symptom first appeared after a recent activity and later returned at rest.",
+        "A bystander provides a medication list with no indication of last use."
+      ],
+      "answer": "The usual route to the ambulance requires an unstable stair approach.",
+      "explanation": "Environmental constraints can change safe patient movement. Reassess safe movement resources and route."
+    },
+    {
+      "topic": "Infection prevention",
+      "question": "In Emergency Medical Technician practice, the team prepares to contact a patient with possible exposure to body fluids. The planned response is to use the appropriate standard precautions for the task. What supports that decision?",
+      "choices": [
+        "Supply needs depend on use and foreseeable delays.",
+        "Closed-loop communication helps prevent misunderstandings.",
+        "Precaution selection depends on anticipated exposure.",
+        "A checklist should reflect functional supplies."
+      ],
+      "answer": "Precaution selection depends on anticipated exposure.",
+      "explanation": "Precaution selection depends on anticipated exposure. Use the appropriate standard precautions for the task."
+    },
+    {
+      "topic": "Transport reassessment",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “A secure stretcher means no reassessment is needed.” Which principle corrects that conclusion?",
+      "choices": [
+        "A procedure name is enough for every transfer of care.",
+        "A signature alone resolves all concerns about a refusal.",
+        "Equipment security does not measure patient status.",
+        "Adult interview language is equally effective at every age."
+      ],
+      "answer": "Equipment security does not measure patient status.",
+      "explanation": "Equipment security does not measure patient status. Assess the patient and communicate the change."
+    },
+    {
+      "topic": "Radio communication",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: read back and clarify the agreed location?",
+      "choices": [
+        "A transfer may last longer than initially estimated.",
+        "Dispatch receives two inconsistent locations for a rendezvous.",
+        "The team prepares to contact a patient with possible exposure to body fluids.",
+        "A disposable accessory is missing from a checked response kit."
+      ],
+      "answer": "Dispatch receives two inconsistent locations for a rendezvous.",
+      "explanation": "Closed-loop communication helps prevent misunderstandings. Read back and clarify the agreed location."
+    },
+    {
+      "topic": "Patient movement",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “The shortest route is always the safest route.” Which principle corrects that conclusion?",
+      "choices": [
+        "Having a drug name confirms the time of the last dose.",
+        "Unknown reaction means the allergy should be removed.",
+        "Environmental constraints can change safe patient movement.",
+        "The current severity is a complete symptom history."
+      ],
+      "answer": "Environmental constraints can change safe patient movement.",
+      "explanation": "Environmental constraints can change safe patient movement. Reassess safe movement resources and route."
+    },
+    {
+      "topic": "Patient movement",
+      "question": "In Emergency Medical Technician practice, the usual route to the ambulance requires an unstable stair approach. Which response best addresses the issue?",
+      "choices": [
+        "Clarify onset and changes in context.",
+        "Report the named allergy and uncertainty about the reaction.",
+        "Reassess safe movement resources and route.",
+        "Clarify reported use and document uncertainties."
+      ],
+      "answer": "Reassess safe movement resources and route.",
+      "explanation": "Environmental constraints can change safe patient movement. Reassess safe movement resources and route."
+    },
+    {
+      "topic": "Stroke timeline",
+      "question": "In Emergency Medical Technician practice, a witness knows when the patient was last without the observed findings. Which response best addresses the issue?",
+      "choices": [
+        "Document and report that time separately from discovery.",
+        "Use the appropriate standard precautions for the task.",
+        "Read back and clarify the agreed location.",
+        "Verify adequate oxygen supply under the transport plan."
+      ],
+      "answer": "Document and report that time separately from discovery.",
+      "explanation": "Last known well and time found are different timeline facts. Document and report that time separately from discovery."
+    },
+    {
+      "topic": "Bleeding recognition",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: recognize potentially serious bleeding and act within the bleeding protocol?",
+      "choices": [
+        "The approach to a patient crosses moving traffic.",
+        "A patient speaks in shorter phrases and visibly works harder to breathe.",
+        "Several people at a scene appear to need assessment.",
+        "Clothing rapidly becomes soaked around an extremity wound."
+      ],
+      "answer": "Clothing rapidly becomes soaked around an extremity wound.",
+      "explanation": "Visible blood loss can require attention during the primary survey. Recognize potentially serious bleeding and act within the bleeding protocol."
+    },
+    {
+      "topic": "Medication history",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: clarify reported use and document uncertainties?",
+      "choices": [
+        "The usual route to the ambulance requires an unstable stair approach.",
+        "A bystander provides a medication list with no indication of last use.",
+        "A patient's condition changes shortly after initial assessment.",
+        "A symptom first appeared after a recent activity and later returned at rest."
+      ],
+      "answer": "A bystander provides a medication list with no indication of last use.",
+      "explanation": "A list alone may not show what was actually taken. Clarify reported use and document uncertainties."
+    },
+    {
+      "topic": "Responsiveness",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: reassess responsiveness and immediate threats?",
+      "choices": [
+        "A patient speaks in shorter phrases and visibly works harder to breathe.",
+        "A patient stops responding normally during an interview.",
+        "The approach to a patient crosses moving traffic.",
+        "Several people at a scene appear to need assessment."
+      ],
+      "answer": "A patient stops responding normally during an interview.",
+      "explanation": "A change in responsiveness can change assessment priorities. Reassess responsiveness and immediate threats."
+    },
+    {
+      "topic": "Scene hazards",
+      "question": "In Emergency Medical Technician practice, the approach to a patient crosses moving traffic. Which topic is most directly tested by this case?",
+      "choices": [
+        "Work of breathing",
+        "Scene hazards",
+        "Responsiveness",
+        "Resources"
+      ],
+      "answer": "Scene hazards",
+      "explanation": "Responder safety affects whether patient access is possible. Wait for a safe approach and coordinate scene protection."
+    },
+    {
+      "topic": "Patient movement",
+      "question": "In Emergency Medical Technician practice, the usual route to the ambulance requires an unstable stair approach. Which topic is most directly tested by this case?",
+      "choices": [
+        "Medication history",
+        "History timing",
+        "Allergy clarification",
+        "Patient movement"
+      ],
+      "answer": "Patient movement",
+      "explanation": "Environmental constraints can change safe patient movement. Reassess safe movement resources and route."
+    },
+    {
+      "topic": "Infection prevention",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “Precautions should wait for a confirmed diagnosis.” Which principle corrects that conclusion?",
+      "choices": [
+        "Precaution selection depends on anticipated exposure.",
+        "The route length has no effect on supply planning.",
+        "A closed kit proves that all accessories are present.",
+        "Repeating only the unit number verifies the destination."
+      ],
+      "answer": "Precaution selection depends on anticipated exposure.",
+      "explanation": "Precaution selection depends on anticipated exposure. Use the appropriate standard precautions for the task."
+    },
+    {
+      "topic": "Responsiveness",
+      "question": "In Emergency Medical Technician practice, a patient stops responding normally during an interview. Which response best addresses the issue?",
+      "choices": [
+        "Wait for a safe approach and coordinate scene protection.",
+        "Communicate the scope and request help under local procedure.",
+        "Reassess responsiveness and immediate threats.",
+        "Assess breathing and escalate according to protocol."
+      ],
+      "answer": "Reassess responsiveness and immediate threats.",
+      "explanation": "A change in responsiveness can change assessment priorities. Reassess responsiveness and immediate threats."
+    },
+    {
+      "topic": "Pediatric communication",
+      "question": "In Emergency Medical Technician practice, a child is distressed by several unfamiliar responders asking questions. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transport reassessment",
+        "Refusal process",
+        "Documentation",
+        "Pediatric communication"
+      ],
+      "answer": "Pediatric communication",
+      "explanation": "Development and familiar support can influence cooperation. Use age-appropriate communication and caregiver assistance when appropriate."
+    },
+    {
+      "topic": "Refusal process",
+      "question": "In Emergency Medical Technician practice, a patient declines transport after a discussion they seem unable to explain. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transport reassessment",
+        "Handoff",
+        "Refusal process",
+        "Documentation"
+      ],
+      "answer": "Refusal process",
+      "explanation": "Understanding and decision-making context matter in refusal management. Follow local refusal and escalation procedures."
+    },
+    {
+      "topic": "Pediatric communication",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “Adult interview language is equally effective at every age.” Which principle corrects that conclusion?",
+      "choices": [
+        "A secure stretcher means no reassessment is needed.",
+        "Earlier findings should silently be replaced by later ones.",
+        "Development and familiar support can influence cooperation.",
+        "A signature alone resolves all concerns about a refusal."
+      ],
+      "answer": "Development and familiar support can influence cooperation.",
+      "explanation": "Development and familiar support can influence cooperation. Use age-appropriate communication and caregiver assistance when appropriate."
+    },
+    {
+      "topic": "Equipment readiness",
+      "question": "In Emergency Medical Technician practice, a disposable accessory is missing from a checked response kit. Which topic is most directly tested by this case?",
+      "choices": [
+        "Stroke timeline",
+        "Equipment readiness",
+        "Oxygen transport planning",
+        "Infection prevention"
+      ],
+      "answer": "Equipment readiness",
+      "explanation": "A checklist should reflect functional supplies. Replace the accessory and verify readiness."
+    },
+    {
+      "topic": "Handoff",
+      "question": "In Emergency Medical Technician practice, a crew observed a change after an intervention before arrival. Which topic is most directly tested by this case?",
+      "choices": [
+        "Documentation",
+        "Transport reassessment",
+        "Handoff",
+        "Pediatric communication"
+      ],
+      "answer": "Handoff",
+      "explanation": "Response information helps the next team continue assessment. Relay the intervention, time, and observed response."
+    },
+    {
+      "topic": "Responsiveness",
+      "question": "In Emergency Medical Technician practice, a patient stops responding normally during an interview. Which topic is most directly tested by this case?",
+      "choices": [
+        "Responsiveness",
+        "Scene hazards",
+        "Work of breathing",
+        "Resources"
+      ],
+      "answer": "Responsiveness",
+      "explanation": "A change in responsiveness can change assessment priorities. Reassess responsiveness and immediate threats."
+    },
+    {
+      "topic": "Refusal process",
+      "question": "In Emergency Medical Technician practice, a patient declines transport after a discussion they seem unable to explain. The planned response is to follow local refusal and escalation procedures. What supports that decision?",
+      "choices": [
+        "Response information helps the next team continue assessment.",
+        "Equipment security does not measure patient status.",
+        "Understanding and decision-making context matter in refusal management.",
+        "The care record should preserve meaningful changes and corrections."
+      ],
+      "answer": "Understanding and decision-making context matter in refusal management.",
+      "explanation": "Understanding and decision-making context matter in refusal management. Follow local refusal and escalation procedures."
+    },
+    {
+      "topic": "Allergy clarification",
+      "question": "In Emergency Medical Technician practice, a patient lists an allergy but cannot remember the reaction. Which response best addresses the issue?",
+      "choices": [
+        "Report the named allergy and uncertainty about the reaction.",
+        "Repeat relevant observations and compare findings.",
+        "Clarify reported use and document uncertainties.",
+        "Clarify onset and changes in context."
+      ],
+      "answer": "Report the named allergy and uncertainty about the reaction.",
+      "explanation": "Accurate documentation distinguishes known from unknown details. Report the named allergy and uncertainty about the reaction."
+    },
+    {
+      "topic": "Scene hazards",
+      "question": "In Emergency Medical Technician practice, the approach to a patient crosses moving traffic. The planned response is to wait for a safe approach and coordinate scene protection. What supports that decision?",
+      "choices": [
+        "Resource needs can exceed the capacity of the first crew.",
+        "A change in responsiveness can change assessment priorities.",
+        "Effort and speech can add information beyond a count.",
+        "Responder safety affects whether patient access is possible."
+      ],
+      "answer": "Responder safety affects whether patient access is possible.",
+      "explanation": "Responder safety affects whether patient access is possible. Wait for a safe approach and coordinate scene protection."
+    },
+    {
+      "topic": "Work of breathing",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: assess breathing and escalate according to protocol?",
+      "choices": [
+        "Several people at a scene appear to need assessment.",
+        "Clothing rapidly becomes soaked around an extremity wound.",
+        "A patient speaks in shorter phrases and visibly works harder to breathe.",
+        "The approach to a patient crosses moving traffic."
+      ],
+      "answer": "A patient speaks in shorter phrases and visibly works harder to breathe.",
+      "explanation": "Effort and speech can add information beyond a count. Assess breathing and escalate according to protocol."
+    },
+    {
+      "topic": "Radio communication",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “Repeating only the unit number verifies the destination.” Which principle corrects that conclusion?",
+      "choices": [
+        "Precautions should wait for a confirmed diagnosis.",
+        "A closed kit proves that all accessories are present.",
+        "Closed-loop communication helps prevent misunderstandings.",
+        "The route length has no effect on supply planning."
+      ],
+      "answer": "Closed-loop communication helps prevent misunderstandings.",
+      "explanation": "Closed-loop communication helps prevent misunderstandings. Read back and clarify the agreed location."
+    },
+    {
+      "topic": "Documentation",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “Earlier findings should silently be replaced by later ones.” Which principle corrects that conclusion?",
+      "choices": [
+        "A secure stretcher means no reassessment is needed.",
+        "A procedure name is enough for every transfer of care.",
+        "The care record should preserve meaningful changes and corrections.",
+        "A signature alone resolves all concerns about a refusal."
+      ],
+      "answer": "The care record should preserve meaningful changes and corrections.",
+      "explanation": "The care record should preserve meaningful changes and corrections. Document the sequence and actual findings."
+    },
+    {
+      "topic": "Documentation",
+      "question": "In Emergency Medical Technician practice, an impression was later corrected by a repeat observation. Which response best addresses the issue?",
+      "choices": [
+        "Relay the intervention, time, and observed response.",
+        "Follow local refusal and escalation procedures.",
+        "Assess the patient and communicate the change.",
+        "Document the sequence and actual findings."
+      ],
+      "answer": "Document the sequence and actual findings.",
+      "explanation": "The care record should preserve meaningful changes and corrections. Document the sequence and actual findings."
+    },
+    {
+      "topic": "Allergy clarification",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: report the named allergy and uncertainty about the reaction?",
+      "choices": [
+        "A symptom first appeared after a recent activity and later returned at rest.",
+        "A bystander provides a medication list with no indication of last use.",
+        "A patient's condition changes shortly after initial assessment.",
+        "A patient lists an allergy but cannot remember the reaction."
+      ],
+      "answer": "A patient lists an allergy but cannot remember the reaction.",
+      "explanation": "Accurate documentation distinguishes known from unknown details. Report the named allergy and uncertainty about the reaction."
+    },
+    {
+      "topic": "Bleeding recognition",
+      "question": "In Emergency Medical Technician practice, clothing rapidly becomes soaked around an extremity wound. Which response best addresses the issue?",
+      "choices": [
+        "Communicate the scope and request help under local procedure.",
+        "Recognize potentially serious bleeding and act within the bleeding protocol.",
+        "Wait for a safe approach and coordinate scene protection.",
+        "Assess breathing and escalate according to protocol."
+      ],
+      "answer": "Recognize potentially serious bleeding and act within the bleeding protocol.",
+      "explanation": "Visible blood loss can require attention during the primary survey. Recognize potentially serious bleeding and act within the bleeding protocol."
+    },
+    {
+      "topic": "Repeat assessment",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “Initial findings remain valid throughout transport.” Which principle corrects that conclusion?",
+      "choices": [
+        "Having a drug name confirms the time of the last dose.",
+        "The current severity is a complete symptom history.",
+        "The shortest route is always the safest route.",
+        "Serial assessment detects deterioration or response."
+      ],
+      "answer": "Serial assessment detects deterioration or response.",
+      "explanation": "Serial assessment detects deterioration or response. Repeat relevant observations and compare findings."
+    },
+    {
+      "topic": "Responsiveness",
+      "question": "In Emergency Medical Technician practice, a patient stops responding normally during an interview. The planned response is to reassess responsiveness and immediate threats. What supports that decision?",
+      "choices": [
+        "Resource needs can exceed the capacity of the first crew.",
+        "A change in responsiveness can change assessment priorities.",
+        "Effort and speech can add information beyond a count.",
+        "Responder safety affects whether patient access is possible."
+      ],
+      "answer": "A change in responsiveness can change assessment priorities.",
+      "explanation": "A change in responsiveness can change assessment priorities. Reassess responsiveness and immediate threats."
+    },
+    {
+      "topic": "Resources",
+      "question": "In Emergency Medical Technician practice, several people at a scene appear to need assessment. The planned response is to communicate the scope and request help under local procedure. What supports that decision?",
+      "choices": [
+        "Responder safety affects whether patient access is possible.",
+        "Resource needs can exceed the capacity of the first crew.",
+        "Effort and speech can add information beyond a count.",
+        "A change in responsiveness can change assessment priorities."
+      ],
+      "answer": "Resource needs can exceed the capacity of the first crew.",
+      "explanation": "Resource needs can exceed the capacity of the first crew. Communicate the scope and request help under local procedure."
+    },
+    {
+      "topic": "Repeat assessment",
+      "question": "In Emergency Medical Technician practice, a patient's condition changes shortly after initial assessment. Which topic is most directly tested by this case?",
+      "choices": [
+        "Repeat assessment",
+        "History timing",
+        "Patient movement",
+        "Medication history"
+      ],
+      "answer": "Repeat assessment",
+      "explanation": "Serial assessment detects deterioration or response. Repeat relevant observations and compare findings."
+    },
+    {
+      "topic": "Documentation",
+      "question": "In Emergency Medical Technician practice, an impression was later corrected by a repeat observation. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transport reassessment",
+        "Documentation",
+        "Handoff",
+        "Refusal process"
+      ],
+      "answer": "Documentation",
+      "explanation": "The care record should preserve meaningful changes and corrections. Document the sequence and actual findings."
+    },
+    {
+      "topic": "Documentation",
+      "question": "In Emergency Medical Technician practice, an impression was later corrected by a repeat observation. The planned response is to document the sequence and actual findings. What supports that decision?",
+      "choices": [
+        "Equipment security does not measure patient status.",
+        "Response information helps the next team continue assessment.",
+        "Understanding and decision-making context matter in refusal management.",
+        "The care record should preserve meaningful changes and corrections."
+      ],
+      "answer": "The care record should preserve meaningful changes and corrections.",
+      "explanation": "The care record should preserve meaningful changes and corrections. Document the sequence and actual findings."
+    },
+    {
+      "topic": "Pediatric communication",
+      "question": "In Emergency Medical Technician practice, a child is distressed by several unfamiliar responders asking questions. The planned response is to use age-appropriate communication and caregiver assistance when appropriate. What supports that decision?",
+      "choices": [
+        "Understanding and decision-making context matter in refusal management.",
+        "Equipment security does not measure patient status.",
+        "The care record should preserve meaningful changes and corrections.",
+        "Development and familiar support can influence cooperation."
+      ],
+      "answer": "Development and familiar support can influence cooperation.",
+      "explanation": "Development and familiar support can influence cooperation. Use age-appropriate communication and caregiver assistance when appropriate."
+    },
+    {
+      "topic": "Resources",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “Additional help should be requested only after every assessment is finished.” Which principle corrects that conclusion?",
+      "choices": [
+        "Resource needs can exceed the capacity of the first crew.",
+        "Respiratory rate is the only relevant observation of breathing.",
+        "The rest of the history has priority over new unresponsiveness.",
+        "A medical call makes an unsecured roadway safe."
+      ],
+      "answer": "Resource needs can exceed the capacity of the first crew.",
+      "explanation": "Resource needs can exceed the capacity of the first crew. Communicate the scope and request help under local procedure."
+    },
+    {
+      "topic": "Refusal process",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: follow local refusal and escalation procedures?",
+      "choices": [
+        "A patient reports new symptoms while restraints stay secure.",
+        "A crew observed a change after an intervention before arrival.",
+        "An impression was later corrected by a repeat observation.",
+        "A patient declines transport after a discussion they seem unable to explain."
+      ],
+      "answer": "A patient declines transport after a discussion they seem unable to explain.",
+      "explanation": "Understanding and decision-making context matter in refusal management. Follow local refusal and escalation procedures."
+    },
+    {
+      "topic": "Documentation",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: document the sequence and actual findings?",
+      "choices": [
+        "A patient reports new symptoms while restraints stay secure.",
+        "A patient declines transport after a discussion they seem unable to explain.",
+        "A crew observed a change after an intervention before arrival.",
+        "An impression was later corrected by a repeat observation."
+      ],
+      "answer": "An impression was later corrected by a repeat observation.",
+      "explanation": "The care record should preserve meaningful changes and corrections. Document the sequence and actual findings."
+    },
+    {
+      "topic": "Pediatric communication",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: use age-appropriate communication and caregiver assistance when appropriate?",
+      "choices": [
+        "A patient reports new symptoms while restraints stay secure.",
+        "An impression was later corrected by a repeat observation.",
+        "A child is distressed by several unfamiliar responders asking questions.",
+        "A patient declines transport after a discussion they seem unable to explain."
+      ],
+      "answer": "A child is distressed by several unfamiliar responders asking questions.",
+      "explanation": "Development and familiar support can influence cooperation. Use age-appropriate communication and caregiver assistance when appropriate."
+    },
+    {
+      "topic": "History timing",
+      "question": "In Emergency Medical Technician practice, a symptom first appeared after a recent activity and later returned at rest. Which topic is most directly tested by this case?",
+      "choices": [
+        "Patient movement",
+        "History timing",
+        "Allergy clarification",
+        "Medication history"
+      ],
+      "answer": "History timing",
+      "explanation": "Timing and provoking factors support useful handoff. Clarify onset and changes in context."
+    },
+    {
+      "topic": "Handoff",
+      "question": "In Emergency Medical Technician practice, a crew observed a change after an intervention before arrival. The planned response is to relay the intervention, time, and observed response. What supports that decision?",
+      "choices": [
+        "Equipment security does not measure patient status.",
+        "The care record should preserve meaningful changes and corrections.",
+        "Development and familiar support can influence cooperation.",
+        "Response information helps the next team continue assessment."
+      ],
+      "answer": "Response information helps the next team continue assessment.",
+      "explanation": "Response information helps the next team continue assessment. Relay the intervention, time, and observed response."
+    },
+    {
+      "topic": "Transport reassessment",
+      "question": "In Emergency Medical Technician practice, a patient reports new symptoms while restraints stay secure. Which response best addresses the issue?",
+      "choices": [
+        "Relay the intervention, time, and observed response.",
+        "Assess the patient and communicate the change.",
+        "Use age-appropriate communication and caregiver assistance when appropriate.",
+        "Follow local refusal and escalation procedures."
+      ],
+      "answer": "Assess the patient and communicate the change.",
+      "explanation": "Equipment security does not measure patient status. Assess the patient and communicate the change."
+    },
+    {
+      "topic": "Infection prevention",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: use the appropriate standard precautions for the task?",
+      "choices": [
+        "Dispatch receives two inconsistent locations for a rendezvous.",
+        "A transfer may last longer than initially estimated.",
+        "The team prepares to contact a patient with possible exposure to body fluids.",
+        "A disposable accessory is missing from a checked response kit."
+      ],
+      "answer": "The team prepares to contact a patient with possible exposure to body fluids.",
+      "explanation": "Precaution selection depends on anticipated exposure. Use the appropriate standard precautions for the task."
+    },
+    {
+      "topic": "Equipment readiness",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “A closed kit proves that all accessories are present.” Which principle corrects that conclusion?",
+      "choices": [
+        "The first call to dispatch always establishes onset.",
+        "A checklist should reflect functional supplies.",
+        "The route length has no effect on supply planning.",
+        "Precautions should wait for a confirmed diagnosis."
+      ],
+      "answer": "A checklist should reflect functional supplies.",
+      "explanation": "A checklist should reflect functional supplies. Replace the accessory and verify readiness."
+    },
+    {
+      "topic": "Refusal process",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “A signature alone resolves all concerns about a refusal.” Which principle corrects that conclusion?",
+      "choices": [
+        "Earlier findings should silently be replaced by later ones.",
+        "A procedure name is enough for every transfer of care.",
+        "Understanding and decision-making context matter in refusal management.",
+        "A secure stretcher means no reassessment is needed."
+      ],
+      "answer": "Understanding and decision-making context matter in refusal management.",
+      "explanation": "Understanding and decision-making context matter in refusal management. Follow local refusal and escalation procedures."
+    },
+    {
+      "topic": "Scene hazards",
+      "question": "In Emergency Medical Technician practice, the approach to a patient crosses moving traffic. Which response best addresses the issue?",
+      "choices": [
+        "Wait for a safe approach and coordinate scene protection.",
+        "Communicate the scope and request help under local procedure.",
+        "Assess breathing and escalate according to protocol.",
+        "Reassess responsiveness and immediate threats."
+      ],
+      "answer": "Wait for a safe approach and coordinate scene protection.",
+      "explanation": "Responder safety affects whether patient access is possible. Wait for a safe approach and coordinate scene protection."
+    },
+    {
+      "topic": "Infection prevention",
+      "question": "In Emergency Medical Technician practice, the team prepares to contact a patient with possible exposure to body fluids. Which response best addresses the issue?",
+      "choices": [
+        "Replace the accessory and verify readiness.",
+        "Verify adequate oxygen supply under the transport plan.",
+        "Read back and clarify the agreed location.",
+        "Use the appropriate standard precautions for the task."
+      ],
+      "answer": "Use the appropriate standard precautions for the task.",
+      "explanation": "Precaution selection depends on anticipated exposure. Use the appropriate standard precautions for the task."
+    },
+    {
+      "topic": "Medication history",
+      "question": "In Emergency Medical Technician practice, a bystander provides a medication list with no indication of last use. The planned response is to clarify reported use and document uncertainties. What supports that decision?",
+      "choices": [
+        "Environmental constraints can change safe patient movement.",
+        "Serial assessment detects deterioration or response.",
+        "A list alone may not show what was actually taken.",
+        "Timing and provoking factors support useful handoff."
+      ],
+      "answer": "A list alone may not show what was actually taken.",
+      "explanation": "A list alone may not show what was actually taken. Clarify reported use and document uncertainties."
+    },
+    {
+      "topic": "Repeat assessment",
+      "question": "In Emergency Medical Technician practice, a patient's condition changes shortly after initial assessment. Which response best addresses the issue?",
+      "choices": [
+        "Repeat relevant observations and compare findings.",
+        "Reassess safe movement resources and route.",
+        "Clarify onset and changes in context.",
+        "Clarify reported use and document uncertainties."
+      ],
+      "answer": "Repeat relevant observations and compare findings.",
+      "explanation": "Serial assessment detects deterioration or response. Repeat relevant observations and compare findings."
+    },
+    {
+      "topic": "Transport reassessment",
+      "question": "In Emergency Medical Technician practice, a patient reports new symptoms while restraints stay secure. The planned response is to assess the patient and communicate the change. What supports that decision?",
+      "choices": [
+        "Response information helps the next team continue assessment.",
+        "Equipment security does not measure patient status.",
+        "Development and familiar support can influence cooperation.",
+        "Understanding and decision-making context matter in refusal management."
+      ],
+      "answer": "Equipment security does not measure patient status.",
+      "explanation": "Equipment security does not measure patient status. Assess the patient and communicate the change."
+    },
+    {
+      "topic": "Stroke timeline",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “The first call to dispatch always establishes onset.” Which principle corrects that conclusion?",
+      "choices": [
+        "The route length has no effect on supply planning.",
+        "Precautions should wait for a confirmed diagnosis.",
+        "Last known well and time found are different timeline facts.",
+        "Repeating only the unit number verifies the destination."
+      ],
+      "answer": "Last known well and time found are different timeline facts.",
+      "explanation": "Last known well and time found are different timeline facts. Document and report that time separately from discovery."
+    },
+    {
+      "topic": "Stroke timeline",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: document and report that time separately from discovery?",
+      "choices": [
+        "A transfer may last longer than initially estimated.",
+        "Dispatch receives two inconsistent locations for a rendezvous.",
+        "A witness knows when the patient was last without the observed findings.",
+        "The team prepares to contact a patient with possible exposure to body fluids."
+      ],
+      "answer": "A witness knows when the patient was last without the observed findings.",
+      "explanation": "Last known well and time found are different timeline facts. Document and report that time separately from discovery."
+    },
+    {
+      "topic": "Handoff",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “A procedure name is enough for every transfer of care.” Which principle corrects that conclusion?",
+      "choices": [
+        "A secure stretcher means no reassessment is needed.",
+        "Adult interview language is equally effective at every age.",
+        "Response information helps the next team continue assessment.",
+        "Earlier findings should silently be replaced by later ones."
+      ],
+      "answer": "Response information helps the next team continue assessment.",
+      "explanation": "Response information helps the next team continue assessment. Relay the intervention, time, and observed response."
+    },
+    {
+      "topic": "Work of breathing",
+      "question": "In Emergency Medical Technician practice, a patient speaks in shorter phrases and visibly works harder to breathe. The planned response is to assess breathing and escalate according to protocol. What supports that decision?",
+      "choices": [
+        "Resource needs can exceed the capacity of the first crew.",
+        "Visible blood loss can require attention during the primary survey.",
+        "Effort and speech can add information beyond a count.",
+        "Responder safety affects whether patient access is possible."
+      ],
+      "answer": "Effort and speech can add information beyond a count.",
+      "explanation": "Effort and speech can add information beyond a count. Assess breathing and escalate according to protocol."
+    },
+    {
+      "topic": "Work of breathing",
+      "question": "In Emergency Medical Technician practice, a patient speaks in shorter phrases and visibly works harder to breathe. Which topic is most directly tested by this case?",
+      "choices": [
+        "Scene hazards",
+        "Work of breathing",
+        "Resources",
+        "Bleeding recognition"
+      ],
+      "answer": "Work of breathing",
+      "explanation": "Effort and speech can add information beyond a count. Assess breathing and escalate according to protocol."
+    },
+    {
+      "topic": "History timing",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “The current severity is a complete symptom history.” Which principle corrects that conclusion?",
+      "choices": [
+        "Timing and provoking factors support useful handoff.",
+        "The shortest route is always the safest route.",
+        "Unknown reaction means the allergy should be removed.",
+        "Having a drug name confirms the time of the last dose."
+      ],
+      "answer": "Timing and provoking factors support useful handoff.",
+      "explanation": "Timing and provoking factors support useful handoff. Clarify onset and changes in context."
+    },
+    {
+      "topic": "Allergy clarification",
+      "question": "A learner reviewing Emergency Medical Technician practice concludes, “Unknown reaction means the allergy should be removed.” Which principle corrects that conclusion?",
+      "choices": [
+        "Initial findings remain valid throughout transport.",
+        "Accurate documentation distinguishes known from unknown details.",
+        "The current severity is a complete symptom history.",
+        "Having a drug name confirms the time of the last dose."
+      ],
+      "answer": "Accurate documentation distinguishes known from unknown details.",
+      "explanation": "Accurate documentation distinguishes known from unknown details. Report the named allergy and uncertainty about the reaction."
+    },
+    {
+      "topic": "Oxygen transport planning",
+      "question": "In Emergency Medical Technician practice, a transfer may last longer than initially estimated. Which response best addresses the issue?",
+      "choices": [
+        "Document and report that time separately from discovery.",
+        "Verify adequate oxygen supply under the transport plan.",
+        "Read back and clarify the agreed location.",
+        "Use the appropriate standard precautions for the task."
+      ],
+      "answer": "Verify adequate oxygen supply under the transport plan.",
+      "explanation": "Supply needs depend on use and foreseeable delays. Verify adequate oxygen supply under the transport plan."
+    },
+    {
+      "topic": "Resources",
+      "question": "In Emergency Medical Technician practice, several people at a scene appear to need assessment. Which topic is most directly tested by this case?",
+      "choices": [
+        "Work of breathing",
+        "Responsiveness",
+        "Scene hazards",
+        "Resources"
+      ],
+      "answer": "Resources",
+      "explanation": "Resource needs can exceed the capacity of the first crew. Communicate the scope and request help under local procedure."
+    },
+    {
+      "topic": "History timing",
+      "question": "In Emergency Medical Technician practice, a symptom first appeared after a recent activity and later returned at rest. Which response best addresses the issue?",
+      "choices": [
+        "Clarify onset and changes in context.",
+        "Reassess safe movement resources and route.",
+        "Report the named allergy and uncertainty about the reaction.",
+        "Clarify reported use and document uncertainties."
+      ],
+      "answer": "Clarify onset and changes in context.",
+      "explanation": "Timing and provoking factors support useful handoff. Clarify onset and changes in context."
+    },
+    {
+      "topic": "Bleeding recognition",
+      "question": "In Emergency Medical Technician practice, clothing rapidly becomes soaked around an extremity wound. Which topic is most directly tested by this case?",
+      "choices": [
+        "Work of breathing",
+        "Scene hazards",
+        "Bleeding recognition",
+        "Resources"
+      ],
+      "answer": "Bleeding recognition",
+      "explanation": "Visible blood loss can require attention during the primary survey. Recognize potentially serious bleeding and act within the bleeding protocol."
+    },
+    {
+      "topic": "Resources",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: communicate the scope and request help under local procedure?",
+      "choices": [
+        "A patient stops responding normally during an interview.",
+        "A patient speaks in shorter phrases and visibly works harder to breathe.",
+        "The approach to a patient crosses moving traffic.",
+        "Several people at a scene appear to need assessment."
+      ],
+      "answer": "Several people at a scene appear to need assessment.",
+      "explanation": "Resource needs can exceed the capacity of the first crew. Communicate the scope and request help under local procedure."
+    },
+    {
+      "topic": "Patient movement",
+      "question": "In Emergency Medical Technician practice, the usual route to the ambulance requires an unstable stair approach. The planned response is to reassess safe movement resources and route. What supports that decision?",
+      "choices": [
+        "A list alone may not show what was actually taken.",
+        "Accurate documentation distinguishes known from unknown details.",
+        "Timing and provoking factors support useful handoff.",
+        "Environmental constraints can change safe patient movement."
+      ],
+      "answer": "Environmental constraints can change safe patient movement.",
+      "explanation": "Environmental constraints can change safe patient movement. Reassess safe movement resources and route."
+    },
+    {
+      "topic": "Resources",
+      "question": "In Emergency Medical Technician practice, several people at a scene appear to need assessment. Which response best addresses the issue?",
+      "choices": [
+        "Reassess responsiveness and immediate threats.",
+        "Assess breathing and escalate according to protocol.",
+        "Communicate the scope and request help under local procedure.",
+        "Wait for a safe approach and coordinate scene protection."
+      ],
+      "answer": "Communicate the scope and request help under local procedure.",
+      "explanation": "Resource needs can exceed the capacity of the first crew. Communicate the scope and request help under local procedure."
+    },
+    {
+      "topic": "History timing",
+      "question": "In Emergency Medical Technician practice, a symptom first appeared after a recent activity and later returned at rest. The planned response is to clarify onset and changes in context. What supports that decision?",
+      "choices": [
+        "Accurate documentation distinguishes known from unknown details.",
+        "Environmental constraints can change safe patient movement.",
+        "Timing and provoking factors support useful handoff.",
+        "A list alone may not show what was actually taken."
+      ],
+      "answer": "Timing and provoking factors support useful handoff.",
+      "explanation": "Timing and provoking factors support useful handoff. Clarify onset and changes in context."
+    },
+    {
+      "topic": "Work of breathing",
+      "question": "In Emergency Medical Technician practice, a patient speaks in shorter phrases and visibly works harder to breathe. Which response best addresses the issue?",
+      "choices": [
+        "Communicate the scope and request help under local procedure.",
+        "Assess breathing and escalate according to protocol.",
+        "Wait for a safe approach and coordinate scene protection.",
+        "Recognize potentially serious bleeding and act within the bleeding protocol."
+      ],
+      "answer": "Assess breathing and escalate according to protocol.",
+      "explanation": "Effort and speech can add information beyond a count. Assess breathing and escalate according to protocol."
+    },
+    {
+      "topic": "Equipment readiness",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: replace the accessory and verify readiness?",
+      "choices": [
+        "A witness knows when the patient was last without the observed findings.",
+        "A transfer may last longer than initially estimated.",
+        "A disposable accessory is missing from a checked response kit.",
+        "The team prepares to contact a patient with possible exposure to body fluids."
+      ],
+      "answer": "A disposable accessory is missing from a checked response kit.",
+      "explanation": "A checklist should reflect functional supplies. Replace the accessory and verify readiness."
+    },
+    {
+      "topic": "Repeat assessment",
+      "question": "Which observation most directly supports this follow-up in Emergency Medical Technician practice: repeat relevant observations and compare findings?",
+      "choices": [
+        "A bystander provides a medication list with no indication of last use.",
+        "The usual route to the ambulance requires an unstable stair approach.",
+        "A patient's condition changes shortly after initial assessment.",
+        "A symptom first appeared after a recent activity and later returned at rest."
+      ],
+      "answer": "A patient's condition changes shortly after initial assessment.",
+      "explanation": "Serial assessment detects deterioration or response. Repeat relevant observations and compare findings."
+    },
+    {
+      "topic": "Transport reassessment",
+      "question": "In Emergency Medical Technician practice, a patient reports new symptoms while restraints stay secure. Which topic is most directly tested by this case?",
+      "choices": [
+        "Transport reassessment",
+        "Handoff",
+        "Pediatric communication",
+        "Refusal process"
+      ],
+      "answer": "Transport reassessment",
+      "explanation": "Equipment security does not measure patient status. Assess the patient and communicate the change."
+    }
+  ],
+  "credential": "NREMT EMT cognitive exam",
+  "outline_checked": "2026-11-30"
+}

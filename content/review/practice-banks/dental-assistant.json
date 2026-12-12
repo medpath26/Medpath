@@ -1,0 +1,1217 @@
+{
+  "pathway": "Dental Assistant",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.danb.org/exams/exam/cda-exam",
+    "https://www.cdc.gov/dental-infection-control/hcp/summary/standard-precautions.html"
+  ],
+  "questions": [
+    {
+      "topic": "Four-handed dentistry",
+      "question": "A learner reviewing Dental Assistant practice concludes, “The operator should always have to turn to receive each instrument.” Which principle corrects that conclusion?",
+      "choices": [
+        "A complete opposite arch fills missing geometry automatically.",
+        "Adding more liquid consistently improves dimensional accuracy.",
+        "Once placement begins the isolation position has no effect.",
+        "Predictable transfer reduces interruptions and unnecessary movement."
+      ],
+      "answer": "Predictable transfer reduces interruptions and unnecessary movement.",
+      "explanation": "Predictable transfer reduces interruptions and unnecessary movement. Review transfer zone and instrument orientation with the operator."
+    },
+    {
+      "topic": "Surface barriers",
+      "question": "In Dental Assistant practice, the protective cover on a chair control tears during care. The planned response is to apply the facility procedure for the exposed surface. What supports that decision?",
+      "choices": [
+        "Reliable patient attribution is needed for safe image use.",
+        "Coverage depends on receptor position and beam alignment.",
+        "Contact overlap can arise from projection geometry.",
+        "A broken barrier no longer prevents contact with the underlying surface."
+      ],
+      "answer": "A broken barrier no longer prevents contact with the underlying surface.",
+      "explanation": "A broken barrier no longer prevents contact with the underlying surface. Apply the facility procedure for the exposed surface."
+    },
+    {
+      "topic": "Horizontal angulation",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: check horizontal beam alignment and the need for repeat imaging?",
+      "choices": [
+        "The image omits the advised apical region.",
+        "An imported image is displayed under the wrong patient.",
+        "Proximal surfaces overlap on a bitewing image.",
+        "The protective cover on a chair control tears during care."
+      ],
+      "answer": "Proximal surfaces overlap on a bitewing image.",
+      "explanation": "Contact overlap can arise from projection geometry. Check horizontal beam alignment and the need for repeat imaging."
+    },
+    {
+      "topic": "Horizontal angulation",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Image overlap is corrected solely by changing receptor brightness.” Which principle corrects that conclusion?",
+      "choices": [
+        "Increasing exposure time extends the recorded anatomical field.",
+        "A surface cannot become contaminated beneath a torn cover.",
+        "An image that looks familiar can remain in the wrong record.",
+        "Contact overlap can arise from projection geometry."
+      ],
+      "answer": "Contact overlap can arise from projection geometry.",
+      "explanation": "Contact overlap can arise from projection geometry. Check horizontal beam alignment and the need for repeat imaging."
+    },
+    {
+      "topic": "Sharps handling",
+      "question": "In Dental Assistant practice, a used sharp is left among ordinary instruments after patient care. Which topic is most directly tested by this case?",
+      "choices": [
+        "Handpiece reprocessing",
+        "Sharps handling",
+        "Dental charting",
+        "Matrix setup"
+      ],
+      "answer": "Sharps handling",
+      "explanation": "Segregating sharps reduces unintended punctures. Manage it using the practice's sharps procedure."
+    },
+    {
+      "topic": "Four-handed dentistry",
+      "question": "In Dental Assistant practice, instrument transfer repeatedly causes the operator to look away from the treatment field. Which response best addresses the issue?",
+      "choices": [
+        "Prepare fresh material according to its instructions.",
+        "Review transfer zone and instrument orientation with the operator.",
+        "Tell the operator and reestablish the planned isolation when directed.",
+        "Review the scan and capture the missing region according to the workflow."
+      ],
+      "answer": "Review transfer zone and instrument orientation with the operator.",
+      "explanation": "Predictable transfer reduces interruptions and unnecessary movement. Review transfer zone and instrument orientation with the operator."
+    },
+    {
+      "topic": "Horizontal angulation",
+      "question": "In Dental Assistant practice, proximal surfaces overlap on a bitewing image. The planned response is to check horizontal beam alignment and the need for repeat imaging. What supports that decision?",
+      "choices": [
+        "A broken barrier no longer prevents contact with the underlying surface.",
+        "Reliable patient attribution is needed for safe image use.",
+        "Coverage depends on receptor position and beam alignment.",
+        "Contact overlap can arise from projection geometry."
+      ],
+      "answer": "Contact overlap can arise from projection geometry.",
+      "explanation": "Contact overlap can arise from projection geometry. Check horizontal beam alignment and the need for repeat imaging."
+    },
+    {
+      "topic": "Supply expiry",
+      "question": "In Dental Assistant practice, a material was opened earlier and its usable period is unclear. Which response best addresses the issue?",
+      "choices": [
+        "Tell the operator and verify the planned matrix setup.",
+        "Check manufacturer storage and expiration instructions.",
+        "Manage it using the practice's sharps procedure.",
+        "Use the validated between-patient reprocessing procedure."
+      ],
+      "answer": "Check manufacturer storage and expiration instructions.",
+      "explanation": "A product may have separate limits after opening. Check manufacturer storage and expiration instructions."
+    },
+    {
+      "topic": "Digital scanning",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: review the scan and capture the missing region according to the workflow?",
+      "choices": [
+        "A scanned arch shows a missing region near a margin.",
+        "A material has been mixed with an unapproved ratio.",
+        "The procedure schedule lists one tooth and the chart shows another.",
+        "Instrument transfer repeatedly causes the operator to look away from the treatment field."
+      ],
+      "answer": "A scanned arch shows a missing region near a margin.",
+      "explanation": "A digital record needs adequate surface coverage for its intended use. Review the scan and capture the missing region according to the workflow."
+    },
+    {
+      "topic": "Laboratory labeling",
+      "question": "A learner reviewing Dental Assistant practice concludes, “The lab can infer identity from the appliance shape.” Which principle corrects that conclusion?",
+      "choices": [
+        "Accurate attribution and instructions reduce laboratory errors.",
+        "Physical presence always establishes readiness.",
+        "Washing the site substitutes for exposure follow-up.",
+        "Written instructions establish that the patient understood."
+      ],
+      "answer": "Accurate attribution and instructions reduce laboratory errors.",
+      "explanation": "Accurate attribution and instructions reduce laboratory errors. Reconcile the identifiers before releasing the shipment."
+    },
+    {
+      "topic": "Oxygen readiness",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Physical presence always establishes readiness.” Which principle corrects that conclusion?",
+      "choices": [
+        "A checked inventory should confirm usable equipment.",
+        "The lab can infer identity from the appliance shape.",
+        "Signed intake paperwork overrides any later report.",
+        "Washing the site substitutes for exposure follow-up."
+      ],
+      "answer": "A checked inventory should confirm usable equipment.",
+      "explanation": "A checked inventory should confirm usable equipment. Verify presence and readiness under the emergency equipment process."
+    },
+    {
+      "topic": "Surface barriers",
+      "question": "In Dental Assistant practice, the protective cover on a chair control tears during care. Which topic is most directly tested by this case?",
+      "choices": [
+        "Horizontal angulation",
+        "Image identification",
+        "Surface barriers",
+        "Radiographic receptor placement"
+      ],
+      "answer": "Surface barriers",
+      "explanation": "A broken barrier no longer prevents contact with the underlying surface. Apply the facility procedure for the exposed surface."
+    },
+    {
+      "topic": "Instrument packaging",
+      "question": "In Dental Assistant practice, a wrapped instrument cassette has a puncture in storage. Which topic is most directly tested by this case?",
+      "choices": [
+        "Image identification",
+        "Horizontal angulation",
+        "Surface barriers",
+        "Instrument packaging"
+      ],
+      "answer": "Instrument packaging",
+      "explanation": "A compromised wrap cannot reliably maintain sterility. Remove the package from use and follow reprocessing procedures."
+    },
+    {
+      "topic": "Horizontal angulation",
+      "question": "In Dental Assistant practice, proximal surfaces overlap on a bitewing image. Which response best addresses the issue?",
+      "choices": [
+        "Check horizontal beam alignment and the need for repeat imaging.",
+        "Review receptor placement and the image objective before any retake.",
+        "Stop use of the image and follow the correction procedure.",
+        "Apply the facility procedure for the exposed surface."
+      ],
+      "answer": "Check horizontal beam alignment and the need for repeat imaging.",
+      "explanation": "Contact overlap can arise from projection geometry. Check horizontal beam alignment and the need for repeat imaging."
+    },
+    {
+      "topic": "Post-care instructions",
+      "question": "In Dental Assistant practice, a patient cannot restate the clinician's instructions. Which response best addresses the issue?",
+      "choices": [
+        "Verify presence and readiness under the emergency equipment process.",
+        "Notify the clinician and update the history workflow.",
+        "Reinforce the approved instructions and check understanding.",
+        "Reconcile the identifiers before releasing the shipment."
+      ],
+      "answer": "Reinforce the approved instructions and check understanding.",
+      "explanation": "Return explanation can identify confusion before departure. Reinforce the approved instructions and check understanding."
+    },
+    {
+      "topic": "Post-care instructions",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Written instructions establish that the patient understood.” Which principle corrects that conclusion?",
+      "choices": [
+        "Return explanation can identify confusion before departure.",
+        "The lab can infer identity from the appliance shape.",
+        "Signed intake paperwork overrides any later report.",
+        "Physical presence always establishes readiness."
+      ],
+      "answer": "Return explanation can identify confusion before departure.",
+      "explanation": "Return explanation can identify confusion before departure. Reinforce the approved instructions and check understanding."
+    },
+    {
+      "topic": "Handpiece reprocessing",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: use the validated between-patient reprocessing procedure?",
+      "choices": [
+        "A matrix assembly is unstable before a posterior restoration.",
+        "A material was opened earlier and its usable period is unclear.",
+        "A used removable handpiece is wiped and returned to the tray.",
+        "A used sharp is left among ordinary instruments after patient care."
+      ],
+      "answer": "A used removable handpiece is wiped and returned to the tray.",
+      "explanation": "External wiping alone does not address internal contamination. Use the validated between-patient reprocessing procedure."
+    },
+    {
+      "topic": "Exposure reporting",
+      "question": "In Dental Assistant practice, a sharp causes a puncture during cleanup. The planned response is to follow the exposure response and reporting plan promptly. What supports that decision?",
+      "choices": [
+        "New information may change the treatment plan.",
+        "Accurate attribution and instructions reduce laboratory errors.",
+        "A checked inventory should confirm usable equipment.",
+        "The event needs timely assessment under the exposure plan."
+      ],
+      "answer": "The event needs timely assessment under the exposure plan.",
+      "explanation": "The event needs timely assessment under the exposure plan. Follow the exposure response and reporting plan promptly."
+    },
+    {
+      "topic": "Moisture control",
+      "question": "In Dental Assistant practice, the field becomes wet after an isolation aid shifts. The planned response is to tell the operator and reestablish the planned isolation when directed. What supports that decision?",
+      "choices": [
+        "Predictable transfer reduces interruptions and unnecessary movement.",
+        "A digital record needs adequate surface coverage for its intended use.",
+        "Material handling and access may depend on moisture control.",
+        "Reconciling site information helps prevent wrong-site care."
+      ],
+      "answer": "Material handling and access may depend on moisture control.",
+      "explanation": "Material handling and access may depend on moisture control. Tell the operator and reestablish the planned isolation when directed."
+    },
+    {
+      "topic": "Instrument packaging",
+      "question": "In Dental Assistant practice, a wrapped instrument cassette has a puncture in storage. The planned response is to remove the package from use and follow reprocessing procedures. What supports that decision?",
+      "choices": [
+        "A broken barrier no longer prevents contact with the underlying surface.",
+        "Contact overlap can arise from projection geometry.",
+        "Reliable patient attribution is needed for safe image use.",
+        "A compromised wrap cannot reliably maintain sterility."
+      ],
+      "answer": "A compromised wrap cannot reliably maintain sterility.",
+      "explanation": "A compromised wrap cannot reliably maintain sterility. Remove the package from use and follow reprocessing procedures."
+    },
+    {
+      "topic": "Surface barriers",
+      "question": "A learner reviewing Dental Assistant practice concludes, “A surface cannot become contaminated beneath a torn cover.” Which principle corrects that conclusion?",
+      "choices": [
+        "Image overlap is corrected solely by changing receptor brightness.",
+        "Increasing exposure time extends the recorded anatomical field.",
+        "A broken barrier no longer prevents contact with the underlying surface.",
+        "An image that looks familiar can remain in the wrong record."
+      ],
+      "answer": "A broken barrier no longer prevents contact with the underlying surface.",
+      "explanation": "A broken barrier no longer prevents contact with the underlying surface. Apply the facility procedure for the exposed surface."
+    },
+    {
+      "topic": "Medical update",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Signed intake paperwork overrides any later report.” Which principle corrects that conclusion?",
+      "choices": [
+        "The lab can infer identity from the appliance shape.",
+        "New information may change the treatment plan.",
+        "Physical presence always establishes readiness.",
+        "Written instructions establish that the patient understood."
+      ],
+      "answer": "New information may change the treatment plan.",
+      "explanation": "New information may change the treatment plan. Notify the clinician and update the history workflow."
+    },
+    {
+      "topic": "Impression preparation",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: prepare fresh material according to its instructions?",
+      "choices": [
+        "A scanned arch shows a missing region near a margin.",
+        "The field becomes wet after an isolation aid shifts.",
+        "A material has been mixed with an unapproved ratio.",
+        "Instrument transfer repeatedly causes the operator to look away from the treatment field."
+      ],
+      "answer": "A material has been mixed with an unapproved ratio.",
+      "explanation": "Material proportions affect working and setting behavior. Prepare fresh material according to its instructions."
+    },
+    {
+      "topic": "Handpiece reprocessing",
+      "question": "A learner reviewing Dental Assistant practice concludes, “An external wipe is sufficient whenever the handpiece looks clean.” Which principle corrects that conclusion?",
+      "choices": [
+        "Appearance alone establishes continued suitability.",
+        "Matrix stability has no effect after material is inserted.",
+        "External wiping alone does not address internal contamination.",
+        "Covered instrument trays make sharp placement irrelevant."
+      ],
+      "answer": "External wiping alone does not address internal contamination.",
+      "explanation": "External wiping alone does not address internal contamination. Use the validated between-patient reprocessing procedure."
+    },
+    {
+      "topic": "Dental charting",
+      "question": "In Dental Assistant practice, a spoken surface designation differs from the surface entered in software. Which response best addresses the issue?",
+      "choices": [
+        "Use the validated between-patient reprocessing procedure.",
+        "Read back the discrepancy for clarification.",
+        "Tell the operator and verify the planned matrix setup.",
+        "Check manufacturer storage and expiration instructions."
+      ],
+      "answer": "Read back the discrepancy for clarification.",
+      "explanation": "Accurate tooth and surface coding supports communication. Read back the discrepancy for clarification."
+    },
+    {
+      "topic": "Radiographic receptor placement",
+      "question": "In Dental Assistant practice, the image omits the advised apical region. Which response best addresses the issue?",
+      "choices": [
+        "Remove the package from use and follow reprocessing procedures.",
+        "Apply the facility procedure for the exposed surface.",
+        "Check horizontal beam alignment and the need for repeat imaging.",
+        "Review receptor placement and the image objective before any retake."
+      ],
+      "answer": "Review receptor placement and the image objective before any retake.",
+      "explanation": "Coverage depends on receptor position and beam alignment. Review receptor placement and the image objective before any retake."
+    },
+    {
+      "topic": "Handpiece reprocessing",
+      "question": "In Dental Assistant practice, a used removable handpiece is wiped and returned to the tray. Which response best addresses the issue?",
+      "choices": [
+        "Use the validated between-patient reprocessing procedure.",
+        "Manage it using the practice's sharps procedure.",
+        "Tell the operator and verify the planned matrix setup.",
+        "Check manufacturer storage and expiration instructions."
+      ],
+      "answer": "Use the validated between-patient reprocessing procedure.",
+      "explanation": "External wiping alone does not address internal contamination. Use the validated between-patient reprocessing procedure."
+    },
+    {
+      "topic": "Instrument packaging",
+      "question": "In Dental Assistant practice, a wrapped instrument cassette has a puncture in storage. Which response best addresses the issue?",
+      "choices": [
+        "Check horizontal beam alignment and the need for repeat imaging.",
+        "Remove the package from use and follow reprocessing procedures.",
+        "Apply the facility procedure for the exposed surface.",
+        "Stop use of the image and follow the correction procedure."
+      ],
+      "answer": "Remove the package from use and follow reprocessing procedures.",
+      "explanation": "A compromised wrap cannot reliably maintain sterility. Remove the package from use and follow reprocessing procedures."
+    },
+    {
+      "topic": "Exposure reporting",
+      "question": "In Dental Assistant practice, a sharp causes a puncture during cleanup. Which response best addresses the issue?",
+      "choices": [
+        "Verify presence and readiness under the emergency equipment process.",
+        "Reconcile the identifiers before releasing the shipment.",
+        "Notify the clinician and update the history workflow.",
+        "Follow the exposure response and reporting plan promptly."
+      ],
+      "answer": "Follow the exposure response and reporting plan promptly.",
+      "explanation": "The event needs timely assessment under the exposure plan. Follow the exposure response and reporting plan promptly."
+    },
+    {
+      "topic": "Dental charting",
+      "question": "In Dental Assistant practice, a spoken surface designation differs from the surface entered in software. Which topic is most directly tested by this case?",
+      "choices": [
+        "Dental charting",
+        "Handpiece reprocessing",
+        "Supply expiry",
+        "Matrix setup"
+      ],
+      "answer": "Dental charting",
+      "explanation": "Accurate tooth and surface coding supports communication. Read back the discrepancy for clarification."
+    },
+    {
+      "topic": "Matrix setup",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: tell the operator and verify the planned matrix setup?",
+      "choices": [
+        "A matrix assembly is unstable before a posterior restoration.",
+        "A used removable handpiece is wiped and returned to the tray.",
+        "A used sharp is left among ordinary instruments after patient care.",
+        "A spoken surface designation differs from the surface entered in software."
+      ],
+      "answer": "A matrix assembly is unstable before a posterior restoration.",
+      "explanation": "A stable matrix helps define the intended restoration contour. Tell the operator and verify the planned matrix setup."
+    },
+    {
+      "topic": "Moisture control",
+      "question": "In Dental Assistant practice, the field becomes wet after an isolation aid shifts. Which response best addresses the issue?",
+      "choices": [
+        "Tell the operator and reestablish the planned isolation when directed.",
+        "Raise the discrepancy before setup proceeds.",
+        "Review the scan and capture the missing region according to the workflow.",
+        "Review transfer zone and instrument orientation with the operator."
+      ],
+      "answer": "Tell the operator and reestablish the planned isolation when directed.",
+      "explanation": "Material handling and access may depend on moisture control. Tell the operator and reestablish the planned isolation when directed."
+    },
+    {
+      "topic": "Matrix setup",
+      "question": "In Dental Assistant practice, a matrix assembly is unstable before a posterior restoration. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sharps handling",
+        "Matrix setup",
+        "Handpiece reprocessing",
+        "Dental charting"
+      ],
+      "answer": "Matrix setup",
+      "explanation": "A stable matrix helps define the intended restoration contour. Tell the operator and verify the planned matrix setup."
+    },
+    {
+      "topic": "Oxygen readiness",
+      "question": "In Dental Assistant practice, an emergency supply checklist shows an unchecked cylinder. Which response best addresses the issue?",
+      "choices": [
+        "Notify the clinician and update the history workflow.",
+        "Verify presence and readiness under the emergency equipment process.",
+        "Reconcile the identifiers before releasing the shipment.",
+        "Follow the exposure response and reporting plan promptly."
+      ],
+      "answer": "Verify presence and readiness under the emergency equipment process.",
+      "explanation": "A checked inventory should confirm usable equipment. Verify presence and readiness under the emergency equipment process."
+    },
+    {
+      "topic": "Sharps handling",
+      "question": "In Dental Assistant practice, a used sharp is left among ordinary instruments after patient care. The planned response is to manage it using the practice's sharps procedure. What supports that decision?",
+      "choices": [
+        "External wiping alone does not address internal contamination.",
+        "Accurate tooth and surface coding supports communication.",
+        "A stable matrix helps define the intended restoration contour.",
+        "Segregating sharps reduces unintended punctures."
+      ],
+      "answer": "Segregating sharps reduces unintended punctures.",
+      "explanation": "Segregating sharps reduces unintended punctures. Manage it using the practice's sharps procedure."
+    },
+    {
+      "topic": "Moisture control",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Once placement begins the isolation position has no effect.” Which principle corrects that conclusion?",
+      "choices": [
+        "The schedule should automatically override the chart.",
+        "The operator should always have to turn to receive each instrument.",
+        "A complete opposite arch fills missing geometry automatically.",
+        "Material handling and access may depend on moisture control."
+      ],
+      "answer": "Material handling and access may depend on moisture control.",
+      "explanation": "Material handling and access may depend on moisture control. Tell the operator and reestablish the planned isolation when directed."
+    },
+    {
+      "topic": "Laboratory labeling",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: reconcile the identifiers before releasing the shipment?",
+      "choices": [
+        "A case shipment and its laboratory prescription disagree.",
+        "A patient cannot restate the clinician's instructions.",
+        "An emergency supply checklist shows an unchecked cylinder.",
+        "A sharp causes a puncture during cleanup."
+      ],
+      "answer": "A case shipment and its laboratory prescription disagree.",
+      "explanation": "Accurate attribution and instructions reduce laboratory errors. Reconcile the identifiers before releasing the shipment."
+    },
+    {
+      "topic": "Supply expiry",
+      "question": "In Dental Assistant practice, a material was opened earlier and its usable period is unclear. The planned response is to check manufacturer storage and expiration instructions. What supports that decision?",
+      "choices": [
+        "Segregating sharps reduces unintended punctures.",
+        "A stable matrix helps define the intended restoration contour.",
+        "External wiping alone does not address internal contamination.",
+        "A product may have separate limits after opening."
+      ],
+      "answer": "A product may have separate limits after opening.",
+      "explanation": "A product may have separate limits after opening. Check manufacturer storage and expiration instructions."
+    },
+    {
+      "topic": "Impression preparation",
+      "question": "In Dental Assistant practice, a material has been mixed with an unapproved ratio. Which response best addresses the issue?",
+      "choices": [
+        "Review the scan and capture the missing region according to the workflow.",
+        "Tell the operator and reestablish the planned isolation when directed.",
+        "Review transfer zone and instrument orientation with the operator.",
+        "Prepare fresh material according to its instructions."
+      ],
+      "answer": "Prepare fresh material according to its instructions.",
+      "explanation": "Material proportions affect working and setting behavior. Prepare fresh material according to its instructions."
+    },
+    {
+      "topic": "Image identification",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: stop use of the image and follow the correction procedure?",
+      "choices": [
+        "Proximal surfaces overlap on a bitewing image.",
+        "The image omits the advised apical region.",
+        "An imported image is displayed under the wrong patient.",
+        "The protective cover on a chair control tears during care."
+      ],
+      "answer": "An imported image is displayed under the wrong patient.",
+      "explanation": "Reliable patient attribution is needed for safe image use. Stop use of the image and follow the correction procedure."
+    },
+    {
+      "topic": "Matrix setup",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Matrix stability has no effect after material is inserted.” Which principle corrects that conclusion?",
+      "choices": [
+        "An external wipe is sufficient whenever the handpiece looks clean.",
+        "Adjacent surface designations are interchangeable.",
+        "Covered instrument trays make sharp placement irrelevant.",
+        "A stable matrix helps define the intended restoration contour."
+      ],
+      "answer": "A stable matrix helps define the intended restoration contour.",
+      "explanation": "A stable matrix helps define the intended restoration contour. Tell the operator and verify the planned matrix setup."
+    },
+    {
+      "topic": "Dental charting",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: read back the discrepancy for clarification?",
+      "choices": [
+        "A material was opened earlier and its usable period is unclear.",
+        "A spoken surface designation differs from the surface entered in software.",
+        "A used removable handpiece is wiped and returned to the tray.",
+        "A matrix assembly is unstable before a posterior restoration."
+      ],
+      "answer": "A spoken surface designation differs from the surface entered in software.",
+      "explanation": "Accurate tooth and surface coding supports communication. Read back the discrepancy for clarification."
+    },
+    {
+      "topic": "Matrix setup",
+      "question": "In Dental Assistant practice, a matrix assembly is unstable before a posterior restoration. Which response best addresses the issue?",
+      "choices": [
+        "Read back the discrepancy for clarification.",
+        "Manage it using the practice's sharps procedure.",
+        "Tell the operator and verify the planned matrix setup.",
+        "Use the validated between-patient reprocessing procedure."
+      ],
+      "answer": "Tell the operator and verify the planned matrix setup.",
+      "explanation": "A stable matrix helps define the intended restoration contour. Tell the operator and verify the planned matrix setup."
+    },
+    {
+      "topic": "Sharps handling",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: manage it using the practice's sharps procedure?",
+      "choices": [
+        "A spoken surface designation differs from the surface entered in software.",
+        "A used removable handpiece is wiped and returned to the tray.",
+        "A matrix assembly is unstable before a posterior restoration.",
+        "A used sharp is left among ordinary instruments after patient care."
+      ],
+      "answer": "A used sharp is left among ordinary instruments after patient care.",
+      "explanation": "Segregating sharps reduces unintended punctures. Manage it using the practice's sharps procedure."
+    },
+    {
+      "topic": "Impression preparation",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Adding more liquid consistently improves dimensional accuracy.” Which principle corrects that conclusion?",
+      "choices": [
+        "A complete opposite arch fills missing geometry automatically.",
+        "The operator should always have to turn to receive each instrument.",
+        "Once placement begins the isolation position has no effect.",
+        "Material proportions affect working and setting behavior."
+      ],
+      "answer": "Material proportions affect working and setting behavior.",
+      "explanation": "Material proportions affect working and setting behavior. Prepare fresh material according to its instructions."
+    },
+    {
+      "topic": "Chairside identification",
+      "question": "A learner reviewing Dental Assistant practice concludes, “The schedule should automatically override the chart.” Which principle corrects that conclusion?",
+      "choices": [
+        "Reconciling site information helps prevent wrong-site care.",
+        "A complete opposite arch fills missing geometry automatically.",
+        "Adding more liquid consistently improves dimensional accuracy.",
+        "Once placement begins the isolation position has no effect."
+      ],
+      "answer": "Reconciling site information helps prevent wrong-site care.",
+      "explanation": "Reconciling site information helps prevent wrong-site care. Raise the discrepancy before setup proceeds."
+    },
+    {
+      "topic": "Exposure reporting",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Washing the site substitutes for exposure follow-up.” Which principle corrects that conclusion?",
+      "choices": [
+        "Signed intake paperwork overrides any later report.",
+        "Physical presence always establishes readiness.",
+        "The event needs timely assessment under the exposure plan.",
+        "The lab can infer identity from the appliance shape."
+      ],
+      "answer": "The event needs timely assessment under the exposure plan.",
+      "explanation": "The event needs timely assessment under the exposure plan. Follow the exposure response and reporting plan promptly."
+    },
+    {
+      "topic": "Oxygen readiness",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: verify presence and readiness under the emergency equipment process?",
+      "choices": [
+        "A patient reports an important health change after signing intake paperwork.",
+        "A sharp causes a puncture during cleanup.",
+        "An emergency supply checklist shows an unchecked cylinder.",
+        "A case shipment and its laboratory prescription disagree."
+      ],
+      "answer": "An emergency supply checklist shows an unchecked cylinder.",
+      "explanation": "A checked inventory should confirm usable equipment. Verify presence and readiness under the emergency equipment process."
+    },
+    {
+      "topic": "Impression preparation",
+      "question": "In Dental Assistant practice, a material has been mixed with an unapproved ratio. The planned response is to prepare fresh material according to its instructions. What supports that decision?",
+      "choices": [
+        "Material handling and access may depend on moisture control.",
+        "Material proportions affect working and setting behavior.",
+        "Predictable transfer reduces interruptions and unnecessary movement.",
+        "A digital record needs adequate surface coverage for its intended use."
+      ],
+      "answer": "Material proportions affect working and setting behavior.",
+      "explanation": "Material proportions affect working and setting behavior. Prepare fresh material according to its instructions."
+    },
+    {
+      "topic": "Instrument packaging",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: remove the package from use and follow reprocessing procedures?",
+      "choices": [
+        "The protective cover on a chair control tears during care.",
+        "A wrapped instrument cassette has a puncture in storage.",
+        "An imported image is displayed under the wrong patient.",
+        "Proximal surfaces overlap on a bitewing image."
+      ],
+      "answer": "A wrapped instrument cassette has a puncture in storage.",
+      "explanation": "A compromised wrap cannot reliably maintain sterility. Remove the package from use and follow reprocessing procedures."
+    },
+    {
+      "topic": "Chairside identification",
+      "question": "In Dental Assistant practice, the procedure schedule lists one tooth and the chart shows another. Which topic is most directly tested by this case?",
+      "choices": [
+        "Moisture control",
+        "Digital scanning",
+        "Impression preparation",
+        "Chairside identification"
+      ],
+      "answer": "Chairside identification",
+      "explanation": "Reconciling site information helps prevent wrong-site care. Raise the discrepancy before setup proceeds."
+    },
+    {
+      "topic": "Chairside identification",
+      "question": "In Dental Assistant practice, the procedure schedule lists one tooth and the chart shows another. The planned response is to raise the discrepancy before setup proceeds. What supports that decision?",
+      "choices": [
+        "Reconciling site information helps prevent wrong-site care.",
+        "A digital record needs adequate surface coverage for its intended use.",
+        "Material proportions affect working and setting behavior.",
+        "Material handling and access may depend on moisture control."
+      ],
+      "answer": "Reconciling site information helps prevent wrong-site care.",
+      "explanation": "Reconciling site information helps prevent wrong-site care. Raise the discrepancy before setup proceeds."
+    },
+    {
+      "topic": "Supply expiry",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: check manufacturer storage and expiration instructions?",
+      "choices": [
+        "A matrix assembly is unstable before a posterior restoration.",
+        "A used sharp is left among ordinary instruments after patient care.",
+        "A material was opened earlier and its usable period is unclear.",
+        "A used removable handpiece is wiped and returned to the tray."
+      ],
+      "answer": "A material was opened earlier and its usable period is unclear.",
+      "explanation": "A product may have separate limits after opening. Check manufacturer storage and expiration instructions."
+    },
+    {
+      "topic": "Matrix setup",
+      "question": "In Dental Assistant practice, a matrix assembly is unstable before a posterior restoration. The planned response is to tell the operator and verify the planned matrix setup. What supports that decision?",
+      "choices": [
+        "Accurate tooth and surface coding supports communication.",
+        "Segregating sharps reduces unintended punctures.",
+        "A stable matrix helps define the intended restoration contour.",
+        "External wiping alone does not address internal contamination."
+      ],
+      "answer": "A stable matrix helps define the intended restoration contour.",
+      "explanation": "A stable matrix helps define the intended restoration contour. Tell the operator and verify the planned matrix setup."
+    },
+    {
+      "topic": "Laboratory labeling",
+      "question": "In Dental Assistant practice, a case shipment and its laboratory prescription disagree. Which response best addresses the issue?",
+      "choices": [
+        "Verify presence and readiness under the emergency equipment process.",
+        "Reconcile the identifiers before releasing the shipment.",
+        "Reinforce the approved instructions and check understanding.",
+        "Follow the exposure response and reporting plan promptly."
+      ],
+      "answer": "Reconcile the identifiers before releasing the shipment.",
+      "explanation": "Accurate attribution and instructions reduce laboratory errors. Reconcile the identifiers before releasing the shipment."
+    },
+    {
+      "topic": "Chairside identification",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: raise the discrepancy before setup proceeds?",
+      "choices": [
+        "The field becomes wet after an isolation aid shifts.",
+        "A material has been mixed with an unapproved ratio.",
+        "A scanned arch shows a missing region near a margin.",
+        "The procedure schedule lists one tooth and the chart shows another."
+      ],
+      "answer": "The procedure schedule lists one tooth and the chart shows another.",
+      "explanation": "Reconciling site information helps prevent wrong-site care. Raise the discrepancy before setup proceeds."
+    },
+    {
+      "topic": "Radiographic receptor placement",
+      "question": "In Dental Assistant practice, the image omits the advised apical region. Which topic is most directly tested by this case?",
+      "choices": [
+        "Instrument packaging",
+        "Radiographic receptor placement",
+        "Horizontal angulation",
+        "Surface barriers"
+      ],
+      "answer": "Radiographic receptor placement",
+      "explanation": "Coverage depends on receptor position and beam alignment. Review receptor placement and the image objective before any retake."
+    },
+    {
+      "topic": "Horizontal angulation",
+      "question": "In Dental Assistant practice, proximal surfaces overlap on a bitewing image. Which topic is most directly tested by this case?",
+      "choices": [
+        "Horizontal angulation",
+        "Radiographic receptor placement",
+        "Surface barriers",
+        "Image identification"
+      ],
+      "answer": "Horizontal angulation",
+      "explanation": "Contact overlap can arise from projection geometry. Check horizontal beam alignment and the need for repeat imaging."
+    },
+    {
+      "topic": "Image identification",
+      "question": "In Dental Assistant practice, an imported image is displayed under the wrong patient. Which response best addresses the issue?",
+      "choices": [
+        "Apply the facility procedure for the exposed surface.",
+        "Review receptor placement and the image objective before any retake.",
+        "Stop use of the image and follow the correction procedure.",
+        "Check horizontal beam alignment and the need for repeat imaging."
+      ],
+      "answer": "Stop use of the image and follow the correction procedure.",
+      "explanation": "Reliable patient attribution is needed for safe image use. Stop use of the image and follow the correction procedure."
+    },
+    {
+      "topic": "Impression preparation",
+      "question": "In Dental Assistant practice, a material has been mixed with an unapproved ratio. Which topic is most directly tested by this case?",
+      "choices": [
+        "Digital scanning",
+        "Moisture control",
+        "Four-handed dentistry",
+        "Impression preparation"
+      ],
+      "answer": "Impression preparation",
+      "explanation": "Material proportions affect working and setting behavior. Prepare fresh material according to its instructions."
+    },
+    {
+      "topic": "Oxygen readiness",
+      "question": "In Dental Assistant practice, an emergency supply checklist shows an unchecked cylinder. The planned response is to verify presence and readiness under the emergency equipment process. What supports that decision?",
+      "choices": [
+        "A checked inventory should confirm usable equipment.",
+        "New information may change the treatment plan.",
+        "Accurate attribution and instructions reduce laboratory errors.",
+        "The event needs timely assessment under the exposure plan."
+      ],
+      "answer": "A checked inventory should confirm usable equipment.",
+      "explanation": "A checked inventory should confirm usable equipment. Verify presence and readiness under the emergency equipment process."
+    },
+    {
+      "topic": "Surface barriers",
+      "question": "In Dental Assistant practice, the protective cover on a chair control tears during care. Which response best addresses the issue?",
+      "choices": [
+        "Stop use of the image and follow the correction procedure.",
+        "Check horizontal beam alignment and the need for repeat imaging.",
+        "Apply the facility procedure for the exposed surface.",
+        "Review receptor placement and the image objective before any retake."
+      ],
+      "answer": "Apply the facility procedure for the exposed surface.",
+      "explanation": "A broken barrier no longer prevents contact with the underlying surface. Apply the facility procedure for the exposed surface."
+    },
+    {
+      "topic": "Digital scanning",
+      "question": "In Dental Assistant practice, a scanned arch shows a missing region near a margin. Which response best addresses the issue?",
+      "choices": [
+        "Prepare fresh material according to its instructions.",
+        "Review transfer zone and instrument orientation with the operator.",
+        "Raise the discrepancy before setup proceeds.",
+        "Review the scan and capture the missing region according to the workflow."
+      ],
+      "answer": "Review the scan and capture the missing region according to the workflow.",
+      "explanation": "A digital record needs adequate surface coverage for its intended use. Review the scan and capture the missing region according to the workflow."
+    },
+    {
+      "topic": "Dental charting",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Adjacent surface designations are interchangeable.” Which principle corrects that conclusion?",
+      "choices": [
+        "Accurate tooth and surface coding supports communication.",
+        "An external wipe is sufficient whenever the handpiece looks clean.",
+        "Matrix stability has no effect after material is inserted.",
+        "Appearance alone establishes continued suitability."
+      ],
+      "answer": "Accurate tooth and surface coding supports communication.",
+      "explanation": "Accurate tooth and surface coding supports communication. Read back the discrepancy for clarification."
+    },
+    {
+      "topic": "Exposure reporting",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: follow the exposure response and reporting plan promptly?",
+      "choices": [
+        "An emergency supply checklist shows an unchecked cylinder.",
+        "A sharp causes a puncture during cleanup.",
+        "A patient reports an important health change after signing intake paperwork.",
+        "A case shipment and its laboratory prescription disagree."
+      ],
+      "answer": "A sharp causes a puncture during cleanup.",
+      "explanation": "The event needs timely assessment under the exposure plan. Follow the exposure response and reporting plan promptly."
+    },
+    {
+      "topic": "Medical update",
+      "question": "In Dental Assistant practice, a patient reports an important health change after signing intake paperwork. Which response best addresses the issue?",
+      "choices": [
+        "Notify the clinician and update the history workflow.",
+        "Verify presence and readiness under the emergency equipment process.",
+        "Reinforce the approved instructions and check understanding.",
+        "Reconcile the identifiers before releasing the shipment."
+      ],
+      "answer": "Notify the clinician and update the history workflow.",
+      "explanation": "New information may change the treatment plan. Notify the clinician and update the history workflow."
+    },
+    {
+      "topic": "Four-handed dentistry",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: review transfer zone and instrument orientation with the operator?",
+      "choices": [
+        "Instrument transfer repeatedly causes the operator to look away from the treatment field.",
+        "The field becomes wet after an isolation aid shifts.",
+        "A material has been mixed with an unapproved ratio.",
+        "A scanned arch shows a missing region near a margin."
+      ],
+      "answer": "Instrument transfer repeatedly causes the operator to look away from the treatment field.",
+      "explanation": "Predictable transfer reduces interruptions and unnecessary movement. Review transfer zone and instrument orientation with the operator."
+    },
+    {
+      "topic": "Digital scanning",
+      "question": "In Dental Assistant practice, a scanned arch shows a missing region near a margin. The planned response is to review the scan and capture the missing region according to the workflow. What supports that decision?",
+      "choices": [
+        "Material proportions affect working and setting behavior.",
+        "Reconciling site information helps prevent wrong-site care.",
+        "Predictable transfer reduces interruptions and unnecessary movement.",
+        "A digital record needs adequate surface coverage for its intended use."
+      ],
+      "answer": "A digital record needs adequate surface coverage for its intended use.",
+      "explanation": "A digital record needs adequate surface coverage for its intended use. Review the scan and capture the missing region according to the workflow."
+    },
+    {
+      "topic": "Moisture control",
+      "question": "In Dental Assistant practice, the field becomes wet after an isolation aid shifts. Which topic is most directly tested by this case?",
+      "choices": [
+        "Four-handed dentistry",
+        "Digital scanning",
+        "Moisture control",
+        "Chairside identification"
+      ],
+      "answer": "Moisture control",
+      "explanation": "Material handling and access may depend on moisture control. Tell the operator and reestablish the planned isolation when directed."
+    },
+    {
+      "topic": "Surface barriers",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: apply the facility procedure for the exposed surface?",
+      "choices": [
+        "Proximal surfaces overlap on a bitewing image.",
+        "The image omits the advised apical region.",
+        "The protective cover on a chair control tears during care.",
+        "An imported image is displayed under the wrong patient."
+      ],
+      "answer": "The protective cover on a chair control tears during care.",
+      "explanation": "A broken barrier no longer prevents contact with the underlying surface. Apply the facility procedure for the exposed surface."
+    },
+    {
+      "topic": "Post-care instructions",
+      "question": "In Dental Assistant practice, a patient cannot restate the clinician's instructions. The planned response is to reinforce the approved instructions and check understanding. What supports that decision?",
+      "choices": [
+        "Return explanation can identify confusion before departure.",
+        "Accurate attribution and instructions reduce laboratory errors.",
+        "New information may change the treatment plan.",
+        "A checked inventory should confirm usable equipment."
+      ],
+      "answer": "Return explanation can identify confusion before departure.",
+      "explanation": "Return explanation can identify confusion before departure. Reinforce the approved instructions and check understanding."
+    },
+    {
+      "topic": "Sharps handling",
+      "question": "In Dental Assistant practice, a used sharp is left among ordinary instruments after patient care. Which response best addresses the issue?",
+      "choices": [
+        "Read back the discrepancy for clarification.",
+        "Manage it using the practice's sharps procedure.",
+        "Tell the operator and verify the planned matrix setup.",
+        "Use the validated between-patient reprocessing procedure."
+      ],
+      "answer": "Manage it using the practice's sharps procedure.",
+      "explanation": "Segregating sharps reduces unintended punctures. Manage it using the practice's sharps procedure."
+    },
+    {
+      "topic": "Digital scanning",
+      "question": "In Dental Assistant practice, a scanned arch shows a missing region near a margin. Which topic is most directly tested by this case?",
+      "choices": [
+        "Impression preparation",
+        "Four-handed dentistry",
+        "Chairside identification",
+        "Digital scanning"
+      ],
+      "answer": "Digital scanning",
+      "explanation": "A digital record needs adequate surface coverage for its intended use. Review the scan and capture the missing region according to the workflow."
+    },
+    {
+      "topic": "Handpiece reprocessing",
+      "question": "In Dental Assistant practice, a used removable handpiece is wiped and returned to the tray. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sharps handling",
+        "Matrix setup",
+        "Handpiece reprocessing",
+        "Supply expiry"
+      ],
+      "answer": "Handpiece reprocessing",
+      "explanation": "External wiping alone does not address internal contamination. Use the validated between-patient reprocessing procedure."
+    },
+    {
+      "topic": "Image identification",
+      "question": "In Dental Assistant practice, an imported image is displayed under the wrong patient. The planned response is to stop use of the image and follow the correction procedure. What supports that decision?",
+      "choices": [
+        "Contact overlap can arise from projection geometry.",
+        "Reliable patient attribution is needed for safe image use.",
+        "A broken barrier no longer prevents contact with the underlying surface.",
+        "Coverage depends on receptor position and beam alignment."
+      ],
+      "answer": "Reliable patient attribution is needed for safe image use.",
+      "explanation": "Reliable patient attribution is needed for safe image use. Stop use of the image and follow the correction procedure."
+    },
+    {
+      "topic": "Supply expiry",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Appearance alone establishes continued suitability.” Which principle corrects that conclusion?",
+      "choices": [
+        "Matrix stability has no effect after material is inserted.",
+        "Covered instrument trays make sharp placement irrelevant.",
+        "A product may have separate limits after opening.",
+        "An external wipe is sufficient whenever the handpiece looks clean."
+      ],
+      "answer": "A product may have separate limits after opening.",
+      "explanation": "A product may have separate limits after opening. Check manufacturer storage and expiration instructions."
+    },
+    {
+      "topic": "Laboratory labeling",
+      "question": "In Dental Assistant practice, a case shipment and its laboratory prescription disagree. The planned response is to reconcile the identifiers before releasing the shipment. What supports that decision?",
+      "choices": [
+        "Accurate attribution and instructions reduce laboratory errors.",
+        "Return explanation can identify confusion before departure.",
+        "A checked inventory should confirm usable equipment.",
+        "The event needs timely assessment under the exposure plan."
+      ],
+      "answer": "Accurate attribution and instructions reduce laboratory errors.",
+      "explanation": "Accurate attribution and instructions reduce laboratory errors. Reconcile the identifiers before releasing the shipment."
+    },
+    {
+      "topic": "Medical update",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: notify the clinician and update the history workflow?",
+      "choices": [
+        "A case shipment and its laboratory prescription disagree.",
+        "A patient reports an important health change after signing intake paperwork.",
+        "An emergency supply checklist shows an unchecked cylinder.",
+        "A patient cannot restate the clinician's instructions."
+      ],
+      "answer": "A patient reports an important health change after signing intake paperwork.",
+      "explanation": "New information may change the treatment plan. Notify the clinician and update the history workflow."
+    },
+    {
+      "topic": "Sharps handling",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Covered instrument trays make sharp placement irrelevant.” Which principle corrects that conclusion?",
+      "choices": [
+        "Matrix stability has no effect after material is inserted.",
+        "Adjacent surface designations are interchangeable.",
+        "An external wipe is sufficient whenever the handpiece looks clean.",
+        "Segregating sharps reduces unintended punctures."
+      ],
+      "answer": "Segregating sharps reduces unintended punctures.",
+      "explanation": "Segregating sharps reduces unintended punctures. Manage it using the practice's sharps procedure."
+    },
+    {
+      "topic": "Radiographic receptor placement",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Increasing exposure time extends the recorded anatomical field.” Which principle corrects that conclusion?",
+      "choices": [
+        "Image overlap is corrected solely by changing receptor brightness.",
+        "Indicator color restores package integrity.",
+        "A surface cannot become contaminated beneath a torn cover.",
+        "Coverage depends on receptor position and beam alignment."
+      ],
+      "answer": "Coverage depends on receptor position and beam alignment.",
+      "explanation": "Coverage depends on receptor position and beam alignment. Review receptor placement and the image objective before any retake."
+    },
+    {
+      "topic": "Radiographic receptor placement",
+      "question": "In Dental Assistant practice, the image omits the advised apical region. The planned response is to review receptor placement and the image objective before any retake. What supports that decision?",
+      "choices": [
+        "Contact overlap can arise from projection geometry.",
+        "Coverage depends on receptor position and beam alignment.",
+        "A broken barrier no longer prevents contact with the underlying surface.",
+        "A compromised wrap cannot reliably maintain sterility."
+      ],
+      "answer": "Coverage depends on receptor position and beam alignment.",
+      "explanation": "Coverage depends on receptor position and beam alignment. Review receptor placement and the image objective before any retake."
+    },
+    {
+      "topic": "Moisture control",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: tell the operator and reestablish the planned isolation when directed?",
+      "choices": [
+        "The procedure schedule lists one tooth and the chart shows another.",
+        "A scanned arch shows a missing region near a margin.",
+        "The field becomes wet after an isolation aid shifts.",
+        "Instrument transfer repeatedly causes the operator to look away from the treatment field."
+      ],
+      "answer": "The field becomes wet after an isolation aid shifts.",
+      "explanation": "Material handling and access may depend on moisture control. Tell the operator and reestablish the planned isolation when directed."
+    },
+    {
+      "topic": "Oxygen readiness",
+      "question": "In Dental Assistant practice, an emergency supply checklist shows an unchecked cylinder. Which topic is most directly tested by this case?",
+      "choices": [
+        "Medical update",
+        "Laboratory labeling",
+        "Oxygen readiness",
+        "Exposure reporting"
+      ],
+      "answer": "Oxygen readiness",
+      "explanation": "A checked inventory should confirm usable equipment. Verify presence and readiness under the emergency equipment process."
+    },
+    {
+      "topic": "Instrument packaging",
+      "question": "A learner reviewing Dental Assistant practice concludes, “Indicator color restores package integrity.” Which principle corrects that conclusion?",
+      "choices": [
+        "An image that looks familiar can remain in the wrong record.",
+        "A surface cannot become contaminated beneath a torn cover.",
+        "Image overlap is corrected solely by changing receptor brightness.",
+        "A compromised wrap cannot reliably maintain sterility."
+      ],
+      "answer": "A compromised wrap cannot reliably maintain sterility.",
+      "explanation": "A compromised wrap cannot reliably maintain sterility. Remove the package from use and follow reprocessing procedures."
+    },
+    {
+      "topic": "Exposure reporting",
+      "question": "In Dental Assistant practice, a sharp causes a puncture during cleanup. Which topic is most directly tested by this case?",
+      "choices": [
+        "Exposure reporting",
+        "Oxygen readiness",
+        "Medical update",
+        "Laboratory labeling"
+      ],
+      "answer": "Exposure reporting",
+      "explanation": "The event needs timely assessment under the exposure plan. Follow the exposure response and reporting plan promptly."
+    },
+    {
+      "topic": "Handpiece reprocessing",
+      "question": "In Dental Assistant practice, a used removable handpiece is wiped and returned to the tray. The planned response is to use the validated between-patient reprocessing procedure. What supports that decision?",
+      "choices": [
+        "External wiping alone does not address internal contamination.",
+        "Segregating sharps reduces unintended punctures.",
+        "A product may have separate limits after opening.",
+        "A stable matrix helps define the intended restoration contour."
+      ],
+      "answer": "External wiping alone does not address internal contamination.",
+      "explanation": "External wiping alone does not address internal contamination. Use the validated between-patient reprocessing procedure."
+    },
+    {
+      "topic": "Radiographic receptor placement",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: review receptor placement and the image objective before any retake?",
+      "choices": [
+        "The protective cover on a chair control tears during care.",
+        "The image omits the advised apical region.",
+        "A wrapped instrument cassette has a puncture in storage.",
+        "Proximal surfaces overlap on a bitewing image."
+      ],
+      "answer": "The image omits the advised apical region.",
+      "explanation": "Coverage depends on receptor position and beam alignment. Review receptor placement and the image objective before any retake."
+    },
+    {
+      "topic": "Image identification",
+      "question": "In Dental Assistant practice, an imported image is displayed under the wrong patient. Which topic is most directly tested by this case?",
+      "choices": [
+        "Horizontal angulation",
+        "Radiographic receptor placement",
+        "Image identification",
+        "Surface barriers"
+      ],
+      "answer": "Image identification",
+      "explanation": "Reliable patient attribution is needed for safe image use. Stop use of the image and follow the correction procedure."
+    },
+    {
+      "topic": "Post-care instructions",
+      "question": "In Dental Assistant practice, a patient cannot restate the clinician's instructions. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oxygen readiness",
+        "Medical update",
+        "Laboratory labeling",
+        "Post-care instructions"
+      ],
+      "answer": "Post-care instructions",
+      "explanation": "Return explanation can identify confusion before departure. Reinforce the approved instructions and check understanding."
+    },
+    {
+      "topic": "Digital scanning",
+      "question": "A learner reviewing Dental Assistant practice concludes, “A complete opposite arch fills missing geometry automatically.” Which principle corrects that conclusion?",
+      "choices": [
+        "The schedule should automatically override the chart.",
+        "The operator should always have to turn to receive each instrument.",
+        "A digital record needs adequate surface coverage for its intended use.",
+        "Adding more liquid consistently improves dimensional accuracy."
+      ],
+      "answer": "A digital record needs adequate surface coverage for its intended use.",
+      "explanation": "A digital record needs adequate surface coverage for its intended use. Review the scan and capture the missing region according to the workflow."
+    },
+    {
+      "topic": "Medical update",
+      "question": "In Dental Assistant practice, a patient reports an important health change after signing intake paperwork. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oxygen readiness",
+        "Laboratory labeling",
+        "Post-care instructions",
+        "Medical update"
+      ],
+      "answer": "Medical update",
+      "explanation": "New information may change the treatment plan. Notify the clinician and update the history workflow."
+    },
+    {
+      "topic": "Medical update",
+      "question": "In Dental Assistant practice, a patient reports an important health change after signing intake paperwork. The planned response is to notify the clinician and update the history workflow. What supports that decision?",
+      "choices": [
+        "New information may change the treatment plan.",
+        "Return explanation can identify confusion before departure.",
+        "A checked inventory should confirm usable equipment.",
+        "Accurate attribution and instructions reduce laboratory errors."
+      ],
+      "answer": "New information may change the treatment plan.",
+      "explanation": "New information may change the treatment plan. Notify the clinician and update the history workflow."
+    },
+    {
+      "topic": "Image identification",
+      "question": "A learner reviewing Dental Assistant practice concludes, “An image that looks familiar can remain in the wrong record.” Which principle corrects that conclusion?",
+      "choices": [
+        "A surface cannot become contaminated beneath a torn cover.",
+        "Image overlap is corrected solely by changing receptor brightness.",
+        "Increasing exposure time extends the recorded anatomical field.",
+        "Reliable patient attribution is needed for safe image use."
+      ],
+      "answer": "Reliable patient attribution is needed for safe image use.",
+      "explanation": "Reliable patient attribution is needed for safe image use. Stop use of the image and follow the correction procedure."
+    },
+    {
+      "topic": "Four-handed dentistry",
+      "question": "In Dental Assistant practice, instrument transfer repeatedly causes the operator to look away from the treatment field. The planned response is to review transfer zone and instrument orientation with the operator. What supports that decision?",
+      "choices": [
+        "A digital record needs adequate surface coverage for its intended use.",
+        "Material handling and access may depend on moisture control.",
+        "Predictable transfer reduces interruptions and unnecessary movement.",
+        "Material proportions affect working and setting behavior."
+      ],
+      "answer": "Predictable transfer reduces interruptions and unnecessary movement.",
+      "explanation": "Predictable transfer reduces interruptions and unnecessary movement. Review transfer zone and instrument orientation with the operator."
+    },
+    {
+      "topic": "Four-handed dentistry",
+      "question": "In Dental Assistant practice, instrument transfer repeatedly causes the operator to look away from the treatment field. Which topic is most directly tested by this case?",
+      "choices": [
+        "Digital scanning",
+        "Moisture control",
+        "Impression preparation",
+        "Four-handed dentistry"
+      ],
+      "answer": "Four-handed dentistry",
+      "explanation": "Predictable transfer reduces interruptions and unnecessary movement. Review transfer zone and instrument orientation with the operator."
+    },
+    {
+      "topic": "Supply expiry",
+      "question": "In Dental Assistant practice, a material was opened earlier and its usable period is unclear. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sharps handling",
+        "Matrix setup",
+        "Supply expiry",
+        "Handpiece reprocessing"
+      ],
+      "answer": "Supply expiry",
+      "explanation": "A product may have separate limits after opening. Check manufacturer storage and expiration instructions."
+    },
+    {
+      "topic": "Post-care instructions",
+      "question": "Which observation most directly supports this follow-up in Dental Assistant practice: reinforce the approved instructions and check understanding?",
+      "choices": [
+        "A patient reports an important health change after signing intake paperwork.",
+        "A patient cannot restate the clinician's instructions.",
+        "An emergency supply checklist shows an unchecked cylinder.",
+        "A case shipment and its laboratory prescription disagree."
+      ],
+      "answer": "A patient cannot restate the clinician's instructions.",
+      "explanation": "Return explanation can identify confusion before departure. Reinforce the approved instructions and check understanding."
+    },
+    {
+      "topic": "Chairside identification",
+      "question": "In Dental Assistant practice, the procedure schedule lists one tooth and the chart shows another. Which response best addresses the issue?",
+      "choices": [
+        "Review the scan and capture the missing region according to the workflow.",
+        "Tell the operator and reestablish the planned isolation when directed.",
+        "Prepare fresh material according to its instructions.",
+        "Raise the discrepancy before setup proceeds."
+      ],
+      "answer": "Raise the discrepancy before setup proceeds.",
+      "explanation": "Reconciling site information helps prevent wrong-site care. Raise the discrepancy before setup proceeds."
+    },
+    {
+      "topic": "Dental charting",
+      "question": "In Dental Assistant practice, a spoken surface designation differs from the surface entered in software. The planned response is to read back the discrepancy for clarification. What supports that decision?",
+      "choices": [
+        "A stable matrix helps define the intended restoration contour.",
+        "Accurate tooth and surface coding supports communication.",
+        "External wiping alone does not address internal contamination.",
+        "A product may have separate limits after opening."
+      ],
+      "answer": "Accurate tooth and surface coding supports communication.",
+      "explanation": "Accurate tooth and surface coding supports communication. Read back the discrepancy for clarification."
+    },
+    {
+      "topic": "Laboratory labeling",
+      "question": "In Dental Assistant practice, a case shipment and its laboratory prescription disagree. Which topic is most directly tested by this case?",
+      "choices": [
+        "Laboratory labeling",
+        "Oxygen readiness",
+        "Post-care instructions",
+        "Exposure reporting"
+      ],
+      "answer": "Laboratory labeling",
+      "explanation": "Accurate attribution and instructions reduce laboratory errors. Reconcile the identifiers before releasing the shipment."
+    }
+  ]
+}

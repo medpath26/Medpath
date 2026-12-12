@@ -1,0 +1,1217 @@
+{
+  "pathway": "Medical Assistant",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://info.nhanow.com/hubfs/Test%20Plans/NHA_CCMA_Test_Plan_2022.pdf",
+    "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html"
+  ],
+  "questions": [
+    {
+      "topic": "Allergy history",
+      "question": "A learner reviewing Medical Assistant practice concludes, “Recording the word allergy alone captures the reaction history.” Which principle corrects that conclusion?",
+      "choices": [
+        "Reaction detail supports clinical assessment and safe care.",
+        "All specimens have identical handling requirements.",
+        "A used needle should wait on the counter until the end of the session.",
+        "Any quick dry wipe completes disinfection."
+      ],
+      "answer": "Reaction detail supports clinical assessment and safe care.",
+      "explanation": "Reaction detail supports clinical assessment and safe care. Record the drug and reported reaction according to workflow."
+    },
+    {
+      "topic": "Referral tracking",
+      "question": "A learner reviewing Medical Assistant practice concludes, “Entering an order confirms the referral was completed.” Which principle corrects that conclusion?",
+      "choices": [
+        "Newest deliveries should always be used first.",
+        "Access to a chart authorizes independent diagnosis.",
+        "A closed loop helps catch incomplete transitions.",
+        "Verbatim recall proves the plan can be followed."
+      ],
+      "answer": "A closed loop helps catch incomplete transitions.",
+      "explanation": "A closed loop helps catch incomplete transitions. Follow the referral tracking process and clarify ownership."
+    },
+    {
+      "topic": "Confidential communication",
+      "question": "In Medical Assistant practice, a caller requests results and the caller's identity is unclear. Which topic is most directly tested by this case?",
+      "choices": [
+        "ECG preparation",
+        "Interpreter use",
+        "Confidential communication",
+        "Exam positioning"
+      ],
+      "answer": "Confidential communication",
+      "explanation": "Clinical information must go only to authorized recipients. Follow identity verification and release procedures."
+    },
+    {
+      "topic": "Exam positioning",
+      "question": "In Medical Assistant practice, a patient reports discomfort in a planned examination position. Which response best addresses the issue?",
+      "choices": [
+        "Communicate the concern and help with safe positioning.",
+        "Arrange the appropriate language assistance.",
+        "Follow identity verification and release procedures.",
+        "Route the caller under the designated triage process."
+      ],
+      "answer": "Communicate the concern and help with safe positioning.",
+      "explanation": "Position changes may be needed for comfort and access. Communicate the concern and help with safe positioning."
+    },
+    {
+      "topic": "Sharps safety",
+      "question": "In Medical Assistant practice, a used needle remains on the counter after a procedure. The planned response is to follow immediate sharps disposal policy. What supports that decision?",
+      "choices": [
+        "Organic material can affect environmental cleaning and disinfection.",
+        "Prompt disposal reduces accidental exposure.",
+        "Delays can affect sample suitability and results.",
+        "Correct attribution is essential for meaningful results."
+      ],
+      "answer": "Prompt disposal reduces accidental exposure.",
+      "explanation": "Prompt disposal reduces accidental exposure. Follow immediate sharps disposal policy."
+    },
+    {
+      "topic": "Appointment scheduling",
+      "question": "In Medical Assistant practice, a caller describes a symptom requiring escalation under the clinic script. Which response best addresses the issue?",
+      "choices": [
+        "Check contact and obtain a usable acquisition as appropriate.",
+        "Arrange the appropriate language assistance.",
+        "Follow identity verification and release procedures.",
+        "Route the caller under the designated triage process."
+      ],
+      "answer": "Route the caller under the designated triage process.",
+      "explanation": "Scheduling staff should convey urgent concerns through clinical channels. Route the caller under the designated triage process."
+    },
+    {
+      "topic": "Scope of role",
+      "question": "In Medical Assistant practice, a patient asks the assistant to interpret a new diagnosis. Which response best addresses the issue?",
+      "choices": [
+        "Check expiration dates and rotate eligible stock under policy.",
+        "Correct it through the traceable amendment process.",
+        "Use the approved workflow to clarify and check understanding again.",
+        "Refer the clinical interpretation to the authorized clinician."
+      ],
+      "answer": "Refer the clinical interpretation to the authorized clinician.",
+      "explanation": "An assistant's role and scope limit independent clinical interpretation. Refer the clinical interpretation to the authorized clinician."
+    },
+    {
+      "topic": "Room turnover",
+      "question": "A learner reviewing Medical Assistant practice concludes, “Any quick dry wipe completes disinfection.” Which principle corrects that conclusion?",
+      "choices": [
+        "A used needle should wait on the counter until the end of the session.",
+        "All specimens have identical handling requirements.",
+        "Organic material can affect environmental cleaning and disinfection.",
+        "Recording the word allergy alone captures the reaction history."
+      ],
+      "answer": "Organic material can affect environmental cleaning and disinfection.",
+      "explanation": "Organic material can affect environmental cleaning and disinfection. Follow the designated cleaning and disinfection procedure."
+    },
+    {
+      "topic": "Allergy history",
+      "question": "In Medical Assistant practice, a patient names a drug and describes a prior reaction. The planned response is to record the drug and reported reaction according to workflow. What supports that decision?",
+      "choices": [
+        "Organic material can affect environmental cleaning and disinfection.",
+        "Prompt disposal reduces accidental exposure.",
+        "Delays can affect sample suitability and results.",
+        "Reaction detail supports clinical assessment and safe care."
+      ],
+      "answer": "Reaction detail supports clinical assessment and safe care.",
+      "explanation": "Reaction detail supports clinical assessment and safe care. Record the drug and reported reaction according to workflow."
+    },
+    {
+      "topic": "Scope of role",
+      "question": "In Medical Assistant practice, a patient asks the assistant to interpret a new diagnosis. The planned response is to refer the clinical interpretation to the authorized clinician. What supports that decision?",
+      "choices": [
+        "An assistant's role and scope limit independent clinical interpretation.",
+        "Stock rotation reduces avoidable use of expired material.",
+        "Accurate documentation preserves accountability and continuity.",
+        "Explaining steps in one's own words can expose misunderstanding."
+      ],
+      "answer": "An assistant's role and scope limit independent clinical interpretation.",
+      "explanation": "An assistant's role and scope limit independent clinical interpretation. Refer the clinical interpretation to the authorized clinician."
+    },
+    {
+      "topic": "Scope of role",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: refer the clinical interpretation to the authorized clinician?",
+      "choices": [
+        "New and old stock with different expirations share a shelf.",
+        "A patient asks the assistant to interpret a new diagnosis.",
+        "A patient repeats the clinician's words but cannot describe how to follow the instructions.",
+        "A visit detail was recorded in the wrong encounter."
+      ],
+      "answer": "A patient asks the assistant to interpret a new diagnosis.",
+      "explanation": "An assistant's role and scope limit independent clinical interpretation. Refer the clinical interpretation to the authorized clinician."
+    },
+    {
+      "topic": "Patient matching",
+      "question": "A learner reviewing Medical Assistant practice concludes, “A displayed appointment time identifies the patient conclusively.” Which principle corrects that conclusion?",
+      "choices": [
+        "The posted plan overrides the provider's order automatically.",
+        "Reliable identification reduces wrong-patient errors.",
+        "The first recorded value should never be verified.",
+        "A chart value represents confirmed use without asking."
+      ],
+      "answer": "Reliable identification reduces wrong-patient errors.",
+      "explanation": "Reliable identification reduces wrong-patient errors. Verify approved identifiers against the intended record."
+    },
+    {
+      "topic": "Repeat vital signs",
+      "question": "In Medical Assistant practice, an unexpected value was obtained while the patient talked and moved. The planned response is to apply the measurement protocol for verification and reporting. What supports that decision?",
+      "choices": [
+        "Order and schedule discrepancies can cause unintended care.",
+        "Measurement conditions can affect a reading.",
+        "Cuff fit can affect measurement accuracy.",
+        "A reconciled list reflects verified current use."
+      ],
+      "answer": "Measurement conditions can affect a reading.",
+      "explanation": "Measurement conditions can affect a reading. Apply the measurement protocol for verification and reporting."
+    },
+    {
+      "topic": "Specimen destination",
+      "question": "In Medical Assistant practice, a sample has a time-sensitive transport requirement. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen collection",
+        "Specimen destination",
+        "Room turnover",
+        "Sharps safety"
+      ],
+      "answer": "Specimen destination",
+      "explanation": "Delays can affect sample suitability and results. Check the laboratory's handling and routing instructions."
+    },
+    {
+      "topic": "Teach-back",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: use the approved workflow to clarify and check understanding again?",
+      "choices": [
+        "New and old stock with different expirations share a shelf.",
+        "A visit detail was recorded in the wrong encounter.",
+        "A referral was placed but the receiving office never acknowledged it.",
+        "A patient repeats the clinician's words but cannot describe how to follow the instructions."
+      ],
+      "answer": "A patient repeats the clinician's words but cannot describe how to follow the instructions.",
+      "explanation": "Explaining steps in one's own words can expose misunderstanding. Use the approved workflow to clarify and check understanding again."
+    },
+    {
+      "topic": "Patient matching",
+      "question": "In Medical Assistant practice, two similar patient records are open before a clinic procedure. The planned response is to verify approved identifiers against the intended record. What supports that decision?",
+      "choices": [
+        "Order and schedule discrepancies can cause unintended care.",
+        "Reliable identification reduces wrong-patient errors.",
+        "A reconciled list reflects verified current use.",
+        "Measurement conditions can affect a reading."
+      ],
+      "answer": "Reliable identification reduces wrong-patient errors.",
+      "explanation": "Reliable identification reduces wrong-patient errors. Verify approved identifiers against the intended record."
+    },
+    {
+      "topic": "Specimen destination",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: check the laboratory's handling and routing instructions?",
+      "choices": [
+        "The patient name on a collection label differs from the order.",
+        "A used needle remains on the counter after a procedure.",
+        "A sample has a time-sensitive transport requirement.",
+        "A visible spill remains between visits."
+      ],
+      "answer": "A sample has a time-sensitive transport requirement.",
+      "explanation": "Delays can affect sample suitability and results. Check the laboratory's handling and routing instructions."
+    },
+    {
+      "topic": "Referral tracking",
+      "question": "In Medical Assistant practice, a referral was placed but the receiving office never acknowledged it. Which topic is most directly tested by this case?",
+      "choices": [
+        "Scope of role",
+        "Teach-back",
+        "Referral tracking",
+        "Inventory rotation"
+      ],
+      "answer": "Referral tracking",
+      "explanation": "A closed loop helps catch incomplete transitions. Follow the referral tracking process and clarify ownership."
+    },
+    {
+      "topic": "Referral tracking",
+      "question": "In Medical Assistant practice, a referral was placed but the receiving office never acknowledged it. The planned response is to follow the referral tracking process and clarify ownership. What supports that decision?",
+      "choices": [
+        "Stock rotation reduces avoidable use of expired material.",
+        "Explaining steps in one's own words can expose misunderstanding.",
+        "A closed loop helps catch incomplete transitions.",
+        "An assistant's role and scope limit independent clinical interpretation."
+      ],
+      "answer": "A closed loop helps catch incomplete transitions.",
+      "explanation": "A closed loop helps catch incomplete transitions. Follow the referral tracking process and clarify ownership."
+    },
+    {
+      "topic": "Sharps safety",
+      "question": "A learner reviewing Medical Assistant practice concludes, “A used needle should wait on the counter until the end of the session.” Which principle corrects that conclusion?",
+      "choices": [
+        "Prompt disposal reduces accidental exposure.",
+        "All specimens have identical handling requirements.",
+        "Any quick dry wipe completes disinfection.",
+        "Correcting only the requisition always makes the tube acceptable."
+      ],
+      "answer": "Prompt disposal reduces accidental exposure.",
+      "explanation": "Prompt disposal reduces accidental exposure. Follow immediate sharps disposal policy."
+    },
+    {
+      "topic": "Manual blood pressure",
+      "question": "In Medical Assistant practice, an arm circumference is outside the current cuff's labeled range. Which response best addresses the issue?",
+      "choices": [
+        "Verify approved identifiers against the intended record.",
+        "Apply the measurement protocol for verification and reporting.",
+        "Record and relay the reported discrepancy for reconciliation.",
+        "Select a properly sized cuff before measuring."
+      ],
+      "answer": "Select a properly sized cuff before measuring.",
+      "explanation": "Cuff fit can affect measurement accuracy. Select a properly sized cuff before measuring."
+    },
+    {
+      "topic": "Room turnover",
+      "question": "In Medical Assistant practice, a visible spill remains between visits. The planned response is to follow the designated cleaning and disinfection procedure. What supports that decision?",
+      "choices": [
+        "Reaction detail supports clinical assessment and safe care.",
+        "Organic material can affect environmental cleaning and disinfection.",
+        "Delays can affect sample suitability and results.",
+        "Prompt disposal reduces accidental exposure."
+      ],
+      "answer": "Organic material can affect environmental cleaning and disinfection.",
+      "explanation": "Organic material can affect environmental cleaning and disinfection. Follow the designated cleaning and disinfection procedure."
+    },
+    {
+      "topic": "Room turnover",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: follow the designated cleaning and disinfection procedure?",
+      "choices": [
+        "A used needle remains on the counter after a procedure.",
+        "A visible spill remains between visits.",
+        "A patient names a drug and describes a prior reaction.",
+        "A sample has a time-sensitive transport requirement."
+      ],
+      "answer": "A visible spill remains between visits.",
+      "explanation": "Organic material can affect environmental cleaning and disinfection. Follow the designated cleaning and disinfection procedure."
+    },
+    {
+      "topic": "Exam positioning",
+      "question": "A learner reviewing Medical Assistant practice concludes, “The same position should be used regardless of tolerance.” Which principle corrects that conclusion?",
+      "choices": [
+        "An accompanying child should be the default interpreter.",
+        "An available appointment substitutes for the escalation procedure.",
+        "Position changes may be needed for comfort and access.",
+        "Knowing the patient's first name authorizes release of results."
+      ],
+      "answer": "Position changes may be needed for comfort and access.",
+      "explanation": "Position changes may be needed for comfort and access. Communicate the concern and help with safe positioning."
+    },
+    {
+      "topic": "Manual blood pressure",
+      "question": "In Medical Assistant practice, an arm circumference is outside the current cuff's labeled range. The planned response is to select a properly sized cuff before measuring. What supports that decision?",
+      "choices": [
+        "Cuff fit can affect measurement accuracy.",
+        "A reconciled list reflects verified current use.",
+        "Measurement conditions can affect a reading.",
+        "Reliable identification reduces wrong-patient errors."
+      ],
+      "answer": "Cuff fit can affect measurement accuracy.",
+      "explanation": "Cuff fit can affect measurement accuracy. Select a properly sized cuff before measuring."
+    },
+    {
+      "topic": "Specimen destination",
+      "question": "In Medical Assistant practice, a sample has a time-sensitive transport requirement. The planned response is to check the laboratory's handling and routing instructions. What supports that decision?",
+      "choices": [
+        "Delays can affect sample suitability and results.",
+        "Correct attribution is essential for meaningful results.",
+        "Prompt disposal reduces accidental exposure.",
+        "Organic material can affect environmental cleaning and disinfection."
+      ],
+      "answer": "Delays can affect sample suitability and results.",
+      "explanation": "Delays can affect sample suitability and results. Check the laboratory's handling and routing instructions."
+    },
+    {
+      "topic": "Sharps safety",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: follow immediate sharps disposal policy?",
+      "choices": [
+        "A visible spill remains between visits.",
+        "A sample has a time-sensitive transport requirement.",
+        "A used needle remains on the counter after a procedure.",
+        "The patient name on a collection label differs from the order."
+      ],
+      "answer": "A used needle remains on the counter after a procedure.",
+      "explanation": "Prompt disposal reduces accidental exposure. Follow immediate sharps disposal policy."
+    },
+    {
+      "topic": "Teach-back",
+      "question": "In Medical Assistant practice, a patient repeats the clinician's words but cannot describe how to follow the instructions. Which topic is most directly tested by this case?",
+      "choices": [
+        "Correcting a chart entry",
+        "Referral tracking",
+        "Teach-back",
+        "Inventory rotation"
+      ],
+      "answer": "Teach-back",
+      "explanation": "Explaining steps in one's own words can expose misunderstanding. Use the approved workflow to clarify and check understanding again."
+    },
+    {
+      "topic": "Interpreter use",
+      "question": "A learner reviewing Medical Assistant practice concludes, “An accompanying child should be the default interpreter.” Which principle corrects that conclusion?",
+      "choices": [
+        "A detached electrode affects only the appearance of the lead label.",
+        "An available appointment substitutes for the escalation procedure.",
+        "The same position should be used regardless of tolerance.",
+        "Comprehension supports safe communication and participation."
+      ],
+      "answer": "Comprehension supports safe communication and participation.",
+      "explanation": "Comprehension supports safe communication and participation. Arrange the appropriate language assistance."
+    },
+    {
+      "topic": "Confidential communication",
+      "question": "In Medical Assistant practice, a caller requests results and the caller's identity is unclear. The planned response is to follow identity verification and release procedures. What supports that decision?",
+      "choices": [
+        "Comprehension supports safe communication and participation.",
+        "Position changes may be needed for comfort and access.",
+        "Clinical information must go only to authorized recipients.",
+        "Poor contact can distort a recording."
+      ],
+      "answer": "Clinical information must go only to authorized recipients.",
+      "explanation": "Clinical information must go only to authorized recipients. Follow identity verification and release procedures."
+    },
+    {
+      "topic": "Sharps safety",
+      "question": "In Medical Assistant practice, a used needle remains on the counter after a procedure. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen collection",
+        "Specimen destination",
+        "Sharps safety",
+        "Room turnover"
+      ],
+      "answer": "Sharps safety",
+      "explanation": "Prompt disposal reduces accidental exposure. Follow immediate sharps disposal policy."
+    },
+    {
+      "topic": "Interpreter use",
+      "question": "In Medical Assistant practice, a patient struggles to understand instructions in the language being used. Which topic is most directly tested by this case?",
+      "choices": [
+        "Appointment scheduling",
+        "Interpreter use",
+        "Exam positioning",
+        "ECG preparation"
+      ],
+      "answer": "Interpreter use",
+      "explanation": "Comprehension supports safe communication and participation. Arrange the appropriate language assistance."
+    },
+    {
+      "topic": "Specimen collection",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: resolve the identification mismatch before sending the sample?",
+      "choices": [
+        "A used needle remains on the counter after a procedure.",
+        "A visible spill remains between visits.",
+        "The patient name on a collection label differs from the order.",
+        "A sample has a time-sensitive transport requirement."
+      ],
+      "answer": "The patient name on a collection label differs from the order.",
+      "explanation": "Correct attribution is essential for meaningful results. Resolve the identification mismatch before sending the sample."
+    },
+    {
+      "topic": "ECG preparation",
+      "question": "In Medical Assistant practice, an acquisition shows interference and a partially detached electrode. The planned response is to check contact and obtain a usable acquisition as appropriate. What supports that decision?",
+      "choices": [
+        "Comprehension supports safe communication and participation.",
+        "Position changes may be needed for comfort and access.",
+        "Poor contact can distort a recording.",
+        "Scheduling staff should convey urgent concerns through clinical channels."
+      ],
+      "answer": "Poor contact can distort a recording.",
+      "explanation": "Poor contact can distort a recording. Check contact and obtain a usable acquisition as appropriate."
+    },
+    {
+      "topic": "Interpreter use",
+      "question": "In Medical Assistant practice, a patient struggles to understand instructions in the language being used. The planned response is to arrange the appropriate language assistance. What supports that decision?",
+      "choices": [
+        "Scheduling staff should convey urgent concerns through clinical channels.",
+        "Position changes may be needed for comfort and access.",
+        "Comprehension supports safe communication and participation.",
+        "Poor contact can distort a recording."
+      ],
+      "answer": "Comprehension supports safe communication and participation.",
+      "explanation": "Comprehension supports safe communication and participation. Arrange the appropriate language assistance."
+    },
+    {
+      "topic": "Patient matching",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: verify approved identifiers against the intended record?",
+      "choices": [
+        "Two similar patient records are open before a clinic procedure.",
+        "A referral lists a procedure that differs from today's posted plan.",
+        "A patient reports stopping a medicine that remains active in the chart.",
+        "An unexpected value was obtained while the patient talked and moved."
+      ],
+      "answer": "Two similar patient records are open before a clinic procedure.",
+      "explanation": "Reliable identification reduces wrong-patient errors. Verify approved identifiers against the intended record."
+    },
+    {
+      "topic": "Specimen collection",
+      "question": "A learner reviewing Medical Assistant practice concludes, “Correcting only the requisition always makes the tube acceptable.” Which principle corrects that conclusion?",
+      "choices": [
+        "Correct attribution is essential for meaningful results.",
+        "Any quick dry wipe completes disinfection.",
+        "All specimens have identical handling requirements.",
+        "A used needle should wait on the counter until the end of the session."
+      ],
+      "answer": "Correct attribution is essential for meaningful results.",
+      "explanation": "Correct attribution is essential for meaningful results. Resolve the identification mismatch before sending the sample."
+    },
+    {
+      "topic": "Inventory rotation",
+      "question": "In Medical Assistant practice, new and old stock with different expirations share a shelf. The planned response is to check expiration dates and rotate eligible stock under policy. What supports that decision?",
+      "choices": [
+        "A closed loop helps catch incomplete transitions.",
+        "Stock rotation reduces avoidable use of expired material.",
+        "Explaining steps in one's own words can expose misunderstanding.",
+        "Accurate documentation preserves accountability and continuity."
+      ],
+      "answer": "Stock rotation reduces avoidable use of expired material.",
+      "explanation": "Stock rotation reduces avoidable use of expired material. Check expiration dates and rotate eligible stock under policy."
+    },
+    {
+      "topic": "Visit preparation",
+      "question": "In Medical Assistant practice, a referral lists a procedure that differs from today's posted plan. Which topic is most directly tested by this case?",
+      "choices": [
+        "Manual blood pressure",
+        "Repeat vital signs",
+        "Patient matching",
+        "Visit preparation"
+      ],
+      "answer": "Visit preparation",
+      "explanation": "Order and schedule discrepancies can cause unintended care. Clarify what has been ordered before preparing the procedure."
+    },
+    {
+      "topic": "Appointment scheduling",
+      "question": "In Medical Assistant practice, a caller describes a symptom requiring escalation under the clinic script. Which topic is most directly tested by this case?",
+      "choices": [
+        "ECG preparation",
+        "Interpreter use",
+        "Confidential communication",
+        "Appointment scheduling"
+      ],
+      "answer": "Appointment scheduling",
+      "explanation": "Scheduling staff should convey urgent concerns through clinical channels. Route the caller under the designated triage process."
+    },
+    {
+      "topic": "Specimen destination",
+      "question": "A learner reviewing Medical Assistant practice concludes, “All specimens have identical handling requirements.” Which principle corrects that conclusion?",
+      "choices": [
+        "Delays can affect sample suitability and results.",
+        "Any quick dry wipe completes disinfection.",
+        "Correcting only the requisition always makes the tube acceptable.",
+        "A used needle should wait on the counter until the end of the session."
+      ],
+      "answer": "Delays can affect sample suitability and results.",
+      "explanation": "Delays can affect sample suitability and results. Check the laboratory's handling and routing instructions."
+    },
+    {
+      "topic": "Medication list",
+      "question": "A learner reviewing Medical Assistant practice concludes, “A chart value represents confirmed use without asking.” Which principle corrects that conclusion?",
+      "choices": [
+        "The posted plan overrides the provider's order automatically.",
+        "A reconciled list reflects verified current use.",
+        "A displayed appointment time identifies the patient conclusively.",
+        "The first recorded value should never be verified."
+      ],
+      "answer": "A reconciled list reflects verified current use.",
+      "explanation": "A reconciled list reflects verified current use. Record and relay the reported discrepancy for reconciliation."
+    },
+    {
+      "topic": "Interpreter use",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: arrange the appropriate language assistance?",
+      "choices": [
+        "A patient reports discomfort in a planned examination position.",
+        "An acquisition shows interference and a partially detached electrode.",
+        "A patient struggles to understand instructions in the language being used.",
+        "A caller describes a symptom requiring escalation under the clinic script."
+      ],
+      "answer": "A patient struggles to understand instructions in the language being used.",
+      "explanation": "Comprehension supports safe communication and participation. Arrange the appropriate language assistance."
+    },
+    {
+      "topic": "Referral tracking",
+      "question": "In Medical Assistant practice, a referral was placed but the receiving office never acknowledged it. Which response best addresses the issue?",
+      "choices": [
+        "Refer the clinical interpretation to the authorized clinician.",
+        "Check expiration dates and rotate eligible stock under policy.",
+        "Follow the referral tracking process and clarify ownership.",
+        "Use the approved workflow to clarify and check understanding again."
+      ],
+      "answer": "Follow the referral tracking process and clarify ownership.",
+      "explanation": "A closed loop helps catch incomplete transitions. Follow the referral tracking process and clarify ownership."
+    },
+    {
+      "topic": "Inventory rotation",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: check expiration dates and rotate eligible stock under policy?",
+      "choices": [
+        "A patient repeats the clinician's words but cannot describe how to follow the instructions.",
+        "New and old stock with different expirations share a shelf.",
+        "A visit detail was recorded in the wrong encounter.",
+        "A referral was placed but the receiving office never acknowledged it."
+      ],
+      "answer": "New and old stock with different expirations share a shelf.",
+      "explanation": "Stock rotation reduces avoidable use of expired material. Check expiration dates and rotate eligible stock under policy."
+    },
+    {
+      "topic": "Allergy history",
+      "question": "In Medical Assistant practice, a patient names a drug and describes a prior reaction. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen destination",
+        "Allergy history",
+        "Sharps safety",
+        "Room turnover"
+      ],
+      "answer": "Allergy history",
+      "explanation": "Reaction detail supports clinical assessment and safe care. Record the drug and reported reaction according to workflow."
+    },
+    {
+      "topic": "Medication list",
+      "question": "In Medical Assistant practice, a patient reports stopping a medicine that remains active in the chart. The planned response is to record and relay the reported discrepancy for reconciliation. What supports that decision?",
+      "choices": [
+        "Order and schedule discrepancies can cause unintended care.",
+        "Reliable identification reduces wrong-patient errors.",
+        "Measurement conditions can affect a reading.",
+        "A reconciled list reflects verified current use."
+      ],
+      "answer": "A reconciled list reflects verified current use.",
+      "explanation": "A reconciled list reflects verified current use. Record and relay the reported discrepancy for reconciliation."
+    },
+    {
+      "topic": "Exam positioning",
+      "question": "In Medical Assistant practice, a patient reports discomfort in a planned examination position. Which topic is most directly tested by this case?",
+      "choices": [
+        "Exam positioning",
+        "Appointment scheduling",
+        "Confidential communication",
+        "Interpreter use"
+      ],
+      "answer": "Exam positioning",
+      "explanation": "Position changes may be needed for comfort and access. Communicate the concern and help with safe positioning."
+    },
+    {
+      "topic": "Correcting a chart entry",
+      "question": "In Medical Assistant practice, a visit detail was recorded in the wrong encounter. Which topic is most directly tested by this case?",
+      "choices": [
+        "Referral tracking",
+        "Teach-back",
+        "Scope of role",
+        "Correcting a chart entry"
+      ],
+      "answer": "Correcting a chart entry",
+      "explanation": "Accurate documentation preserves accountability and continuity. Correct it through the traceable amendment process."
+    },
+    {
+      "topic": "Visit preparation",
+      "question": "A learner reviewing Medical Assistant practice concludes, “The posted plan overrides the provider's order automatically.” Which principle corrects that conclusion?",
+      "choices": [
+        "The first recorded value should never be verified.",
+        "A displayed appointment time identifies the patient conclusively.",
+        "Order and schedule discrepancies can cause unintended care.",
+        "Cuff size influences only patient comfort."
+      ],
+      "answer": "Order and schedule discrepancies can cause unintended care.",
+      "explanation": "Order and schedule discrepancies can cause unintended care. Clarify what has been ordered before preparing the procedure."
+    },
+    {
+      "topic": "Scope of role",
+      "question": "In Medical Assistant practice, a patient asks the assistant to interpret a new diagnosis. Which topic is most directly tested by this case?",
+      "choices": [
+        "Correcting a chart entry",
+        "Teach-back",
+        "Inventory rotation",
+        "Scope of role"
+      ],
+      "answer": "Scope of role",
+      "explanation": "An assistant's role and scope limit independent clinical interpretation. Refer the clinical interpretation to the authorized clinician."
+    },
+    {
+      "topic": "Manual blood pressure",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: select a properly sized cuff before measuring?",
+      "choices": [
+        "An arm circumference is outside the current cuff's labeled range.",
+        "Two similar patient records are open before a clinic procedure.",
+        "An unexpected value was obtained while the patient talked and moved.",
+        "A patient reports stopping a medicine that remains active in the chart."
+      ],
+      "answer": "An arm circumference is outside the current cuff's labeled range.",
+      "explanation": "Cuff fit can affect measurement accuracy. Select a properly sized cuff before measuring."
+    },
+    {
+      "topic": "ECG preparation",
+      "question": "A learner reviewing Medical Assistant practice concludes, “A detached electrode affects only the appearance of the lead label.” Which principle corrects that conclusion?",
+      "choices": [
+        "An available appointment substitutes for the escalation procedure.",
+        "The same position should be used regardless of tolerance.",
+        "Poor contact can distort a recording.",
+        "An accompanying child should be the default interpreter."
+      ],
+      "answer": "Poor contact can distort a recording.",
+      "explanation": "Poor contact can distort a recording. Check contact and obtain a usable acquisition as appropriate."
+    },
+    {
+      "topic": "Referral tracking",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: follow the referral tracking process and clarify ownership?",
+      "choices": [
+        "New and old stock with different expirations share a shelf.",
+        "A patient repeats the clinician's words but cannot describe how to follow the instructions.",
+        "A patient asks the assistant to interpret a new diagnosis.",
+        "A referral was placed but the receiving office never acknowledged it."
+      ],
+      "answer": "A referral was placed but the receiving office never acknowledged it.",
+      "explanation": "A closed loop helps catch incomplete transitions. Follow the referral tracking process and clarify ownership."
+    },
+    {
+      "topic": "Sharps safety",
+      "question": "In Medical Assistant practice, a used needle remains on the counter after a procedure. Which response best addresses the issue?",
+      "choices": [
+        "Check the laboratory's handling and routing instructions.",
+        "Follow the designated cleaning and disinfection procedure.",
+        "Follow immediate sharps disposal policy.",
+        "Resolve the identification mismatch before sending the sample."
+      ],
+      "answer": "Follow immediate sharps disposal policy.",
+      "explanation": "Prompt disposal reduces accidental exposure. Follow immediate sharps disposal policy."
+    },
+    {
+      "topic": "Repeat vital signs",
+      "question": "A learner reviewing Medical Assistant practice concludes, “The first recorded value should never be verified.” Which principle corrects that conclusion?",
+      "choices": [
+        "A chart value represents confirmed use without asking.",
+        "Cuff size influences only patient comfort.",
+        "Measurement conditions can affect a reading.",
+        "The posted plan overrides the provider's order automatically."
+      ],
+      "answer": "Measurement conditions can affect a reading.",
+      "explanation": "Measurement conditions can affect a reading. Apply the measurement protocol for verification and reporting."
+    },
+    {
+      "topic": "Room turnover",
+      "question": "In Medical Assistant practice, a visible spill remains between visits. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen destination",
+        "Room turnover",
+        "Allergy history",
+        "Sharps safety"
+      ],
+      "answer": "Room turnover",
+      "explanation": "Organic material can affect environmental cleaning and disinfection. Follow the designated cleaning and disinfection procedure."
+    },
+    {
+      "topic": "Manual blood pressure",
+      "question": "A learner reviewing Medical Assistant practice concludes, “Cuff size influences only patient comfort.” Which principle corrects that conclusion?",
+      "choices": [
+        "Cuff fit can affect measurement accuracy.",
+        "The first recorded value should never be verified.",
+        "A displayed appointment time identifies the patient conclusively.",
+        "A chart value represents confirmed use without asking."
+      ],
+      "answer": "Cuff fit can affect measurement accuracy.",
+      "explanation": "Cuff fit can affect measurement accuracy. Select a properly sized cuff before measuring."
+    },
+    {
+      "topic": "Repeat vital signs",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: apply the measurement protocol for verification and reporting?",
+      "choices": [
+        "An unexpected value was obtained while the patient talked and moved.",
+        "A referral lists a procedure that differs from today's posted plan.",
+        "An arm circumference is outside the current cuff's labeled range.",
+        "A patient reports stopping a medicine that remains active in the chart."
+      ],
+      "answer": "An unexpected value was obtained while the patient talked and moved.",
+      "explanation": "Measurement conditions can affect a reading. Apply the measurement protocol for verification and reporting."
+    },
+    {
+      "topic": "Allergy history",
+      "question": "In Medical Assistant practice, a patient names a drug and describes a prior reaction. Which response best addresses the issue?",
+      "choices": [
+        "Follow the designated cleaning and disinfection procedure.",
+        "Follow immediate sharps disposal policy.",
+        "Check the laboratory's handling and routing instructions.",
+        "Record the drug and reported reaction according to workflow."
+      ],
+      "answer": "Record the drug and reported reaction according to workflow.",
+      "explanation": "Reaction detail supports clinical assessment and safe care. Record the drug and reported reaction according to workflow."
+    },
+    {
+      "topic": "Appointment scheduling",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: route the caller under the designated triage process?",
+      "choices": [
+        "An acquisition shows interference and a partially detached electrode.",
+        "A patient struggles to understand instructions in the language being used.",
+        "A caller requests results and the caller's identity is unclear.",
+        "A caller describes a symptom requiring escalation under the clinic script."
+      ],
+      "answer": "A caller describes a symptom requiring escalation under the clinic script.",
+      "explanation": "Scheduling staff should convey urgent concerns through clinical channels. Route the caller under the designated triage process."
+    },
+    {
+      "topic": "Medication list",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: record and relay the reported discrepancy for reconciliation?",
+      "choices": [
+        "An unexpected value was obtained while the patient talked and moved.",
+        "Two similar patient records are open before a clinic procedure.",
+        "A referral lists a procedure that differs from today's posted plan.",
+        "A patient reports stopping a medicine that remains active in the chart."
+      ],
+      "answer": "A patient reports stopping a medicine that remains active in the chart.",
+      "explanation": "A reconciled list reflects verified current use. Record and relay the reported discrepancy for reconciliation."
+    },
+    {
+      "topic": "Teach-back",
+      "question": "In Medical Assistant practice, a patient repeats the clinician's words but cannot describe how to follow the instructions. The planned response is to use the approved workflow to clarify and check understanding again. What supports that decision?",
+      "choices": [
+        "Stock rotation reduces avoidable use of expired material.",
+        "Explaining steps in one's own words can expose misunderstanding.",
+        "A closed loop helps catch incomplete transitions.",
+        "Accurate documentation preserves accountability and continuity."
+      ],
+      "answer": "Explaining steps in one's own words can expose misunderstanding.",
+      "explanation": "Explaining steps in one's own words can expose misunderstanding. Use the approved workflow to clarify and check understanding again."
+    },
+    {
+      "topic": "Patient matching",
+      "question": "In Medical Assistant practice, two similar patient records are open before a clinic procedure. Which response best addresses the issue?",
+      "choices": [
+        "Verify approved identifiers against the intended record.",
+        "Record and relay the reported discrepancy for reconciliation.",
+        "Apply the measurement protocol for verification and reporting.",
+        "Clarify what has been ordered before preparing the procedure."
+      ],
+      "answer": "Verify approved identifiers against the intended record.",
+      "explanation": "Reliable identification reduces wrong-patient errors. Verify approved identifiers against the intended record."
+    },
+    {
+      "topic": "Inventory rotation",
+      "question": "A learner reviewing Medical Assistant practice concludes, “Newest deliveries should always be used first.” Which principle corrects that conclusion?",
+      "choices": [
+        "Verbatim recall proves the plan can be followed.",
+        "Entering an order confirms the referral was completed.",
+        "A silent overwrite is equivalent to a traceable correction.",
+        "Stock rotation reduces avoidable use of expired material."
+      ],
+      "answer": "Stock rotation reduces avoidable use of expired material.",
+      "explanation": "Stock rotation reduces avoidable use of expired material. Check expiration dates and rotate eligible stock under policy."
+    },
+    {
+      "topic": "Visit preparation",
+      "question": "In Medical Assistant practice, a referral lists a procedure that differs from today's posted plan. Which response best addresses the issue?",
+      "choices": [
+        "Verify approved identifiers against the intended record.",
+        "Apply the measurement protocol for verification and reporting.",
+        "Clarify what has been ordered before preparing the procedure.",
+        "Select a properly sized cuff before measuring."
+      ],
+      "answer": "Clarify what has been ordered before preparing the procedure.",
+      "explanation": "Order and schedule discrepancies can cause unintended care. Clarify what has been ordered before preparing the procedure."
+    },
+    {
+      "topic": "Correcting a chart entry",
+      "question": "A learner reviewing Medical Assistant practice concludes, “A silent overwrite is equivalent to a traceable correction.” Which principle corrects that conclusion?",
+      "choices": [
+        "Access to a chart authorizes independent diagnosis.",
+        "Entering an order confirms the referral was completed.",
+        "Accurate documentation preserves accountability and continuity.",
+        "Verbatim recall proves the plan can be followed."
+      ],
+      "answer": "Accurate documentation preserves accountability and continuity.",
+      "explanation": "Accurate documentation preserves accountability and continuity. Correct it through the traceable amendment process."
+    },
+    {
+      "topic": "ECG preparation",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: check contact and obtain a usable acquisition as appropriate?",
+      "choices": [
+        "A patient reports discomfort in a planned examination position.",
+        "A caller describes a symptom requiring escalation under the clinic script.",
+        "An acquisition shows interference and a partially detached electrode.",
+        "A patient struggles to understand instructions in the language being used."
+      ],
+      "answer": "An acquisition shows interference and a partially detached electrode.",
+      "explanation": "Poor contact can distort a recording. Check contact and obtain a usable acquisition as appropriate."
+    },
+    {
+      "topic": "Scope of role",
+      "question": "A learner reviewing Medical Assistant practice concludes, “Access to a chart authorizes independent diagnosis.” Which principle corrects that conclusion?",
+      "choices": [
+        "An assistant's role and scope limit independent clinical interpretation.",
+        "Newest deliveries should always be used first.",
+        "A silent overwrite is equivalent to a traceable correction.",
+        "Verbatim recall proves the plan can be followed."
+      ],
+      "answer": "An assistant's role and scope limit independent clinical interpretation.",
+      "explanation": "An assistant's role and scope limit independent clinical interpretation. Refer the clinical interpretation to the authorized clinician."
+    },
+    {
+      "topic": "Confidential communication",
+      "question": "A learner reviewing Medical Assistant practice concludes, “Knowing the patient's first name authorizes release of results.” Which principle corrects that conclusion?",
+      "choices": [
+        "Clinical information must go only to authorized recipients.",
+        "An accompanying child should be the default interpreter.",
+        "The same position should be used regardless of tolerance.",
+        "A detached electrode affects only the appearance of the lead label."
+      ],
+      "answer": "Clinical information must go only to authorized recipients.",
+      "explanation": "Clinical information must go only to authorized recipients. Follow identity verification and release procedures."
+    },
+    {
+      "topic": "Appointment scheduling",
+      "question": "In Medical Assistant practice, a caller describes a symptom requiring escalation under the clinic script. The planned response is to route the caller under the designated triage process. What supports that decision?",
+      "choices": [
+        "Scheduling staff should convey urgent concerns through clinical channels.",
+        "Comprehension supports safe communication and participation.",
+        "Poor contact can distort a recording.",
+        "Clinical information must go only to authorized recipients."
+      ],
+      "answer": "Scheduling staff should convey urgent concerns through clinical channels.",
+      "explanation": "Scheduling staff should convey urgent concerns through clinical channels. Route the caller under the designated triage process."
+    },
+    {
+      "topic": "Medication list",
+      "question": "In Medical Assistant practice, a patient reports stopping a medicine that remains active in the chart. Which response best addresses the issue?",
+      "choices": [
+        "Apply the measurement protocol for verification and reporting.",
+        "Record and relay the reported discrepancy for reconciliation.",
+        "Clarify what has been ordered before preparing the procedure.",
+        "Verify approved identifiers against the intended record."
+      ],
+      "answer": "Record and relay the reported discrepancy for reconciliation.",
+      "explanation": "A reconciled list reflects verified current use. Record and relay the reported discrepancy for reconciliation."
+    },
+    {
+      "topic": "Specimen destination",
+      "question": "In Medical Assistant practice, a sample has a time-sensitive transport requirement. Which response best addresses the issue?",
+      "choices": [
+        "Resolve the identification mismatch before sending the sample.",
+        "Check the laboratory's handling and routing instructions.",
+        "Follow immediate sharps disposal policy.",
+        "Follow the designated cleaning and disinfection procedure."
+      ],
+      "answer": "Check the laboratory's handling and routing instructions.",
+      "explanation": "Delays can affect sample suitability and results. Check the laboratory's handling and routing instructions."
+    },
+    {
+      "topic": "Repeat vital signs",
+      "question": "In Medical Assistant practice, an unexpected value was obtained while the patient talked and moved. Which topic is most directly tested by this case?",
+      "choices": [
+        "Visit preparation",
+        "Manual blood pressure",
+        "Medication list",
+        "Repeat vital signs"
+      ],
+      "answer": "Repeat vital signs",
+      "explanation": "Measurement conditions can affect a reading. Apply the measurement protocol for verification and reporting."
+    },
+    {
+      "topic": "Interpreter use",
+      "question": "In Medical Assistant practice, a patient struggles to understand instructions in the language being used. Which response best addresses the issue?",
+      "choices": [
+        "Communicate the concern and help with safe positioning.",
+        "Arrange the appropriate language assistance.",
+        "Check contact and obtain a usable acquisition as appropriate.",
+        "Route the caller under the designated triage process."
+      ],
+      "answer": "Arrange the appropriate language assistance.",
+      "explanation": "Comprehension supports safe communication and participation. Arrange the appropriate language assistance."
+    },
+    {
+      "topic": "ECG preparation",
+      "question": "In Medical Assistant practice, an acquisition shows interference and a partially detached electrode. Which response best addresses the issue?",
+      "choices": [
+        "Route the caller under the designated triage process.",
+        "Communicate the concern and help with safe positioning.",
+        "Arrange the appropriate language assistance.",
+        "Check contact and obtain a usable acquisition as appropriate."
+      ],
+      "answer": "Check contact and obtain a usable acquisition as appropriate.",
+      "explanation": "Poor contact can distort a recording. Check contact and obtain a usable acquisition as appropriate."
+    },
+    {
+      "topic": "Correcting a chart entry",
+      "question": "In Medical Assistant practice, a visit detail was recorded in the wrong encounter. Which response best addresses the issue?",
+      "choices": [
+        "Follow the referral tracking process and clarify ownership.",
+        "Correct it through the traceable amendment process.",
+        "Refer the clinical interpretation to the authorized clinician.",
+        "Use the approved workflow to clarify and check understanding again."
+      ],
+      "answer": "Correct it through the traceable amendment process.",
+      "explanation": "Accurate documentation preserves accountability and continuity. Correct it through the traceable amendment process."
+    },
+    {
+      "topic": "Teach-back",
+      "question": "A learner reviewing Medical Assistant practice concludes, “Verbatim recall proves the plan can be followed.” Which principle corrects that conclusion?",
+      "choices": [
+        "A silent overwrite is equivalent to a traceable correction.",
+        "Newest deliveries should always be used first.",
+        "Entering an order confirms the referral was completed.",
+        "Explaining steps in one's own words can expose misunderstanding."
+      ],
+      "answer": "Explaining steps in one's own words can expose misunderstanding.",
+      "explanation": "Explaining steps in one's own words can expose misunderstanding. Use the approved workflow to clarify and check understanding again."
+    },
+    {
+      "topic": "Correcting a chart entry",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: correct it through the traceable amendment process?",
+      "choices": [
+        "A patient asks the assistant to interpret a new diagnosis.",
+        "A visit detail was recorded in the wrong encounter.",
+        "A patient repeats the clinician's words but cannot describe how to follow the instructions.",
+        "A referral was placed but the receiving office never acknowledged it."
+      ],
+      "answer": "A visit detail was recorded in the wrong encounter.",
+      "explanation": "Accurate documentation preserves accountability and continuity. Correct it through the traceable amendment process."
+    },
+    {
+      "topic": "Exam positioning",
+      "question": "In Medical Assistant practice, a patient reports discomfort in a planned examination position. The planned response is to communicate the concern and help with safe positioning. What supports that decision?",
+      "choices": [
+        "Scheduling staff should convey urgent concerns through clinical channels.",
+        "Position changes may be needed for comfort and access.",
+        "Comprehension supports safe communication and participation.",
+        "Clinical information must go only to authorized recipients."
+      ],
+      "answer": "Position changes may be needed for comfort and access.",
+      "explanation": "Position changes may be needed for comfort and access. Communicate the concern and help with safe positioning."
+    },
+    {
+      "topic": "Allergy history",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: record the drug and reported reaction according to workflow?",
+      "choices": [
+        "A used needle remains on the counter after a procedure.",
+        "A visible spill remains between visits.",
+        "A sample has a time-sensitive transport requirement.",
+        "A patient names a drug and describes a prior reaction."
+      ],
+      "answer": "A patient names a drug and describes a prior reaction.",
+      "explanation": "Reaction detail supports clinical assessment and safe care. Record the drug and reported reaction according to workflow."
+    },
+    {
+      "topic": "Repeat vital signs",
+      "question": "In Medical Assistant practice, an unexpected value was obtained while the patient talked and moved. Which response best addresses the issue?",
+      "choices": [
+        "Record and relay the reported discrepancy for reconciliation.",
+        "Clarify what has been ordered before preparing the procedure.",
+        "Apply the measurement protocol for verification and reporting.",
+        "Select a properly sized cuff before measuring."
+      ],
+      "answer": "Apply the measurement protocol for verification and reporting.",
+      "explanation": "Measurement conditions can affect a reading. Apply the measurement protocol for verification and reporting."
+    },
+    {
+      "topic": "Inventory rotation",
+      "question": "In Medical Assistant practice, new and old stock with different expirations share a shelf. Which topic is most directly tested by this case?",
+      "choices": [
+        "Referral tracking",
+        "Correcting a chart entry",
+        "Teach-back",
+        "Inventory rotation"
+      ],
+      "answer": "Inventory rotation",
+      "explanation": "Stock rotation reduces avoidable use of expired material. Check expiration dates and rotate eligible stock under policy."
+    },
+    {
+      "topic": "Confidential communication",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: follow identity verification and release procedures?",
+      "choices": [
+        "A caller requests results and the caller's identity is unclear.",
+        "A patient struggles to understand instructions in the language being used.",
+        "A patient reports discomfort in a planned examination position.",
+        "An acquisition shows interference and a partially detached electrode."
+      ],
+      "answer": "A caller requests results and the caller's identity is unclear.",
+      "explanation": "Clinical information must go only to authorized recipients. Follow identity verification and release procedures."
+    },
+    {
+      "topic": "Visit preparation",
+      "question": "In Medical Assistant practice, a referral lists a procedure that differs from today's posted plan. The planned response is to clarify what has been ordered before preparing the procedure. What supports that decision?",
+      "choices": [
+        "Reliable identification reduces wrong-patient errors.",
+        "Cuff fit can affect measurement accuracy.",
+        "Order and schedule discrepancies can cause unintended care.",
+        "Measurement conditions can affect a reading."
+      ],
+      "answer": "Order and schedule discrepancies can cause unintended care.",
+      "explanation": "Order and schedule discrepancies can cause unintended care. Clarify what has been ordered before preparing the procedure."
+    },
+    {
+      "topic": "Teach-back",
+      "question": "In Medical Assistant practice, a patient repeats the clinician's words but cannot describe how to follow the instructions. Which response best addresses the issue?",
+      "choices": [
+        "Follow the referral tracking process and clarify ownership.",
+        "Check expiration dates and rotate eligible stock under policy.",
+        "Correct it through the traceable amendment process.",
+        "Use the approved workflow to clarify and check understanding again."
+      ],
+      "answer": "Use the approved workflow to clarify and check understanding again.",
+      "explanation": "Explaining steps in one's own words can expose misunderstanding. Use the approved workflow to clarify and check understanding again."
+    },
+    {
+      "topic": "ECG preparation",
+      "question": "In Medical Assistant practice, an acquisition shows interference and a partially detached electrode. Which topic is most directly tested by this case?",
+      "choices": [
+        "Exam positioning",
+        "Interpreter use",
+        "Appointment scheduling",
+        "ECG preparation"
+      ],
+      "answer": "ECG preparation",
+      "explanation": "Poor contact can distort a recording. Check contact and obtain a usable acquisition as appropriate."
+    },
+    {
+      "topic": "Specimen collection",
+      "question": "In Medical Assistant practice, the patient name on a collection label differs from the order. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen destination",
+        "Room turnover",
+        "Sharps safety",
+        "Specimen collection"
+      ],
+      "answer": "Specimen collection",
+      "explanation": "Correct attribution is essential for meaningful results. Resolve the identification mismatch before sending the sample."
+    },
+    {
+      "topic": "Room turnover",
+      "question": "In Medical Assistant practice, a visible spill remains between visits. Which response best addresses the issue?",
+      "choices": [
+        "Record the drug and reported reaction according to workflow.",
+        "Follow immediate sharps disposal policy.",
+        "Follow the designated cleaning and disinfection procedure.",
+        "Check the laboratory's handling and routing instructions."
+      ],
+      "answer": "Follow the designated cleaning and disinfection procedure.",
+      "explanation": "Organic material can affect environmental cleaning and disinfection. Follow the designated cleaning and disinfection procedure."
+    },
+    {
+      "topic": "Manual blood pressure",
+      "question": "In Medical Assistant practice, an arm circumference is outside the current cuff's labeled range. Which topic is most directly tested by this case?",
+      "choices": [
+        "Manual blood pressure",
+        "Medication list",
+        "Patient matching",
+        "Repeat vital signs"
+      ],
+      "answer": "Manual blood pressure",
+      "explanation": "Cuff fit can affect measurement accuracy. Select a properly sized cuff before measuring."
+    },
+    {
+      "topic": "Confidential communication",
+      "question": "In Medical Assistant practice, a caller requests results and the caller's identity is unclear. Which response best addresses the issue?",
+      "choices": [
+        "Check contact and obtain a usable acquisition as appropriate.",
+        "Arrange the appropriate language assistance.",
+        "Communicate the concern and help with safe positioning.",
+        "Follow identity verification and release procedures."
+      ],
+      "answer": "Follow identity verification and release procedures.",
+      "explanation": "Clinical information must go only to authorized recipients. Follow identity verification and release procedures."
+    },
+    {
+      "topic": "Specimen collection",
+      "question": "In Medical Assistant practice, the patient name on a collection label differs from the order. The planned response is to resolve the identification mismatch before sending the sample. What supports that decision?",
+      "choices": [
+        "Organic material can affect environmental cleaning and disinfection.",
+        "Delays can affect sample suitability and results.",
+        "Correct attribution is essential for meaningful results.",
+        "Prompt disposal reduces accidental exposure."
+      ],
+      "answer": "Correct attribution is essential for meaningful results.",
+      "explanation": "Correct attribution is essential for meaningful results. Resolve the identification mismatch before sending the sample."
+    },
+    {
+      "topic": "Specimen collection",
+      "question": "In Medical Assistant practice, the patient name on a collection label differs from the order. Which response best addresses the issue?",
+      "choices": [
+        "Resolve the identification mismatch before sending the sample.",
+        "Follow immediate sharps disposal policy.",
+        "Check the laboratory's handling and routing instructions.",
+        "Follow the designated cleaning and disinfection procedure."
+      ],
+      "answer": "Resolve the identification mismatch before sending the sample.",
+      "explanation": "Correct attribution is essential for meaningful results. Resolve the identification mismatch before sending the sample."
+    },
+    {
+      "topic": "Patient matching",
+      "question": "In Medical Assistant practice, two similar patient records are open before a clinic procedure. Which topic is most directly tested by this case?",
+      "choices": [
+        "Visit preparation",
+        "Medication list",
+        "Patient matching",
+        "Repeat vital signs"
+      ],
+      "answer": "Patient matching",
+      "explanation": "Reliable identification reduces wrong-patient errors. Verify approved identifiers against the intended record."
+    },
+    {
+      "topic": "Visit preparation",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: clarify what has been ordered before preparing the procedure?",
+      "choices": [
+        "An arm circumference is outside the current cuff's labeled range.",
+        "An unexpected value was obtained while the patient talked and moved.",
+        "A referral lists a procedure that differs from today's posted plan.",
+        "Two similar patient records are open before a clinic procedure."
+      ],
+      "answer": "A referral lists a procedure that differs from today's posted plan.",
+      "explanation": "Order and schedule discrepancies can cause unintended care. Clarify what has been ordered before preparing the procedure."
+    },
+    {
+      "topic": "Correcting a chart entry",
+      "question": "In Medical Assistant practice, a visit detail was recorded in the wrong encounter. The planned response is to correct it through the traceable amendment process. What supports that decision?",
+      "choices": [
+        "Explaining steps in one's own words can expose misunderstanding.",
+        "An assistant's role and scope limit independent clinical interpretation.",
+        "Accurate documentation preserves accountability and continuity.",
+        "A closed loop helps catch incomplete transitions."
+      ],
+      "answer": "Accurate documentation preserves accountability and continuity.",
+      "explanation": "Accurate documentation preserves accountability and continuity. Correct it through the traceable amendment process."
+    },
+    {
+      "topic": "Appointment scheduling",
+      "question": "A learner reviewing Medical Assistant practice concludes, “An available appointment substitutes for the escalation procedure.” Which principle corrects that conclusion?",
+      "choices": [
+        "A detached electrode affects only the appearance of the lead label.",
+        "Knowing the patient's first name authorizes release of results.",
+        "Scheduling staff should convey urgent concerns through clinical channels.",
+        "An accompanying child should be the default interpreter."
+      ],
+      "answer": "Scheduling staff should convey urgent concerns through clinical channels.",
+      "explanation": "Scheduling staff should convey urgent concerns through clinical channels. Route the caller under the designated triage process."
+    },
+    {
+      "topic": "Inventory rotation",
+      "question": "In Medical Assistant practice, new and old stock with different expirations share a shelf. Which response best addresses the issue?",
+      "choices": [
+        "Use the approved workflow to clarify and check understanding again.",
+        "Correct it through the traceable amendment process.",
+        "Follow the referral tracking process and clarify ownership.",
+        "Check expiration dates and rotate eligible stock under policy."
+      ],
+      "answer": "Check expiration dates and rotate eligible stock under policy.",
+      "explanation": "Stock rotation reduces avoidable use of expired material. Check expiration dates and rotate eligible stock under policy."
+    },
+    {
+      "topic": "Medication list",
+      "question": "In Medical Assistant practice, a patient reports stopping a medicine that remains active in the chart. Which topic is most directly tested by this case?",
+      "choices": [
+        "Repeat vital signs",
+        "Medication list",
+        "Patient matching",
+        "Visit preparation"
+      ],
+      "answer": "Medication list",
+      "explanation": "A reconciled list reflects verified current use. Record and relay the reported discrepancy for reconciliation."
+    },
+    {
+      "topic": "Exam positioning",
+      "question": "Which observation most directly supports this follow-up in Medical Assistant practice: communicate the concern and help with safe positioning?",
+      "choices": [
+        "A patient reports discomfort in a planned examination position.",
+        "A caller requests results and the caller's identity is unclear.",
+        "A caller describes a symptom requiring escalation under the clinic script.",
+        "A patient struggles to understand instructions in the language being used."
+      ],
+      "answer": "A patient reports discomfort in a planned examination position.",
+      "explanation": "Position changes may be needed for comfort and access. Communicate the concern and help with safe positioning."
+    }
+  ]
+}

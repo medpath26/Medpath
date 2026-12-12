@@ -1,0 +1,1219 @@
+{
+  "pathway": "Dental Hygienist",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 8,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://jcnde.ada.org/nbdhe",
+    "https://www.cdc.gov/dental-infection-control/hcp/summary/standard-precautions.html",
+    "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html"
+  ],
+  "questions": [
+    {
+      "topic": "Patient history",
+      "question": "A patient reports a new medication before a hygiene appointment. What is the appropriate general response?",
+      "choices": [
+        "Update the history and follow the office’s review process",
+        "Ignore it because it was not listed previously",
+        "Tell the patient to stop it without consultation",
+        "Erase the previous history"
+      ],
+      "answer": "Update the history and follow the office’s review process",
+      "explanation": "An updated medication history can affect care planning and should be reviewed according to practice policy."
+    },
+    {
+      "topic": "Infection prevention",
+      "question": "A reusable instrument has not completed the required reprocessing cycle. What should the hygienist do?",
+      "choices": [
+        "Do not use it; follow the office’s instrument processing procedure",
+        "Use it if it appears clean",
+        "Wipe it with a dry towel and proceed",
+        "Ask the patient whether to use it"
+      ],
+      "answer": "Do not use it; follow the office’s instrument processing procedure",
+      "explanation": "Visible cleanliness alone does not establish that a reusable instrument has completed required processing."
+    },
+    {
+      "topic": "Patient education",
+      "question": "A patient has trouble using the recommended oral-care tool. What is the most helpful next step?",
+      "choices": [
+        "Ask the patient to demonstrate and discuss an approach they can use",
+        "Repeat the same instruction louder",
+        "Assume the patient is unwilling to participate",
+        "End the discussion without exploring barriers"
+      ],
+      "answer": "Ask the patient to demonstrate and discuss an approach they can use",
+      "explanation": "Observing the technique and discussing barriers supports an individualized education plan."
+    },
+    {
+      "topic": "Patient communication",
+      "question": "A patient says a proposed preventive procedure makes them anxious. What should the hygienist do?",
+      "choices": [
+        "Proceed without addressing the concern",
+        "Listen, explain within their scope, and discuss the concern before proceeding",
+        "Promise the patient will feel nothing",
+        "Ask another patient to persuade them"
+      ],
+      "answer": "Listen, explain within their scope, and discuss the concern before proceeding",
+      "explanation": "Listening and clear communication support an informed, patient-centered discussion."
+    },
+    {
+      "topic": "Instrument safety",
+      "question": "An instrument package is wet after processing. What is the appropriate general response?",
+      "choices": [
+        "Use it because the instruments are inside the package",
+        "Dry the wrapper with a towel and use it",
+        "Keep it out of use and follow the practice’s reprocessing procedure",
+        "Store it with sterile supplies without reporting it"
+      ],
+      "answer": "Keep it out of use and follow the practice’s reprocessing procedure",
+      "explanation": "A wet package may compromise the barrier and should be handled under the facility’s approved process."
+    },
+    {
+      "topic": "Documentation",
+      "question": "A patient describes a change in oral symptoms since the last appointment. What should the hygienist do?",
+      "choices": [
+        "Change the report to match the prior chart",
+        "Document the reported change accurately and communicate it under practice policy",
+        "Ignore the change if the schedule is busy",
+        "Diagnose without the assessment or authority required"
+      ],
+      "answer": "Document the reported change accurately and communicate it under practice policy",
+      "explanation": "Accurate documentation and communication help the dental team evaluate changes appropriately."
+    },
+    {
+      "topic": "Charting",
+      "question": "Why should oral findings be charted clearly?",
+      "choices": [
+        "Charting replaces all patient communication",
+        "A chart makes infection control unnecessary",
+        "Findings should be recorded from memory weeks later",
+        "The dental team needs an accurate record for ongoing care"
+      ],
+      "answer": "The dental team needs an accurate record for ongoing care",
+      "explanation": "Accurate, timely charting supports continuity and communication according to practice policy."
+    },
+    {
+      "topic": "Radiation protection",
+      "question": "Before an imaging procedure, what should a learner do?",
+      "choices": [
+        "Take extra images routinely without a reason",
+        "Verify the order and follow current practice and supervising clinician instructions",
+        "Use equipment without training",
+        "Ignore the patient’s identification"
+      ],
+      "answer": "Verify the order and follow current practice and supervising clinician instructions",
+      "explanation": "Imaging requires appropriate authorization, training, and compliance with current safety procedures."
+    },
+    {
+      "topic": "Sterile package integrity",
+      "question": "In Dental Hygienist practice, an instrument pack has a compromised seal before setup. The planned response is to remove it from use and follow reprocessing procedures. What supports that decision?",
+      "choices": [
+        "Location, appearance, and history support follow-up without assuming a diagnosis.",
+        "New health information can affect care planning and precautions.",
+        "A compromised barrier can no longer be relied on to maintain sterility.",
+        "Water quality monitoring helps identify inadequate control of the delivery system."
+      ],
+      "answer": "A compromised barrier can no longer be relied on to maintain sterility.",
+      "explanation": "A compromised barrier can no longer be relied on to maintain sterility. Remove it from use and follow reprocessing procedures."
+    },
+    {
+      "topic": "Plaque disclosure",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “A disclosing result directly measures attachment loss.” Which principle corrects that conclusion?",
+      "choices": [
+        "Probing depth alone always describes attachment level.",
+        "Visible patterns help connect teaching to missed surfaces.",
+        "Saying yes confirms safe and effective technique.",
+        "Horizontal overlap is always corrected by changing exposure time."
+      ],
+      "answer": "Visible patterns help connect teaching to missed surfaces.",
+      "explanation": "Visible patterns help connect teaching to missed surfaces. Use the pattern to guide individualized instruction."
+    },
+    {
+      "topic": "Interdental aid selection",
+      "question": "In Dental Hygienist practice, a patient has different spacing across areas of the mouth. Which response best addresses the issue?",
+      "choices": [
+        "Explore the patient's priorities with an open-ended question.",
+        "Select and demonstrate aids appropriate to the individual sites.",
+        "Return it to the applicable cleaning process before packaging.",
+        "Correct the entry through the approved chart amendment process."
+      ],
+      "answer": "Select and demonstrate aids appropriate to the individual sites.",
+      "explanation": "Access and tissue anatomy influence useful interdental cleaning methods. Select and demonstrate aids appropriate to the individual sites."
+    },
+    {
+      "topic": "Saliva and caries risk",
+      "question": "In Dental Hygienist practice, a patient reports persistent dry mouth after a medication change. The planned response is to record the history and consider its effect in the caries risk assessment. What supports that decision?",
+      "choices": [
+        "Saliva supports oral clearance and buffering.",
+        "Retention is evaluated by examining the protected surface over time.",
+        "Setup can reduce sustained awkward postures.",
+        "Blade design and working-end orientation affect adaptation."
+      ],
+      "answer": "Saliva supports oral clearance and buffering.",
+      "explanation": "Saliva supports oral clearance and buffering. Record the history and consider its effect in the caries risk assessment."
+    },
+    {
+      "topic": "Radiographic overlap",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “Horizontal overlap is always corrected by changing exposure time.” Which principle corrects that conclusion?",
+      "choices": [
+        "Probing depth alone always describes attachment level.",
+        "Saying yes confirms safe and effective technique.",
+        "A disclosing result directly measures attachment loss.",
+        "Horizontal beam angulation affects contact overlap."
+      ],
+      "answer": "Horizontal beam angulation affects contact overlap.",
+      "explanation": "Horizontal beam angulation affects contact overlap. Review horizontal alignment and the reason for the image."
+    },
+    {
+      "topic": "Saliva and caries risk",
+      "question": "In Dental Hygienist practice, a patient reports persistent dry mouth after a medication change. Which topic is most directly tested by this case?",
+      "choices": [
+        "Saliva and caries risk",
+        "Ergonomics",
+        "Sealant assessment",
+        "Instrument selection"
+      ],
+      "answer": "Saliva and caries risk",
+      "explanation": "Saliva supports oral clearance and buffering. Record the history and consider its effect in the caries risk assessment."
+    },
+    {
+      "topic": "Ergonomics",
+      "question": "In Dental Hygienist practice, a hygienist repeatedly rotates and bends while reaching a posterior area. Which response best addresses the issue?",
+      "choices": [
+        "Adjust patient position and operator access before continuing.",
+        "Record the history and consider its effect in the caries risk assessment.",
+        "Document the site and assess the remaining coverage.",
+        "Check availability and relevance before a new exposure."
+      ],
+      "answer": "Adjust patient position and operator access before continuing.",
+      "explanation": "Setup can reduce sustained awkward postures. Adjust patient position and operator access before continuing."
+    },
+    {
+      "topic": "Instrument processing",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: return it to the applicable cleaning process before packaging?",
+      "choices": [
+        "Visible debris remains on an instrument after the cleaning step.",
+        "A patient with limited health literacy is given a technical after-care explanation.",
+        "A patient expresses both interest in and uncertainty about changing home care.",
+        "A surface observation is mistakenly recorded for the adjacent tooth."
+      ],
+      "answer": "Visible debris remains on an instrument after the cleaning step.",
+      "explanation": "Residual material can interfere with effective processing. Return it to the applicable cleaning process before packaging."
+    },
+    {
+      "topic": "Radiographic documentation",
+      "question": "In Dental Hygienist practice, a clinically useful image is available from recent care. Which response best addresses the issue?",
+      "choices": [
+        "Check availability and relevance before a new exposure.",
+        "Select a design appropriate for the surface and access.",
+        "Document the site and assess the remaining coverage.",
+        "Record the history and consider its effect in the caries risk assessment."
+      ],
+      "answer": "Check availability and relevance before a new exposure.",
+      "explanation": "Reviewing existing images helps determine whether another exposure is justified. Check availability and relevance before a new exposure."
+    },
+    {
+      "topic": "Instrument selection",
+      "question": "In Dental Hygienist practice, a proximal root surface needs access with an area-specific curette. The planned response is to select a design appropriate for the surface and access. What supports that decision?",
+      "choices": [
+        "Reviewing existing images helps determine whether another exposure is justified.",
+        "Setup can reduce sustained awkward postures.",
+        "Retention is evaluated by examining the protected surface over time.",
+        "Blade design and working-end orientation affect adaptation."
+      ],
+      "answer": "Blade design and working-end orientation affect adaptation.",
+      "explanation": "Blade design and working-end orientation affect adaptation. Select a design appropriate for the surface and access."
+    },
+    {
+      "topic": "Plaque disclosure",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: use the pattern to guide individualized instruction?",
+      "choices": [
+        "Proximal surfaces overlap on a bitewing needed for assessment.",
+        "Disclosing agent repeatedly reveals deposits near contacts after home care.",
+        "The gingival margin is apical to the cementoenamel junction at a measured site.",
+        "A patient agrees with instructions but cannot demonstrate the technique."
+      ],
+      "answer": "Disclosing agent repeatedly reveals deposits near contacts after home care.",
+      "explanation": "Visible patterns help connect teaching to missed surfaces. Use the pattern to guide individualized instruction."
+    },
+    {
+      "topic": "Periodontal probing",
+      "question": "In Dental Hygienist practice, the gingival margin is apical to the cementoenamel junction at a measured site. The planned response is to document recession as well as probing depth. What supports that decision?",
+      "choices": [
+        "Horizontal beam angulation affects contact overlap.",
+        "Observed technique reveals gaps that verbal agreement may miss.",
+        "Attachment level depends on the position of the gingival margin and the pocket base.",
+        "Bleeding supplies site-level information about gingival condition."
+      ],
+      "answer": "Attachment level depends on the position of the gingival margin and the pocket base.",
+      "explanation": "Attachment level depends on the position of the gingival margin and the pocket base. Document recession as well as probing depth."
+    },
+    {
+      "topic": "Sealant assessment",
+      "question": "In Dental Hygienist practice, a previously placed sealant appears partly missing at a follow-up examination. The planned response is to document the site and assess the remaining coverage. What supports that decision?",
+      "choices": [
+        "Saliva supports oral clearance and buffering.",
+        "Reviewing existing images helps determine whether another exposure is justified.",
+        "Retention is evaluated by examining the protected surface over time.",
+        "Setup can reduce sustained awkward postures."
+      ],
+      "answer": "Retention is evaluated by examining the protected surface over time.",
+      "explanation": "Retention is evaluated by examining the protected surface over time. Document the site and assess the remaining coverage."
+    },
+    {
+      "topic": "Interdental aid selection",
+      "question": "In Dental Hygienist practice, a patient has different spacing across areas of the mouth. The planned response is to select and demonstrate aids appropriate to the individual sites. What supports that decision?",
+      "choices": [
+        "Access and tissue anatomy influence useful interdental cleaning methods.",
+        "Open-ended discussion can clarify motivation and barriers.",
+        "Residual material can interfere with effective processing.",
+        "Traceable charting supports accurate subsequent care."
+      ],
+      "answer": "Access and tissue anatomy influence useful interdental cleaning methods.",
+      "explanation": "Access and tissue anatomy influence useful interdental cleaning methods. Select and demonstrate aids appropriate to the individual sites."
+    },
+    {
+      "topic": "Ergonomics",
+      "question": "In Dental Hygienist practice, a hygienist repeatedly rotates and bends while reaching a posterior area. The planned response is to adjust patient position and operator access before continuing. What supports that decision?",
+      "choices": [
+        "Setup can reduce sustained awkward postures.",
+        "Saliva supports oral clearance and buffering.",
+        "Retention is evaluated by examining the protected surface over time.",
+        "Reviewing existing images helps determine whether another exposure is justified."
+      ],
+      "answer": "Setup can reduce sustained awkward postures.",
+      "explanation": "Setup can reduce sustained awkward postures. Adjust patient position and operator access before continuing."
+    },
+    {
+      "topic": "Instrument selection",
+      "question": "In Dental Hygienist practice, a proximal root surface needs access with an area-specific curette. Which topic is most directly tested by this case?",
+      "choices": [
+        "Radiographic documentation",
+        "Ergonomics",
+        "Instrument selection",
+        "Sealant assessment"
+      ],
+      "answer": "Instrument selection",
+      "explanation": "Blade design and working-end orientation affect adaptation. Select a design appropriate for the surface and access."
+    },
+    {
+      "topic": "Sterile package integrity",
+      "question": "In Dental Hygienist practice, an instrument pack has a compromised seal before setup. Which response best addresses the issue?",
+      "choices": [
+        "Update and review the history before proceeding.",
+        "Follow corrective and retesting procedures before relying on the system.",
+        "Record objective features and follow the referral protocol.",
+        "Remove it from use and follow reprocessing procedures."
+      ],
+      "answer": "Remove it from use and follow reprocessing procedures.",
+      "explanation": "A compromised barrier can no longer be relied on to maintain sterility. Remove it from use and follow reprocessing procedures."
+    },
+    {
+      "topic": "Sealant assessment",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: document the site and assess the remaining coverage?",
+      "choices": [
+        "A hygienist repeatedly rotates and bends while reaching a posterior area.",
+        "A clinically useful image is available from recent care.",
+        "A previously placed sealant appears partly missing at a follow-up examination.",
+        "A patient reports persistent dry mouth after a medication change."
+      ],
+      "answer": "A previously placed sealant appears partly missing at a follow-up examination.",
+      "explanation": "Retention is evaluated by examining the protected surface over time. Document the site and assess the remaining coverage."
+    },
+    {
+      "topic": "Home care instruction",
+      "question": "In Dental Hygienist practice, a patient agrees with instructions but cannot demonstrate the technique. Which topic is most directly tested by this case?",
+      "choices": [
+        "Home care instruction",
+        "Plaque disclosure",
+        "Radiographic overlap",
+        "Periodontal probing"
+      ],
+      "answer": "Home care instruction",
+      "explanation": "Observed technique reveals gaps that verbal agreement may miss. Demonstrate again and use a return demonstration."
+    },
+    {
+      "topic": "Sharps exposure",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: follow the exposure reporting and postexposure procedure promptly?",
+      "choices": [
+        "An instrument causes an accidental puncture during cleanup.",
+        "A required monitoring result is outside the practice standard.",
+        "An instrument pack has a compromised seal before setup.",
+        "A recent health change is mentioned just before care begins."
+      ],
+      "answer": "An instrument causes an accidental puncture during cleanup.",
+      "explanation": "A percutaneous exposure requires timely documented assessment. Follow the exposure reporting and postexposure procedure promptly."
+    },
+    {
+      "topic": "Oral lesion documentation",
+      "question": "In Dental Hygienist practice, an unexpected mucosal finding is observed during examination. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oral lesion documentation",
+        "Dental unit water quality",
+        "Sharps exposure",
+        "Sterile package integrity"
+      ],
+      "answer": "Oral lesion documentation",
+      "explanation": "Location, appearance, and history support follow-up without assuming a diagnosis. Record objective features and follow the referral protocol."
+    },
+    {
+      "topic": "Sensitive medical history",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: update and review the history before proceeding?",
+      "choices": [
+        "An unexpected mucosal finding is observed during examination.",
+        "An instrument pack has a compromised seal before setup.",
+        "A recent health change is mentioned just before care begins.",
+        "An instrument causes an accidental puncture during cleanup."
+      ],
+      "answer": "A recent health change is mentioned just before care begins.",
+      "explanation": "New health information can affect care planning and precautions. Update and review the history before proceeding."
+    },
+    {
+      "topic": "Radiographic documentation",
+      "question": "In Dental Hygienist practice, a clinically useful image is available from recent care. The planned response is to check availability and relevance before a new exposure. What supports that decision?",
+      "choices": [
+        "Blade design and working-end orientation affect adaptation.",
+        "Retention is evaluated by examining the protected surface over time.",
+        "Saliva supports oral clearance and buffering.",
+        "Reviewing existing images helps determine whether another exposure is justified."
+      ],
+      "answer": "Reviewing existing images helps determine whether another exposure is justified.",
+      "explanation": "Reviewing existing images helps determine whether another exposure is justified. Check availability and relevance before a new exposure."
+    },
+    {
+      "topic": "Periodontal probing",
+      "question": "In Dental Hygienist practice, the gingival margin is apical to the cementoenamel junction at a measured site. Which topic is most directly tested by this case?",
+      "choices": [
+        "Home care instruction",
+        "Bleeding on probing",
+        "Radiographic overlap",
+        "Periodontal probing"
+      ],
+      "answer": "Periodontal probing",
+      "explanation": "Attachment level depends on the position of the gingival margin and the pocket base. Document recession as well as probing depth."
+    },
+    {
+      "topic": "Bleeding on probing",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: document the finding and interpret it with the full assessment?",
+      "choices": [
+        "The gingival margin is apical to the cementoenamel junction at a measured site.",
+        "A patient agrees with instructions but cannot demonstrate the technique.",
+        "One site bleeds after a recorded probing measurement.",
+        "Proximal surfaces overlap on a bitewing needed for assessment."
+      ],
+      "answer": "One site bleeds after a recorded probing measurement.",
+      "explanation": "Bleeding supplies site-level information about gingival condition. Document the finding and interpret it with the full assessment."
+    },
+    {
+      "topic": "Periodontal probing",
+      "question": "In Dental Hygienist practice, the gingival margin is apical to the cementoenamel junction at a measured site. Which response best addresses the issue?",
+      "choices": [
+        "Demonstrate again and use a return demonstration.",
+        "Document recession as well as probing depth.",
+        "Document the finding and interpret it with the full assessment.",
+        "Review horizontal alignment and the reason for the image."
+      ],
+      "answer": "Document recession as well as probing depth.",
+      "explanation": "Attachment level depends on the position of the gingival margin and the pocket base. Document recession as well as probing depth."
+    },
+    {
+      "topic": "Bleeding on probing",
+      "question": "In Dental Hygienist practice, one site bleeds after a recorded probing measurement. The planned response is to document the finding and interpret it with the full assessment. What supports that decision?",
+      "choices": [
+        "Observed technique reveals gaps that verbal agreement may miss.",
+        "Bleeding supplies site-level information about gingival condition.",
+        "Attachment level depends on the position of the gingival margin and the pocket base.",
+        "Horizontal beam angulation affects contact overlap."
+      ],
+      "answer": "Bleeding supplies site-level information about gingival condition.",
+      "explanation": "Bleeding supplies site-level information about gingival condition. Document the finding and interpret it with the full assessment."
+    },
+    {
+      "topic": "Periodontal probing",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: document recession as well as probing depth?",
+      "choices": [
+        "A patient agrees with instructions but cannot demonstrate the technique.",
+        "Proximal surfaces overlap on a bitewing needed for assessment.",
+        "The gingival margin is apical to the cementoenamel junction at a measured site.",
+        "One site bleeds after a recorded probing measurement."
+      ],
+      "answer": "The gingival margin is apical to the cementoenamel junction at a measured site.",
+      "explanation": "Attachment level depends on the position of the gingival margin and the pocket base. Document recession as well as probing depth."
+    },
+    {
+      "topic": "Instrument processing",
+      "question": "In Dental Hygienist practice, visible debris remains on an instrument after the cleaning step. Which topic is most directly tested by this case?",
+      "choices": [
+        "Motivational interviewing",
+        "Instrument processing",
+        "Dental charting",
+        "Health information communication"
+      ],
+      "answer": "Instrument processing",
+      "explanation": "Residual material can interfere with effective processing. Return it to the applicable cleaning process before packaging."
+    },
+    {
+      "topic": "Saliva and caries risk",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “A dry-mouth report cannot affect caries risk.” Which principle corrects that conclusion?",
+      "choices": [
+        "Saliva supports oral clearance and buffering.",
+        "Every curette working end adapts identically to each surface.",
+        "A history of placement guarantees intact coverage.",
+        "Extending each appointment compensates for poor posture."
+      ],
+      "answer": "Saliva supports oral clearance and buffering.",
+      "explanation": "Saliva supports oral clearance and buffering. Record the history and consider its effect in the caries risk assessment."
+    },
+    {
+      "topic": "Ergonomics",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: adjust patient position and operator access before continuing?",
+      "choices": [
+        "A patient reports persistent dry mouth after a medication change.",
+        "A previously placed sealant appears partly missing at a follow-up examination.",
+        "A clinically useful image is available from recent care.",
+        "A hygienist repeatedly rotates and bends while reaching a posterior area."
+      ],
+      "answer": "A hygienist repeatedly rotates and bends while reaching a posterior area.",
+      "explanation": "Setup can reduce sustained awkward postures. Adjust patient position and operator access before continuing."
+    },
+    {
+      "topic": "Bleeding on probing",
+      "question": "In Dental Hygienist practice, one site bleeds after a recorded probing measurement. Which topic is most directly tested by this case?",
+      "choices": [
+        "Periodontal probing",
+        "Bleeding on probing",
+        "Radiographic overlap",
+        "Home care instruction"
+      ],
+      "answer": "Bleeding on probing",
+      "explanation": "Bleeding supplies site-level information about gingival condition. Document the finding and interpret it with the full assessment."
+    },
+    {
+      "topic": "Home care instruction",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “Saying yes confirms safe and effective technique.” Which principle corrects that conclusion?",
+      "choices": [
+        "Probing depth alone always describes attachment level.",
+        "Observed technique reveals gaps that verbal agreement may miss.",
+        "Horizontal overlap is always corrected by changing exposure time.",
+        "A disclosing result directly measures attachment loss."
+      ],
+      "answer": "Observed technique reveals gaps that verbal agreement may miss.",
+      "explanation": "Observed technique reveals gaps that verbal agreement may miss. Demonstrate again and use a return demonstration."
+    },
+    {
+      "topic": "Radiographic overlap",
+      "question": "In Dental Hygienist practice, proximal surfaces overlap on a bitewing needed for assessment. The planned response is to review horizontal alignment and the reason for the image. What supports that decision?",
+      "choices": [
+        "Attachment level depends on the position of the gingival margin and the pocket base.",
+        "Visible patterns help connect teaching to missed surfaces.",
+        "Horizontal beam angulation affects contact overlap.",
+        "Observed technique reveals gaps that verbal agreement may miss."
+      ],
+      "answer": "Horizontal beam angulation affects contact overlap.",
+      "explanation": "Horizontal beam angulation affects contact overlap. Review horizontal alignment and the reason for the image."
+    },
+    {
+      "topic": "Motivational interviewing",
+      "question": "In Dental Hygienist practice, a patient expresses both interest in and uncertainty about changing home care. Which response best addresses the issue?",
+      "choices": [
+        "Correct the entry through the approved chart amendment process.",
+        "Return it to the applicable cleaning process before packaging.",
+        "Select and demonstrate aids appropriate to the individual sites.",
+        "Explore the patient's priorities with an open-ended question."
+      ],
+      "answer": "Explore the patient's priorities with an open-ended question.",
+      "explanation": "Open-ended discussion can clarify motivation and barriers. Explore the patient's priorities with an open-ended question."
+    },
+    {
+      "topic": "Sharps exposure",
+      "question": "In Dental Hygienist practice, an instrument causes an accidental puncture during cleanup. The planned response is to follow the exposure reporting and postexposure procedure promptly. What supports that decision?",
+      "choices": [
+        "A compromised barrier can no longer be relied on to maintain sterility.",
+        "A percutaneous exposure requires timely documented assessment.",
+        "Water quality monitoring helps identify inadequate control of the delivery system.",
+        "New health information can affect care planning and precautions."
+      ],
+      "answer": "A percutaneous exposure requires timely documented assessment.",
+      "explanation": "A percutaneous exposure requires timely documented assessment. Follow the exposure reporting and postexposure procedure promptly."
+    },
+    {
+      "topic": "Motivational interviewing",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: explore the patient's priorities with an open-ended question?",
+      "choices": [
+        "Visible debris remains on an instrument after the cleaning step.",
+        "A patient has different spacing across areas of the mouth.",
+        "A surface observation is mistakenly recorded for the adjacent tooth.",
+        "A patient expresses both interest in and uncertainty about changing home care."
+      ],
+      "answer": "A patient expresses both interest in and uncertainty about changing home care.",
+      "explanation": "Open-ended discussion can clarify motivation and barriers. Explore the patient's priorities with an open-ended question."
+    },
+    {
+      "topic": "Dental unit water quality",
+      "question": "In Dental Hygienist practice, a required monitoring result is outside the practice standard. Which response best addresses the issue?",
+      "choices": [
+        "Follow corrective and retesting procedures before relying on the system.",
+        "Follow the exposure reporting and postexposure procedure promptly.",
+        "Update and review the history before proceeding.",
+        "Remove it from use and follow reprocessing procedures."
+      ],
+      "answer": "Follow corrective and retesting procedures before relying on the system.",
+      "explanation": "Water quality monitoring helps identify inadequate control of the delivery system. Follow corrective and retesting procedures before relying on the system."
+    },
+    {
+      "topic": "Sealant assessment",
+      "question": "In Dental Hygienist practice, a previously placed sealant appears partly missing at a follow-up examination. Which response best addresses the issue?",
+      "choices": [
+        "Document the site and assess the remaining coverage.",
+        "Adjust patient position and operator access before continuing.",
+        "Check availability and relevance before a new exposure.",
+        "Record the history and consider its effect in the caries risk assessment."
+      ],
+      "answer": "Document the site and assess the remaining coverage.",
+      "explanation": "Retention is evaluated by examining the protected surface over time. Document the site and assess the remaining coverage."
+    },
+    {
+      "topic": "Sealant assessment",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “A history of placement guarantees intact coverage.” Which principle corrects that conclusion?",
+      "choices": [
+        "Retention is evaluated by examining the protected surface over time.",
+        "Extending each appointment compensates for poor posture.",
+        "Starting a new visit automatically requires repeating all images.",
+        "A dry-mouth report cannot affect caries risk."
+      ],
+      "answer": "Retention is evaluated by examining the protected surface over time.",
+      "explanation": "Retention is evaluated by examining the protected surface over time. Document the site and assess the remaining coverage."
+    },
+    {
+      "topic": "Sealant assessment",
+      "question": "In Dental Hygienist practice, a previously placed sealant appears partly missing at a follow-up examination. Which topic is most directly tested by this case?",
+      "choices": [
+        "Saliva and caries risk",
+        "Sealant assessment",
+        "Radiographic documentation",
+        "Ergonomics"
+      ],
+      "answer": "Sealant assessment",
+      "explanation": "Retention is evaluated by examining the protected surface over time. Document the site and assess the remaining coverage."
+    },
+    {
+      "topic": "Bleeding on probing",
+      "question": "In Dental Hygienist practice, one site bleeds after a recorded probing measurement. Which response best addresses the issue?",
+      "choices": [
+        "Document the finding and interpret it with the full assessment.",
+        "Demonstrate again and use a return demonstration.",
+        "Document recession as well as probing depth.",
+        "Review horizontal alignment and the reason for the image."
+      ],
+      "answer": "Document the finding and interpret it with the full assessment.",
+      "explanation": "Bleeding supplies site-level information about gingival condition. Document the finding and interpret it with the full assessment."
+    },
+    {
+      "topic": "Instrument selection",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “Every curette working end adapts identically to each surface.” Which principle corrects that conclusion?",
+      "choices": [
+        "Extending each appointment compensates for poor posture.",
+        "Blade design and working-end orientation affect adaptation.",
+        "A history of placement guarantees intact coverage.",
+        "Starting a new visit automatically requires repeating all images."
+      ],
+      "answer": "Blade design and working-end orientation affect adaptation.",
+      "explanation": "Blade design and working-end orientation affect adaptation. Select a design appropriate for the surface and access."
+    },
+    {
+      "topic": "Interdental aid selection",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “One aid size is appropriate for all sites merely because it fits one.” Which principle corrects that conclusion?",
+      "choices": [
+        "Overwriting the record silently is equivalent to a traceable correction.",
+        "Repeating the same instruction resolves ambivalence.",
+        "Sterilization removes the need for prior cleaning.",
+        "Access and tissue anatomy influence useful interdental cleaning methods."
+      ],
+      "answer": "Access and tissue anatomy influence useful interdental cleaning methods.",
+      "explanation": "Access and tissue anatomy influence useful interdental cleaning methods. Select and demonstrate aids appropriate to the individual sites."
+    },
+    {
+      "topic": "Instrument processing",
+      "question": "In Dental Hygienist practice, visible debris remains on an instrument after the cleaning step. Which response best addresses the issue?",
+      "choices": [
+        "Correct the entry through the approved chart amendment process.",
+        "Explore the patient's priorities with an open-ended question.",
+        "Use plain language and check understanding.",
+        "Return it to the applicable cleaning process before packaging."
+      ],
+      "answer": "Return it to the applicable cleaning process before packaging.",
+      "explanation": "Residual material can interfere with effective processing. Return it to the applicable cleaning process before packaging."
+    },
+    {
+      "topic": "Oral lesion documentation",
+      "question": "In Dental Hygienist practice, an unexpected mucosal finding is observed during examination. Which response best addresses the issue?",
+      "choices": [
+        "Follow corrective and retesting procedures before relying on the system.",
+        "Remove it from use and follow reprocessing procedures.",
+        "Record objective features and follow the referral protocol.",
+        "Follow the exposure reporting and postexposure procedure promptly."
+      ],
+      "answer": "Record objective features and follow the referral protocol.",
+      "explanation": "Location, appearance, and history support follow-up without assuming a diagnosis. Record objective features and follow the referral protocol."
+    },
+    {
+      "topic": "Dental unit water quality",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: follow corrective and retesting procedures before relying on the system?",
+      "choices": [
+        "An instrument pack has a compromised seal before setup.",
+        "A required monitoring result is outside the practice standard.",
+        "A recent health change is mentioned just before care begins.",
+        "An instrument causes an accidental puncture during cleanup."
+      ],
+      "answer": "A required monitoring result is outside the practice standard.",
+      "explanation": "Water quality monitoring helps identify inadequate control of the delivery system. Follow corrective and retesting procedures before relying on the system."
+    },
+    {
+      "topic": "Oral lesion documentation",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “A color description alone establishes the tissue diagnosis.” Which principle corrects that conclusion?",
+      "choices": [
+        "Location, appearance, and history support follow-up without assuming a diagnosis.",
+        "A changed chemical indicator makes a torn or unsealed pack usable.",
+        "Cleaning the puncture replaces required reporting.",
+        "An abnormal result is irrelevant when the water looks clear."
+      ],
+      "answer": "Location, appearance, and history support follow-up without assuming a diagnosis.",
+      "explanation": "Location, appearance, and history support follow-up without assuming a diagnosis. Record objective features and follow the referral protocol."
+    },
+    {
+      "topic": "Sterile package integrity",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: remove it from use and follow reprocessing procedures?",
+      "choices": [
+        "An unexpected mucosal finding is observed during examination.",
+        "An instrument pack has a compromised seal before setup.",
+        "A required monitoring result is outside the practice standard.",
+        "A recent health change is mentioned just before care begins."
+      ],
+      "answer": "An instrument pack has a compromised seal before setup.",
+      "explanation": "A compromised barrier can no longer be relied on to maintain sterility. Remove it from use and follow reprocessing procedures."
+    },
+    {
+      "topic": "Health information communication",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “Adding more technical vocabulary improves comprehension automatically.” Which principle corrects that conclusion?",
+      "choices": [
+        "Sterilization removes the need for prior cleaning.",
+        "Repeating the same instruction resolves ambivalence.",
+        "Overwriting the record silently is equivalent to a traceable correction.",
+        "Accessible instructions and feedback help identify misunderstanding."
+      ],
+      "answer": "Accessible instructions and feedback help identify misunderstanding.",
+      "explanation": "Accessible instructions and feedback help identify misunderstanding. Use plain language and check understanding."
+    },
+    {
+      "topic": "Periodontal probing",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “Probing depth alone always describes attachment level.” Which principle corrects that conclusion?",
+      "choices": [
+        "Attachment level depends on the position of the gingival margin and the pocket base.",
+        "A single bleeding site establishes the full periodontal diagnosis.",
+        "Saying yes confirms safe and effective technique.",
+        "Horizontal overlap is always corrected by changing exposure time."
+      ],
+      "answer": "Attachment level depends on the position of the gingival margin and the pocket base.",
+      "explanation": "Attachment level depends on the position of the gingival margin and the pocket base. Document recession as well as probing depth."
+    },
+    {
+      "topic": "Saliva and caries risk",
+      "question": "In Dental Hygienist practice, a patient reports persistent dry mouth after a medication change. Which response best addresses the issue?",
+      "choices": [
+        "Document the site and assess the remaining coverage.",
+        "Adjust patient position and operator access before continuing.",
+        "Record the history and consider its effect in the caries risk assessment.",
+        "Select a design appropriate for the surface and access."
+      ],
+      "answer": "Record the history and consider its effect in the caries risk assessment.",
+      "explanation": "Saliva supports oral clearance and buffering. Record the history and consider its effect in the caries risk assessment."
+    },
+    {
+      "topic": "Ergonomics",
+      "question": "In Dental Hygienist practice, a hygienist repeatedly rotates and bends while reaching a posterior area. Which topic is most directly tested by this case?",
+      "choices": [
+        "Radiographic documentation",
+        "Saliva and caries risk",
+        "Ergonomics",
+        "Sealant assessment"
+      ],
+      "answer": "Ergonomics",
+      "explanation": "Setup can reduce sustained awkward postures. Adjust patient position and operator access before continuing."
+    },
+    {
+      "topic": "Dental charting",
+      "question": "In Dental Hygienist practice, a surface observation is mistakenly recorded for the adjacent tooth. Which topic is most directly tested by this case?",
+      "choices": [
+        "Health information communication",
+        "Interdental aid selection",
+        "Instrument processing",
+        "Dental charting"
+      ],
+      "answer": "Dental charting",
+      "explanation": "Traceable charting supports accurate subsequent care. Correct the entry through the approved chart amendment process."
+    },
+    {
+      "topic": "Home care instruction",
+      "question": "In Dental Hygienist practice, a patient agrees with instructions but cannot demonstrate the technique. Which response best addresses the issue?",
+      "choices": [
+        "Demonstrate again and use a return demonstration.",
+        "Use the pattern to guide individualized instruction.",
+        "Document recession as well as probing depth.",
+        "Review horizontal alignment and the reason for the image."
+      ],
+      "answer": "Demonstrate again and use a return demonstration.",
+      "explanation": "Observed technique reveals gaps that verbal agreement may miss. Demonstrate again and use a return demonstration."
+    },
+    {
+      "topic": "Dental charting",
+      "question": "In Dental Hygienist practice, a surface observation is mistakenly recorded for the adjacent tooth. The planned response is to correct the entry through the approved chart amendment process. What supports that decision?",
+      "choices": [
+        "Traceable charting supports accurate subsequent care.",
+        "Residual material can interfere with effective processing.",
+        "Accessible instructions and feedback help identify misunderstanding.",
+        "Access and tissue anatomy influence useful interdental cleaning methods."
+      ],
+      "answer": "Traceable charting supports accurate subsequent care.",
+      "explanation": "Traceable charting supports accurate subsequent care. Correct the entry through the approved chart amendment process."
+    },
+    {
+      "topic": "Radiographic overlap",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: review horizontal alignment and the reason for the image?",
+      "choices": [
+        "A patient agrees with instructions but cannot demonstrate the technique.",
+        "The gingival margin is apical to the cementoenamel junction at a measured site.",
+        "Proximal surfaces overlap on a bitewing needed for assessment.",
+        "Disclosing agent repeatedly reveals deposits near contacts after home care."
+      ],
+      "answer": "Proximal surfaces overlap on a bitewing needed for assessment.",
+      "explanation": "Horizontal beam angulation affects contact overlap. Review horizontal alignment and the reason for the image."
+    },
+    {
+      "topic": "Sharps exposure",
+      "question": "In Dental Hygienist practice, an instrument causes an accidental puncture during cleanup. Which response best addresses the issue?",
+      "choices": [
+        "Remove it from use and follow reprocessing procedures.",
+        "Update and review the history before proceeding.",
+        "Follow corrective and retesting procedures before relying on the system.",
+        "Follow the exposure reporting and postexposure procedure promptly."
+      ],
+      "answer": "Follow the exposure reporting and postexposure procedure promptly.",
+      "explanation": "A percutaneous exposure requires timely documented assessment. Follow the exposure reporting and postexposure procedure promptly."
+    },
+    {
+      "topic": "Dental charting",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “Overwriting the record silently is equivalent to a traceable correction.” Which principle corrects that conclusion?",
+      "choices": [
+        "Traceable charting supports accurate subsequent care.",
+        "One aid size is appropriate for all sites merely because it fits one.",
+        "Sterilization removes the need for prior cleaning.",
+        "Adding more technical vocabulary improves comprehension automatically."
+      ],
+      "answer": "Traceable charting supports accurate subsequent care.",
+      "explanation": "Traceable charting supports accurate subsequent care. Correct the entry through the approved chart amendment process."
+    },
+    {
+      "topic": "Radiographic overlap",
+      "question": "In Dental Hygienist practice, proximal surfaces overlap on a bitewing needed for assessment. Which response best addresses the issue?",
+      "choices": [
+        "Document recession as well as probing depth.",
+        "Demonstrate again and use a return demonstration.",
+        "Review horizontal alignment and the reason for the image.",
+        "Use the pattern to guide individualized instruction."
+      ],
+      "answer": "Review horizontal alignment and the reason for the image.",
+      "explanation": "Horizontal beam angulation affects contact overlap. Review horizontal alignment and the reason for the image."
+    },
+    {
+      "topic": "Sharps exposure",
+      "question": "In Dental Hygienist practice, an instrument causes an accidental puncture during cleanup. Which topic is most directly tested by this case?",
+      "choices": [
+        "Dental unit water quality",
+        "Sensitive medical history",
+        "Sterile package integrity",
+        "Sharps exposure"
+      ],
+      "answer": "Sharps exposure",
+      "explanation": "A percutaneous exposure requires timely documented assessment. Follow the exposure reporting and postexposure procedure promptly."
+    },
+    {
+      "topic": "Sterile package integrity",
+      "question": "In Dental Hygienist practice, an instrument pack has a compromised seal before setup. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sterile package integrity",
+        "Oral lesion documentation",
+        "Dental unit water quality",
+        "Sensitive medical history"
+      ],
+      "answer": "Sterile package integrity",
+      "explanation": "A compromised barrier can no longer be relied on to maintain sterility. Remove it from use and follow reprocessing procedures."
+    },
+    {
+      "topic": "Sterile package integrity",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “A changed chemical indicator makes a torn or unsealed pack usable.” Which principle corrects that conclusion?",
+      "choices": [
+        "A color description alone establishes the tissue diagnosis.",
+        "A compromised barrier can no longer be relied on to maintain sterility.",
+        "A previously signed history makes later changes clinically irrelevant.",
+        "An abnormal result is irrelevant when the water looks clear."
+      ],
+      "answer": "A compromised barrier can no longer be relied on to maintain sterility.",
+      "explanation": "A compromised barrier can no longer be relied on to maintain sterility. Remove it from use and follow reprocessing procedures."
+    },
+    {
+      "topic": "Plaque disclosure",
+      "question": "In Dental Hygienist practice, disclosing agent repeatedly reveals deposits near contacts after home care. Which response best addresses the issue?",
+      "choices": [
+        "Document recession as well as probing depth.",
+        "Use the pattern to guide individualized instruction.",
+        "Demonstrate again and use a return demonstration.",
+        "Review horizontal alignment and the reason for the image."
+      ],
+      "answer": "Use the pattern to guide individualized instruction.",
+      "explanation": "Visible patterns help connect teaching to missed surfaces. Use the pattern to guide individualized instruction."
+    },
+    {
+      "topic": "Interdental aid selection",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: select and demonstrate aids appropriate to the individual sites?",
+      "choices": [
+        "Visible debris remains on an instrument after the cleaning step.",
+        "A patient has different spacing across areas of the mouth.",
+        "A patient expresses both interest in and uncertainty about changing home care.",
+        "A surface observation is mistakenly recorded for the adjacent tooth."
+      ],
+      "answer": "A patient has different spacing across areas of the mouth.",
+      "explanation": "Access and tissue anatomy influence useful interdental cleaning methods. Select and demonstrate aids appropriate to the individual sites."
+    },
+    {
+      "topic": "Health information communication",
+      "question": "In Dental Hygienist practice, a patient with limited health literacy is given a technical after-care explanation. Which response best addresses the issue?",
+      "choices": [
+        "Use plain language and check understanding.",
+        "Explore the patient's priorities with an open-ended question.",
+        "Return it to the applicable cleaning process before packaging.",
+        "Correct the entry through the approved chart amendment process."
+      ],
+      "answer": "Use plain language and check understanding.",
+      "explanation": "Accessible instructions and feedback help identify misunderstanding. Use plain language and check understanding."
+    },
+    {
+      "topic": "Sensitive medical history",
+      "question": "In Dental Hygienist practice, a recent health change is mentioned just before care begins. The planned response is to update and review the history before proceeding. What supports that decision?",
+      "choices": [
+        "A compromised barrier can no longer be relied on to maintain sterility.",
+        "Location, appearance, and history support follow-up without assuming a diagnosis.",
+        "New health information can affect care planning and precautions.",
+        "A percutaneous exposure requires timely documented assessment."
+      ],
+      "answer": "New health information can affect care planning and precautions.",
+      "explanation": "New health information can affect care planning and precautions. Update and review the history before proceeding."
+    },
+    {
+      "topic": "Home care instruction",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: demonstrate again and use a return demonstration?",
+      "choices": [
+        "Disclosing agent repeatedly reveals deposits near contacts after home care.",
+        "A patient agrees with instructions but cannot demonstrate the technique.",
+        "Proximal surfaces overlap on a bitewing needed for assessment.",
+        "The gingival margin is apical to the cementoenamel junction at a measured site."
+      ],
+      "answer": "A patient agrees with instructions but cannot demonstrate the technique.",
+      "explanation": "Observed technique reveals gaps that verbal agreement may miss. Demonstrate again and use a return demonstration."
+    },
+    {
+      "topic": "Ergonomics",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “Extending each appointment compensates for poor posture.” Which principle corrects that conclusion?",
+      "choices": [
+        "A dry-mouth report cannot affect caries risk.",
+        "Setup can reduce sustained awkward postures.",
+        "Starting a new visit automatically requires repeating all images.",
+        "A history of placement guarantees intact coverage."
+      ],
+      "answer": "Setup can reduce sustained awkward postures.",
+      "explanation": "Setup can reduce sustained awkward postures. Adjust patient position and operator access before continuing."
+    },
+    {
+      "topic": "Sensitive medical history",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “A previously signed history makes later changes clinically irrelevant.” Which principle corrects that conclusion?",
+      "choices": [
+        "A color description alone establishes the tissue diagnosis.",
+        "Cleaning the puncture replaces required reporting.",
+        "A changed chemical indicator makes a torn or unsealed pack usable.",
+        "New health information can affect care planning and precautions."
+      ],
+      "answer": "New health information can affect care planning and precautions.",
+      "explanation": "New health information can affect care planning and precautions. Update and review the history before proceeding."
+    },
+    {
+      "topic": "Instrument selection",
+      "question": "In Dental Hygienist practice, a proximal root surface needs access with an area-specific curette. Which response best addresses the issue?",
+      "choices": [
+        "Select a design appropriate for the surface and access.",
+        "Check availability and relevance before a new exposure.",
+        "Document the site and assess the remaining coverage.",
+        "Adjust patient position and operator access before continuing."
+      ],
+      "answer": "Select a design appropriate for the surface and access.",
+      "explanation": "Blade design and working-end orientation affect adaptation. Select a design appropriate for the surface and access."
+    },
+    {
+      "topic": "Dental unit water quality",
+      "question": "In Dental Hygienist practice, a required monitoring result is outside the practice standard. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sterile package integrity",
+        "Sharps exposure",
+        "Dental unit water quality",
+        "Sensitive medical history"
+      ],
+      "answer": "Dental unit water quality",
+      "explanation": "Water quality monitoring helps identify inadequate control of the delivery system. Follow corrective and retesting procedures before relying on the system."
+    },
+    {
+      "topic": "Motivational interviewing",
+      "question": "In Dental Hygienist practice, a patient expresses both interest in and uncertainty about changing home care. Which topic is most directly tested by this case?",
+      "choices": [
+        "Dental charting",
+        "Instrument processing",
+        "Interdental aid selection",
+        "Motivational interviewing"
+      ],
+      "answer": "Motivational interviewing",
+      "explanation": "Open-ended discussion can clarify motivation and barriers. Explore the patient's priorities with an open-ended question."
+    },
+    {
+      "topic": "Plaque disclosure",
+      "question": "In Dental Hygienist practice, disclosing agent repeatedly reveals deposits near contacts after home care. The planned response is to use the pattern to guide individualized instruction. What supports that decision?",
+      "choices": [
+        "Visible patterns help connect teaching to missed surfaces.",
+        "Horizontal beam angulation affects contact overlap.",
+        "Attachment level depends on the position of the gingival margin and the pocket base.",
+        "Observed technique reveals gaps that verbal agreement may miss."
+      ],
+      "answer": "Visible patterns help connect teaching to missed surfaces.",
+      "explanation": "Visible patterns help connect teaching to missed surfaces. Use the pattern to guide individualized instruction."
+    },
+    {
+      "topic": "Home care instruction",
+      "question": "In Dental Hygienist practice, a patient agrees with instructions but cannot demonstrate the technique. The planned response is to demonstrate again and use a return demonstration. What supports that decision?",
+      "choices": [
+        "Observed technique reveals gaps that verbal agreement may miss.",
+        "Visible patterns help connect teaching to missed surfaces.",
+        "Attachment level depends on the position of the gingival margin and the pocket base.",
+        "Horizontal beam angulation affects contact overlap."
+      ],
+      "answer": "Observed technique reveals gaps that verbal agreement may miss.",
+      "explanation": "Observed technique reveals gaps that verbal agreement may miss. Demonstrate again and use a return demonstration."
+    },
+    {
+      "topic": "Dental charting",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: correct the entry through the approved chart amendment process?",
+      "choices": [
+        "A patient with limited health literacy is given a technical after-care explanation.",
+        "Visible debris remains on an instrument after the cleaning step.",
+        "A patient has different spacing across areas of the mouth.",
+        "A surface observation is mistakenly recorded for the adjacent tooth."
+      ],
+      "answer": "A surface observation is mistakenly recorded for the adjacent tooth.",
+      "explanation": "Traceable charting supports accurate subsequent care. Correct the entry through the approved chart amendment process."
+    },
+    {
+      "topic": "Saliva and caries risk",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: record the history and consider its effect in the caries risk assessment?",
+      "choices": [
+        "A patient reports persistent dry mouth after a medication change.",
+        "A hygienist repeatedly rotates and bends while reaching a posterior area.",
+        "A previously placed sealant appears partly missing at a follow-up examination.",
+        "A proximal root surface needs access with an area-specific curette."
+      ],
+      "answer": "A patient reports persistent dry mouth after a medication change.",
+      "explanation": "Saliva supports oral clearance and buffering. Record the history and consider its effect in the caries risk assessment."
+    },
+    {
+      "topic": "Motivational interviewing",
+      "question": "In Dental Hygienist practice, a patient expresses both interest in and uncertainty about changing home care. The planned response is to explore the patient's priorities with an open-ended question. What supports that decision?",
+      "choices": [
+        "Open-ended discussion can clarify motivation and barriers.",
+        "Access and tissue anatomy influence useful interdental cleaning methods.",
+        "Traceable charting supports accurate subsequent care.",
+        "Residual material can interfere with effective processing."
+      ],
+      "answer": "Open-ended discussion can clarify motivation and barriers.",
+      "explanation": "Open-ended discussion can clarify motivation and barriers. Explore the patient's priorities with an open-ended question."
+    },
+    {
+      "topic": "Plaque disclosure",
+      "question": "In Dental Hygienist practice, disclosing agent repeatedly reveals deposits near contacts after home care. Which topic is most directly tested by this case?",
+      "choices": [
+        "Home care instruction",
+        "Periodontal probing",
+        "Radiographic overlap",
+        "Plaque disclosure"
+      ],
+      "answer": "Plaque disclosure",
+      "explanation": "Visible patterns help connect teaching to missed surfaces. Use the pattern to guide individualized instruction."
+    },
+    {
+      "topic": "Health information communication",
+      "question": "In Dental Hygienist practice, a patient with limited health literacy is given a technical after-care explanation. Which topic is most directly tested by this case?",
+      "choices": [
+        "Motivational interviewing",
+        "Health information communication",
+        "Instrument processing",
+        "Dental charting"
+      ],
+      "answer": "Health information communication",
+      "explanation": "Accessible instructions and feedback help identify misunderstanding. Use plain language and check understanding."
+    },
+    {
+      "topic": "Radiographic documentation",
+      "question": "In Dental Hygienist practice, a clinically useful image is available from recent care. Which topic is most directly tested by this case?",
+      "choices": [
+        "Instrument selection",
+        "Saliva and caries risk",
+        "Radiographic documentation",
+        "Sealant assessment"
+      ],
+      "answer": "Radiographic documentation",
+      "explanation": "Reviewing existing images helps determine whether another exposure is justified. Check availability and relevance before a new exposure."
+    },
+    {
+      "topic": "Radiographic documentation",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: check availability and relevance before a new exposure?",
+      "choices": [
+        "A clinically useful image is available from recent care.",
+        "A patient reports persistent dry mouth after a medication change.",
+        "A previously placed sealant appears partly missing at a follow-up examination.",
+        "A proximal root surface needs access with an area-specific curette."
+      ],
+      "answer": "A clinically useful image is available from recent care.",
+      "explanation": "Reviewing existing images helps determine whether another exposure is justified. Check availability and relevance before a new exposure."
+    },
+    {
+      "topic": "Instrument processing",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “Sterilization removes the need for prior cleaning.” Which principle corrects that conclusion?",
+      "choices": [
+        "Repeating the same instruction resolves ambivalence.",
+        "Overwriting the record silently is equivalent to a traceable correction.",
+        "Residual material can interfere with effective processing.",
+        "Adding more technical vocabulary improves comprehension automatically."
+      ],
+      "answer": "Residual material can interfere with effective processing.",
+      "explanation": "Residual material can interfere with effective processing. Return it to the applicable cleaning process before packaging."
+    },
+    {
+      "topic": "Radiographic overlap",
+      "question": "In Dental Hygienist practice, proximal surfaces overlap on a bitewing needed for assessment. Which topic is most directly tested by this case?",
+      "choices": [
+        "Periodontal probing",
+        "Home care instruction",
+        "Plaque disclosure",
+        "Radiographic overlap"
+      ],
+      "answer": "Radiographic overlap",
+      "explanation": "Horizontal beam angulation affects contact overlap. Review horizontal alignment and the reason for the image."
+    },
+    {
+      "topic": "Sensitive medical history",
+      "question": "In Dental Hygienist practice, a recent health change is mentioned just before care begins. Which response best addresses the issue?",
+      "choices": [
+        "Update and review the history before proceeding.",
+        "Record objective features and follow the referral protocol.",
+        "Follow the exposure reporting and postexposure procedure promptly.",
+        "Remove it from use and follow reprocessing procedures."
+      ],
+      "answer": "Update and review the history before proceeding.",
+      "explanation": "New health information can affect care planning and precautions. Update and review the history before proceeding."
+    },
+    {
+      "topic": "Sharps exposure",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “Cleaning the puncture replaces required reporting.” Which principle corrects that conclusion?",
+      "choices": [
+        "A changed chemical indicator makes a torn or unsealed pack usable.",
+        "A previously signed history makes later changes clinically irrelevant.",
+        "An abnormal result is irrelevant when the water looks clear.",
+        "A percutaneous exposure requires timely documented assessment."
+      ],
+      "answer": "A percutaneous exposure requires timely documented assessment.",
+      "explanation": "A percutaneous exposure requires timely documented assessment. Follow the exposure reporting and postexposure procedure promptly."
+    },
+    {
+      "topic": "Dental unit water quality",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “An abnormal result is irrelevant when the water looks clear.” Which principle corrects that conclusion?",
+      "choices": [
+        "Water quality monitoring helps identify inadequate control of the delivery system.",
+        "Cleaning the puncture replaces required reporting.",
+        "A previously signed history makes later changes clinically irrelevant.",
+        "A changed chemical indicator makes a torn or unsealed pack usable."
+      ],
+      "answer": "Water quality monitoring helps identify inadequate control of the delivery system.",
+      "explanation": "Water quality monitoring helps identify inadequate control of the delivery system. Follow corrective and retesting procedures before relying on the system."
+    },
+    {
+      "topic": "Bleeding on probing",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “A single bleeding site establishes the full periodontal diagnosis.” Which principle corrects that conclusion?",
+      "choices": [
+        "Saying yes confirms safe and effective technique.",
+        "Bleeding supplies site-level information about gingival condition.",
+        "Probing depth alone always describes attachment level.",
+        "Horizontal overlap is always corrected by changing exposure time."
+      ],
+      "answer": "Bleeding supplies site-level information about gingival condition.",
+      "explanation": "Bleeding supplies site-level information about gingival condition. Document the finding and interpret it with the full assessment."
+    },
+    {
+      "topic": "Oral lesion documentation",
+      "question": "In Dental Hygienist practice, an unexpected mucosal finding is observed during examination. The planned response is to record objective features and follow the referral protocol. What supports that decision?",
+      "choices": [
+        "A percutaneous exposure requires timely documented assessment.",
+        "Water quality monitoring helps identify inadequate control of the delivery system.",
+        "A compromised barrier can no longer be relied on to maintain sterility.",
+        "Location, appearance, and history support follow-up without assuming a diagnosis."
+      ],
+      "answer": "Location, appearance, and history support follow-up without assuming a diagnosis.",
+      "explanation": "Location, appearance, and history support follow-up without assuming a diagnosis. Record objective features and follow the referral protocol."
+    },
+    {
+      "topic": "Instrument selection",
+      "question": "Which observation most directly supports this follow-up in Dental Hygienist practice: select a design appropriate for the surface and access?",
+      "choices": [
+        "A previously placed sealant appears partly missing at a follow-up examination.",
+        "A hygienist repeatedly rotates and bends while reaching a posterior area.",
+        "A proximal root surface needs access with an area-specific curette.",
+        "A clinically useful image is available from recent care."
+      ],
+      "answer": "A proximal root surface needs access with an area-specific curette.",
+      "explanation": "Blade design and working-end orientation affect adaptation. Select a design appropriate for the surface and access."
+    },
+    {
+      "topic": "Health information communication",
+      "question": "In Dental Hygienist practice, a patient with limited health literacy is given a technical after-care explanation. The planned response is to use plain language and check understanding. What supports that decision?",
+      "choices": [
+        "Residual material can interfere with effective processing.",
+        "Accessible instructions and feedback help identify misunderstanding.",
+        "Open-ended discussion can clarify motivation and barriers.",
+        "Traceable charting supports accurate subsequent care."
+      ],
+      "answer": "Accessible instructions and feedback help identify misunderstanding.",
+      "explanation": "Accessible instructions and feedback help identify misunderstanding. Use plain language and check understanding."
+    },
+    {
+      "topic": "Radiographic documentation",
+      "question": "A learner reviewing Dental Hygienist practice concludes, “Starting a new visit automatically requires repeating all images.” Which principle corrects that conclusion?",
+      "choices": [
+        "A dry-mouth report cannot affect caries risk.",
+        "Every curette working end adapts identically to each surface.",
+        "A history of placement guarantees intact coverage.",
+        "Reviewing existing images helps determine whether another exposure is justified."
+      ],
+      "answer": "Reviewing existing images helps determine whether another exposure is justified.",
+      "explanation": "Reviewing existing images helps determine whether another exposure is justified. Check availability and relevance before a new exposure."
+    }
+  ],
+  "source_checked": "2026-11-30"
+}

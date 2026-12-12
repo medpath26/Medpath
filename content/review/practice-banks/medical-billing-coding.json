@@ -1,0 +1,1217 @@
+{
+  "pathway": "Medical Billing and Coding",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.aapc.com/certifications/cpc-and-cpb/taking-the-cpc-and-cpb-exams",
+    "https://www.cms.gov/files/document/fy-2027-icd-10-cm-coding-guidelines.pdf"
+  ],
+  "questions": [
+    {
+      "topic": "Eligibility inquiry",
+      "question": "In Medical Billing and Coding practice, coverage was confirmed on an earlier date and a future service is planned. Which response best addresses the issue?",
+      "choices": [
+        "Check coverage for the relevant service date.",
+        "Code from the supported completed service.",
+        "Correct the routing or data error under the clearinghouse process.",
+        "Use the remittance to identify the adjustment reason."
+      ],
+      "answer": "Check coverage for the relevant service date.",
+      "explanation": "Coverage can change and verification does not guarantee payment. Check coverage for the relevant service date."
+    },
+    {
+      "topic": "Confidentiality",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: use approved de-identification and sharing procedures?",
+      "choices": [
+        "A new payer's claim rule is assumed to match another contract.",
+        "A coding example for a training meeting contains patient identifiers.",
+        "An accepted claim contains an identified error.",
+        "The team intends to appeal and the applicable deadline is unclear."
+      ],
+      "answer": "A coding example for a training meeting contains patient identifiers.",
+      "explanation": "Training examples can expose protected information. Use approved de-identification and sharing procedures."
+    },
+    {
+      "topic": "Documentation query",
+      "question": "In Medical Billing and Coding practice, two signed entries conflict about a reportable detail. The planned response is to use a compliant query to clarify the record. What supports that decision?",
+      "choices": [
+        "Coding should reflect supported documentation.",
+        "Effective dates determine applicable reporting rules.",
+        "Outpatient coding generally does not treat a possible diagnosis as confirmed.",
+        "Screening and evaluation of a symptom are different when guidelines distinguish them."
+      ],
+      "answer": "Coding should reflect supported documentation.",
+      "explanation": "Coding should reflect supported documentation. Use a compliant query to clarify the record."
+    },
+    {
+      "topic": "Documentation query",
+      "question": "In Medical Billing and Coding practice, two signed entries conflict about a reportable detail. Which response best addresses the issue?",
+      "choices": [
+        "Apply the code version appropriate to the service date.",
+        "Use a compliant query to clarify the record.",
+        "Apply the applicable outpatient uncertainty guidelines.",
+        "Check the documented purpose before assigning the encounter code."
+      ],
+      "answer": "Use a compliant query to clarify the record.",
+      "explanation": "Coding should reflect supported documentation. Use a compliant query to clarify the record."
+    },
+    {
+      "topic": "Bundling edits",
+      "question": "In Medical Billing and Coding practice, two services on the same claim trigger a code-pair edit. Which response best addresses the issue?",
+      "choices": [
+        "Seek clarification rather than infer the location.",
+        "Review documentation and applicable modifier requirements.",
+        "Investigate transaction status before submitting again.",
+        "Review the rule and the documentation for allowed reporting."
+      ],
+      "answer": "Review the rule and the documentation for allowed reporting.",
+      "explanation": "Related services may be included under the applicable edit. Review the rule and the documentation for allowed reporting."
+    },
+    {
+      "topic": "Timely filing",
+      "question": "In Medical Billing and Coding practice, the team intends to appeal and the applicable deadline is unclear. Which response best addresses the issue?",
+      "choices": [
+        "Confirm the applicable rule for the service and payer.",
+        "Use approved de-identification and sharing procedures.",
+        "Verify the correct deadline and document submission timing.",
+        "Document the reason and supporting record under the workflow."
+      ],
+      "answer": "Verify the correct deadline and document submission timing.",
+      "explanation": "Deadlines can vary by payer and process. Verify the correct deadline and document submission timing."
+    },
+    {
+      "topic": "Outpatient uncertainty",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “Possible outpatient diagnoses are always coded as confirmed.” Which principle corrects that conclusion?",
+      "choices": [
+        "Unspecified laterality should always replace documented laterality.",
+        "Every test performed in an outpatient clinic is a screening.",
+        "A newly published code applies to every historical claim.",
+        "Outpatient coding generally does not treat a possible diagnosis as confirmed."
+      ],
+      "answer": "Outpatient coding generally does not treat a possible diagnosis as confirmed.",
+      "explanation": "Outpatient coding generally does not treat a possible diagnosis as confirmed. Apply the applicable outpatient uncertainty guidelines."
+    },
+    {
+      "topic": "Audit trail",
+      "question": "In Medical Billing and Coding practice, a code changes after review and the reason was not recorded. The planned response is to document the reason and supporting record under the workflow. What supports that decision?",
+      "choices": [
+        "Training examples can expose protected information.",
+        "A correction needs linkage to the original claim as applicable.",
+        "An audit trail allows changes to be reviewed and explained.",
+        "Deadlines can vary by payer and process."
+      ],
+      "answer": "An audit trail allows changes to be reviewed and explained.",
+      "explanation": "An audit trail allows changes to be reviewed and explained. Document the reason and supporting record under the workflow."
+    },
+    {
+      "topic": "Timely filing",
+      "question": "In Medical Billing and Coding practice, the team intends to appeal and the applicable deadline is unclear. Which topic is most directly tested by this case?",
+      "choices": [
+        "Payer-specific policy",
+        "Confidentiality",
+        "Audit trail",
+        "Timely filing"
+      ],
+      "answer": "Timely filing",
+      "explanation": "Deadlines can vary by payer and process. Verify the correct deadline and document submission timing."
+    },
+    {
+      "topic": "Outpatient uncertainty",
+      "question": "In Medical Billing and Coding practice, an outpatient assessment lists a possible diagnosis with symptoms documented. Which response best addresses the issue?",
+      "choices": [
+        "Apply the applicable outpatient uncertainty guidelines.",
+        "Check the documented purpose before assigning the encounter code.",
+        "Check the applicable code set for documented laterality.",
+        "Apply the code version appropriate to the service date."
+      ],
+      "answer": "Apply the applicable outpatient uncertainty guidelines.",
+      "explanation": "Outpatient coding generally does not treat a possible diagnosis as confirmed. Apply the applicable outpatient uncertainty guidelines."
+    },
+    {
+      "topic": "Outpatient uncertainty",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: apply the applicable outpatient uncertainty guidelines?",
+      "choices": [
+        "A record specifies a side but the draft code is unspecified.",
+        "The service occurred before a code update became effective.",
+        "An outpatient assessment lists a possible diagnosis with symptoms documented.",
+        "An encounter originally described as screening is prompted by a symptom."
+      ],
+      "answer": "An outpatient assessment lists a possible diagnosis with symptoms documented.",
+      "explanation": "Outpatient coding generally does not treat a possible diagnosis as confirmed. Apply the applicable outpatient uncertainty guidelines."
+    },
+    {
+      "topic": "Code-set version",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “A newly published code applies to every historical claim.” Which principle corrects that conclusion?",
+      "choices": [
+        "Possible outpatient diagnoses are always coded as confirmed.",
+        "The coder can choose the higher-paying detail when records conflict.",
+        "Unspecified laterality should always replace documented laterality.",
+        "Effective dates determine applicable reporting rules."
+      ],
+      "answer": "Effective dates determine applicable reporting rules.",
+      "explanation": "Effective dates determine applicable reporting rules. Apply the code version appropriate to the service date."
+    },
+    {
+      "topic": "Remittance review",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: use the remittance to identify the adjustment reason?",
+      "choices": [
+        "A payment differs from the billed amount and includes an adjustment code.",
+        "A scheduled procedure differs from the completed procedure described in the signed note.",
+        "Coverage was confirmed on an earlier date and a future service is planned.",
+        "A response says a claim failed submission validation."
+      ],
+      "answer": "A payment differs from the billed amount and includes an adjustment code.",
+      "explanation": "Remittance information distinguishes payment and adjustment components. Use the remittance to identify the adjustment reason."
+    },
+    {
+      "topic": "Code-set version",
+      "question": "In Medical Billing and Coding practice, the service occurred before a code update became effective. The planned response is to apply the code version appropriate to the service date. What supports that decision?",
+      "choices": [
+        "Outpatient coding generally does not treat a possible diagnosis as confirmed.",
+        "Coding should reflect supported documentation.",
+        "Effective dates determine applicable reporting rules.",
+        "Specificity depends on supported documentation and available codes."
+      ],
+      "answer": "Effective dates determine applicable reporting rules.",
+      "explanation": "Effective dates determine applicable reporting rules. Apply the code version appropriate to the service date."
+    },
+    {
+      "topic": "Screening purpose",
+      "question": "In Medical Billing and Coding practice, an encounter originally described as screening is prompted by a symptom. Which response best addresses the issue?",
+      "choices": [
+        "Check the applicable code set for documented laterality.",
+        "Apply the code version appropriate to the service date.",
+        "Apply the applicable outpatient uncertainty guidelines.",
+        "Check the documented purpose before assigning the encounter code."
+      ],
+      "answer": "Check the documented purpose before assigning the encounter code.",
+      "explanation": "Screening and evaluation of a symptom are different when guidelines distinguish them. Check the documented purpose before assigning the encounter code."
+    },
+    {
+      "topic": "Timely filing",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: verify the correct deadline and document submission timing?",
+      "choices": [
+        "A coding example for a training meeting contains patient identifiers.",
+        "A code changes after review and the reason was not recorded.",
+        "The team intends to appeal and the applicable deadline is unclear.",
+        "A new payer's claim rule is assumed to match another contract."
+      ],
+      "answer": "The team intends to appeal and the applicable deadline is unclear.",
+      "explanation": "Deadlines can vary by payer and process. Verify the correct deadline and document submission timing."
+    },
+    {
+      "topic": "Modifier support",
+      "question": "In Medical Billing and Coding practice, a claim is proposed with a modifier but the record lacks the relevant circumstances. Which response best addresses the issue?",
+      "choices": [
+        "Reconcile the documented amount and code-unit definition.",
+        "Review documentation and applicable modifier requirements.",
+        "Review the rule and the documentation for allowed reporting.",
+        "Investigate transaction status before submitting again."
+      ],
+      "answer": "Review documentation and applicable modifier requirements.",
+      "explanation": "A modifier describes a specific supported circumstance. Review documentation and applicable modifier requirements."
+    },
+    {
+      "topic": "Procedure documentation",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: code from the supported completed service?",
+      "choices": [
+        "A scheduled procedure differs from the completed procedure described in the signed note.",
+        "Coverage was confirmed on an earlier date and a future service is planned.",
+        "A payment differs from the billed amount and includes an adjustment code.",
+        "A response says a claim failed submission validation."
+      ],
+      "answer": "A scheduled procedure differs from the completed procedure described in the signed note.",
+      "explanation": "A schedule describes intent rather than necessarily what occurred. Code from the supported completed service."
+    },
+    {
+      "topic": "Claim correction",
+      "question": "In Medical Billing and Coding practice, an accepted claim contains an identified error. The planned response is to use the applicable corrected claim process. What supports that decision?",
+      "choices": [
+        "Deadlines can vary by payer and process.",
+        "A correction needs linkage to the original claim as applicable.",
+        "Coverage and submission rules may differ across plans.",
+        "Training examples can expose protected information."
+      ],
+      "answer": "A correction needs linkage to the original claim as applicable.",
+      "explanation": "A correction needs linkage to the original claim as applicable. Use the applicable corrected claim process."
+    },
+    {
+      "topic": "Prior authorization",
+      "question": "In Medical Billing and Coding practice, a required request is pending as an elective appointment approaches. Which response best addresses the issue?",
+      "choices": [
+        "Confirm the payer-specific status and follow clinic workflow.",
+        "Code from the supported completed service.",
+        "Use the remittance to identify the adjustment reason.",
+        "Correct the routing or data error under the clearinghouse process."
+      ],
+      "answer": "Confirm the payer-specific status and follow clinic workflow.",
+      "explanation": "Authorization requirements and claim payment are separate questions. Confirm the payer-specific status and follow clinic workflow."
+    },
+    {
+      "topic": "Outpatient uncertainty",
+      "question": "In Medical Billing and Coding practice, an outpatient assessment lists a possible diagnosis with symptoms documented. The planned response is to apply the applicable outpatient uncertainty guidelines. What supports that decision?",
+      "choices": [
+        "Screening and evaluation of a symptom are different when guidelines distinguish them.",
+        "Outpatient coding generally does not treat a possible diagnosis as confirmed.",
+        "Specificity depends on supported documentation and available codes.",
+        "Effective dates determine applicable reporting rules."
+      ],
+      "answer": "Outpatient coding generally does not treat a possible diagnosis as confirmed.",
+      "explanation": "Outpatient coding generally does not treat a possible diagnosis as confirmed. Apply the applicable outpatient uncertainty guidelines."
+    },
+    {
+      "topic": "Audit trail",
+      "question": "In Medical Billing and Coding practice, a code changes after review and the reason was not recorded. Which topic is most directly tested by this case?",
+      "choices": [
+        "Confidentiality",
+        "Audit trail",
+        "Timely filing",
+        "Claim correction"
+      ],
+      "answer": "Audit trail",
+      "explanation": "An audit trail allows changes to be reviewed and explained. Document the reason and supporting record under the workflow."
+    },
+    {
+      "topic": "Prior authorization",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “Requesting authorization guarantees payment.” Which principle corrects that conclusion?",
+      "choices": [
+        "Authorization requirements and claim payment are separate questions.",
+        "The schedule controls procedure coding even when the procedure changed.",
+        "A rejection always means that the benefits decision is final.",
+        "Any difference between billed and paid amounts is patient responsibility."
+      ],
+      "answer": "Authorization requirements and claim payment are separate questions.",
+      "explanation": "Authorization requirements and claim payment are separate questions. Confirm the payer-specific status and follow clinic workflow."
+    },
+    {
+      "topic": "Rejection and denial",
+      "question": "In Medical Billing and Coding practice, a response says a claim failed submission validation. Which response best addresses the issue?",
+      "choices": [
+        "Code from the supported completed service.",
+        "Use the remittance to identify the adjustment reason.",
+        "Check coverage for the relevant service date.",
+        "Correct the routing or data error under the clearinghouse process."
+      ],
+      "answer": "Correct the routing or data error under the clearinghouse process.",
+      "explanation": "A front-end rejection differs from a payer's adjudicated denial. Correct the routing or data error under the clearinghouse process."
+    },
+    {
+      "topic": "Rejection and denial",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: correct the routing or data error under the clearinghouse process?",
+      "choices": [
+        "A response says a claim failed submission validation.",
+        "A scheduled procedure differs from the completed procedure described in the signed note.",
+        "Coverage was confirmed on an earlier date and a future service is planned.",
+        "A payment differs from the billed amount and includes an adjustment code."
+      ],
+      "answer": "A response says a claim failed submission validation.",
+      "explanation": "A front-end rejection differs from a payer's adjudicated denial. Correct the routing or data error under the clearinghouse process."
+    },
+    {
+      "topic": "Audit trail",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: document the reason and supporting record under the workflow?",
+      "choices": [
+        "A coding example for a training meeting contains patient identifiers.",
+        "The team intends to appeal and the applicable deadline is unclear.",
+        "A code changes after review and the reason was not recorded.",
+        "An accepted claim contains an identified error."
+      ],
+      "answer": "A code changes after review and the reason was not recorded.",
+      "explanation": "An audit trail allows changes to be reviewed and explained. Document the reason and supporting record under the workflow."
+    },
+    {
+      "topic": "Confidentiality",
+      "question": "In Medical Billing and Coding practice, a coding example for a training meeting contains patient identifiers. Which topic is most directly tested by this case?",
+      "choices": [
+        "Confidentiality",
+        "Payer-specific policy",
+        "Timely filing",
+        "Claim correction"
+      ],
+      "answer": "Confidentiality",
+      "explanation": "Training examples can expose protected information. Use approved de-identification and sharing procedures."
+    },
+    {
+      "topic": "Rejection and denial",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “A rejection always means that the benefits decision is final.” Which principle corrects that conclusion?",
+      "choices": [
+        "Earlier eligibility guarantees future coverage and payment.",
+        "The schedule controls procedure coding even when the procedure changed.",
+        "Any difference between billed and paid amounts is patient responsibility.",
+        "A front-end rejection differs from a payer's adjudicated denial."
+      ],
+      "answer": "A front-end rejection differs from a payer's adjudicated denial.",
+      "explanation": "A front-end rejection differs from a payer's adjudicated denial. Correct the routing or data error under the clearinghouse process."
+    },
+    {
+      "topic": "Eligibility inquiry",
+      "question": "In Medical Billing and Coding practice, coverage was confirmed on an earlier date and a future service is planned. The planned response is to check coverage for the relevant service date. What supports that decision?",
+      "choices": [
+        "A schedule describes intent rather than necessarily what occurred.",
+        "Coverage can change and verification does not guarantee payment.",
+        "A front-end rejection differs from a payer's adjudicated denial.",
+        "Remittance information distinguishes payment and adjustment components."
+      ],
+      "answer": "Coverage can change and verification does not guarantee payment.",
+      "explanation": "Coverage can change and verification does not guarantee payment. Check coverage for the relevant service date."
+    },
+    {
+      "topic": "Claim correction",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: use the applicable corrected claim process?",
+      "choices": [
+        "An accepted claim contains an identified error.",
+        "The team intends to appeal and the applicable deadline is unclear.",
+        "A coding example for a training meeting contains patient identifiers.",
+        "A new payer's claim rule is assumed to match another contract."
+      ],
+      "answer": "An accepted claim contains an identified error.",
+      "explanation": "A correction needs linkage to the original claim as applicable. Use the applicable corrected claim process."
+    },
+    {
+      "topic": "Payer-specific policy",
+      "question": "In Medical Billing and Coding practice, a new payer's claim rule is assumed to match another contract. Which response best addresses the issue?",
+      "choices": [
+        "Confirm the applicable rule for the service and payer.",
+        "Verify the correct deadline and document submission timing.",
+        "Document the reason and supporting record under the workflow.",
+        "Use approved de-identification and sharing procedures."
+      ],
+      "answer": "Confirm the applicable rule for the service and payer.",
+      "explanation": "Coverage and submission rules may differ across plans. Confirm the applicable rule for the service and payer."
+    },
+    {
+      "topic": "Procedure documentation",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “The schedule controls procedure coding even when the procedure changed.” Which principle corrects that conclusion?",
+      "choices": [
+        "A schedule describes intent rather than necessarily what occurred.",
+        "Any difference between billed and paid amounts is patient responsibility.",
+        "A rejection always means that the benefits decision is final.",
+        "Earlier eligibility guarantees future coverage and payment."
+      ],
+      "answer": "A schedule describes intent rather than necessarily what occurred.",
+      "explanation": "A schedule describes intent rather than necessarily what occurred. Code from the supported completed service."
+    },
+    {
+      "topic": "Bundling edits",
+      "question": "In Medical Billing and Coding practice, two services on the same claim trigger a code-pair edit. Which topic is most directly tested by this case?",
+      "choices": [
+        "Duplicate claims",
+        "Modifier support",
+        "Bundling edits",
+        "Anatomical documentation"
+      ],
+      "answer": "Bundling edits",
+      "explanation": "Related services may be included under the applicable edit. Review the rule and the documentation for allowed reporting."
+    },
+    {
+      "topic": "Procedure documentation",
+      "question": "In Medical Billing and Coding practice, a scheduled procedure differs from the completed procedure described in the signed note. Which response best addresses the issue?",
+      "choices": [
+        "Use the remittance to identify the adjustment reason.",
+        "Code from the supported completed service.",
+        "Check coverage for the relevant service date.",
+        "Correct the routing or data error under the clearinghouse process."
+      ],
+      "answer": "Code from the supported completed service.",
+      "explanation": "A schedule describes intent rather than necessarily what occurred. Code from the supported completed service."
+    },
+    {
+      "topic": "Prior authorization",
+      "question": "In Medical Billing and Coding practice, a required request is pending as an elective appointment approaches. Which topic is most directly tested by this case?",
+      "choices": [
+        "Rejection and denial",
+        "Procedure documentation",
+        "Prior authorization",
+        "Remittance review"
+      ],
+      "answer": "Prior authorization",
+      "explanation": "Authorization requirements and claim payment are separate questions. Confirm the payer-specific status and follow clinic workflow."
+    },
+    {
+      "topic": "Eligibility inquiry",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “Earlier eligibility guarantees future coverage and payment.” Which principle corrects that conclusion?",
+      "choices": [
+        "Coverage can change and verification does not guarantee payment.",
+        "Any difference between billed and paid amounts is patient responsibility.",
+        "A rejection always means that the benefits decision is final.",
+        "The schedule controls procedure coding even when the procedure changed."
+      ],
+      "answer": "Coverage can change and verification does not guarantee payment.",
+      "explanation": "Coverage can change and verification does not guarantee payment. Check coverage for the relevant service date."
+    },
+    {
+      "topic": "Anatomical documentation",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: seek clarification rather than infer the location?",
+      "choices": [
+        "Two services on the same claim trigger a code-pair edit.",
+        "A default claim template inserts units inconsistent with the record.",
+        "A claim is proposed with a modifier but the record lacks the relevant circumstances.",
+        "A procedure description lacks a required anatomical distinction."
+      ],
+      "answer": "A procedure description lacks a required anatomical distinction.",
+      "explanation": "Code distinctions require support from the record. Seek clarification rather than infer the location."
+    },
+    {
+      "topic": "Payer-specific policy",
+      "question": "In Medical Billing and Coding practice, a new payer's claim rule is assumed to match another contract. Which topic is most directly tested by this case?",
+      "choices": [
+        "Audit trail",
+        "Timely filing",
+        "Confidentiality",
+        "Payer-specific policy"
+      ],
+      "answer": "Payer-specific policy",
+      "explanation": "Coverage and submission rules may differ across plans. Confirm the applicable rule for the service and payer."
+    },
+    {
+      "topic": "Screening purpose",
+      "question": "In Medical Billing and Coding practice, an encounter originally described as screening is prompted by a symptom. The planned response is to check the documented purpose before assigning the encounter code. What supports that decision?",
+      "choices": [
+        "Effective dates determine applicable reporting rules.",
+        "Outpatient coding generally does not treat a possible diagnosis as confirmed.",
+        "Specificity depends on supported documentation and available codes.",
+        "Screening and evaluation of a symptom are different when guidelines distinguish them."
+      ],
+      "answer": "Screening and evaluation of a symptom are different when guidelines distinguish them.",
+      "explanation": "Screening and evaluation of a symptom are different when guidelines distinguish them. Check the documented purpose before assigning the encounter code."
+    },
+    {
+      "topic": "Prior authorization",
+      "question": "In Medical Billing and Coding practice, a required request is pending as an elective appointment approaches. The planned response is to confirm the payer-specific status and follow clinic workflow. What supports that decision?",
+      "choices": [
+        "Remittance information distinguishes payment and adjustment components.",
+        "A schedule describes intent rather than necessarily what occurred.",
+        "Authorization requirements and claim payment are separate questions.",
+        "A front-end rejection differs from a payer's adjudicated denial."
+      ],
+      "answer": "Authorization requirements and claim payment are separate questions.",
+      "explanation": "Authorization requirements and claim payment are separate questions. Confirm the payer-specific status and follow clinic workflow."
+    },
+    {
+      "topic": "Code specificity",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: check the applicable code set for documented laterality?",
+      "choices": [
+        "The service occurred before a code update became effective.",
+        "An encounter originally described as screening is prompted by a symptom.",
+        "A record specifies a side but the draft code is unspecified.",
+        "An outpatient assessment lists a possible diagnosis with symptoms documented."
+      ],
+      "answer": "A record specifies a side but the draft code is unspecified.",
+      "explanation": "Specificity depends on supported documentation and available codes. Check the applicable code set for documented laterality."
+    },
+    {
+      "topic": "Confidentiality",
+      "question": "In Medical Billing and Coding practice, a coding example for a training meeting contains patient identifiers. Which response best addresses the issue?",
+      "choices": [
+        "Verify the correct deadline and document submission timing.",
+        "Use approved de-identification and sharing procedures.",
+        "Confirm the applicable rule for the service and payer.",
+        "Use the applicable corrected claim process."
+      ],
+      "answer": "Use approved de-identification and sharing procedures.",
+      "explanation": "Training examples can expose protected information. Use approved de-identification and sharing procedures."
+    },
+    {
+      "topic": "Claim correction",
+      "question": "In Medical Billing and Coding practice, an accepted claim contains an identified error. Which topic is most directly tested by this case?",
+      "choices": [
+        "Payer-specific policy",
+        "Claim correction",
+        "Timely filing",
+        "Confidentiality"
+      ],
+      "answer": "Claim correction",
+      "explanation": "A correction needs linkage to the original claim as applicable. Use the applicable corrected claim process."
+    },
+    {
+      "topic": "Audit trail",
+      "question": "In Medical Billing and Coding practice, a code changes after review and the reason was not recorded. Which response best addresses the issue?",
+      "choices": [
+        "Document the reason and supporting record under the workflow.",
+        "Verify the correct deadline and document submission timing.",
+        "Use approved de-identification and sharing procedures.",
+        "Use the applicable corrected claim process."
+      ],
+      "answer": "Document the reason and supporting record under the workflow.",
+      "explanation": "An audit trail allows changes to be reviewed and explained. Document the reason and supporting record under the workflow."
+    },
+    {
+      "topic": "Duplicate claims",
+      "question": "In Medical Billing and Coding practice, two claim records represent the same service line. Which topic is most directly tested by this case?",
+      "choices": [
+        "Units of service",
+        "Bundling edits",
+        "Modifier support",
+        "Duplicate claims"
+      ],
+      "answer": "Duplicate claims",
+      "explanation": "Duplicate billing can occur when a pending claim is resubmitted blindly. Investigate transaction status before submitting again."
+    },
+    {
+      "topic": "Timely filing",
+      "question": "In Medical Billing and Coding practice, the team intends to appeal and the applicable deadline is unclear. The planned response is to verify the correct deadline and document submission timing. What supports that decision?",
+      "choices": [
+        "Training examples can expose protected information.",
+        "Deadlines can vary by payer and process.",
+        "Coverage and submission rules may differ across plans.",
+        "An audit trail allows changes to be reviewed and explained."
+      ],
+      "answer": "Deadlines can vary by payer and process.",
+      "explanation": "Deadlines can vary by payer and process. Verify the correct deadline and document submission timing."
+    },
+    {
+      "topic": "Anatomical documentation",
+      "question": "In Medical Billing and Coding practice, a procedure description lacks a required anatomical distinction. The planned response is to seek clarification rather than infer the location. What supports that decision?",
+      "choices": [
+        "A modifier describes a specific supported circumstance.",
+        "The reporting unit may differ from an item count.",
+        "Related services may be included under the applicable edit.",
+        "Code distinctions require support from the record."
+      ],
+      "answer": "Code distinctions require support from the record.",
+      "explanation": "Code distinctions require support from the record. Seek clarification rather than infer the location."
+    },
+    {
+      "topic": "Bundling edits",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “All bundled services can automatically be billed separately.” Which principle corrects that conclusion?",
+      "choices": [
+        "Related services may be included under the applicable edit.",
+        "A modifier can be added solely to bypass any edit.",
+        "The most common anatomical location can be assumed.",
+        "Every delay requires submitting the identical claim again immediately."
+      ],
+      "answer": "Related services may be included under the applicable edit.",
+      "explanation": "Related services may be included under the applicable edit. Review the rule and the documentation for allowed reporting."
+    },
+    {
+      "topic": "Documentation query",
+      "question": "In Medical Billing and Coding practice, two signed entries conflict about a reportable detail. Which topic is most directly tested by this case?",
+      "choices": [
+        "Outpatient uncertainty",
+        "Screening purpose",
+        "Documentation query",
+        "Code-set version"
+      ],
+      "answer": "Documentation query",
+      "explanation": "Coding should reflect supported documentation. Use a compliant query to clarify the record."
+    },
+    {
+      "topic": "Units of service",
+      "question": "In Medical Billing and Coding practice, a default claim template inserts units inconsistent with the record. Which response best addresses the issue?",
+      "choices": [
+        "Reconcile the documented amount and code-unit definition.",
+        "Review documentation and applicable modifier requirements.",
+        "Investigate transaction status before submitting again.",
+        "Seek clarification rather than infer the location."
+      ],
+      "answer": "Reconcile the documented amount and code-unit definition.",
+      "explanation": "The reporting unit may differ from an item count. Reconcile the documented amount and code-unit definition."
+    },
+    {
+      "topic": "Confidentiality",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “Removing the surname alone always makes a record safe to share.” Which principle corrects that conclusion?",
+      "choices": [
+        "One payer policy automatically governs all payers.",
+        "The correction should always be submitted as an unrelated original claim.",
+        "Training examples can expose protected information.",
+        "All appeal deadlines match initial filing deadlines."
+      ],
+      "answer": "Training examples can expose protected information.",
+      "explanation": "Training examples can expose protected information. Use approved de-identification and sharing procedures."
+    },
+    {
+      "topic": "Audit trail",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “The revised code itself explains why it changed.” Which principle corrects that conclusion?",
+      "choices": [
+        "The correction should always be submitted as an unrelated original claim.",
+        "All appeal deadlines match initial filing deadlines.",
+        "An audit trail allows changes to be reviewed and explained.",
+        "Removing the surname alone always makes a record safe to share."
+      ],
+      "answer": "An audit trail allows changes to be reviewed and explained.",
+      "explanation": "An audit trail allows changes to be reviewed and explained. Document the reason and supporting record under the workflow."
+    },
+    {
+      "topic": "Units of service",
+      "question": "In Medical Billing and Coding practice, a default claim template inserts units inconsistent with the record. The planned response is to reconcile the documented amount and code-unit definition. What supports that decision?",
+      "choices": [
+        "The reporting unit may differ from an item count.",
+        "A modifier describes a specific supported circumstance.",
+        "Code distinctions require support from the record.",
+        "Duplicate billing can occur when a pending claim is resubmitted blindly."
+      ],
+      "answer": "The reporting unit may differ from an item count.",
+      "explanation": "The reporting unit may differ from an item count. Reconcile the documented amount and code-unit definition."
+    },
+    {
+      "topic": "Duplicate claims",
+      "question": "In Medical Billing and Coding practice, two claim records represent the same service line. The planned response is to investigate transaction status before submitting again. What supports that decision?",
+      "choices": [
+        "A modifier describes a specific supported circumstance.",
+        "Related services may be included under the applicable edit.",
+        "The reporting unit may differ from an item count.",
+        "Duplicate billing can occur when a pending claim is resubmitted blindly."
+      ],
+      "answer": "Duplicate billing can occur when a pending claim is resubmitted blindly.",
+      "explanation": "Duplicate billing can occur when a pending claim is resubmitted blindly. Investigate transaction status before submitting again."
+    },
+    {
+      "topic": "Screening purpose",
+      "question": "In Medical Billing and Coding practice, an encounter originally described as screening is prompted by a symptom. Which topic is most directly tested by this case?",
+      "choices": [
+        "Code-set version",
+        "Code specificity",
+        "Screening purpose",
+        "Outpatient uncertainty"
+      ],
+      "answer": "Screening purpose",
+      "explanation": "Screening and evaluation of a symptom are different when guidelines distinguish them. Check the documented purpose before assigning the encounter code."
+    },
+    {
+      "topic": "Documentation query",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: use a compliant query to clarify the record?",
+      "choices": [
+        "Two signed entries conflict about a reportable detail.",
+        "An encounter originally described as screening is prompted by a symptom.",
+        "An outpatient assessment lists a possible diagnosis with symptoms documented.",
+        "The service occurred before a code update became effective."
+      ],
+      "answer": "Two signed entries conflict about a reportable detail.",
+      "explanation": "Coding should reflect supported documentation. Use a compliant query to clarify the record."
+    },
+    {
+      "topic": "Remittance review",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “Any difference between billed and paid amounts is patient responsibility.” Which principle corrects that conclusion?",
+      "choices": [
+        "The schedule controls procedure coding even when the procedure changed.",
+        "Earlier eligibility guarantees future coverage and payment.",
+        "Remittance information distinguishes payment and adjustment components.",
+        "A rejection always means that the benefits decision is final."
+      ],
+      "answer": "Remittance information distinguishes payment and adjustment components.",
+      "explanation": "Remittance information distinguishes payment and adjustment components. Use the remittance to identify the adjustment reason."
+    },
+    {
+      "topic": "Code-set version",
+      "question": "In Medical Billing and Coding practice, the service occurred before a code update became effective. Which response best addresses the issue?",
+      "choices": [
+        "Apply the code version appropriate to the service date.",
+        "Check the applicable code set for documented laterality.",
+        "Use a compliant query to clarify the record.",
+        "Apply the applicable outpatient uncertainty guidelines."
+      ],
+      "answer": "Apply the code version appropriate to the service date.",
+      "explanation": "Effective dates determine applicable reporting rules. Apply the code version appropriate to the service date."
+    },
+    {
+      "topic": "Bundling edits",
+      "question": "In Medical Billing and Coding practice, two services on the same claim trigger a code-pair edit. The planned response is to review the rule and the documentation for allowed reporting. What supports that decision?",
+      "choices": [
+        "Code distinctions require support from the record.",
+        "Related services may be included under the applicable edit.",
+        "Duplicate billing can occur when a pending claim is resubmitted blindly.",
+        "A modifier describes a specific supported circumstance."
+      ],
+      "answer": "Related services may be included under the applicable edit.",
+      "explanation": "Related services may be included under the applicable edit. Review the rule and the documentation for allowed reporting."
+    },
+    {
+      "topic": "Anatomical documentation",
+      "question": "In Medical Billing and Coding practice, a procedure description lacks a required anatomical distinction. Which response best addresses the issue?",
+      "choices": [
+        "Seek clarification rather than infer the location.",
+        "Reconcile the documented amount and code-unit definition.",
+        "Review documentation and applicable modifier requirements.",
+        "Review the rule and the documentation for allowed reporting."
+      ],
+      "answer": "Seek clarification rather than infer the location.",
+      "explanation": "Code distinctions require support from the record. Seek clarification rather than infer the location."
+    },
+    {
+      "topic": "Modifier support",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: review documentation and applicable modifier requirements?",
+      "choices": [
+        "Two services on the same claim trigger a code-pair edit.",
+        "Two claim records represent the same service line.",
+        "A claim is proposed with a modifier but the record lacks the relevant circumstances.",
+        "A default claim template inserts units inconsistent with the record."
+      ],
+      "answer": "A claim is proposed with a modifier but the record lacks the relevant circumstances.",
+      "explanation": "A modifier describes a specific supported circumstance. Review documentation and applicable modifier requirements."
+    },
+    {
+      "topic": "Remittance review",
+      "question": "In Medical Billing and Coding practice, a payment differs from the billed amount and includes an adjustment code. Which response best addresses the issue?",
+      "choices": [
+        "Code from the supported completed service.",
+        "Check coverage for the relevant service date.",
+        "Correct the routing or data error under the clearinghouse process.",
+        "Use the remittance to identify the adjustment reason."
+      ],
+      "answer": "Use the remittance to identify the adjustment reason.",
+      "explanation": "Remittance information distinguishes payment and adjustment components. Use the remittance to identify the adjustment reason."
+    },
+    {
+      "topic": "Remittance review",
+      "question": "In Medical Billing and Coding practice, a payment differs from the billed amount and includes an adjustment code. The planned response is to use the remittance to identify the adjustment reason. What supports that decision?",
+      "choices": [
+        "Coverage can change and verification does not guarantee payment.",
+        "A front-end rejection differs from a payer's adjudicated denial.",
+        "A schedule describes intent rather than necessarily what occurred.",
+        "Remittance information distinguishes payment and adjustment components."
+      ],
+      "answer": "Remittance information distinguishes payment and adjustment components.",
+      "explanation": "Remittance information distinguishes payment and adjustment components. Use the remittance to identify the adjustment reason."
+    },
+    {
+      "topic": "Remittance review",
+      "question": "In Medical Billing and Coding practice, a payment differs from the billed amount and includes an adjustment code. Which topic is most directly tested by this case?",
+      "choices": [
+        "Eligibility inquiry",
+        "Rejection and denial",
+        "Procedure documentation",
+        "Remittance review"
+      ],
+      "answer": "Remittance review",
+      "explanation": "Remittance information distinguishes payment and adjustment components. Use the remittance to identify the adjustment reason."
+    },
+    {
+      "topic": "Duplicate claims",
+      "question": "In Medical Billing and Coding practice, two claim records represent the same service line. Which response best addresses the issue?",
+      "choices": [
+        "Reconcile the documented amount and code-unit definition.",
+        "Review documentation and applicable modifier requirements.",
+        "Review the rule and the documentation for allowed reporting.",
+        "Investigate transaction status before submitting again."
+      ],
+      "answer": "Investigate transaction status before submitting again.",
+      "explanation": "Duplicate billing can occur when a pending claim is resubmitted blindly. Investigate transaction status before submitting again."
+    },
+    {
+      "topic": "Rejection and denial",
+      "question": "In Medical Billing and Coding practice, a response says a claim failed submission validation. Which topic is most directly tested by this case?",
+      "choices": [
+        "Eligibility inquiry",
+        "Rejection and denial",
+        "Procedure documentation",
+        "Remittance review"
+      ],
+      "answer": "Rejection and denial",
+      "explanation": "A front-end rejection differs from a payer's adjudicated denial. Correct the routing or data error under the clearinghouse process."
+    },
+    {
+      "topic": "Code specificity",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “Unspecified laterality should always replace documented laterality.” Which principle corrects that conclusion?",
+      "choices": [
+        "Possible outpatient diagnoses are always coded as confirmed.",
+        "Specificity depends on supported documentation and available codes.",
+        "Every test performed in an outpatient clinic is a screening.",
+        "A newly published code applies to every historical claim."
+      ],
+      "answer": "Specificity depends on supported documentation and available codes.",
+      "explanation": "Specificity depends on supported documentation and available codes. Check the applicable code set for documented laterality."
+    },
+    {
+      "topic": "Code specificity",
+      "question": "In Medical Billing and Coding practice, a record specifies a side but the draft code is unspecified. Which topic is most directly tested by this case?",
+      "choices": [
+        "Code specificity",
+        "Code-set version",
+        "Outpatient uncertainty",
+        "Screening purpose"
+      ],
+      "answer": "Code specificity",
+      "explanation": "Specificity depends on supported documentation and available codes. Check the applicable code set for documented laterality."
+    },
+    {
+      "topic": "Procedure documentation",
+      "question": "In Medical Billing and Coding practice, a scheduled procedure differs from the completed procedure described in the signed note. The planned response is to code from the supported completed service. What supports that decision?",
+      "choices": [
+        "Coverage can change and verification does not guarantee payment.",
+        "Remittance information distinguishes payment and adjustment components.",
+        "A schedule describes intent rather than necessarily what occurred.",
+        "A front-end rejection differs from a payer's adjudicated denial."
+      ],
+      "answer": "A schedule describes intent rather than necessarily what occurred.",
+      "explanation": "A schedule describes intent rather than necessarily what occurred. Code from the supported completed service."
+    },
+    {
+      "topic": "Payer-specific policy",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “One payer policy automatically governs all payers.” Which principle corrects that conclusion?",
+      "choices": [
+        "Removing the surname alone always makes a record safe to share.",
+        "Coverage and submission rules may differ across plans.",
+        "The revised code itself explains why it changed.",
+        "All appeal deadlines match initial filing deadlines."
+      ],
+      "answer": "Coverage and submission rules may differ across plans.",
+      "explanation": "Coverage and submission rules may differ across plans. Confirm the applicable rule for the service and payer."
+    },
+    {
+      "topic": "Code-set version",
+      "question": "In Medical Billing and Coding practice, the service occurred before a code update became effective. Which topic is most directly tested by this case?",
+      "choices": [
+        "Documentation query",
+        "Outpatient uncertainty",
+        "Code specificity",
+        "Code-set version"
+      ],
+      "answer": "Code-set version",
+      "explanation": "Effective dates determine applicable reporting rules. Apply the code version appropriate to the service date."
+    },
+    {
+      "topic": "Claim correction",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “The correction should always be submitted as an unrelated original claim.” Which principle corrects that conclusion?",
+      "choices": [
+        "All appeal deadlines match initial filing deadlines.",
+        "A correction needs linkage to the original claim as applicable.",
+        "Removing the surname alone always makes a record safe to share.",
+        "One payer policy automatically governs all payers."
+      ],
+      "answer": "A correction needs linkage to the original claim as applicable.",
+      "explanation": "A correction needs linkage to the original claim as applicable. Use the applicable corrected claim process."
+    },
+    {
+      "topic": "Documentation query",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “The coder can choose the higher-paying detail when records conflict.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every test performed in an outpatient clinic is a screening.",
+        "A newly published code applies to every historical claim.",
+        "Coding should reflect supported documentation.",
+        "Possible outpatient diagnoses are always coded as confirmed."
+      ],
+      "answer": "Coding should reflect supported documentation.",
+      "explanation": "Coding should reflect supported documentation. Use a compliant query to clarify the record."
+    },
+    {
+      "topic": "Units of service",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: reconcile the documented amount and code-unit definition?",
+      "choices": [
+        "Two claim records represent the same service line.",
+        "A procedure description lacks a required anatomical distinction.",
+        "A claim is proposed with a modifier but the record lacks the relevant circumstances.",
+        "A default claim template inserts units inconsistent with the record."
+      ],
+      "answer": "A default claim template inserts units inconsistent with the record.",
+      "explanation": "The reporting unit may differ from an item count. Reconcile the documented amount and code-unit definition."
+    },
+    {
+      "topic": "Code specificity",
+      "question": "In Medical Billing and Coding practice, a record specifies a side but the draft code is unspecified. Which response best addresses the issue?",
+      "choices": [
+        "Check the documented purpose before assigning the encounter code.",
+        "Apply the applicable outpatient uncertainty guidelines.",
+        "Check the applicable code set for documented laterality.",
+        "Apply the code version appropriate to the service date."
+      ],
+      "answer": "Check the applicable code set for documented laterality.",
+      "explanation": "Specificity depends on supported documentation and available codes. Check the applicable code set for documented laterality."
+    },
+    {
+      "topic": "Payer-specific policy",
+      "question": "In Medical Billing and Coding practice, a new payer's claim rule is assumed to match another contract. The planned response is to confirm the applicable rule for the service and payer. What supports that decision?",
+      "choices": [
+        "Training examples can expose protected information.",
+        "An audit trail allows changes to be reviewed and explained.",
+        "Deadlines can vary by payer and process.",
+        "Coverage and submission rules may differ across plans."
+      ],
+      "answer": "Coverage and submission rules may differ across plans.",
+      "explanation": "Coverage and submission rules may differ across plans. Confirm the applicable rule for the service and payer."
+    },
+    {
+      "topic": "Eligibility inquiry",
+      "question": "In Medical Billing and Coding practice, coverage was confirmed on an earlier date and a future service is planned. Which topic is most directly tested by this case?",
+      "choices": [
+        "Remittance review",
+        "Procedure documentation",
+        "Eligibility inquiry",
+        "Rejection and denial"
+      ],
+      "answer": "Eligibility inquiry",
+      "explanation": "Coverage can change and verification does not guarantee payment. Check coverage for the relevant service date."
+    },
+    {
+      "topic": "Prior authorization",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: confirm the payer-specific status and follow clinic workflow?",
+      "choices": [
+        "A response says a claim failed submission validation.",
+        "A payment differs from the billed amount and includes an adjustment code.",
+        "A required request is pending as an elective appointment approaches.",
+        "A scheduled procedure differs from the completed procedure described in the signed note."
+      ],
+      "answer": "A required request is pending as an elective appointment approaches.",
+      "explanation": "Authorization requirements and claim payment are separate questions. Confirm the payer-specific status and follow clinic workflow."
+    },
+    {
+      "topic": "Units of service",
+      "question": "In Medical Billing and Coding practice, a default claim template inserts units inconsistent with the record. Which topic is most directly tested by this case?",
+      "choices": [
+        "Anatomical documentation",
+        "Modifier support",
+        "Duplicate claims",
+        "Units of service"
+      ],
+      "answer": "Units of service",
+      "explanation": "The reporting unit may differ from an item count. Reconcile the documented amount and code-unit definition."
+    },
+    {
+      "topic": "Modifier support",
+      "question": "In Medical Billing and Coding practice, a claim is proposed with a modifier but the record lacks the relevant circumstances. The planned response is to review documentation and applicable modifier requirements. What supports that decision?",
+      "choices": [
+        "The reporting unit may differ from an item count.",
+        "A modifier describes a specific supported circumstance.",
+        "Duplicate billing can occur when a pending claim is resubmitted blindly.",
+        "Related services may be included under the applicable edit."
+      ],
+      "answer": "A modifier describes a specific supported circumstance.",
+      "explanation": "A modifier describes a specific supported circumstance. Review documentation and applicable modifier requirements."
+    },
+    {
+      "topic": "Screening purpose",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “Every test performed in an outpatient clinic is a screening.” Which principle corrects that conclusion?",
+      "choices": [
+        "Possible outpatient diagnoses are always coded as confirmed.",
+        "Screening and evaluation of a symptom are different when guidelines distinguish them.",
+        "A newly published code applies to every historical claim.",
+        "Unspecified laterality should always replace documented laterality."
+      ],
+      "answer": "Screening and evaluation of a symptom are different when guidelines distinguish them.",
+      "explanation": "Screening and evaluation of a symptom are different when guidelines distinguish them. Check the documented purpose before assigning the encounter code."
+    },
+    {
+      "topic": "Procedure documentation",
+      "question": "In Medical Billing and Coding practice, a scheduled procedure differs from the completed procedure described in the signed note. Which topic is most directly tested by this case?",
+      "choices": [
+        "Rejection and denial",
+        "Remittance review",
+        "Procedure documentation",
+        "Eligibility inquiry"
+      ],
+      "answer": "Procedure documentation",
+      "explanation": "A schedule describes intent rather than necessarily what occurred. Code from the supported completed service."
+    },
+    {
+      "topic": "Duplicate claims",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: investigate transaction status before submitting again?",
+      "choices": [
+        "Two services on the same claim trigger a code-pair edit.",
+        "Two claim records represent the same service line.",
+        "A claim is proposed with a modifier but the record lacks the relevant circumstances.",
+        "A default claim template inserts units inconsistent with the record."
+      ],
+      "answer": "Two claim records represent the same service line.",
+      "explanation": "Duplicate billing can occur when a pending claim is resubmitted blindly. Investigate transaction status before submitting again."
+    },
+    {
+      "topic": "Modifier support",
+      "question": "In Medical Billing and Coding practice, a claim is proposed with a modifier but the record lacks the relevant circumstances. Which topic is most directly tested by this case?",
+      "choices": [
+        "Units of service",
+        "Modifier support",
+        "Bundling edits",
+        "Duplicate claims"
+      ],
+      "answer": "Modifier support",
+      "explanation": "A modifier describes a specific supported circumstance. Review documentation and applicable modifier requirements."
+    },
+    {
+      "topic": "Duplicate claims",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “Every delay requires submitting the identical claim again immediately.” Which principle corrects that conclusion?",
+      "choices": [
+        "Duplicate billing can occur when a pending claim is resubmitted blindly.",
+        "All bundled services can automatically be billed separately.",
+        "Default template units are correct regardless of the service record.",
+        "A modifier can be added solely to bypass any edit."
+      ],
+      "answer": "Duplicate billing can occur when a pending claim is resubmitted blindly.",
+      "explanation": "Duplicate billing can occur when a pending claim is resubmitted blindly. Investigate transaction status before submitting again."
+    },
+    {
+      "topic": "Claim correction",
+      "question": "In Medical Billing and Coding practice, an accepted claim contains an identified error. Which response best addresses the issue?",
+      "choices": [
+        "Verify the correct deadline and document submission timing.",
+        "Use approved de-identification and sharing procedures.",
+        "Confirm the applicable rule for the service and payer.",
+        "Use the applicable corrected claim process."
+      ],
+      "answer": "Use the applicable corrected claim process.",
+      "explanation": "A correction needs linkage to the original claim as applicable. Use the applicable corrected claim process."
+    },
+    {
+      "topic": "Screening purpose",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: check the documented purpose before assigning the encounter code?",
+      "choices": [
+        "The service occurred before a code update became effective.",
+        "An encounter originally described as screening is prompted by a symptom.",
+        "An outpatient assessment lists a possible diagnosis with symptoms documented.",
+        "A record specifies a side but the draft code is unspecified."
+      ],
+      "answer": "An encounter originally described as screening is prompted by a symptom.",
+      "explanation": "Screening and evaluation of a symptom are different when guidelines distinguish them. Check the documented purpose before assigning the encounter code."
+    },
+    {
+      "topic": "Code specificity",
+      "question": "In Medical Billing and Coding practice, a record specifies a side but the draft code is unspecified. The planned response is to check the applicable code set for documented laterality. What supports that decision?",
+      "choices": [
+        "Outpatient coding generally does not treat a possible diagnosis as confirmed.",
+        "Specificity depends on supported documentation and available codes.",
+        "Effective dates determine applicable reporting rules.",
+        "Screening and evaluation of a symptom are different when guidelines distinguish them."
+      ],
+      "answer": "Specificity depends on supported documentation and available codes.",
+      "explanation": "Specificity depends on supported documentation and available codes. Check the applicable code set for documented laterality."
+    },
+    {
+      "topic": "Confidentiality",
+      "question": "In Medical Billing and Coding practice, a coding example for a training meeting contains patient identifiers. The planned response is to use approved de-identification and sharing procedures. What supports that decision?",
+      "choices": [
+        "Deadlines can vary by payer and process.",
+        "Coverage and submission rules may differ across plans.",
+        "Training examples can expose protected information.",
+        "A correction needs linkage to the original claim as applicable."
+      ],
+      "answer": "Training examples can expose protected information.",
+      "explanation": "Training examples can expose protected information. Use approved de-identification and sharing procedures."
+    },
+    {
+      "topic": "Timely filing",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “All appeal deadlines match initial filing deadlines.” Which principle corrects that conclusion?",
+      "choices": [
+        "One payer policy automatically governs all payers.",
+        "Deadlines can vary by payer and process.",
+        "Removing the surname alone always makes a record safe to share.",
+        "The revised code itself explains why it changed."
+      ],
+      "answer": "Deadlines can vary by payer and process.",
+      "explanation": "Deadlines can vary by payer and process. Verify the correct deadline and document submission timing."
+    },
+    {
+      "topic": "Outpatient uncertainty",
+      "question": "In Medical Billing and Coding practice, an outpatient assessment lists a possible diagnosis with symptoms documented. Which topic is most directly tested by this case?",
+      "choices": [
+        "Outpatient uncertainty",
+        "Code-set version",
+        "Screening purpose",
+        "Code specificity"
+      ],
+      "answer": "Outpatient uncertainty",
+      "explanation": "Outpatient coding generally does not treat a possible diagnosis as confirmed. Apply the applicable outpatient uncertainty guidelines."
+    },
+    {
+      "topic": "Payer-specific policy",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: confirm the applicable rule for the service and payer?",
+      "choices": [
+        "A coding example for a training meeting contains patient identifiers.",
+        "A code changes after review and the reason was not recorded.",
+        "A new payer's claim rule is assumed to match another contract.",
+        "The team intends to appeal and the applicable deadline is unclear."
+      ],
+      "answer": "A new payer's claim rule is assumed to match another contract.",
+      "explanation": "Coverage and submission rules may differ across plans. Confirm the applicable rule for the service and payer."
+    },
+    {
+      "topic": "Anatomical documentation",
+      "question": "In Medical Billing and Coding practice, a procedure description lacks a required anatomical distinction. Which topic is most directly tested by this case?",
+      "choices": [
+        "Bundling edits",
+        "Modifier support",
+        "Units of service",
+        "Anatomical documentation"
+      ],
+      "answer": "Anatomical documentation",
+      "explanation": "Code distinctions require support from the record. Seek clarification rather than infer the location."
+    },
+    {
+      "topic": "Code-set version",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: apply the code version appropriate to the service date?",
+      "choices": [
+        "An outpatient assessment lists a possible diagnosis with symptoms documented.",
+        "Two signed entries conflict about a reportable detail.",
+        "The service occurred before a code update became effective.",
+        "A record specifies a side but the draft code is unspecified."
+      ],
+      "answer": "The service occurred before a code update became effective.",
+      "explanation": "Effective dates determine applicable reporting rules. Apply the code version appropriate to the service date."
+    },
+    {
+      "topic": "Modifier support",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “A modifier can be added solely to bypass any edit.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every delay requires submitting the identical claim again immediately.",
+        "All bundled services can automatically be billed separately.",
+        "Default template units are correct regardless of the service record.",
+        "A modifier describes a specific supported circumstance."
+      ],
+      "answer": "A modifier describes a specific supported circumstance.",
+      "explanation": "A modifier describes a specific supported circumstance. Review documentation and applicable modifier requirements."
+    },
+    {
+      "topic": "Units of service",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “Default template units are correct regardless of the service record.” Which principle corrects that conclusion?",
+      "choices": [
+        "A modifier can be added solely to bypass any edit.",
+        "Every delay requires submitting the identical claim again immediately.",
+        "The reporting unit may differ from an item count.",
+        "The most common anatomical location can be assumed."
+      ],
+      "answer": "The reporting unit may differ from an item count.",
+      "explanation": "The reporting unit may differ from an item count. Reconcile the documented amount and code-unit definition."
+    },
+    {
+      "topic": "Eligibility inquiry",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: check coverage for the relevant service date?",
+      "choices": [
+        "A scheduled procedure differs from the completed procedure described in the signed note.",
+        "A payment differs from the billed amount and includes an adjustment code.",
+        "Coverage was confirmed on an earlier date and a future service is planned.",
+        "A response says a claim failed submission validation."
+      ],
+      "answer": "Coverage was confirmed on an earlier date and a future service is planned.",
+      "explanation": "Coverage can change and verification does not guarantee payment. Check coverage for the relevant service date."
+    },
+    {
+      "topic": "Bundling edits",
+      "question": "Which observation most directly supports this follow-up in Medical Billing and Coding practice: review the rule and the documentation for allowed reporting?",
+      "choices": [
+        "Two claim records represent the same service line.",
+        "Two services on the same claim trigger a code-pair edit.",
+        "A claim is proposed with a modifier but the record lacks the relevant circumstances.",
+        "A procedure description lacks a required anatomical distinction."
+      ],
+      "answer": "Two services on the same claim trigger a code-pair edit.",
+      "explanation": "Related services may be included under the applicable edit. Review the rule and the documentation for allowed reporting."
+    },
+    {
+      "topic": "Rejection and denial",
+      "question": "In Medical Billing and Coding practice, a response says a claim failed submission validation. The planned response is to correct the routing or data error under the clearinghouse process. What supports that decision?",
+      "choices": [
+        "A schedule describes intent rather than necessarily what occurred.",
+        "Coverage can change and verification does not guarantee payment.",
+        "A front-end rejection differs from a payer's adjudicated denial.",
+        "Remittance information distinguishes payment and adjustment components."
+      ],
+      "answer": "A front-end rejection differs from a payer's adjudicated denial.",
+      "explanation": "A front-end rejection differs from a payer's adjudicated denial. Correct the routing or data error under the clearinghouse process."
+    },
+    {
+      "topic": "Anatomical documentation",
+      "question": "A learner reviewing Medical Billing and Coding practice concludes, “The most common anatomical location can be assumed.” Which principle corrects that conclusion?",
+      "choices": [
+        "Code distinctions require support from the record.",
+        "All bundled services can automatically be billed separately.",
+        "Default template units are correct regardless of the service record.",
+        "A modifier can be added solely to bypass any edit."
+      ],
+      "answer": "Code distinctions require support from the record.",
+      "explanation": "Code distinctions require support from the record. Seek clarification rather than infer the location."
+    }
+  ]
+}

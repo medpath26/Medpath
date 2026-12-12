@@ -1,0 +1,1216 @@
+{
+  "pathway": "Doctor of Osteopathic Medicine (DO)",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.nbome.org/assessments/comlex-usa/comlex-usa-blueprint/"
+  ],
+  "questions": [
+    {
+      "topic": "Patient consent",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient consents to examination but hesitates about hands-on treatment. The planned response is to explain the proposed treatment and seek consent for it separately. What supports that decision?",
+      "choices": [
+        "Patient condition and tolerance influence technique choice.",
+        "Reassessment helps distinguish intended outcomes from actual response.",
+        "Consent for examination does not automatically extend to treatment.",
+        "Direct approaches engage a restrictive barrier under appropriate conditions."
+      ],
+      "answer": "Consent for examination does not automatically extend to treatment.",
+      "explanation": "Consent for examination does not automatically extend to treatment. Explain the proposed treatment and seek consent for it separately."
+    },
+    {
+      "topic": "Treatment reassessment",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a motion finding is recorded before treatment but the response is undocumented. Which topic is most directly tested by this case?",
+      "choices": [
+        "Indirect technique concept",
+        "Technique selection",
+        "Direct technique concept",
+        "Treatment reassessment"
+      ],
+      "answer": "Treatment reassessment",
+      "explanation": "Reassessment helps distinguish intended outcomes from actual response. Reassess the relevant finding and report the observed change."
+    },
+    {
+      "topic": "Treatment reassessment",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: reassess the relevant finding and report the observed change?",
+      "choices": [
+        "A teaching example approaches the restrictive barrier in a controlled way.",
+        "A teaching exercise describes positioning toward greater ease.",
+        "A patient cannot safely tolerate the position required by a planned technique.",
+        "A motion finding is recorded before treatment but the response is undocumented."
+      ],
+      "answer": "A motion finding is recorded before treatment but the response is undocumented.",
+      "explanation": "Reassessment helps distinguish intended outcomes from actual response. Reassess the relevant finding and report the observed change."
+    },
+    {
+      "topic": "Treatment screening",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient reports new trauma and severe focal symptoms before planned manual care. Which response best addresses the issue?",
+      "choices": [
+        "Consider how movement and function relate in the assessment.",
+        "Describe the finding and correlate it with other evidence.",
+        "Record active and passive findings separately.",
+        "Assess the new complaint and defer unsuitable manual treatment."
+      ],
+      "answer": "Assess the new complaint and defer unsuitable manual treatment.",
+      "explanation": "Potential contraindications should be considered before a manual intervention. Assess the new complaint and defer unsuitable manual treatment."
+    },
+    {
+      "topic": "Whole-person history",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, an ongoing complaint varies with sleep, work demands, and movement. Which topic is most directly tested by this case?",
+      "choices": [
+        "Whole-person history",
+        "Functional outcome",
+        "Muscle energy concept",
+        "Counterstrain concept"
+      ],
+      "answer": "Whole-person history",
+      "explanation": "Multiple physical and psychosocial factors can influence symptoms. Ask about relevant contexts and their effect on function."
+    },
+    {
+      "topic": "Counterstrain concept",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a student is asked why a position of comfort is explored. Which response best addresses the issue?",
+      "choices": [
+        "Measure the activity outcome separately.",
+        "Reassess and arrange appropriate escalation.",
+        "Relate the position to reducing tender-point discomfort under supervision.",
+        "Ask about relevant contexts and their effect on function."
+      ],
+      "answer": "Relate the position to reducing tender-point discomfort under supervision.",
+      "explanation": "Comfort and monitored tenderness help guide the technique. Relate the position to reducing tender-point discomfort under supervision."
+    },
+    {
+      "topic": "Muscle energy concept",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: identify the role of a voluntary contraction in the technique?",
+      "choices": [
+        "A patient with musculoskeletal discomfort develops concerning new systemic features.",
+        "An ongoing complaint varies with sleep, work demands, and movement.",
+        "Mobility improves during examination but the patient remains unable to perform the desired activity.",
+        "A learner confuses a patient's controlled contraction with passive positioning."
+      ],
+      "answer": "A learner confuses a patient's controlled contraction with passive positioning.",
+      "explanation": "Muscle energy involves active patient participation against a controlled counterforce. Identify the role of a voluntary contraction in the technique."
+    },
+    {
+      "topic": "Indirect technique concept",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a teaching exercise describes positioning toward greater ease. Which response best addresses the issue?",
+      "choices": [
+        "Identify this as an indirect positioning concept.",
+        "Explain the proposed treatment and seek consent for it separately.",
+        "Choose an appropriate alternative or defer the technique.",
+        "Reassess the relevant finding and report the observed change."
+      ],
+      "answer": "Identify this as an indirect positioning concept.",
+      "explanation": "Indirect techniques typically position away from a restrictive barrier. Identify this as an indirect positioning concept."
+    },
+    {
+      "topic": "Palpatory asymmetry",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, one palpatory finding differs between sides with no matching symptoms. Which response best addresses the issue?",
+      "choices": [
+        "Describe the finding and correlate it with other evidence.",
+        "Assess the new complaint and defer unsuitable manual treatment.",
+        "Document it in context with the rest of the examination.",
+        "Record active and passive findings separately."
+      ],
+      "answer": "Document it in context with the rest of the examination.",
+      "explanation": "Asymmetry may be relevant without being diagnostic by itself. Document it in context with the rest of the examination."
+    },
+    {
+      "topic": "Relative risk interpretation",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Relative and absolute reductions are always numerically equal.” Which principle corrects that conclusion?",
+      "choices": [
+        "Repeating the original recommendation addresses all feasibility barriers.",
+        "A plan is useful only after a single cause is confirmed.",
+        "A substantial relative change can accompany a small absolute difference.",
+        "Only prescription products matter in a medication history."
+      ],
+      "answer": "A substantial relative change can accompany a small absolute difference.",
+      "explanation": "A substantial relative change can accompany a small absolute difference. Check absolute risks before explaining the result."
+    },
+    {
+      "topic": "Indirect technique concept",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a teaching exercise describes positioning toward greater ease. Which topic is most directly tested by this case?",
+      "choices": [
+        "Patient consent",
+        "Indirect technique concept",
+        "Technique selection",
+        "Treatment reassessment"
+      ],
+      "answer": "Indirect technique concept",
+      "explanation": "Indirect techniques typically position away from a restrictive barrier. Identify this as an indirect positioning concept."
+    },
+    {
+      "topic": "Muscle energy concept",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a learner confuses a patient's controlled contraction with passive positioning. Which topic is most directly tested by this case?",
+      "choices": [
+        "Functional outcome",
+        "Muscle energy concept",
+        "Red-flag triage",
+        "Whole-person history"
+      ],
+      "answer": "Muscle energy concept",
+      "explanation": "Muscle energy involves active patient participation against a controlled counterforce. Identify the role of a voluntary contraction in the technique."
+    },
+    {
+      "topic": "Muscle energy concept",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a learner confuses a patient's controlled contraction with passive positioning. Which response best addresses the issue?",
+      "choices": [
+        "Identify the role of a voluntary contraction in the technique.",
+        "Reassess and arrange appropriate escalation.",
+        "Ask about relevant contexts and their effect on function.",
+        "Measure the activity outcome separately."
+      ],
+      "answer": "Identify the role of a voluntary contraction in the technique.",
+      "explanation": "Muscle energy involves active patient participation against a controlled counterforce. Identify the role of a voluntary contraction in the technique."
+    },
+    {
+      "topic": "Direct technique concept",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “A technique is classified by duration rather than barrier engagement.” Which principle corrects that conclusion?",
+      "choices": [
+        "Direct approaches engage a restrictive barrier under appropriate conditions.",
+        "Initial permission for examination authorizes all manual techniques.",
+        "Completing a technique demonstrates the expected response.",
+        "Ease positioning always engages the restrictive barrier directly."
+      ],
+      "answer": "Direct approaches engage a restrictive barrier under appropriate conditions.",
+      "explanation": "Direct approaches engage a restrictive barrier under appropriate conditions. Identify the direct component of the technique."
+    },
+    {
+      "topic": "Active range of motion",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, the patient cannot reach as far actively as the examiner can move passively. The planned response is to record active and passive findings separately. What supports that decision?",
+      "choices": [
+        "Palpatory findings are interpreted with history and examination.",
+        "Structural and functional findings can influence each other.",
+        "Potential contraindications should be considered before a manual intervention.",
+        "Active function and passive availability reflect different constraints."
+      ],
+      "answer": "Active function and passive availability reflect different constraints.",
+      "explanation": "Active function and passive availability reflect different constraints. Record active and passive findings separately."
+    },
+    {
+      "topic": "Muscle energy concept",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a learner confuses a patient's controlled contraction with passive positioning. The planned response is to identify the role of a voluntary contraction in the technique. What supports that decision?",
+      "choices": [
+        "Muscle energy involves active patient participation against a controlled counterforce.",
+        "Multiple physical and psychosocial factors can influence symptoms.",
+        "New systemic findings may indicate a cause beyond a local musculoskeletal problem.",
+        "An impairment change does not necessarily translate into functional improvement."
+      ],
+      "answer": "Muscle energy involves active patient participation against a controlled counterforce.",
+      "explanation": "Muscle energy involves active patient participation against a controlled counterforce. Identify the role of a voluntary contraction in the technique."
+    },
+    {
+      "topic": "Uncertainty and follow-up",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, more than one plausible explanation remains after the visit. The planned response is to communicate uncertainty and define follow-up. What supports that decision?",
+      "choices": [
+        "A complete record supports follow-up and continuity.",
+        "A substantial relative change can accompany a small absolute difference.",
+        "Follow-up can identify a changing condition or refine the assessment.",
+        "Nonprescription products can affect treatment decisions."
+      ],
+      "answer": "Follow-up can identify a changing condition or refine the assessment.",
+      "explanation": "Follow-up can identify a changing condition or refine the assessment. Communicate uncertainty and define follow-up."
+    },
+    {
+      "topic": "Indirect technique concept",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Ease positioning always engages the restrictive barrier directly.” Which principle corrects that conclusion?",
+      "choices": [
+        "Completing a technique demonstrates the expected response.",
+        "Technical familiarity makes patient positioning limitations irrelevant.",
+        "Indirect techniques typically position away from a restrictive barrier.",
+        "Initial permission for examination authorizes all manual techniques."
+      ],
+      "answer": "Indirect techniques typically position away from a restrictive barrier.",
+      "explanation": "Indirect techniques typically position away from a restrictive barrier. Identify this as an indirect positioning concept."
+    },
+    {
+      "topic": "Technique selection",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: choose an appropriate alternative or defer the technique?",
+      "choices": [
+        "A motion finding is recorded before treatment but the response is undocumented.",
+        "A patient cannot safely tolerate the position required by a planned technique.",
+        "A patient consents to examination but hesitates about hands-on treatment.",
+        "A teaching example approaches the restrictive barrier in a controlled way."
+      ],
+      "answer": "A patient cannot safely tolerate the position required by a planned technique.",
+      "explanation": "Patient condition and tolerance influence technique choice. Choose an appropriate alternative or defer the technique."
+    },
+    {
+      "topic": "Treatment screening",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient reports new trauma and severe focal symptoms before planned manual care. Which topic is most directly tested by this case?",
+      "choices": [
+        "Tissue texture observation",
+        "Structure and function",
+        "Active range of motion",
+        "Treatment screening"
+      ],
+      "answer": "Treatment screening",
+      "explanation": "Potential contraindications should be considered before a manual intervention. Assess the new complaint and defer unsuitable manual treatment."
+    },
+    {
+      "topic": "Direct technique concept",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a teaching example approaches the restrictive barrier in a controlled way. The planned response is to identify the direct component of the technique. What supports that decision?",
+      "choices": [
+        "Reassessment helps distinguish intended outcomes from actual response.",
+        "Indirect techniques typically position away from a restrictive barrier.",
+        "Consent for examination does not automatically extend to treatment.",
+        "Direct approaches engage a restrictive barrier under appropriate conditions."
+      ],
+      "answer": "Direct approaches engage a restrictive barrier under appropriate conditions.",
+      "explanation": "Direct approaches engage a restrictive barrier under appropriate conditions. Identify the direct component of the technique."
+    },
+    {
+      "topic": "Functional outcome",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, mobility improves during examination but the patient remains unable to perform the desired activity. The planned response is to measure the activity outcome separately. What supports that decision?",
+      "choices": [
+        "Comfort and monitored tenderness help guide the technique.",
+        "New systemic findings may indicate a cause beyond a local musculoskeletal problem.",
+        "An impairment change does not necessarily translate into functional improvement.",
+        "Multiple physical and psychosocial factors can influence symptoms."
+      ],
+      "answer": "An impairment change does not necessarily translate into functional improvement.",
+      "explanation": "An impairment change does not necessarily translate into functional improvement. Measure the activity outcome separately."
+    },
+    {
+      "topic": "Direct technique concept",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a teaching example approaches the restrictive barrier in a controlled way. Which topic is most directly tested by this case?",
+      "choices": [
+        "Direct technique concept",
+        "Treatment reassessment",
+        "Patient consent",
+        "Indirect technique concept"
+      ],
+      "answer": "Direct technique concept",
+      "explanation": "Direct approaches engage a restrictive barrier under appropriate conditions. Identify the direct component of the technique."
+    },
+    {
+      "topic": "Counterstrain concept",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a student is asked why a position of comfort is explored. The planned response is to relate the position to reducing tender-point discomfort under supervision. What supports that decision?",
+      "choices": [
+        "Comfort and monitored tenderness help guide the technique.",
+        "An impairment change does not necessarily translate into functional improvement.",
+        "Multiple physical and psychosocial factors can influence symptoms.",
+        "New systemic findings may indicate a cause beyond a local musculoskeletal problem."
+      ],
+      "answer": "Comfort and monitored tenderness help guide the technique.",
+      "explanation": "Comfort and monitored tenderness help guide the technique. Relate the position to reducing tender-point discomfort under supervision."
+    },
+    {
+      "topic": "Preventive counseling",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Repeating the original recommendation addresses all feasibility barriers.” Which principle corrects that conclusion?",
+      "choices": [
+        "An achievable plan depends partly on the patient's context and priorities.",
+        "Naming the visit type records every clinically relevant detail.",
+        "A plan is useful only after a single cause is confirmed.",
+        "Relative and absolute reductions are always numerically equal."
+      ],
+      "answer": "An achievable plan depends partly on the patient's context and priorities.",
+      "explanation": "An achievable plan depends partly on the patient's context and priorities. Use shared planning to identify a feasible next step."
+    },
+    {
+      "topic": "Treatment documentation",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Naming the visit type records every clinically relevant detail.” Which principle corrects that conclusion?",
+      "choices": [
+        "A complete record supports follow-up and continuity.",
+        "Repeating the original recommendation addresses all feasibility barriers.",
+        "Relative and absolute reductions are always numerically equal.",
+        "Only prescription products matter in a medication history."
+      ],
+      "answer": "A complete record supports follow-up and continuity.",
+      "explanation": "A complete record supports follow-up and continuity. Document the assessment, relevant techniques, and actual response."
+    },
+    {
+      "topic": "Active range of motion",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: record active and passive findings separately?",
+      "choices": [
+        "The patient cannot reach as far actively as the examiner can move passively.",
+        "A patient reports new trauma and severe focal symptoms before planned manual care.",
+        "A joint restriction changes how a patient performs a functional task.",
+        "A notable tissue finding is detected during a musculoskeletal evaluation."
+      ],
+      "answer": "The patient cannot reach as far actively as the examiner can move passively.",
+      "explanation": "Active function and passive availability reflect different constraints. Record active and passive findings separately."
+    },
+    {
+      "topic": "Palpatory asymmetry",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, one palpatory finding differs between sides with no matching symptoms. The planned response is to document it in context with the rest of the examination. What supports that decision?",
+      "choices": [
+        "Active function and passive availability reflect different constraints.",
+        "Palpatory findings are interpreted with history and examination.",
+        "Asymmetry may be relevant without being diagnostic by itself.",
+        "Potential contraindications should be considered before a manual intervention."
+      ],
+      "answer": "Asymmetry may be relevant without being diagnostic by itself.",
+      "explanation": "Asymmetry may be relevant without being diagnostic by itself. Document it in context with the rest of the examination."
+    },
+    {
+      "topic": "Relative risk interpretation",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a study reports a large relative reduction for an uncommon outcome. Which topic is most directly tested by this case?",
+      "choices": [
+        "Preventive counseling",
+        "Uncertainty and follow-up",
+        "Relative risk interpretation",
+        "Medication context"
+      ],
+      "answer": "Relative risk interpretation",
+      "explanation": "A substantial relative change can accompany a small absolute difference. Check absolute risks before explaining the result."
+    },
+    {
+      "topic": "Structure and function",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “A structural finding alone explains every symptom.” Which principle corrects that conclusion?",
+      "choices": [
+        "A previously planned session overrides new trauma information.",
+        "Tissue feel is sufficient to establish a systemic diagnosis.",
+        "Structural and functional findings can influence each other.",
+        "Asymmetry alone identifies the cause of a complaint."
+      ],
+      "answer": "Structural and functional findings can influence each other.",
+      "explanation": "Structural and functional findings can influence each other. Consider how movement and function relate in the assessment."
+    },
+    {
+      "topic": "Treatment documentation",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: document the assessment, relevant techniques, and actual response?",
+      "choices": [
+        "An over-the-counter drug is omitted from the recorded medicine list.",
+        "A study reports a large relative reduction for an uncommon outcome.",
+        "A patient names a personal barrier to following a health goal.",
+        "A note states manual care was done but lacks region and response."
+      ],
+      "answer": "A note states manual care was done but lacks region and response.",
+      "explanation": "A complete record supports follow-up and continuity. Document the assessment, relevant techniques, and actual response."
+    },
+    {
+      "topic": "Relative risk interpretation",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a study reports a large relative reduction for an uncommon outcome. Which response best addresses the issue?",
+      "choices": [
+        "Clarify its use and review possible relevance to care.",
+        "Check absolute risks before explaining the result.",
+        "Use shared planning to identify a feasible next step.",
+        "Communicate uncertainty and define follow-up."
+      ],
+      "answer": "Check absolute risks before explaining the result.",
+      "explanation": "A substantial relative change can accompany a small absolute difference. Check absolute risks before explaining the result."
+    },
+    {
+      "topic": "Relative risk interpretation",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a study reports a large relative reduction for an uncommon outcome. The planned response is to check absolute risks before explaining the result. What supports that decision?",
+      "choices": [
+        "An achievable plan depends partly on the patient's context and priorities.",
+        "Follow-up can identify a changing condition or refine the assessment.",
+        "A substantial relative change can accompany a small absolute difference.",
+        "Nonprescription products can affect treatment decisions."
+      ],
+      "answer": "A substantial relative change can accompany a small absolute difference.",
+      "explanation": "A substantial relative change can accompany a small absolute difference. Check absolute risks before explaining the result."
+    },
+    {
+      "topic": "Whole-person history",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: ask about relevant contexts and their effect on function?",
+      "choices": [
+        "A student is asked why a position of comfort is explored.",
+        "An ongoing complaint varies with sleep, work demands, and movement.",
+        "Mobility improves during examination but the patient remains unable to perform the desired activity.",
+        "A learner confuses a patient's controlled contraction with passive positioning."
+      ],
+      "answer": "An ongoing complaint varies with sleep, work demands, and movement.",
+      "explanation": "Multiple physical and psychosocial factors can influence symptoms. Ask about relevant contexts and their effect on function."
+    },
+    {
+      "topic": "Treatment documentation",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a note states manual care was done but lacks region and response. Which response best addresses the issue?",
+      "choices": [
+        "Use shared planning to identify a feasible next step.",
+        "Clarify its use and review possible relevance to care.",
+        "Check absolute risks before explaining the result.",
+        "Document the assessment, relevant techniques, and actual response."
+      ],
+      "answer": "Document the assessment, relevant techniques, and actual response.",
+      "explanation": "A complete record supports follow-up and continuity. Document the assessment, relevant techniques, and actual response."
+    },
+    {
+      "topic": "Whole-person history",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, an ongoing complaint varies with sleep, work demands, and movement. Which response best addresses the issue?",
+      "choices": [
+        "Ask about relevant contexts and their effect on function.",
+        "Measure the activity outcome separately.",
+        "Relate the position to reducing tender-point discomfort under supervision.",
+        "Identify the role of a voluntary contraction in the technique."
+      ],
+      "answer": "Ask about relevant contexts and their effect on function.",
+      "explanation": "Multiple physical and psychosocial factors can influence symptoms. Ask about relevant contexts and their effect on function."
+    },
+    {
+      "topic": "Tissue texture observation",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: describe the finding and correlate it with other evidence?",
+      "choices": [
+        "A joint restriction changes how a patient performs a functional task.",
+        "One palpatory finding differs between sides with no matching symptoms.",
+        "A notable tissue finding is detected during a musculoskeletal evaluation.",
+        "A patient reports new trauma and severe focal symptoms before planned manual care."
+      ],
+      "answer": "A notable tissue finding is detected during a musculoskeletal evaluation.",
+      "explanation": "Palpatory findings are interpreted with history and examination. Describe the finding and correlate it with other evidence."
+    },
+    {
+      "topic": "Palpatory asymmetry",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Asymmetry alone identifies the cause of a complaint.” Which principle corrects that conclusion?",
+      "choices": [
+        "A previously planned session overrides new trauma information.",
+        "Tissue feel is sufficient to establish a systemic diagnosis.",
+        "Passive range describes the patient's active movement capacity.",
+        "Asymmetry may be relevant without being diagnostic by itself."
+      ],
+      "answer": "Asymmetry may be relevant without being diagnostic by itself.",
+      "explanation": "Asymmetry may be relevant without being diagnostic by itself. Document it in context with the rest of the examination."
+    },
+    {
+      "topic": "Patient consent",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: explain the proposed treatment and seek consent for it separately?",
+      "choices": [
+        "A motion finding is recorded before treatment but the response is undocumented.",
+        "A teaching example approaches the restrictive barrier in a controlled way.",
+        "A patient consents to examination but hesitates about hands-on treatment.",
+        "A patient cannot safely tolerate the position required by a planned technique."
+      ],
+      "answer": "A patient consents to examination but hesitates about hands-on treatment.",
+      "explanation": "Consent for examination does not automatically extend to treatment. Explain the proposed treatment and seek consent for it separately."
+    },
+    {
+      "topic": "Treatment reassessment",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Completing a technique demonstrates the expected response.” Which principle corrects that conclusion?",
+      "choices": [
+        "Technical familiarity makes patient positioning limitations irrelevant.",
+        "Reassessment helps distinguish intended outcomes from actual response.",
+        "Ease positioning always engages the restrictive barrier directly.",
+        "A technique is classified by duration rather than barrier engagement."
+      ],
+      "answer": "Reassessment helps distinguish intended outcomes from actual response.",
+      "explanation": "Reassessment helps distinguish intended outcomes from actual response. Reassess the relevant finding and report the observed change."
+    },
+    {
+      "topic": "Structure and function",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a joint restriction changes how a patient performs a functional task. The planned response is to consider how movement and function relate in the assessment. What supports that decision?",
+      "choices": [
+        "Palpatory findings are interpreted with history and examination.",
+        "Structural and functional findings can influence each other.",
+        "Asymmetry may be relevant without being diagnostic by itself.",
+        "Potential contraindications should be considered before a manual intervention."
+      ],
+      "answer": "Structural and functional findings can influence each other.",
+      "explanation": "Structural and functional findings can influence each other. Consider how movement and function relate in the assessment."
+    },
+    {
+      "topic": "Treatment reassessment",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a motion finding is recorded before treatment but the response is undocumented. Which response best addresses the issue?",
+      "choices": [
+        "Reassess the relevant finding and report the observed change.",
+        "Identify the direct component of the technique.",
+        "Choose an appropriate alternative or defer the technique.",
+        "Identify this as an indirect positioning concept."
+      ],
+      "answer": "Reassess the relevant finding and report the observed change.",
+      "explanation": "Reassessment helps distinguish intended outcomes from actual response. Reassess the relevant finding and report the observed change."
+    },
+    {
+      "topic": "Tissue texture observation",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a notable tissue finding is detected during a musculoskeletal evaluation. Which topic is most directly tested by this case?",
+      "choices": [
+        "Treatment screening",
+        "Tissue texture observation",
+        "Structure and function",
+        "Palpatory asymmetry"
+      ],
+      "answer": "Tissue texture observation",
+      "explanation": "Palpatory findings are interpreted with history and examination. Describe the finding and correlate it with other evidence."
+    },
+    {
+      "topic": "Tissue texture observation",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a notable tissue finding is detected during a musculoskeletal evaluation. Which response best addresses the issue?",
+      "choices": [
+        "Assess the new complaint and defer unsuitable manual treatment.",
+        "Document it in context with the rest of the examination.",
+        "Consider how movement and function relate in the assessment.",
+        "Describe the finding and correlate it with other evidence."
+      ],
+      "answer": "Describe the finding and correlate it with other evidence.",
+      "explanation": "Palpatory findings are interpreted with history and examination. Describe the finding and correlate it with other evidence."
+    },
+    {
+      "topic": "Tissue texture observation",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Tissue feel is sufficient to establish a systemic diagnosis.” Which principle corrects that conclusion?",
+      "choices": [
+        "A previously planned session overrides new trauma information.",
+        "Asymmetry alone identifies the cause of a complaint.",
+        "A structural finding alone explains every symptom.",
+        "Palpatory findings are interpreted with history and examination."
+      ],
+      "answer": "Palpatory findings are interpreted with history and examination.",
+      "explanation": "Palpatory findings are interpreted with history and examination. Describe the finding and correlate it with other evidence."
+    },
+    {
+      "topic": "Treatment documentation",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a note states manual care was done but lacks region and response. The planned response is to document the assessment, relevant techniques, and actual response. What supports that decision?",
+      "choices": [
+        "An achievable plan depends partly on the patient's context and priorities.",
+        "A substantial relative change can accompany a small absolute difference.",
+        "Nonprescription products can affect treatment decisions.",
+        "A complete record supports follow-up and continuity."
+      ],
+      "answer": "A complete record supports follow-up and continuity.",
+      "explanation": "A complete record supports follow-up and continuity. Document the assessment, relevant techniques, and actual response."
+    },
+    {
+      "topic": "Treatment screening",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient reports new trauma and severe focal symptoms before planned manual care. The planned response is to assess the new complaint and defer unsuitable manual treatment. What supports that decision?",
+      "choices": [
+        "Active function and passive availability reflect different constraints.",
+        "Palpatory findings are interpreted with history and examination.",
+        "Structural and functional findings can influence each other.",
+        "Potential contraindications should be considered before a manual intervention."
+      ],
+      "answer": "Potential contraindications should be considered before a manual intervention.",
+      "explanation": "Potential contraindications should be considered before a manual intervention. Assess the new complaint and defer unsuitable manual treatment."
+    },
+    {
+      "topic": "Medication context",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Only prescription products matter in a medication history.” Which principle corrects that conclusion?",
+      "choices": [
+        "A plan is useful only after a single cause is confirmed.",
+        "Relative and absolute reductions are always numerically equal.",
+        "Nonprescription products can affect treatment decisions.",
+        "Repeating the original recommendation addresses all feasibility barriers."
+      ],
+      "answer": "Nonprescription products can affect treatment decisions.",
+      "explanation": "Nonprescription products can affect treatment decisions. Clarify its use and review possible relevance to care."
+    },
+    {
+      "topic": "Medication context",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, an over-the-counter drug is omitted from the recorded medicine list. Which response best addresses the issue?",
+      "choices": [
+        "Check absolute risks before explaining the result.",
+        "Communicate uncertainty and define follow-up.",
+        "Use shared planning to identify a feasible next step.",
+        "Clarify its use and review possible relevance to care."
+      ],
+      "answer": "Clarify its use and review possible relevance to care.",
+      "explanation": "Nonprescription products can affect treatment decisions. Clarify its use and review possible relevance to care."
+    },
+    {
+      "topic": "Red-flag triage",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient with musculoskeletal discomfort develops concerning new systemic features. Which topic is most directly tested by this case?",
+      "choices": [
+        "Red-flag triage",
+        "Whole-person history",
+        "Counterstrain concept",
+        "Muscle energy concept"
+      ],
+      "answer": "Red-flag triage",
+      "explanation": "New systemic findings may indicate a cause beyond a local musculoskeletal problem. Reassess and arrange appropriate escalation."
+    },
+    {
+      "topic": "Patient consent",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Initial permission for examination authorizes all manual techniques.” Which principle corrects that conclusion?",
+      "choices": [
+        "A technique is classified by duration rather than barrier engagement.",
+        "Consent for examination does not automatically extend to treatment.",
+        "Technical familiarity makes patient positioning limitations irrelevant.",
+        "Completing a technique demonstrates the expected response."
+      ],
+      "answer": "Consent for examination does not automatically extend to treatment.",
+      "explanation": "Consent for examination does not automatically extend to treatment. Explain the proposed treatment and seek consent for it separately."
+    },
+    {
+      "topic": "Functional outcome",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: measure the activity outcome separately?",
+      "choices": [
+        "Mobility improves during examination but the patient remains unable to perform the desired activity.",
+        "A patient with musculoskeletal discomfort develops concerning new systemic features.",
+        "A student is asked why a position of comfort is explored.",
+        "An ongoing complaint varies with sleep, work demands, and movement."
+      ],
+      "answer": "Mobility improves during examination but the patient remains unable to perform the desired activity.",
+      "explanation": "An impairment change does not necessarily translate into functional improvement. Measure the activity outcome separately."
+    },
+    {
+      "topic": "Palpatory asymmetry",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: document it in context with the rest of the examination?",
+      "choices": [
+        "A notable tissue finding is detected during a musculoskeletal evaluation.",
+        "The patient cannot reach as far actively as the examiner can move passively.",
+        "One palpatory finding differs between sides with no matching symptoms.",
+        "A patient reports new trauma and severe focal symptoms before planned manual care."
+      ],
+      "answer": "One palpatory finding differs between sides with no matching symptoms.",
+      "explanation": "Asymmetry may be relevant without being diagnostic by itself. Document it in context with the rest of the examination."
+    },
+    {
+      "topic": "Technique selection",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient cannot safely tolerate the position required by a planned technique. Which topic is most directly tested by this case?",
+      "choices": [
+        "Direct technique concept",
+        "Treatment reassessment",
+        "Technique selection",
+        "Patient consent"
+      ],
+      "answer": "Technique selection",
+      "explanation": "Patient condition and tolerance influence technique choice. Choose an appropriate alternative or defer the technique."
+    },
+    {
+      "topic": "Uncertainty and follow-up",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: communicate uncertainty and define follow-up?",
+      "choices": [
+        "An over-the-counter drug is omitted from the recorded medicine list.",
+        "A note states manual care was done but lacks region and response.",
+        "A study reports a large relative reduction for an uncommon outcome.",
+        "More than one plausible explanation remains after the visit."
+      ],
+      "answer": "More than one plausible explanation remains after the visit.",
+      "explanation": "Follow-up can identify a changing condition or refine the assessment. Communicate uncertainty and define follow-up."
+    },
+    {
+      "topic": "Uncertainty and follow-up",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, more than one plausible explanation remains after the visit. Which response best addresses the issue?",
+      "choices": [
+        "Communicate uncertainty and define follow-up.",
+        "Document the assessment, relevant techniques, and actual response.",
+        "Check absolute risks before explaining the result.",
+        "Clarify its use and review possible relevance to care."
+      ],
+      "answer": "Communicate uncertainty and define follow-up.",
+      "explanation": "Follow-up can identify a changing condition or refine the assessment. Communicate uncertainty and define follow-up."
+    },
+    {
+      "topic": "Functional outcome",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Any examination change demonstrates goal attainment.” Which principle corrects that conclusion?",
+      "choices": [
+        "The goal is to maximize tenderness during positioning.",
+        "Musculoskeletal symptoms exclude a systemic explanation.",
+        "An impairment change does not necessarily translate into functional improvement.",
+        "A local finding makes the patient's work and sleep history irrelevant."
+      ],
+      "answer": "An impairment change does not necessarily translate into functional improvement.",
+      "explanation": "An impairment change does not necessarily translate into functional improvement. Measure the activity outcome separately."
+    },
+    {
+      "topic": "Preventive counseling",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient names a personal barrier to following a health goal. Which response best addresses the issue?",
+      "choices": [
+        "Check absolute risks before explaining the result.",
+        "Communicate uncertainty and define follow-up.",
+        "Use shared planning to identify a feasible next step.",
+        "Document the assessment, relevant techniques, and actual response."
+      ],
+      "answer": "Use shared planning to identify a feasible next step.",
+      "explanation": "An achievable plan depends partly on the patient's context and priorities. Use shared planning to identify a feasible next step."
+    },
+    {
+      "topic": "Treatment documentation",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a note states manual care was done but lacks region and response. Which topic is most directly tested by this case?",
+      "choices": [
+        "Medication context",
+        "Relative risk interpretation",
+        "Preventive counseling",
+        "Treatment documentation"
+      ],
+      "answer": "Treatment documentation",
+      "explanation": "A complete record supports follow-up and continuity. Document the assessment, relevant techniques, and actual response."
+    },
+    {
+      "topic": "Preventive counseling",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient names a personal barrier to following a health goal. Which topic is most directly tested by this case?",
+      "choices": [
+        "Uncertainty and follow-up",
+        "Relative risk interpretation",
+        "Treatment documentation",
+        "Preventive counseling"
+      ],
+      "answer": "Preventive counseling",
+      "explanation": "An achievable plan depends partly on the patient's context and priorities. Use shared planning to identify a feasible next step."
+    },
+    {
+      "topic": "Red-flag triage",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient with musculoskeletal discomfort develops concerning new systemic features. The planned response is to reassess and arrange appropriate escalation. What supports that decision?",
+      "choices": [
+        "Muscle energy involves active patient participation against a controlled counterforce.",
+        "New systemic findings may indicate a cause beyond a local musculoskeletal problem.",
+        "Multiple physical and psychosocial factors can influence symptoms.",
+        "Comfort and monitored tenderness help guide the technique."
+      ],
+      "answer": "New systemic findings may indicate a cause beyond a local musculoskeletal problem.",
+      "explanation": "New systemic findings may indicate a cause beyond a local musculoskeletal problem. Reassess and arrange appropriate escalation."
+    },
+    {
+      "topic": "Uncertainty and follow-up",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, more than one plausible explanation remains after the visit. Which topic is most directly tested by this case?",
+      "choices": [
+        "Medication context",
+        "Treatment documentation",
+        "Uncertainty and follow-up",
+        "Relative risk interpretation"
+      ],
+      "answer": "Uncertainty and follow-up",
+      "explanation": "Follow-up can identify a changing condition or refine the assessment. Communicate uncertainty and define follow-up."
+    },
+    {
+      "topic": "Active range of motion",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, the patient cannot reach as far actively as the examiner can move passively. Which response best addresses the issue?",
+      "choices": [
+        "Assess the new complaint and defer unsuitable manual treatment.",
+        "Record active and passive findings separately.",
+        "Consider how movement and function relate in the assessment.",
+        "Describe the finding and correlate it with other evidence."
+      ],
+      "answer": "Record active and passive findings separately.",
+      "explanation": "Active function and passive availability reflect different constraints. Record active and passive findings separately."
+    },
+    {
+      "topic": "Preventive counseling",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: use shared planning to identify a feasible next step?",
+      "choices": [
+        "A note states manual care was done but lacks region and response.",
+        "A study reports a large relative reduction for an uncommon outcome.",
+        "A patient names a personal barrier to following a health goal.",
+        "More than one plausible explanation remains after the visit."
+      ],
+      "answer": "A patient names a personal barrier to following a health goal.",
+      "explanation": "An achievable plan depends partly on the patient's context and priorities. Use shared planning to identify a feasible next step."
+    },
+    {
+      "topic": "Technique selection",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Technical familiarity makes patient positioning limitations irrelevant.” Which principle corrects that conclusion?",
+      "choices": [
+        "Completing a technique demonstrates the expected response.",
+        "Initial permission for examination authorizes all manual techniques.",
+        "Patient condition and tolerance influence technique choice.",
+        "A technique is classified by duration rather than barrier engagement."
+      ],
+      "answer": "Patient condition and tolerance influence technique choice.",
+      "explanation": "Patient condition and tolerance influence technique choice. Choose an appropriate alternative or defer the technique."
+    },
+    {
+      "topic": "Counterstrain concept",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: relate the position to reducing tender-point discomfort under supervision?",
+      "choices": [
+        "An ongoing complaint varies with sleep, work demands, and movement.",
+        "A student is asked why a position of comfort is explored.",
+        "Mobility improves during examination but the patient remains unable to perform the desired activity.",
+        "A patient with musculoskeletal discomfort develops concerning new systemic features."
+      ],
+      "answer": "A student is asked why a position of comfort is explored.",
+      "explanation": "Comfort and monitored tenderness help guide the technique. Relate the position to reducing tender-point discomfort under supervision."
+    },
+    {
+      "topic": "Palpatory asymmetry",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, one palpatory finding differs between sides with no matching symptoms. Which topic is most directly tested by this case?",
+      "choices": [
+        "Treatment screening",
+        "Palpatory asymmetry",
+        "Tissue texture observation",
+        "Active range of motion"
+      ],
+      "answer": "Palpatory asymmetry",
+      "explanation": "Asymmetry may be relevant without being diagnostic by itself. Document it in context with the rest of the examination."
+    },
+    {
+      "topic": "Muscle energy concept",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “A voluntary contraction is unrelated to muscle energy.” Which principle corrects that conclusion?",
+      "choices": [
+        "Muscle energy involves active patient participation against a controlled counterforce.",
+        "Any examination change demonstrates goal attainment.",
+        "Musculoskeletal symptoms exclude a systemic explanation.",
+        "A local finding makes the patient's work and sleep history irrelevant."
+      ],
+      "answer": "Muscle energy involves active patient participation against a controlled counterforce.",
+      "explanation": "Muscle energy involves active patient participation against a controlled counterforce. Identify the role of a voluntary contraction in the technique."
+    },
+    {
+      "topic": "Whole-person history",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, an ongoing complaint varies with sleep, work demands, and movement. The planned response is to ask about relevant contexts and their effect on function. What supports that decision?",
+      "choices": [
+        "Muscle energy involves active patient participation against a controlled counterforce.",
+        "An impairment change does not necessarily translate into functional improvement.",
+        "Comfort and monitored tenderness help guide the technique.",
+        "Multiple physical and psychosocial factors can influence symptoms."
+      ],
+      "answer": "Multiple physical and psychosocial factors can influence symptoms.",
+      "explanation": "Multiple physical and psychosocial factors can influence symptoms. Ask about relevant contexts and their effect on function."
+    },
+    {
+      "topic": "Treatment screening",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “A previously planned session overrides new trauma information.” Which principle corrects that conclusion?",
+      "choices": [
+        "Tissue feel is sufficient to establish a systemic diagnosis.",
+        "Potential contraindications should be considered before a manual intervention.",
+        "Passive range describes the patient's active movement capacity.",
+        "A structural finding alone explains every symptom."
+      ],
+      "answer": "Potential contraindications should be considered before a manual intervention.",
+      "explanation": "Potential contraindications should be considered before a manual intervention. Assess the new complaint and defer unsuitable manual treatment."
+    },
+    {
+      "topic": "Treatment screening",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: assess the new complaint and defer unsuitable manual treatment?",
+      "choices": [
+        "A joint restriction changes how a patient performs a functional task.",
+        "The patient cannot reach as far actively as the examiner can move passively.",
+        "A patient reports new trauma and severe focal symptoms before planned manual care.",
+        "A notable tissue finding is detected during a musculoskeletal evaluation."
+      ],
+      "answer": "A patient reports new trauma and severe focal symptoms before planned manual care.",
+      "explanation": "Potential contraindications should be considered before a manual intervention. Assess the new complaint and defer unsuitable manual treatment."
+    },
+    {
+      "topic": "Technique selection",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient cannot safely tolerate the position required by a planned technique. Which response best addresses the issue?",
+      "choices": [
+        "Choose an appropriate alternative or defer the technique.",
+        "Explain the proposed treatment and seek consent for it separately.",
+        "Reassess the relevant finding and report the observed change.",
+        "Identify the direct component of the technique."
+      ],
+      "answer": "Choose an appropriate alternative or defer the technique.",
+      "explanation": "Patient condition and tolerance influence technique choice. Choose an appropriate alternative or defer the technique."
+    },
+    {
+      "topic": "Functional outcome",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, mobility improves during examination but the patient remains unable to perform the desired activity. Which response best addresses the issue?",
+      "choices": [
+        "Ask about relevant contexts and their effect on function.",
+        "Measure the activity outcome separately.",
+        "Reassess and arrange appropriate escalation.",
+        "Relate the position to reducing tender-point discomfort under supervision."
+      ],
+      "answer": "Measure the activity outcome separately.",
+      "explanation": "An impairment change does not necessarily translate into functional improvement. Measure the activity outcome separately."
+    },
+    {
+      "topic": "Patient consent",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient consents to examination but hesitates about hands-on treatment. Which response best addresses the issue?",
+      "choices": [
+        "Reassess the relevant finding and report the observed change.",
+        "Choose an appropriate alternative or defer the technique.",
+        "Identify the direct component of the technique.",
+        "Explain the proposed treatment and seek consent for it separately."
+      ],
+      "answer": "Explain the proposed treatment and seek consent for it separately.",
+      "explanation": "Consent for examination does not automatically extend to treatment. Explain the proposed treatment and seek consent for it separately."
+    },
+    {
+      "topic": "Medication context",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: clarify its use and review possible relevance to care?",
+      "choices": [
+        "A patient names a personal barrier to following a health goal.",
+        "A study reports a large relative reduction for an uncommon outcome.",
+        "More than one plausible explanation remains after the visit.",
+        "An over-the-counter drug is omitted from the recorded medicine list."
+      ],
+      "answer": "An over-the-counter drug is omitted from the recorded medicine list.",
+      "explanation": "Nonprescription products can affect treatment decisions. Clarify its use and review possible relevance to care."
+    },
+    {
+      "topic": "Preventive counseling",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient names a personal barrier to following a health goal. The planned response is to use shared planning to identify a feasible next step. What supports that decision?",
+      "choices": [
+        "A complete record supports follow-up and continuity.",
+        "A substantial relative change can accompany a small absolute difference.",
+        "Follow-up can identify a changing condition or refine the assessment.",
+        "An achievable plan depends partly on the patient's context and priorities."
+      ],
+      "answer": "An achievable plan depends partly on the patient's context and priorities.",
+      "explanation": "An achievable plan depends partly on the patient's context and priorities. Use shared planning to identify a feasible next step."
+    },
+    {
+      "topic": "Indirect technique concept",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: identify this as an indirect positioning concept?",
+      "choices": [
+        "A patient cannot safely tolerate the position required by a planned technique.",
+        "A motion finding is recorded before treatment but the response is undocumented.",
+        "A teaching exercise describes positioning toward greater ease.",
+        "A patient consents to examination but hesitates about hands-on treatment."
+      ],
+      "answer": "A teaching exercise describes positioning toward greater ease.",
+      "explanation": "Indirect techniques typically position away from a restrictive barrier. Identify this as an indirect positioning concept."
+    },
+    {
+      "topic": "Counterstrain concept",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “The goal is to maximize tenderness during positioning.” Which principle corrects that conclusion?",
+      "choices": [
+        "Musculoskeletal symptoms exclude a systemic explanation.",
+        "Any examination change demonstrates goal attainment.",
+        "A local finding makes the patient's work and sleep history irrelevant.",
+        "Comfort and monitored tenderness help guide the technique."
+      ],
+      "answer": "Comfort and monitored tenderness help guide the technique.",
+      "explanation": "Comfort and monitored tenderness help guide the technique. Relate the position to reducing tender-point discomfort under supervision."
+    },
+    {
+      "topic": "Technique selection",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient cannot safely tolerate the position required by a planned technique. The planned response is to choose an appropriate alternative or defer the technique. What supports that decision?",
+      "choices": [
+        "Consent for examination does not automatically extend to treatment.",
+        "Reassessment helps distinguish intended outcomes from actual response.",
+        "Direct approaches engage a restrictive barrier under appropriate conditions.",
+        "Patient condition and tolerance influence technique choice."
+      ],
+      "answer": "Patient condition and tolerance influence technique choice.",
+      "explanation": "Patient condition and tolerance influence technique choice. Choose an appropriate alternative or defer the technique."
+    },
+    {
+      "topic": "Patient consent",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient consents to examination but hesitates about hands-on treatment. Which topic is most directly tested by this case?",
+      "choices": [
+        "Direct technique concept",
+        "Treatment reassessment",
+        "Patient consent",
+        "Technique selection"
+      ],
+      "answer": "Patient consent",
+      "explanation": "Consent for examination does not automatically extend to treatment. Explain the proposed treatment and seek consent for it separately."
+    },
+    {
+      "topic": "Treatment reassessment",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a motion finding is recorded before treatment but the response is undocumented. The planned response is to reassess the relevant finding and report the observed change. What supports that decision?",
+      "choices": [
+        "Reassessment helps distinguish intended outcomes from actual response.",
+        "Indirect techniques typically position away from a restrictive barrier.",
+        "Direct approaches engage a restrictive barrier under appropriate conditions.",
+        "Patient condition and tolerance influence technique choice."
+      ],
+      "answer": "Reassessment helps distinguish intended outcomes from actual response.",
+      "explanation": "Reassessment helps distinguish intended outcomes from actual response. Reassess the relevant finding and report the observed change."
+    },
+    {
+      "topic": "Counterstrain concept",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a student is asked why a position of comfort is explored. Which topic is most directly tested by this case?",
+      "choices": [
+        "Counterstrain concept",
+        "Whole-person history",
+        "Functional outcome",
+        "Red-flag triage"
+      ],
+      "answer": "Counterstrain concept",
+      "explanation": "Comfort and monitored tenderness help guide the technique. Relate the position to reducing tender-point discomfort under supervision."
+    },
+    {
+      "topic": "Red-flag triage",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Musculoskeletal symptoms exclude a systemic explanation.” Which principle corrects that conclusion?",
+      "choices": [
+        "A voluntary contraction is unrelated to muscle energy.",
+        "A local finding makes the patient's work and sleep history irrelevant.",
+        "New systemic findings may indicate a cause beyond a local musculoskeletal problem.",
+        "The goal is to maximize tenderness during positioning."
+      ],
+      "answer": "New systemic findings may indicate a cause beyond a local musculoskeletal problem.",
+      "explanation": "New systemic findings may indicate a cause beyond a local musculoskeletal problem. Reassess and arrange appropriate escalation."
+    },
+    {
+      "topic": "Uncertainty and follow-up",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “A plan is useful only after a single cause is confirmed.” Which principle corrects that conclusion?",
+      "choices": [
+        "Relative and absolute reductions are always numerically equal.",
+        "Follow-up can identify a changing condition or refine the assessment.",
+        "Naming the visit type records every clinically relevant detail.",
+        "Only prescription products matter in a medication history."
+      ],
+      "answer": "Follow-up can identify a changing condition or refine the assessment.",
+      "explanation": "Follow-up can identify a changing condition or refine the assessment. Communicate uncertainty and define follow-up."
+    },
+    {
+      "topic": "Structure and function",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a joint restriction changes how a patient performs a functional task. Which topic is most directly tested by this case?",
+      "choices": [
+        "Tissue texture observation",
+        "Treatment screening",
+        "Structure and function",
+        "Palpatory asymmetry"
+      ],
+      "answer": "Structure and function",
+      "explanation": "Structural and functional findings can influence each other. Consider how movement and function relate in the assessment."
+    },
+    {
+      "topic": "Functional outcome",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, mobility improves during examination but the patient remains unable to perform the desired activity. Which topic is most directly tested by this case?",
+      "choices": [
+        "Red-flag triage",
+        "Whole-person history",
+        "Functional outcome",
+        "Counterstrain concept"
+      ],
+      "answer": "Functional outcome",
+      "explanation": "An impairment change does not necessarily translate into functional improvement. Measure the activity outcome separately."
+    },
+    {
+      "topic": "Active range of motion",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, the patient cannot reach as far actively as the examiner can move passively. Which topic is most directly tested by this case?",
+      "choices": [
+        "Tissue texture observation",
+        "Structure and function",
+        "Active range of motion",
+        "Treatment screening"
+      ],
+      "answer": "Active range of motion",
+      "explanation": "Active function and passive availability reflect different constraints. Record active and passive findings separately."
+    },
+    {
+      "topic": "Direct technique concept",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a teaching example approaches the restrictive barrier in a controlled way. Which response best addresses the issue?",
+      "choices": [
+        "Identify the direct component of the technique.",
+        "Reassess the relevant finding and report the observed change.",
+        "Identify this as an indirect positioning concept.",
+        "Explain the proposed treatment and seek consent for it separately."
+      ],
+      "answer": "Identify the direct component of the technique.",
+      "explanation": "Direct approaches engage a restrictive barrier under appropriate conditions. Identify the direct component of the technique."
+    },
+    {
+      "topic": "Tissue texture observation",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a notable tissue finding is detected during a musculoskeletal evaluation. The planned response is to describe the finding and correlate it with other evidence. What supports that decision?",
+      "choices": [
+        "Palpatory findings are interpreted with history and examination.",
+        "Potential contraindications should be considered before a manual intervention.",
+        "Asymmetry may be relevant without being diagnostic by itself.",
+        "Structural and functional findings can influence each other."
+      ],
+      "answer": "Palpatory findings are interpreted with history and examination.",
+      "explanation": "Palpatory findings are interpreted with history and examination. Describe the finding and correlate it with other evidence."
+    },
+    {
+      "topic": "Relative risk interpretation",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: check absolute risks before explaining the result?",
+      "choices": [
+        "A study reports a large relative reduction for an uncommon outcome.",
+        "More than one plausible explanation remains after the visit.",
+        "A patient names a personal barrier to following a health goal.",
+        "An over-the-counter drug is omitted from the recorded medicine list."
+      ],
+      "answer": "A study reports a large relative reduction for an uncommon outcome.",
+      "explanation": "A substantial relative change can accompany a small absolute difference. Check absolute risks before explaining the result."
+    },
+    {
+      "topic": "Active range of motion",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “Passive range describes the patient's active movement capacity.” Which principle corrects that conclusion?",
+      "choices": [
+        "A previously planned session overrides new trauma information.",
+        "Tissue feel is sufficient to establish a systemic diagnosis.",
+        "Active function and passive availability reflect different constraints.",
+        "A structural finding alone explains every symptom."
+      ],
+      "answer": "Active function and passive availability reflect different constraints.",
+      "explanation": "Active function and passive availability reflect different constraints. Record active and passive findings separately."
+    },
+    {
+      "topic": "Medication context",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, an over-the-counter drug is omitted from the recorded medicine list. Which topic is most directly tested by this case?",
+      "choices": [
+        "Preventive counseling",
+        "Relative risk interpretation",
+        "Uncertainty and follow-up",
+        "Medication context"
+      ],
+      "answer": "Medication context",
+      "explanation": "Nonprescription products can affect treatment decisions. Clarify its use and review possible relevance to care."
+    },
+    {
+      "topic": "Red-flag triage",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: reassess and arrange appropriate escalation?",
+      "choices": [
+        "A student is asked why a position of comfort is explored.",
+        "A learner confuses a patient's controlled contraction with passive positioning.",
+        "An ongoing complaint varies with sleep, work demands, and movement.",
+        "A patient with musculoskeletal discomfort develops concerning new systemic features."
+      ],
+      "answer": "A patient with musculoskeletal discomfort develops concerning new systemic features.",
+      "explanation": "New systemic findings may indicate a cause beyond a local musculoskeletal problem. Reassess and arrange appropriate escalation."
+    },
+    {
+      "topic": "Direct technique concept",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: identify the direct component of the technique?",
+      "choices": [
+        "A teaching example approaches the restrictive barrier in a controlled way.",
+        "A teaching exercise describes positioning toward greater ease.",
+        "A patient consents to examination but hesitates about hands-on treatment.",
+        "A motion finding is recorded before treatment but the response is undocumented."
+      ],
+      "answer": "A teaching example approaches the restrictive barrier in a controlled way.",
+      "explanation": "Direct approaches engage a restrictive barrier under appropriate conditions. Identify the direct component of the technique."
+    },
+    {
+      "topic": "Red-flag triage",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a patient with musculoskeletal discomfort develops concerning new systemic features. Which response best addresses the issue?",
+      "choices": [
+        "Identify the role of a voluntary contraction in the technique.",
+        "Ask about relevant contexts and their effect on function.",
+        "Reassess and arrange appropriate escalation.",
+        "Relate the position to reducing tender-point discomfort under supervision."
+      ],
+      "answer": "Reassess and arrange appropriate escalation.",
+      "explanation": "New systemic findings may indicate a cause beyond a local musculoskeletal problem. Reassess and arrange appropriate escalation."
+    },
+    {
+      "topic": "Medication context",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, an over-the-counter drug is omitted from the recorded medicine list. The planned response is to clarify its use and review possible relevance to care. What supports that decision?",
+      "choices": [
+        "An achievable plan depends partly on the patient's context and priorities.",
+        "Follow-up can identify a changing condition or refine the assessment.",
+        "A substantial relative change can accompany a small absolute difference.",
+        "Nonprescription products can affect treatment decisions."
+      ],
+      "answer": "Nonprescription products can affect treatment decisions.",
+      "explanation": "Nonprescription products can affect treatment decisions. Clarify its use and review possible relevance to care."
+    },
+    {
+      "topic": "Structure and function",
+      "question": "Which observation most directly supports this follow-up in Doctor of Osteopathic Medicine (DO) practice: consider how movement and function relate in the assessment?",
+      "choices": [
+        "One palpatory finding differs between sides with no matching symptoms.",
+        "A joint restriction changes how a patient performs a functional task.",
+        "A patient reports new trauma and severe focal symptoms before planned manual care.",
+        "A notable tissue finding is detected during a musculoskeletal evaluation."
+      ],
+      "answer": "A joint restriction changes how a patient performs a functional task.",
+      "explanation": "Structural and functional findings can influence each other. Consider how movement and function relate in the assessment."
+    },
+    {
+      "topic": "Whole-person history",
+      "question": "A learner reviewing Doctor of Osteopathic Medicine (DO) practice concludes, “A local finding makes the patient's work and sleep history irrelevant.” Which principle corrects that conclusion?",
+      "choices": [
+        "Multiple physical and psychosocial factors can influence symptoms.",
+        "Any examination change demonstrates goal attainment.",
+        "A voluntary contraction is unrelated to muscle energy.",
+        "The goal is to maximize tenderness during positioning."
+      ],
+      "answer": "Multiple physical and psychosocial factors can influence symptoms.",
+      "explanation": "Multiple physical and psychosocial factors can influence symptoms. Ask about relevant contexts and their effect on function."
+    },
+    {
+      "topic": "Structure and function",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a joint restriction changes how a patient performs a functional task. Which response best addresses the issue?",
+      "choices": [
+        "Assess the new complaint and defer unsuitable manual treatment.",
+        "Consider how movement and function relate in the assessment.",
+        "Describe the finding and correlate it with other evidence.",
+        "Document it in context with the rest of the examination."
+      ],
+      "answer": "Consider how movement and function relate in the assessment.",
+      "explanation": "Structural and functional findings can influence each other. Consider how movement and function relate in the assessment."
+    },
+    {
+      "topic": "Indirect technique concept",
+      "question": "In Doctor of Osteopathic Medicine (DO) practice, a teaching exercise describes positioning toward greater ease. The planned response is to identify this as an indirect positioning concept. What supports that decision?",
+      "choices": [
+        "Patient condition and tolerance influence technique choice.",
+        "Reassessment helps distinguish intended outcomes from actual response.",
+        "Indirect techniques typically position away from a restrictive barrier.",
+        "Consent for examination does not automatically extend to treatment."
+      ],
+      "answer": "Indirect techniques typically position away from a restrictive barrier.",
+      "explanation": "Indirect techniques typically position away from a restrictive barrier. Identify this as an indirect positioning concept."
+    }
+  ]
+}

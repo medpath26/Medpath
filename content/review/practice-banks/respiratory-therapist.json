@@ -1,0 +1,1220 @@
+{
+  "pathway": "Respiratory Therapist",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 8,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.bls.gov/ooh/healthcare/respiratory-therapists.htm",
+    "https://www.nbrc.org/nbrcexaminations/",
+    "https://www.nbrc.org/contentoutlines/",
+    "https://www.fda.gov/media/184896/download"
+  ],
+  "questions": [
+    {
+      "topic": "Equipment safety",
+      "question": "A respiratory therapist finds that a device fails its pre-use check. What is the appropriate response?",
+      "choices": [
+        "Remove it from use and follow the equipment reporting procedure",
+        "Use it if the alarm can be silenced",
+        "Skip the check and start treatment",
+        "Ask the patient to decide if it is safe"
+      ],
+      "answer": "Remove it from use and follow the equipment reporting procedure",
+      "explanation": "A failed safety check needs investigation and a working alternative before use."
+    },
+    {
+      "topic": "Patient assessment",
+      "question": "A patient says breathing feels different from earlier. Which response best supports assessment?",
+      "choices": [
+        "Ask about the change and promptly reassess according to the care setting",
+        "Assume the change is anxiety without assessment",
+        "Wait until the end of the shift",
+        "Change the documented finding without reassessing"
+      ],
+      "answer": "Ask about the change and promptly reassess according to the care setting",
+      "explanation": "A reported change should be assessed and communicated according to the patient’s condition and local process."
+    },
+    {
+      "topic": "Communication",
+      "question": "A therapist transfers responsibility for a patient receiving respiratory support. What should the handoff include?",
+      "choices": [
+        "Current support, relevant findings, recent changes, and concerns",
+        "Only the patient’s room number",
+        "Only the therapist’s schedule",
+        "No information if the equipment is running"
+      ],
+      "answer": "Current support, relevant findings, recent changes, and concerns",
+      "explanation": "A useful handoff communicates the current support and patient response to the receiving team."
+    },
+    {
+      "topic": "Patient communication",
+      "question": "A patient appears worried about a breathing treatment. Which response supports informed participation?",
+      "choices": [
+        "Begin without acknowledging the concern",
+        "Ask what concerns the patient has and explain the treatment within your role",
+        "Tell the patient questions are not allowed",
+        "Ask another patient to explain it"
+      ],
+      "answer": "Ask what concerns the patient has and explain the treatment within your role",
+      "explanation": "Listening and explaining within the clinician’s role supports communication and allows concerns to be addressed."
+    },
+    {
+      "topic": "Infection prevention",
+      "question": "A reusable respiratory device is due for use but its cleaning status is unclear. What should the therapist do?",
+      "choices": [
+        "Use it if no visible soil is present",
+        "Assume the previous user cleaned it",
+        "Verify its processing status under facility policy before use",
+        "Cover it with a clean towel and proceed"
+      ],
+      "answer": "Verify its processing status under facility policy before use",
+      "explanation": "A device should meet the facility’s applicable processing requirements before it is used for another patient."
+    },
+    {
+      "topic": "Documentation",
+      "question": "A patient declines a scheduled treatment. What is the appropriate general documentation approach?",
+      "choices": [
+        "Document the treatment as completed",
+        "Record the refusal and relevant communication according to policy",
+        "Delete the order without informing anyone",
+        "Ask a coworker to record an event they did not observe"
+      ],
+      "answer": "Record the refusal and relevant communication according to policy",
+      "explanation": "Accurate documentation and communication allow the care team to respond to the patient’s decision."
+    },
+    {
+      "topic": "Pulmonary function",
+      "question": "What does spirometry generally measure?",
+      "choices": [
+        "The electrical activity of the heart",
+        "Blood cell types directly",
+        "The acidity of a specimen directly",
+        "Air movement during breathing maneuvers"
+      ],
+      "answer": "Air movement during breathing maneuvers",
+      "explanation": "Spirometry measures aspects of airflow and lung volumes during instructed breathing maneuvers."
+    },
+    {
+      "topic": "Oxygen monitoring",
+      "question": "What does a pulse oximeter estimate?",
+      "choices": [
+        "Arterial carbon dioxide pressure directly",
+        "Peripheral oxygen saturation",
+        "The exact cause of breathlessness",
+        "The patient’s blood glucose"
+      ],
+      "answer": "Peripheral oxygen saturation",
+      "explanation": "Pulse oximetry estimates peripheral oxygen saturation; readings need interpretation alongside the patient and device limitations."
+    },
+    {
+      "topic": "Ventilator graphics",
+      "question": "In Respiratory Therapist practice, the expiratory flow tracing fails to return to baseline before the next breath. The planned response is to assess for incomplete exhalation and communicate the finding. What supports that decision?",
+      "choices": [
+        "Persistent expiratory flow at the next breath can indicate air trapping.",
+        "Clinical evidence of retained secretions supports evaluating airway clearance needs.",
+        "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow.",
+        "An air-entrainment mask mixes oxygen with room air in a designed proportion."
+      ],
+      "answer": "Persistent expiratory flow at the next breath can indicate air trapping.",
+      "explanation": "Persistent expiratory flow at the next breath can indicate air trapping. Assess for incomplete exhalation and communicate the finding."
+    },
+    {
+      "topic": "Airway handoff",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: communicate airway details, current settings, and recent response?",
+      "choices": [
+        "A postoperative patient demonstrates fast, shallow inhalations during incentive spirometer teaching.",
+        "Transport is scheduled and the oxygen cylinder gauge indicates a low remaining supply.",
+        "A patient is transferred with an artificial airway and recent changes in support.",
+        "A patient develops worsening distress during a supervised spontaneous breathing trial."
+      ],
+      "answer": "A patient is transferred with an artificial airway and recent changes in support.",
+      "explanation": "Structured airway and support information helps the next team continue care. Communicate airway details, current settings, and recent response."
+    },
+    {
+      "topic": "Oxygen delivery",
+      "question": "In Respiratory Therapist practice, a patient needs a precisely specified inspired oxygen concentration and the order calls for an air-entrainment device. Which topic is most directly tested by this case?",
+      "choices": [
+        "Peak inspiratory pressure",
+        "Suction assessment",
+        "Ventilator graphics",
+        "Oxygen delivery"
+      ],
+      "answer": "Oxygen delivery",
+      "explanation": "An air-entrainment mask mixes oxygen with room air in a designed proportion. Check the device adapter and setup against the order."
+    },
+    {
+      "topic": "Oxygenation and ventilation",
+      "question": "In Respiratory Therapist practice, a learner uses a normal pulse oximeter value to conclude that carbon dioxide is normal. The planned response is to seek a measurement appropriate to ventilation when indicated. What supports that decision?",
+      "choices": [
+        "An unintended interface leak can affect both comfort and delivered support.",
+        "Peripheral oxygen saturation and carbon dioxide are different measurements.",
+        "Coordination affects delivery with many pressurized metered-dose inhalers.",
+        "Carbon dioxide retention lowers pH when other influences are held constant."
+      ],
+      "answer": "Peripheral oxygen saturation and carbon dioxide are different measurements.",
+      "explanation": "Peripheral oxygen saturation and carbon dioxide are different measurements. Seek a measurement appropriate to ventilation when indicated."
+    },
+    {
+      "topic": "Pulse oximetry",
+      "question": "In Respiratory Therapist practice, a saturation reading drops while the patient is shivering and the pulse trace is erratic. The planned response is to check the sensor signal and assess the patient. What supports that decision?",
+      "choices": [
+        "Airflow obstruction can reduce forced volume in the first second disproportionately to forced vital capacity.",
+        "A cough early in forced expiration can distort the FEV1 measurement.",
+        "Motion can distort the optical pulse signal.",
+        "A low forced vital capacity alone does not distinguish restriction from air trapping or incomplete effort."
+      ],
+      "answer": "Motion can distort the optical pulse signal.",
+      "explanation": "Motion can distort the optical pulse signal. Check the sensor signal and assess the patient."
+    },
+    {
+      "topic": "Lung expansion education",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Recording device use is equivalent to checking technique.” Which principle corrects that conclusion?",
+      "choices": [
+        "Completing the planned duration overrides new distress.",
+        "Technique determines whether a practice attempt matches the intended slow sustained inspiration.",
+        "A cylinder provides the same remaining time at all flow settings.",
+        "Recording that the dose was given establishes its effect."
+      ],
+      "answer": "Technique determines whether a practice attempt matches the intended slow sustained inspiration.",
+      "explanation": "Technique determines whether a practice attempt matches the intended slow sustained inspiration. Review the prescribed technique and observe another attempt."
+    },
+    {
+      "topic": "Noninvasive ventilation",
+      "question": "In Respiratory Therapist practice, a mask leak increases and the patient reports that air is blowing toward their eyes. The planned response is to assess the mask fit and patient tolerance. What supports that decision?",
+      "choices": [
+        "Carbon dioxide retention lowers pH when other influences are held constant.",
+        "Coordination affects delivery with many pressurized metered-dose inhalers.",
+        "An unintended interface leak can affect both comfort and delivered support.",
+        "Channel failure can resemble an event if signal quality and other channels are ignored."
+      ],
+      "answer": "An unintended interface leak can affect both comfort and delivered support.",
+      "explanation": "An unintended interface leak can affect both comfort and delivered support. Assess the mask fit and patient tolerance."
+    },
+    {
+      "topic": "Suction assessment",
+      "question": "In Respiratory Therapist practice, coarse airway sounds occur along with visible secretions in an artificial airway. The planned response is to assess the need for suction under the airway protocol. What supports that decision?",
+      "choices": [
+        "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow.",
+        "Persistent expiratory flow at the next breath can indicate air trapping.",
+        "Clinical evidence of retained secretions supports evaluating airway clearance needs.",
+        "An air-entrainment mask mixes oxygen with room air in a designed proportion."
+      ],
+      "answer": "Clinical evidence of retained secretions supports evaluating airway clearance needs.",
+      "explanation": "Clinical evidence of retained secretions supports evaluating airway clearance needs. Assess the need for suction under the airway protocol."
+    },
+    {
+      "topic": "Lung volumes",
+      "question": "In Respiratory Therapist practice, a learner sees a reduced forced vital capacity and wants to call it restriction. Which response best addresses the issue?",
+      "choices": [
+        "Recognize an obstructive pattern and correlate clinically.",
+        "Check whether total lung capacity was measured.",
+        "Flag the affected maneuver for quality review.",
+        "Assess the patient and inspect the circuit connection."
+      ],
+      "answer": "Check whether total lung capacity was measured.",
+      "explanation": "A low forced vital capacity alone does not distinguish restriction from air trapping or incomplete effort. Check whether total lung capacity was measured."
+    },
+    {
+      "topic": "Lung volumes",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: check whether total lung capacity was measured?",
+      "choices": [
+        "A patient coughs in the first second of a forced expiratory maneuver.",
+        "A learner sees a reduced forced vital capacity and wants to call it restriction.",
+        "A reliable end-tidal waveform disappears immediately after a ventilator circuit is moved.",
+        "The FEV1/FVC ratio is below the applicable lower limit of normal on acceptable maneuvers."
+      ],
+      "answer": "A learner sees a reduced forced vital capacity and wants to call it restriction.",
+      "explanation": "A low forced vital capacity alone does not distinguish restriction from air trapping or incomplete effort. Check whether total lung capacity was measured."
+    },
+    {
+      "topic": "Oxygen delivery",
+      "question": "In Respiratory Therapist practice, a patient needs a precisely specified inspired oxygen concentration and the order calls for an air-entrainment device. Which response best addresses the issue?",
+      "choices": [
+        "Assess the need for suction under the airway protocol.",
+        "Check the device adapter and setup against the order.",
+        "Consider increased airflow resistance and assess for a cause.",
+        "Assess for incomplete exhalation and communicate the finding."
+      ],
+      "answer": "Check the device adapter and setup against the order.",
+      "explanation": "An air-entrainment mask mixes oxygen with room air in a designed proportion. Check the device adapter and setup against the order."
+    },
+    {
+      "topic": "Arterial blood gas interpretation",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “The high PaCO2 is an alkalinizing respiratory change.” Which principle corrects that conclusion?",
+      "choices": [
+        "Timing the actuation has no effect on delivery.",
+        "Every absent airflow signal counts as apnea regardless of other channels.",
+        "Pulse oximetry measures PaCO2 directly.",
+        "Carbon dioxide retention lowers pH when other influences are held constant."
+      ],
+      "answer": "Carbon dioxide retention lowers pH when other influences are held constant.",
+      "explanation": "Carbon dioxide retention lowers pH when other influences are held constant. Identify an acidifying respiratory component."
+    },
+    {
+      "topic": "Humidification",
+      "question": "In Respiratory Therapist practice, condensation accumulates in a ventilator circuit near the patient. Which response best addresses the issue?",
+      "choices": [
+        "Assess the need for suction under the airway protocol.",
+        "Check the device adapter and setup against the order.",
+        "Consider increased airflow resistance and assess for a cause.",
+        "Handle the condensate using the circuit and infection-control procedures."
+      ],
+      "answer": "Handle the condensate using the circuit and infection-control procedures.",
+      "explanation": "Circuit condensate can carry contamination and should be kept away from the patient. Handle the condensate using the circuit and infection-control procedures."
+    },
+    {
+      "topic": "Peak inspiratory pressure",
+      "question": "In Respiratory Therapist practice, peak airway pressure rises while plateau pressure is unchanged under comparable conditions. Which response best addresses the issue?",
+      "choices": [
+        "Assess the need for suction under the airway protocol.",
+        "Handle the condensate using the circuit and infection-control procedures.",
+        "Check the device adapter and setup against the order.",
+        "Consider increased airflow resistance and assess for a cause."
+      ],
+      "answer": "Consider increased airflow resistance and assess for a cause.",
+      "explanation": "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow. Consider increased airflow resistance and assess for a cause."
+    },
+    {
+      "topic": "Airway handoff",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “A device name alone is enough to reproduce support.” Which principle corrects that conclusion?",
+      "choices": [
+        "Structured airway and support information helps the next team continue care.",
+        "Recording device use is equivalent to checking technique.",
+        "A cylinder provides the same remaining time at all flow settings.",
+        "Completing the planned duration overrides new distress."
+      ],
+      "answer": "Structured airway and support information helps the next team continue care.",
+      "explanation": "Structured airway and support information helps the next team continue care. Communicate airway details, current settings, and recent response."
+    },
+    {
+      "topic": "Humidification",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: handle the condensate using the circuit and infection-control procedures?",
+      "choices": [
+        "Peak airway pressure rises while plateau pressure is unchanged under comparable conditions.",
+        "Condensation accumulates in a ventilator circuit near the patient.",
+        "A patient needs a precisely specified inspired oxygen concentration and the order calls for an air-entrainment device.",
+        "Coarse airway sounds occur along with visible secretions in an artificial airway."
+      ],
+      "answer": "Condensation accumulates in a ventilator circuit near the patient.",
+      "explanation": "Circuit condensate can carry contamination and should be kept away from the patient. Handle the condensate using the circuit and infection-control procedures."
+    },
+    {
+      "topic": "Pulse oximetry",
+      "question": "In Respiratory Therapist practice, a saturation reading drops while the patient is shivering and the pulse trace is erratic. Which response best addresses the issue?",
+      "choices": [
+        "Recognize an obstructive pattern and correlate clinically.",
+        "Check whether total lung capacity was measured.",
+        "Check the sensor signal and assess the patient.",
+        "Flag the affected maneuver for quality review."
+      ],
+      "answer": "Check the sensor signal and assess the patient.",
+      "explanation": "Motion can distort the optical pulse signal. Check the sensor signal and assess the patient."
+    },
+    {
+      "topic": "Peak inspiratory pressure",
+      "question": "In Respiratory Therapist practice, peak airway pressure rises while plateau pressure is unchanged under comparable conditions. The planned response is to consider increased airflow resistance and assess for a cause. What supports that decision?",
+      "choices": [
+        "Circuit condensate can carry contamination and should be kept away from the patient.",
+        "An air-entrainment mask mixes oxygen with room air in a designed proportion.",
+        "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow.",
+        "Clinical evidence of retained secretions supports evaluating airway clearance needs."
+      ],
+      "answer": "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow.",
+      "explanation": "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow. Consider increased airflow resistance and assess for a cause."
+    },
+    {
+      "topic": "Humidification",
+      "question": "In Respiratory Therapist practice, condensation accumulates in a ventilator circuit near the patient. The planned response is to handle the condensate using the circuit and infection-control procedures. What supports that decision?",
+      "choices": [
+        "Circuit condensate can carry contamination and should be kept away from the patient.",
+        "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow.",
+        "An air-entrainment mask mixes oxygen with room air in a designed proportion.",
+        "Clinical evidence of retained secretions supports evaluating airway clearance needs."
+      ],
+      "answer": "Circuit condensate can carry contamination and should be kept away from the patient.",
+      "explanation": "Circuit condensate can carry contamination and should be kept away from the patient. Handle the condensate using the circuit and infection-control procedures."
+    },
+    {
+      "topic": "Bronchodilator reassessment",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Recording that the dose was given establishes its effect.” Which principle corrects that conclusion?",
+      "choices": [
+        "A cylinder provides the same remaining time at all flow settings.",
+        "Completing the planned duration overrides new distress.",
+        "Comparable observations support assessment of treatment response.",
+        "Recording device use is equivalent to checking technique."
+      ],
+      "answer": "Comparable observations support assessment of treatment response.",
+      "explanation": "Comparable observations support assessment of treatment response. Compare relevant pre-treatment and post-treatment findings."
+    },
+    {
+      "topic": "Spirometry quality",
+      "question": "In Respiratory Therapist practice, a patient coughs in the first second of a forced expiratory maneuver. Which topic is most directly tested by this case?",
+      "choices": [
+        "Capnography",
+        "Spirometry quality",
+        "Lung volumes",
+        "Pulse oximetry"
+      ],
+      "answer": "Spirometry quality",
+      "explanation": "A cough early in forced expiration can distort the FEV1 measurement. Flag the affected maneuver for quality review."
+    },
+    {
+      "topic": "Aerosol instruction",
+      "question": "In Respiratory Therapist practice, a patient activates a pressurized inhaler after finishing the inhalation. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oxygenation and ventilation",
+        "Arterial blood gas interpretation",
+        "Sleep testing",
+        "Aerosol instruction"
+      ],
+      "answer": "Aerosol instruction",
+      "explanation": "Coordination affects delivery with many pressurized metered-dose inhalers. Demonstrate timing with the prescribed inhaler and ask for a return demonstration."
+    },
+    {
+      "topic": "Lung volumes",
+      "question": "In Respiratory Therapist practice, a learner sees a reduced forced vital capacity and wants to call it restriction. The planned response is to check whether total lung capacity was measured. What supports that decision?",
+      "choices": [
+        "A cough early in forced expiration can distort the FEV1 measurement.",
+        "A low forced vital capacity alone does not distinguish restriction from air trapping or incomplete effort.",
+        "An abrupt loss of waveform can reflect disconnection or sampling failure.",
+        "Airflow obstruction can reduce forced volume in the first second disproportionately to forced vital capacity."
+      ],
+      "answer": "A low forced vital capacity alone does not distinguish restriction from air trapping or incomplete effort.",
+      "explanation": "A low forced vital capacity alone does not distinguish restriction from air trapping or incomplete effort. Check whether total lung capacity was measured."
+    },
+    {
+      "topic": "Spirometry interpretation",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: recognize an obstructive pattern and correlate clinically?",
+      "choices": [
+        "A learner sees a reduced forced vital capacity and wants to call it restriction.",
+        "The FEV1/FVC ratio is below the applicable lower limit of normal on acceptable maneuvers.",
+        "A reliable end-tidal waveform disappears immediately after a ventilator circuit is moved.",
+        "A saturation reading drops while the patient is shivering and the pulse trace is erratic."
+      ],
+      "answer": "The FEV1/FVC ratio is below the applicable lower limit of normal on acceptable maneuvers.",
+      "explanation": "Airflow obstruction can reduce forced volume in the first second disproportionately to forced vital capacity. Recognize an obstructive pattern and correlate clinically."
+    },
+    {
+      "topic": "Spirometry interpretation",
+      "question": "In Respiratory Therapist practice, the FEV1/FVC ratio is below the applicable lower limit of normal on acceptable maneuvers. The planned response is to recognize an obstructive pattern and correlate clinically. What supports that decision?",
+      "choices": [
+        "A low forced vital capacity alone does not distinguish restriction from air trapping or incomplete effort.",
+        "Motion can distort the optical pulse signal.",
+        "Airflow obstruction can reduce forced volume in the first second disproportionately to forced vital capacity.",
+        "An abrupt loss of waveform can reflect disconnection or sampling failure."
+      ],
+      "answer": "Airflow obstruction can reduce forced volume in the first second disproportionately to forced vital capacity.",
+      "explanation": "Airflow obstruction can reduce forced volume in the first second disproportionately to forced vital capacity. Recognize an obstructive pattern and correlate clinically."
+    },
+    {
+      "topic": "Pulse oximetry",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: check the sensor signal and assess the patient?",
+      "choices": [
+        "A learner sees a reduced forced vital capacity and wants to call it restriction.",
+        "The FEV1/FVC ratio is below the applicable lower limit of normal on acceptable maneuvers.",
+        "A saturation reading drops while the patient is shivering and the pulse trace is erratic.",
+        "A patient coughs in the first second of a forced expiratory maneuver."
+      ],
+      "answer": "A saturation reading drops while the patient is shivering and the pulse trace is erratic.",
+      "explanation": "Motion can distort the optical pulse signal. Check the sensor signal and assess the patient."
+    },
+    {
+      "topic": "Bronchodilator reassessment",
+      "question": "In Respiratory Therapist practice, a treatment has ended and the team needs to know whether airflow symptoms changed. The planned response is to compare relevant pre-treatment and post-treatment findings. What supports that decision?",
+      "choices": [
+        "Technique determines whether a practice attempt matches the intended slow sustained inspiration.",
+        "A portable cylinder provides a finite oxygen supply.",
+        "Comparable observations support assessment of treatment response.",
+        "A trial tests tolerance under monitored conditions and may need to be stopped."
+      ],
+      "answer": "Comparable observations support assessment of treatment response.",
+      "explanation": "Comparable observations support assessment of treatment response. Compare relevant pre-treatment and post-treatment findings."
+    },
+    {
+      "topic": "Spirometry quality",
+      "question": "In Respiratory Therapist practice, a patient coughs in the first second of a forced expiratory maneuver. The planned response is to flag the affected maneuver for quality review. What supports that decision?",
+      "choices": [
+        "An abrupt loss of waveform can reflect disconnection or sampling failure.",
+        "A cough early in forced expiration can distort the FEV1 measurement.",
+        "A low forced vital capacity alone does not distinguish restriction from air trapping or incomplete effort.",
+        "Motion can distort the optical pulse signal."
+      ],
+      "answer": "A cough early in forced expiration can distort the FEV1 measurement.",
+      "explanation": "A cough early in forced expiration can distort the FEV1 measurement. Flag the affected maneuver for quality review."
+    },
+    {
+      "topic": "Sleep testing",
+      "question": "In Respiratory Therapist practice, an airflow channel repeatedly drops out while other signals continue. Which topic is most directly tested by this case?",
+      "choices": [
+        "Arterial blood gas interpretation",
+        "Aerosol instruction",
+        "Sleep testing",
+        "Noninvasive ventilation"
+      ],
+      "answer": "Sleep testing",
+      "explanation": "Channel failure can resemble an event if signal quality and other channels are ignored. Flag the signal problem and inspect the airflow sensor."
+    },
+    {
+      "topic": "Oxygen delivery",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Changing mask style never changes the expected inspired oxygen concentration.” Which principle corrects that conclusion?",
+      "choices": [
+        "Artificial airway suction is indicated only by a room schedule.",
+        "The pattern alone proves that lung compliance has fallen.",
+        "The tracing confirms that full exhalation occurred.",
+        "An air-entrainment mask mixes oxygen with room air in a designed proportion."
+      ],
+      "answer": "An air-entrainment mask mixes oxygen with room air in a designed proportion.",
+      "explanation": "An air-entrainment mask mixes oxygen with room air in a designed proportion. Check the device adapter and setup against the order."
+    },
+    {
+      "topic": "Pulse oximetry",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “A low-quality trace establishes the patient's oxygen saturation.” Which principle corrects that conclusion?",
+      "choices": [
+        "Comparing the tracing is unnecessary if an FEV1 number appeared.",
+        "A reduced ratio by itself identifies a specific cause of obstruction.",
+        "Motion can distort the optical pulse signal.",
+        "Spirometry alone directly measures residual volume."
+      ],
+      "answer": "Motion can distort the optical pulse signal.",
+      "explanation": "Motion can distort the optical pulse signal. Check the sensor signal and assess the patient."
+    },
+    {
+      "topic": "Lung expansion education",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: review the prescribed technique and observe another attempt?",
+      "choices": [
+        "Transport is scheduled and the oxygen cylinder gauge indicates a low remaining supply.",
+        "A treatment has ended and the team needs to know whether airflow symptoms changed.",
+        "A patient develops worsening distress during a supervised spontaneous breathing trial.",
+        "A postoperative patient demonstrates fast, shallow inhalations during incentive spirometer teaching."
+      ],
+      "answer": "A postoperative patient demonstrates fast, shallow inhalations during incentive spirometer teaching.",
+      "explanation": "Technique determines whether a practice attempt matches the intended slow sustained inspiration. Review the prescribed technique and observe another attempt."
+    },
+    {
+      "topic": "Ventilator graphics",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “The tracing confirms that full exhalation occurred.” Which principle corrects that conclusion?",
+      "choices": [
+        "Changing mask style never changes the expected inspired oxygen concentration.",
+        "Persistent expiratory flow at the next breath can indicate air trapping.",
+        "Artificial airway suction is indicated only by a room schedule.",
+        "The pattern alone proves that lung compliance has fallen."
+      ],
+      "answer": "Persistent expiratory flow at the next breath can indicate air trapping.",
+      "explanation": "Persistent expiratory flow at the next breath can indicate air trapping. Assess for incomplete exhalation and communicate the finding."
+    },
+    {
+      "topic": "Spirometry quality",
+      "question": "In Respiratory Therapist practice, a patient coughs in the first second of a forced expiratory maneuver. Which response best addresses the issue?",
+      "choices": [
+        "Flag the affected maneuver for quality review.",
+        "Check the sensor signal and assess the patient.",
+        "Assess the patient and inspect the circuit connection.",
+        "Check whether total lung capacity was measured."
+      ],
+      "answer": "Flag the affected maneuver for quality review.",
+      "explanation": "A cough early in forced expiration can distort the FEV1 measurement. Flag the affected maneuver for quality review."
+    },
+    {
+      "topic": "Capnography",
+      "question": "In Respiratory Therapist practice, a reliable end-tidal waveform disappears immediately after a ventilator circuit is moved. The planned response is to assess the patient and inspect the circuit connection. What supports that decision?",
+      "choices": [
+        "A cough early in forced expiration can distort the FEV1 measurement.",
+        "An abrupt loss of waveform can reflect disconnection or sampling failure.",
+        "Airflow obstruction can reduce forced volume in the first second disproportionately to forced vital capacity.",
+        "Motion can distort the optical pulse signal."
+      ],
+      "answer": "An abrupt loss of waveform can reflect disconnection or sampling failure.",
+      "explanation": "An abrupt loss of waveform can reflect disconnection or sampling failure. Assess the patient and inspect the circuit connection."
+    },
+    {
+      "topic": "Sleep testing",
+      "question": "In Respiratory Therapist practice, an airflow channel repeatedly drops out while other signals continue. Which response best addresses the issue?",
+      "choices": [
+        "Identify an acidifying respiratory component.",
+        "Flag the signal problem and inspect the airflow sensor.",
+        "Assess the mask fit and patient tolerance.",
+        "Demonstrate timing with the prescribed inhaler and ask for a return demonstration."
+      ],
+      "answer": "Flag the signal problem and inspect the airflow sensor.",
+      "explanation": "Channel failure can resemble an event if signal quality and other channels are ignored. Flag the signal problem and inspect the airflow sensor."
+    },
+    {
+      "topic": "Capnography",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: assess the patient and inspect the circuit connection?",
+      "choices": [
+        "A reliable end-tidal waveform disappears immediately after a ventilator circuit is moved.",
+        "A patient coughs in the first second of a forced expiratory maneuver.",
+        "A saturation reading drops while the patient is shivering and the pulse trace is erratic.",
+        "The FEV1/FVC ratio is below the applicable lower limit of normal on acceptable maneuvers."
+      ],
+      "answer": "A reliable end-tidal waveform disappears immediately after a ventilator circuit is moved.",
+      "explanation": "An abrupt loss of waveform can reflect disconnection or sampling failure. Assess the patient and inspect the circuit connection."
+    },
+    {
+      "topic": "Peak inspiratory pressure",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: consider increased airflow resistance and assess for a cause?",
+      "choices": [
+        "Peak airway pressure rises while plateau pressure is unchanged under comparable conditions.",
+        "Condensation accumulates in a ventilator circuit near the patient.",
+        "A patient needs a precisely specified inspired oxygen concentration and the order calls for an air-entrainment device.",
+        "Coarse airway sounds occur along with visible secretions in an artificial airway."
+      ],
+      "answer": "Peak airway pressure rises while plateau pressure is unchanged under comparable conditions.",
+      "explanation": "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow. Consider increased airflow resistance and assess for a cause."
+    },
+    {
+      "topic": "Aerosol instruction",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: demonstrate timing with the prescribed inhaler and ask for a return demonstration?",
+      "choices": [
+        "PH is low and PaCO2 is high in a simple respiratory acidosis exercise.",
+        "A patient activates a pressurized inhaler after finishing the inhalation.",
+        "A learner uses a normal pulse oximeter value to conclude that carbon dioxide is normal.",
+        "An airflow channel repeatedly drops out while other signals continue."
+      ],
+      "answer": "A patient activates a pressurized inhaler after finishing the inhalation.",
+      "explanation": "Coordination affects delivery with many pressurized metered-dose inhalers. Demonstrate timing with the prescribed inhaler and ask for a return demonstration."
+    },
+    {
+      "topic": "Lung volumes",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Spirometry alone directly measures residual volume.” Which principle corrects that conclusion?",
+      "choices": [
+        "A low forced vital capacity alone does not distinguish restriction from air trapping or incomplete effort.",
+        "A reduced ratio by itself identifies a specific cause of obstruction.",
+        "Loss of waveform always represents gradually worsening lung disease.",
+        "Comparing the tracing is unnecessary if an FEV1 number appeared."
+      ],
+      "answer": "A low forced vital capacity alone does not distinguish restriction from air trapping or incomplete effort.",
+      "explanation": "A low forced vital capacity alone does not distinguish restriction from air trapping or incomplete effort. Check whether total lung capacity was measured."
+    },
+    {
+      "topic": "Capnography",
+      "question": "In Respiratory Therapist practice, a reliable end-tidal waveform disappears immediately after a ventilator circuit is moved. Which response best addresses the issue?",
+      "choices": [
+        "Assess the patient and inspect the circuit connection.",
+        "Check the sensor signal and assess the patient.",
+        "Flag the affected maneuver for quality review.",
+        "Recognize an obstructive pattern and correlate clinically."
+      ],
+      "answer": "Assess the patient and inspect the circuit connection.",
+      "explanation": "An abrupt loss of waveform can reflect disconnection or sampling failure. Assess the patient and inspect the circuit connection."
+    },
+    {
+      "topic": "Suction assessment",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Artificial airway suction is indicated only by a room schedule.” Which principle corrects that conclusion?",
+      "choices": [
+        "Clinical evidence of retained secretions supports evaluating airway clearance needs.",
+        "The pattern alone proves that lung compliance has fallen.",
+        "The tracing confirms that full exhalation occurred.",
+        "Changing mask style never changes the expected inspired oxygen concentration."
+      ],
+      "answer": "Clinical evidence of retained secretions supports evaluating airway clearance needs.",
+      "explanation": "Clinical evidence of retained secretions supports evaluating airway clearance needs. Assess the need for suction under the airway protocol."
+    },
+    {
+      "topic": "Cylinder readiness",
+      "question": "In Respiratory Therapist practice, transport is scheduled and the oxygen cylinder gauge indicates a low remaining supply. Which topic is most directly tested by this case?",
+      "choices": [
+        "Airway handoff",
+        "Spontaneous breathing trial",
+        "Bronchodilator reassessment",
+        "Cylinder readiness"
+      ],
+      "answer": "Cylinder readiness",
+      "explanation": "A portable cylinder provides a finite oxygen supply. Verify adequate supply for transport and contingencies before departure."
+    },
+    {
+      "topic": "Peak inspiratory pressure",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “The pattern alone proves that lung compliance has fallen.” Which principle corrects that conclusion?",
+      "choices": [
+        "Returning circuit water to the patient is a way to preserve humidity.",
+        "Changing mask style never changes the expected inspired oxygen concentration.",
+        "Artificial airway suction is indicated only by a room schedule.",
+        "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow."
+      ],
+      "answer": "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow.",
+      "explanation": "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow. Consider increased airflow resistance and assess for a cause."
+    },
+    {
+      "topic": "Noninvasive ventilation",
+      "question": "In Respiratory Therapist practice, a mask leak increases and the patient reports that air is blowing toward their eyes. Which topic is most directly tested by this case?",
+      "choices": [
+        "Noninvasive ventilation",
+        "Sleep testing",
+        "Aerosol instruction",
+        "Arterial blood gas interpretation"
+      ],
+      "answer": "Noninvasive ventilation",
+      "explanation": "An unintended interface leak can affect both comfort and delivered support. Assess the mask fit and patient tolerance."
+    },
+    {
+      "topic": "Spirometry quality",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: flag the affected maneuver for quality review?",
+      "choices": [
+        "A learner sees a reduced forced vital capacity and wants to call it restriction.",
+        "A reliable end-tidal waveform disappears immediately after a ventilator circuit is moved.",
+        "A patient coughs in the first second of a forced expiratory maneuver.",
+        "A saturation reading drops while the patient is shivering and the pulse trace is erratic."
+      ],
+      "answer": "A patient coughs in the first second of a forced expiratory maneuver.",
+      "explanation": "A cough early in forced expiration can distort the FEV1 measurement. Flag the affected maneuver for quality review."
+    },
+    {
+      "topic": "Spontaneous breathing trial",
+      "question": "In Respiratory Therapist practice, a patient develops worsening distress during a supervised spontaneous breathing trial. Which response best addresses the issue?",
+      "choices": [
+        "Verify adequate supply for transport and contingencies before departure.",
+        "Assess and follow the trial stop and escalation criteria.",
+        "Communicate airway details, current settings, and recent response.",
+        "Review the prescribed technique and observe another attempt."
+      ],
+      "answer": "Assess and follow the trial stop and escalation criteria.",
+      "explanation": "A trial tests tolerance under monitored conditions and may need to be stopped. Assess and follow the trial stop and escalation criteria."
+    },
+    {
+      "topic": "Noninvasive ventilation",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Tightening every strap fully is the first response to any leak.” Which principle corrects that conclusion?",
+      "choices": [
+        "Timing the actuation has no effect on delivery.",
+        "Every absent airflow signal counts as apnea regardless of other channels.",
+        "An unintended interface leak can affect both comfort and delivered support.",
+        "The high PaCO2 is an alkalinizing respiratory change."
+      ],
+      "answer": "An unintended interface leak can affect both comfort and delivered support.",
+      "explanation": "An unintended interface leak can affect both comfort and delivered support. Assess the mask fit and patient tolerance."
+    },
+    {
+      "topic": "Arterial blood gas interpretation",
+      "question": "In Respiratory Therapist practice, pH is low and PaCO2 is high in a simple respiratory acidosis exercise. The planned response is to identify an acidifying respiratory component. What supports that decision?",
+      "choices": [
+        "Carbon dioxide retention lowers pH when other influences are held constant.",
+        "Peripheral oxygen saturation and carbon dioxide are different measurements.",
+        "Coordination affects delivery with many pressurized metered-dose inhalers.",
+        "Channel failure can resemble an event if signal quality and other channels are ignored."
+      ],
+      "answer": "Carbon dioxide retention lowers pH when other influences are held constant.",
+      "explanation": "Carbon dioxide retention lowers pH when other influences are held constant. Identify an acidifying respiratory component."
+    },
+    {
+      "topic": "Spirometry interpretation",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “A reduced ratio by itself identifies a specific cause of obstruction.” Which principle corrects that conclusion?",
+      "choices": [
+        "A low-quality trace establishes the patient's oxygen saturation.",
+        "Loss of waveform always represents gradually worsening lung disease.",
+        "Airflow obstruction can reduce forced volume in the first second disproportionately to forced vital capacity.",
+        "Spirometry alone directly measures residual volume."
+      ],
+      "answer": "Airflow obstruction can reduce forced volume in the first second disproportionately to forced vital capacity.",
+      "explanation": "Airflow obstruction can reduce forced volume in the first second disproportionately to forced vital capacity. Recognize an obstructive pattern and correlate clinically."
+    },
+    {
+      "topic": "Bronchodilator reassessment",
+      "question": "In Respiratory Therapist practice, a treatment has ended and the team needs to know whether airflow symptoms changed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Lung expansion education",
+        "Cylinder readiness",
+        "Spontaneous breathing trial",
+        "Bronchodilator reassessment"
+      ],
+      "answer": "Bronchodilator reassessment",
+      "explanation": "Comparable observations support assessment of treatment response. Compare relevant pre-treatment and post-treatment findings."
+    },
+    {
+      "topic": "Ventilator graphics",
+      "question": "In Respiratory Therapist practice, the expiratory flow tracing fails to return to baseline before the next breath. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oxygen delivery",
+        "Peak inspiratory pressure",
+        "Ventilator graphics",
+        "Suction assessment"
+      ],
+      "answer": "Ventilator graphics",
+      "explanation": "Persistent expiratory flow at the next breath can indicate air trapping. Assess for incomplete exhalation and communicate the finding."
+    },
+    {
+      "topic": "Suction assessment",
+      "question": "In Respiratory Therapist practice, coarse airway sounds occur along with visible secretions in an artificial airway. Which response best addresses the issue?",
+      "choices": [
+        "Consider increased airflow resistance and assess for a cause.",
+        "Assess the need for suction under the airway protocol.",
+        "Assess for incomplete exhalation and communicate the finding.",
+        "Check the device adapter and setup against the order."
+      ],
+      "answer": "Assess the need for suction under the airway protocol.",
+      "explanation": "Clinical evidence of retained secretions supports evaluating airway clearance needs. Assess the need for suction under the airway protocol."
+    },
+    {
+      "topic": "Sleep testing",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Every absent airflow signal counts as apnea regardless of other channels.” Which principle corrects that conclusion?",
+      "choices": [
+        "Timing the actuation has no effect on delivery.",
+        "Channel failure can resemble an event if signal quality and other channels are ignored.",
+        "The high PaCO2 is an alkalinizing respiratory change.",
+        "Tightening every strap fully is the first response to any leak."
+      ],
+      "answer": "Channel failure can resemble an event if signal quality and other channels are ignored.",
+      "explanation": "Channel failure can resemble an event if signal quality and other channels are ignored. Flag the signal problem and inspect the airflow sensor."
+    },
+    {
+      "topic": "Spontaneous breathing trial",
+      "question": "In Respiratory Therapist practice, a patient develops worsening distress during a supervised spontaneous breathing trial. Which topic is most directly tested by this case?",
+      "choices": [
+        "Lung expansion education",
+        "Spontaneous breathing trial",
+        "Airway handoff",
+        "Cylinder readiness"
+      ],
+      "answer": "Spontaneous breathing trial",
+      "explanation": "A trial tests tolerance under monitored conditions and may need to be stopped. Assess and follow the trial stop and escalation criteria."
+    },
+    {
+      "topic": "Capnography",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Loss of waveform always represents gradually worsening lung disease.” Which principle corrects that conclusion?",
+      "choices": [
+        "An abrupt loss of waveform can reflect disconnection or sampling failure.",
+        "A low-quality trace establishes the patient's oxygen saturation.",
+        "Comparing the tracing is unnecessary if an FEV1 number appeared.",
+        "A reduced ratio by itself identifies a specific cause of obstruction."
+      ],
+      "answer": "An abrupt loss of waveform can reflect disconnection or sampling failure.",
+      "explanation": "An abrupt loss of waveform can reflect disconnection or sampling failure. Assess the patient and inspect the circuit connection."
+    },
+    {
+      "topic": "Arterial blood gas interpretation",
+      "question": "In Respiratory Therapist practice, pH is low and PaCO2 is high in a simple respiratory acidosis exercise. Which response best addresses the issue?",
+      "choices": [
+        "Demonstrate timing with the prescribed inhaler and ask for a return demonstration.",
+        "Flag the signal problem and inspect the airflow sensor.",
+        "Seek a measurement appropriate to ventilation when indicated.",
+        "Identify an acidifying respiratory component."
+      ],
+      "answer": "Identify an acidifying respiratory component.",
+      "explanation": "Carbon dioxide retention lowers pH when other influences are held constant. Identify an acidifying respiratory component."
+    },
+    {
+      "topic": "Pulse oximetry",
+      "question": "In Respiratory Therapist practice, a saturation reading drops while the patient is shivering and the pulse trace is erratic. Which topic is most directly tested by this case?",
+      "choices": [
+        "Lung volumes",
+        "Pulse oximetry",
+        "Spirometry quality",
+        "Spirometry interpretation"
+      ],
+      "answer": "Pulse oximetry",
+      "explanation": "Motion can distort the optical pulse signal. Check the sensor signal and assess the patient."
+    },
+    {
+      "topic": "Aerosol instruction",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Timing the actuation has no effect on delivery.” Which principle corrects that conclusion?",
+      "choices": [
+        "Coordination affects delivery with many pressurized metered-dose inhalers.",
+        "Every absent airflow signal counts as apnea regardless of other channels.",
+        "Pulse oximetry measures PaCO2 directly.",
+        "The high PaCO2 is an alkalinizing respiratory change."
+      ],
+      "answer": "Coordination affects delivery with many pressurized metered-dose inhalers.",
+      "explanation": "Coordination affects delivery with many pressurized metered-dose inhalers. Demonstrate timing with the prescribed inhaler and ask for a return demonstration."
+    },
+    {
+      "topic": "Cylinder readiness",
+      "question": "In Respiratory Therapist practice, transport is scheduled and the oxygen cylinder gauge indicates a low remaining supply. Which response best addresses the issue?",
+      "choices": [
+        "Compare relevant pre-treatment and post-treatment findings.",
+        "Assess and follow the trial stop and escalation criteria.",
+        "Verify adequate supply for transport and contingencies before departure.",
+        "Communicate airway details, current settings, and recent response."
+      ],
+      "answer": "Verify adequate supply for transport and contingencies before departure.",
+      "explanation": "A portable cylinder provides a finite oxygen supply. Verify adequate supply for transport and contingencies before departure."
+    },
+    {
+      "topic": "Humidification",
+      "question": "In Respiratory Therapist practice, condensation accumulates in a ventilator circuit near the patient. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oxygen delivery",
+        "Peak inspiratory pressure",
+        "Suction assessment",
+        "Humidification"
+      ],
+      "answer": "Humidification",
+      "explanation": "Circuit condensate can carry contamination and should be kept away from the patient. Handle the condensate using the circuit and infection-control procedures."
+    },
+    {
+      "topic": "Humidification",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Returning circuit water to the patient is a way to preserve humidity.” Which principle corrects that conclusion?",
+      "choices": [
+        "The pattern alone proves that lung compliance has fallen.",
+        "Changing mask style never changes the expected inspired oxygen concentration.",
+        "Artificial airway suction is indicated only by a room schedule.",
+        "Circuit condensate can carry contamination and should be kept away from the patient."
+      ],
+      "answer": "Circuit condensate can carry contamination and should be kept away from the patient.",
+      "explanation": "Circuit condensate can carry contamination and should be kept away from the patient. Handle the condensate using the circuit and infection-control procedures."
+    },
+    {
+      "topic": "Sleep testing",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: flag the signal problem and inspect the airflow sensor?",
+      "choices": [
+        "A mask leak increases and the patient reports that air is blowing toward their eyes.",
+        "PH is low and PaCO2 is high in a simple respiratory acidosis exercise.",
+        "An airflow channel repeatedly drops out while other signals continue.",
+        "A patient activates a pressurized inhaler after finishing the inhalation."
+      ],
+      "answer": "An airflow channel repeatedly drops out while other signals continue.",
+      "explanation": "Channel failure can resemble an event if signal quality and other channels are ignored. Flag the signal problem and inspect the airflow sensor."
+    },
+    {
+      "topic": "Noninvasive ventilation",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: assess the mask fit and patient tolerance?",
+      "choices": [
+        "An airflow channel repeatedly drops out while other signals continue.",
+        "PH is low and PaCO2 is high in a simple respiratory acidosis exercise.",
+        "A mask leak increases and the patient reports that air is blowing toward their eyes.",
+        "A patient activates a pressurized inhaler after finishing the inhalation."
+      ],
+      "answer": "A mask leak increases and the patient reports that air is blowing toward their eyes.",
+      "explanation": "An unintended interface leak can affect both comfort and delivered support. Assess the mask fit and patient tolerance."
+    },
+    {
+      "topic": "Noninvasive ventilation",
+      "question": "In Respiratory Therapist practice, a mask leak increases and the patient reports that air is blowing toward their eyes. Which response best addresses the issue?",
+      "choices": [
+        "Assess the mask fit and patient tolerance.",
+        "Demonstrate timing with the prescribed inhaler and ask for a return demonstration.",
+        "Identify an acidifying respiratory component.",
+        "Flag the signal problem and inspect the airflow sensor."
+      ],
+      "answer": "Assess the mask fit and patient tolerance.",
+      "explanation": "An unintended interface leak can affect both comfort and delivered support. Assess the mask fit and patient tolerance."
+    },
+    {
+      "topic": "Airway handoff",
+      "question": "In Respiratory Therapist practice, a patient is transferred with an artificial airway and recent changes in support. Which response best addresses the issue?",
+      "choices": [
+        "Communicate airway details, current settings, and recent response.",
+        "Assess and follow the trial stop and escalation criteria.",
+        "Verify adequate supply for transport and contingencies before departure.",
+        "Review the prescribed technique and observe another attempt."
+      ],
+      "answer": "Communicate airway details, current settings, and recent response.",
+      "explanation": "Structured airway and support information helps the next team continue care. Communicate airway details, current settings, and recent response."
+    },
+    {
+      "topic": "Lung volumes",
+      "question": "In Respiratory Therapist practice, a learner sees a reduced forced vital capacity and wants to call it restriction. Which topic is most directly tested by this case?",
+      "choices": [
+        "Lung volumes",
+        "Spirometry interpretation",
+        "Spirometry quality",
+        "Capnography"
+      ],
+      "answer": "Lung volumes",
+      "explanation": "A low forced vital capacity alone does not distinguish restriction from air trapping or incomplete effort. Check whether total lung capacity was measured."
+    },
+    {
+      "topic": "Suction assessment",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: assess the need for suction under the airway protocol?",
+      "choices": [
+        "The expiratory flow tracing fails to return to baseline before the next breath.",
+        "A patient needs a precisely specified inspired oxygen concentration and the order calls for an air-entrainment device.",
+        "Coarse airway sounds occur along with visible secretions in an artificial airway.",
+        "Peak airway pressure rises while plateau pressure is unchanged under comparable conditions."
+      ],
+      "answer": "Coarse airway sounds occur along with visible secretions in an artificial airway.",
+      "explanation": "Clinical evidence of retained secretions supports evaluating airway clearance needs. Assess the need for suction under the airway protocol."
+    },
+    {
+      "topic": "Arterial blood gas interpretation",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: identify an acidifying respiratory component?",
+      "choices": [
+        "An airflow channel repeatedly drops out while other signals continue.",
+        "PH is low and PaCO2 is high in a simple respiratory acidosis exercise.",
+        "A learner uses a normal pulse oximeter value to conclude that carbon dioxide is normal.",
+        "A patient activates a pressurized inhaler after finishing the inhalation."
+      ],
+      "answer": "PH is low and PaCO2 is high in a simple respiratory acidosis exercise.",
+      "explanation": "Carbon dioxide retention lowers pH when other influences are held constant. Identify an acidifying respiratory component."
+    },
+    {
+      "topic": "Oxygen delivery",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: check the device adapter and setup against the order?",
+      "choices": [
+        "A patient needs a precisely specified inspired oxygen concentration and the order calls for an air-entrainment device.",
+        "The expiratory flow tracing fails to return to baseline before the next breath.",
+        "Coarse airway sounds occur along with visible secretions in an artificial airway.",
+        "Peak airway pressure rises while plateau pressure is unchanged under comparable conditions."
+      ],
+      "answer": "A patient needs a precisely specified inspired oxygen concentration and the order calls for an air-entrainment device.",
+      "explanation": "An air-entrainment mask mixes oxygen with room air in a designed proportion. Check the device adapter and setup against the order."
+    },
+    {
+      "topic": "Aerosol instruction",
+      "question": "In Respiratory Therapist practice, a patient activates a pressurized inhaler after finishing the inhalation. Which response best addresses the issue?",
+      "choices": [
+        "Identify an acidifying respiratory component.",
+        "Seek a measurement appropriate to ventilation when indicated.",
+        "Demonstrate timing with the prescribed inhaler and ask for a return demonstration.",
+        "Flag the signal problem and inspect the airflow sensor."
+      ],
+      "answer": "Demonstrate timing with the prescribed inhaler and ask for a return demonstration.",
+      "explanation": "Coordination affects delivery with many pressurized metered-dose inhalers. Demonstrate timing with the prescribed inhaler and ask for a return demonstration."
+    },
+    {
+      "topic": "Oxygenation and ventilation",
+      "question": "In Respiratory Therapist practice, a learner uses a normal pulse oximeter value to conclude that carbon dioxide is normal. Which topic is most directly tested by this case?",
+      "choices": [
+        "Noninvasive ventilation",
+        "Oxygenation and ventilation",
+        "Arterial blood gas interpretation",
+        "Aerosol instruction"
+      ],
+      "answer": "Oxygenation and ventilation",
+      "explanation": "Peripheral oxygen saturation and carbon dioxide are different measurements. Seek a measurement appropriate to ventilation when indicated."
+    },
+    {
+      "topic": "Aerosol instruction",
+      "question": "In Respiratory Therapist practice, a patient activates a pressurized inhaler after finishing the inhalation. The planned response is to demonstrate timing with the prescribed inhaler and ask for a return demonstration. What supports that decision?",
+      "choices": [
+        "Carbon dioxide retention lowers pH when other influences are held constant.",
+        "Coordination affects delivery with many pressurized metered-dose inhalers.",
+        "Channel failure can resemble an event if signal quality and other channels are ignored.",
+        "Peripheral oxygen saturation and carbon dioxide are different measurements."
+      ],
+      "answer": "Coordination affects delivery with many pressurized metered-dose inhalers.",
+      "explanation": "Coordination affects delivery with many pressurized metered-dose inhalers. Demonstrate timing with the prescribed inhaler and ask for a return demonstration."
+    },
+    {
+      "topic": "Lung expansion education",
+      "question": "In Respiratory Therapist practice, a postoperative patient demonstrates fast, shallow inhalations during incentive spirometer teaching. Which response best addresses the issue?",
+      "choices": [
+        "Assess and follow the trial stop and escalation criteria.",
+        "Review the prescribed technique and observe another attempt.",
+        "Verify adequate supply for transport and contingencies before departure.",
+        "Compare relevant pre-treatment and post-treatment findings."
+      ],
+      "answer": "Review the prescribed technique and observe another attempt.",
+      "explanation": "Technique determines whether a practice attempt matches the intended slow sustained inspiration. Review the prescribed technique and observe another attempt."
+    },
+    {
+      "topic": "Lung expansion education",
+      "question": "In Respiratory Therapist practice, a postoperative patient demonstrates fast, shallow inhalations during incentive spirometer teaching. The planned response is to review the prescribed technique and observe another attempt. What supports that decision?",
+      "choices": [
+        "Comparable observations support assessment of treatment response.",
+        "A trial tests tolerance under monitored conditions and may need to be stopped.",
+        "A portable cylinder provides a finite oxygen supply.",
+        "Technique determines whether a practice attempt matches the intended slow sustained inspiration."
+      ],
+      "answer": "Technique determines whether a practice attempt matches the intended slow sustained inspiration.",
+      "explanation": "Technique determines whether a practice attempt matches the intended slow sustained inspiration. Review the prescribed technique and observe another attempt."
+    },
+    {
+      "topic": "Spirometry interpretation",
+      "question": "In Respiratory Therapist practice, the FEV1/FVC ratio is below the applicable lower limit of normal on acceptable maneuvers. Which response best addresses the issue?",
+      "choices": [
+        "Check whether total lung capacity was measured.",
+        "Check the sensor signal and assess the patient.",
+        "Assess the patient and inspect the circuit connection.",
+        "Recognize an obstructive pattern and correlate clinically."
+      ],
+      "answer": "Recognize an obstructive pattern and correlate clinically.",
+      "explanation": "Airflow obstruction can reduce forced volume in the first second disproportionately to forced vital capacity. Recognize an obstructive pattern and correlate clinically."
+    },
+    {
+      "topic": "Cylinder readiness",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: verify adequate supply for transport and contingencies before departure?",
+      "choices": [
+        "A treatment has ended and the team needs to know whether airflow symptoms changed.",
+        "Transport is scheduled and the oxygen cylinder gauge indicates a low remaining supply.",
+        "A patient is transferred with an artificial airway and recent changes in support.",
+        "A patient develops worsening distress during a supervised spontaneous breathing trial."
+      ],
+      "answer": "Transport is scheduled and the oxygen cylinder gauge indicates a low remaining supply.",
+      "explanation": "A portable cylinder provides a finite oxygen supply. Verify adequate supply for transport and contingencies before departure."
+    },
+    {
+      "topic": "Ventilator graphics",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: assess for incomplete exhalation and communicate the finding?",
+      "choices": [
+        "Peak airway pressure rises while plateau pressure is unchanged under comparable conditions.",
+        "Coarse airway sounds occur along with visible secretions in an artificial airway.",
+        "The expiratory flow tracing fails to return to baseline before the next breath.",
+        "A patient needs a precisely specified inspired oxygen concentration and the order calls for an air-entrainment device."
+      ],
+      "answer": "The expiratory flow tracing fails to return to baseline before the next breath.",
+      "explanation": "Persistent expiratory flow at the next breath can indicate air trapping. Assess for incomplete exhalation and communicate the finding."
+    },
+    {
+      "topic": "Oxygen delivery",
+      "question": "In Respiratory Therapist practice, a patient needs a precisely specified inspired oxygen concentration and the order calls for an air-entrainment device. The planned response is to check the device adapter and setup against the order. What supports that decision?",
+      "choices": [
+        "Persistent expiratory flow at the next breath can indicate air trapping.",
+        "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow.",
+        "An air-entrainment mask mixes oxygen with room air in a designed proportion.",
+        "Clinical evidence of retained secretions supports evaluating airway clearance needs."
+      ],
+      "answer": "An air-entrainment mask mixes oxygen with room air in a designed proportion.",
+      "explanation": "An air-entrainment mask mixes oxygen with room air in a designed proportion. Check the device adapter and setup against the order."
+    },
+    {
+      "topic": "Spirometry interpretation",
+      "question": "In Respiratory Therapist practice, the FEV1/FVC ratio is below the applicable lower limit of normal on acceptable maneuvers. Which topic is most directly tested by this case?",
+      "choices": [
+        "Pulse oximetry",
+        "Spirometry interpretation",
+        "Lung volumes",
+        "Capnography"
+      ],
+      "answer": "Spirometry interpretation",
+      "explanation": "Airflow obstruction can reduce forced volume in the first second disproportionately to forced vital capacity. Recognize an obstructive pattern and correlate clinically."
+    },
+    {
+      "topic": "Oxygenation and ventilation",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Pulse oximetry measures PaCO2 directly.” Which principle corrects that conclusion?",
+      "choices": [
+        "Timing the actuation has no effect on delivery.",
+        "Tightening every strap fully is the first response to any leak.",
+        "Peripheral oxygen saturation and carbon dioxide are different measurements.",
+        "The high PaCO2 is an alkalinizing respiratory change."
+      ],
+      "answer": "Peripheral oxygen saturation and carbon dioxide are different measurements.",
+      "explanation": "Peripheral oxygen saturation and carbon dioxide are different measurements. Seek a measurement appropriate to ventilation when indicated."
+    },
+    {
+      "topic": "Peak inspiratory pressure",
+      "question": "In Respiratory Therapist practice, peak airway pressure rises while plateau pressure is unchanged under comparable conditions. Which topic is most directly tested by this case?",
+      "choices": [
+        "Suction assessment",
+        "Humidification",
+        "Oxygen delivery",
+        "Peak inspiratory pressure"
+      ],
+      "answer": "Peak inspiratory pressure",
+      "explanation": "A larger peak-to-plateau pressure difference can indicate more resistive pressure during flow. Consider increased airflow resistance and assess for a cause."
+    },
+    {
+      "topic": "Spontaneous breathing trial",
+      "question": "In Respiratory Therapist practice, a patient develops worsening distress during a supervised spontaneous breathing trial. The planned response is to assess and follow the trial stop and escalation criteria. What supports that decision?",
+      "choices": [
+        "A portable cylinder provides a finite oxygen supply.",
+        "Technique determines whether a practice attempt matches the intended slow sustained inspiration.",
+        "Structured airway and support information helps the next team continue care.",
+        "A trial tests tolerance under monitored conditions and may need to be stopped."
+      ],
+      "answer": "A trial tests tolerance under monitored conditions and may need to be stopped.",
+      "explanation": "A trial tests tolerance under monitored conditions and may need to be stopped. Assess and follow the trial stop and escalation criteria."
+    },
+    {
+      "topic": "Suction assessment",
+      "question": "In Respiratory Therapist practice, coarse airway sounds occur along with visible secretions in an artificial airway. Which topic is most directly tested by this case?",
+      "choices": [
+        "Oxygen delivery",
+        "Suction assessment",
+        "Peak inspiratory pressure",
+        "Ventilator graphics"
+      ],
+      "answer": "Suction assessment",
+      "explanation": "Clinical evidence of retained secretions supports evaluating airway clearance needs. Assess the need for suction under the airway protocol."
+    },
+    {
+      "topic": "Capnography",
+      "question": "In Respiratory Therapist practice, a reliable end-tidal waveform disappears immediately after a ventilator circuit is moved. Which topic is most directly tested by this case?",
+      "choices": [
+        "Spirometry interpretation",
+        "Pulse oximetry",
+        "Spirometry quality",
+        "Capnography"
+      ],
+      "answer": "Capnography",
+      "explanation": "An abrupt loss of waveform can reflect disconnection or sampling failure. Assess the patient and inspect the circuit connection."
+    },
+    {
+      "topic": "Ventilator graphics",
+      "question": "In Respiratory Therapist practice, the expiratory flow tracing fails to return to baseline before the next breath. Which response best addresses the issue?",
+      "choices": [
+        "Assess the need for suction under the airway protocol.",
+        "Assess for incomplete exhalation and communicate the finding.",
+        "Check the device adapter and setup against the order.",
+        "Consider increased airflow resistance and assess for a cause."
+      ],
+      "answer": "Assess for incomplete exhalation and communicate the finding.",
+      "explanation": "Persistent expiratory flow at the next breath can indicate air trapping. Assess for incomplete exhalation and communicate the finding."
+    },
+    {
+      "topic": "Airway handoff",
+      "question": "In Respiratory Therapist practice, a patient is transferred with an artificial airway and recent changes in support. Which topic is most directly tested by this case?",
+      "choices": [
+        "Spontaneous breathing trial",
+        "Airway handoff",
+        "Lung expansion education",
+        "Cylinder readiness"
+      ],
+      "answer": "Airway handoff",
+      "explanation": "Structured airway and support information helps the next team continue care. Communicate airway details, current settings, and recent response."
+    },
+    {
+      "topic": "Cylinder readiness",
+      "question": "In Respiratory Therapist practice, transport is scheduled and the oxygen cylinder gauge indicates a low remaining supply. The planned response is to verify adequate supply for transport and contingencies before departure. What supports that decision?",
+      "choices": [
+        "A trial tests tolerance under monitored conditions and may need to be stopped.",
+        "Structured airway and support information helps the next team continue care.",
+        "Comparable observations support assessment of treatment response.",
+        "A portable cylinder provides a finite oxygen supply."
+      ],
+      "answer": "A portable cylinder provides a finite oxygen supply.",
+      "explanation": "A portable cylinder provides a finite oxygen supply. Verify adequate supply for transport and contingencies before departure."
+    },
+    {
+      "topic": "Spirometry quality",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Comparing the tracing is unnecessary if an FEV1 number appeared.” Which principle corrects that conclusion?",
+      "choices": [
+        "Loss of waveform always represents gradually worsening lung disease.",
+        "A cough early in forced expiration can distort the FEV1 measurement.",
+        "A low-quality trace establishes the patient's oxygen saturation.",
+        "Spirometry alone directly measures residual volume."
+      ],
+      "answer": "A cough early in forced expiration can distort the FEV1 measurement.",
+      "explanation": "A cough early in forced expiration can distort the FEV1 measurement. Flag the affected maneuver for quality review."
+    },
+    {
+      "topic": "Spontaneous breathing trial",
+      "question": "A learner reviewing Respiratory Therapist practice concludes, “Completing the planned duration overrides new distress.” Which principle corrects that conclusion?",
+      "choices": [
+        "Recording device use is equivalent to checking technique.",
+        "A cylinder provides the same remaining time at all flow settings.",
+        "A trial tests tolerance under monitored conditions and may need to be stopped.",
+        "A device name alone is enough to reproduce support."
+      ],
+      "answer": "A trial tests tolerance under monitored conditions and may need to be stopped.",
+      "explanation": "A trial tests tolerance under monitored conditions and may need to be stopped. Assess and follow the trial stop and escalation criteria."
+    },
+    {
+      "topic": "Oxygenation and ventilation",
+      "question": "In Respiratory Therapist practice, a learner uses a normal pulse oximeter value to conclude that carbon dioxide is normal. Which response best addresses the issue?",
+      "choices": [
+        "Assess the mask fit and patient tolerance.",
+        "Seek a measurement appropriate to ventilation when indicated.",
+        "Identify an acidifying respiratory component.",
+        "Demonstrate timing with the prescribed inhaler and ask for a return demonstration."
+      ],
+      "answer": "Seek a measurement appropriate to ventilation when indicated.",
+      "explanation": "Peripheral oxygen saturation and carbon dioxide are different measurements. Seek a measurement appropriate to ventilation when indicated."
+    },
+    {
+      "topic": "Bronchodilator reassessment",
+      "question": "Which observation most directly supports this follow-up in Respiratory Therapist practice: compare relevant pre-treatment and post-treatment findings?",
+      "choices": [
+        "Transport is scheduled and the oxygen cylinder gauge indicates a low remaining supply.",
+        "A treatment has ended and the team needs to know whether airflow symptoms changed.",
+        "A postoperative patient demonstrates fast, shallow inhalations during incentive spirometer teaching.",
+        "A patient develops worsening distress during a supervised spontaneous breathing trial."
+      ],
+      "answer": "A treatment has ended and the team needs to know whether airflow symptoms changed.",
+      "explanation": "Comparable observations support assessment of treatment response. Compare relevant pre-treatment and post-treatment findings."
+    }
+  ],
+  "source_checked": "2026-11-30"
+}

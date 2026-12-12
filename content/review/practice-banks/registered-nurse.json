@@ -1,0 +1,1219 @@
+{
+  "pathway": "Registered Nurse (RN)",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 3,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.ncsbn.org/publications/2026-nclex-rn-test-plan",
+    "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html"
+  ],
+  "questions": [
+    {
+      "topic": "Coordinating care",
+      "question": "A nurse is preparing to transfer a patient to another unit. Which information should be included in the handoff?",
+      "choices": [
+        "The current assessment, recent changes, and care still needed",
+        "Only the patient’s room number",
+        "Only routine tasks already completed",
+        "A diagnosis without any recent assessment"
+      ],
+      "answer": "The current assessment, recent changes, and care still needed",
+      "explanation": "A handoff should communicate the patient’s current condition and outstanding needs so the receiving team can continue care safely."
+    },
+    {
+      "topic": "Preventing infection",
+      "question": "A nurse has removed gloves after patient care. What should the nurse do before touching a clean supply cart?",
+      "choices": [
+        "Perform hand hygiene using the method indicated by facility policy",
+        "Assume gloves eliminated the need for hand hygiene",
+        "Wipe the gloves and continue wearing them",
+        "Touch only the top of the cart"
+      ],
+      "answer": "Perform hand hygiene using the method indicated by facility policy",
+      "explanation": "Gloves do not replace hand hygiene. Clean hands after removing gloves and before touching clean supplies, following applicable infection-prevention guidance."
+    },
+    {
+      "topic": "Patient teaching",
+      "question": "After explaining a new home-care routine, how can the nurse check whether the explanation was clear?",
+      "choices": [
+        "Ask the patient to describe the routine in their own words",
+        "Ask only whether the patient has any questions",
+        "Provide a handout and end the conversation",
+        "Ask a family member to sign without involving the patient"
+      ],
+      "answer": "Ask the patient to describe the routine in their own words",
+      "explanation": "Teach-back lets the nurse check how clearly information was communicated and address misunderstandings without testing or blaming the patient."
+    },
+    {
+      "topic": "Adverse event response",
+      "question": "In Registered Nurse (RN) practice, patient harm is suspected after an error and details remain uncertain. The planned response is to prioritize assessment and follow reporting and disclosure procedures. What supports that decision?",
+      "choices": [
+        "Correct matching is essential for transfusion safety.",
+        "Immediate response and accurate factual reporting support safety.",
+        "Informed participation includes the right to decline.",
+        "Observed performance helps assess readiness for self-care."
+      ],
+      "answer": "Immediate response and accurate factual reporting support safety.",
+      "explanation": "Immediate response and accurate factual reporting support safety. Prioritize assessment and follow reporting and disclosure procedures."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "In Registered Nurse (RN) practice, a patient declines a treatment and expresses concerns about its effects. Which topic is most directly tested by this case?",
+      "choices": [
+        "Care documentation",
+        "Discharge readiness",
+        "Care refusal",
+        "Blood product verification"
+      ],
+      "answer": "Care refusal",
+      "explanation": "Informed participation includes the right to decline. Explore the concerns, respect the decision, and communicate as appropriate."
+    },
+    {
+      "topic": "Delegation",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: check assignment, competence, and supervision requirements?",
+      "choices": [
+        "Anticipated care involves exposure different from the previous task.",
+        "A patient cannot describe the plan after saying they understand.",
+        "A task is proposed for a colleague whose competence and scope have not been established.",
+        "A patient's mobility and alertness change after the initial fall assessment."
+      ],
+      "answer": "A task is proposed for a colleague whose competence and scope have not been established.",
+      "explanation": "Safe delegation depends on the situation and applicable scope. Check assignment, competence, and supervision requirements."
+    },
+    {
+      "topic": "Patient teaching",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: clarify key steps and ask for teach-back again?",
+      "choices": [
+        "A patient's mobility and alertness change after the initial fall assessment.",
+        "Anticipated care involves exposure different from the previous task.",
+        "A task is proposed for a colleague whose competence and scope have not been established.",
+        "A patient cannot describe the plan after saying they understand."
+      ],
+      "answer": "A patient cannot describe the plan after saying they understand.",
+      "explanation": "Recall in one's own words can reveal gaps. Clarify key steps and ask for teach-back again."
+    },
+    {
+      "topic": "Urinary catheter review",
+      "question": "In Registered Nurse (RN) practice, a patient still has a catheter after the original indication may have resolved. Which topic is most directly tested by this case?",
+      "choices": [
+        "Medication timing",
+        "Pain reassessment",
+        "Fluid balance",
+        "Urinary catheter review"
+      ],
+      "answer": "Urinary catheter review",
+      "explanation": "Unnecessary device days can increase harm. Review ongoing indication with the care team."
+    },
+    {
+      "topic": "Patient teaching",
+      "question": "In Registered Nurse (RN) practice, a patient cannot describe the plan after saying they understand. Which topic is most directly tested by this case?",
+      "choices": [
+        "Delegation",
+        "Falls reassessment",
+        "Isolation assessment",
+        "Patient teaching"
+      ],
+      "answer": "Patient teaching",
+      "explanation": "Recall in one's own words can reveal gaps. Clarify key steps and ask for teach-back again."
+    },
+    {
+      "topic": "Falls reassessment",
+      "question": "In Registered Nurse (RN) practice, a patient's mobility and alertness change after the initial fall assessment. Which response best addresses the issue?",
+      "choices": [
+        "Reassess risk and update precautions.",
+        "Clarify key steps and ask for teach-back again.",
+        "Choose protective measures appropriate to the anticipated exposure.",
+        "Check assignment, competence, and supervision requirements."
+      ],
+      "answer": "Reassess risk and update precautions.",
+      "explanation": "Fall risk can change during care. Reassess risk and update precautions."
+    },
+    {
+      "topic": "Medication timing",
+      "question": "In Registered Nurse (RN) practice, the prescribed timing conflicts with the administration record. Which topic is most directly tested by this case?",
+      "choices": [
+        "Fluid balance",
+        "Urinary catheter review",
+        "Medication timing",
+        "Infusion site assessment"
+      ],
+      "answer": "Medication timing",
+      "explanation": "Timing can affect efficacy and safety of some medicines. Clarify the intended schedule before proceeding."
+    },
+    {
+      "topic": "Care documentation",
+      "question": "In Registered Nurse (RN) practice, a monitor finding was noticed at one time and later confirmed at another. The planned response is to record the observed sequence and actions accurately. What supports that decision?",
+      "choices": [
+        "Observed performance helps assess readiness for self-care.",
+        "Correct matching is essential for transfusion safety.",
+        "Distinct times support interpretation and continuity.",
+        "Informed participation includes the right to decline."
+      ],
+      "answer": "Distinct times support interpretation and continuity.",
+      "explanation": "Distinct times support interpretation and continuity. Record the observed sequence and actions accurately."
+    },
+    {
+      "topic": "Delegation",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “Any available person may perform any task.” Which principle corrects that conclusion?",
+      "choices": [
+        "Safe delegation depends on the situation and applicable scope.",
+        "An admission score covers the entire stay.",
+        "Verbal agreement demonstrates understanding.",
+        "The same protective equipment is required for every task regardless of exposure."
+      ],
+      "answer": "Safe delegation depends on the situation and applicable scope.",
+      "explanation": "Safe delegation depends on the situation and applicable scope. Check assignment, competence, and supervision requirements."
+    },
+    {
+      "topic": "Patient identification",
+      "question": "In Registered Nurse (RN) practice, an infusion label does not match the patient's identifiers. The planned response is to stop and resolve the mismatch before administration. What supports that decision?",
+      "choices": [
+        "Unclear ownership can lead to omitted care.",
+        "Infusions require reliable matching to patient and order.",
+        "A meaningful change can occur before an individual threshold is crossed.",
+        "Transitions can introduce omissions or duplication."
+      ],
+      "answer": "Infusions require reliable matching to patient and order.",
+      "explanation": "Infusions require reliable matching to patient and order. Stop and resolve the mismatch before administration."
+    },
+    {
+      "topic": "Care documentation",
+      "question": "In Registered Nurse (RN) practice, a monitor finding was noticed at one time and later confirmed at another. Which response best addresses the issue?",
+      "choices": [
+        "Hold administration and contact the appropriate service under protocol.",
+        "Record the observed sequence and actions accurately.",
+        "Explore the concerns, respect the decision, and communicate as appropriate.",
+        "Arrange a practical demonstration and address barriers."
+      ],
+      "answer": "Record the observed sequence and actions accurately.",
+      "explanation": "Distinct times support interpretation and continuity. Record the observed sequence and actions accurately."
+    },
+    {
+      "topic": "Trend interpretation",
+      "question": "In Registered Nurse (RN) practice, serial observations worsen despite one value remaining within its reference range. Which topic is most directly tested by this case?",
+      "choices": [
+        "Patient identification",
+        "Escalation after deterioration",
+        "Trend interpretation",
+        "Medication reconciliation"
+      ],
+      "answer": "Trend interpretation",
+      "explanation": "A meaningful change can occur before an individual threshold is crossed. Assess the trend and the patient's overall condition."
+    },
+    {
+      "topic": "Handoff and ownership",
+      "question": "In Registered Nurse (RN) practice, a scheduled recheck falls just after a shift change. Which topic is most directly tested by this case?",
+      "choices": [
+        "Handoff and ownership",
+        "Trend interpretation",
+        "Escalation after deterioration",
+        "Medication reconciliation"
+      ],
+      "answer": "Handoff and ownership",
+      "explanation": "Unclear ownership can lead to omitted care. Transfer explicit responsibility and the reason for rechecking."
+    },
+    {
+      "topic": "Patient identification",
+      "question": "In Registered Nurse (RN) practice, an infusion label does not match the patient's identifiers. Which response best addresses the issue?",
+      "choices": [
+        "Transfer explicit responsibility and the reason for rechecking.",
+        "Assess the trend and the patient's overall condition.",
+        "Stop and resolve the mismatch before administration.",
+        "Clarify the discrepancy before giving the affected medicine."
+      ],
+      "answer": "Stop and resolve the mismatch before administration.",
+      "explanation": "Infusions require reliable matching to patient and order. Stop and resolve the mismatch before administration."
+    },
+    {
+      "topic": "Medication timing",
+      "question": "In Registered Nurse (RN) practice, the prescribed timing conflicts with the administration record. Which response best addresses the issue?",
+      "choices": [
+        "Identify observed and estimated values and improve measurement.",
+        "Assess promptly and follow the applicable infusion complication protocol.",
+        "Review ongoing indication with the care team.",
+        "Clarify the intended schedule before proceeding."
+      ],
+      "answer": "Clarify the intended schedule before proceeding.",
+      "explanation": "Timing can affect efficacy and safety of some medicines. Clarify the intended schedule before proceeding."
+    },
+    {
+      "topic": "Trend interpretation",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “A result within range rules out deterioration.” Which principle corrects that conclusion?",
+      "choices": [
+        "The existing schedule takes precedence over a new change.",
+        "A matching room number is sufficient for an infusion.",
+        "A meaningful change can occur before an individual threshold is crossed.",
+        "The newest list always overrides a verified home regimen."
+      ],
+      "answer": "A meaningful change can occur before an individual threshold is crossed.",
+      "explanation": "A meaningful change can occur before an individual threshold is crossed. Assess the trend and the patient's overall condition."
+    },
+    {
+      "topic": "Urinary catheter review",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “An inserted catheter remains indicated until discharge.” Which principle corrects that conclusion?",
+      "choices": [
+        "Medication administration documents pain relief.",
+        "Unnecessary device days can increase harm.",
+        "An estimate can be entered as measured without qualification.",
+        "The schedule matters only for intravenous medications."
+      ],
+      "answer": "Unnecessary device days can increase harm.",
+      "explanation": "Unnecessary device days can increase harm. Review ongoing indication with the care team."
+    },
+    {
+      "topic": "Patient identification",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “A matching room number is sufficient for an infusion.” Which principle corrects that conclusion?",
+      "choices": [
+        "Infusions require reliable matching to patient and order.",
+        "A result within range rules out deterioration.",
+        "The newest list always overrides a verified home regimen.",
+        "A visible task in the chart guarantees someone will do it."
+      ],
+      "answer": "Infusions require reliable matching to patient and order.",
+      "explanation": "Infusions require reliable matching to patient and order. Stop and resolve the mismatch before administration."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "In Registered Nurse (RN) practice, a patient declines a treatment and expresses concerns about its effects. Which response best addresses the issue?",
+      "choices": [
+        "Arrange a practical demonstration and address barriers.",
+        "Explore the concerns, respect the decision, and communicate as appropriate.",
+        "Record the observed sequence and actions accurately.",
+        "Hold administration and contact the appropriate service under protocol."
+      ],
+      "answer": "Explore the concerns, respect the decision, and communicate as appropriate.",
+      "explanation": "Informed participation includes the right to decline. Explore the concerns, respect the decision, and communicate as appropriate."
+    },
+    {
+      "topic": "Infusion site assessment",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “Flow on the pump establishes that the site is healthy.” Which principle corrects that conclusion?",
+      "choices": [
+        "The schedule matters only for intravenous medications.",
+        "An estimate can be entered as measured without qualification.",
+        "Medication administration documents pain relief.",
+        "A local change can signal a complication requiring prompt action."
+      ],
+      "answer": "A local change can signal a complication requiring prompt action.",
+      "explanation": "A local change can signal a complication requiring prompt action. Assess promptly and follow the applicable infusion complication protocol."
+    },
+    {
+      "topic": "Trend interpretation",
+      "question": "In Registered Nurse (RN) practice, serial observations worsen despite one value remaining within its reference range. Which response best addresses the issue?",
+      "choices": [
+        "Stop and resolve the mismatch before administration.",
+        "Reassess promptly and use the appropriate escalation process.",
+        "Clarify the discrepancy before giving the affected medicine.",
+        "Assess the trend and the patient's overall condition."
+      ],
+      "answer": "Assess the trend and the patient's overall condition.",
+      "explanation": "A meaningful change can occur before an individual threshold is crossed. Assess the trend and the patient's overall condition."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "In Registered Nurse (RN) practice, a patient declines a treatment and expresses concerns about its effects. The planned response is to explore the concerns, respect the decision, and communicate as appropriate. What supports that decision?",
+      "choices": [
+        "Distinct times support interpretation and continuity.",
+        "Informed participation includes the right to decline.",
+        "Correct matching is essential for transfusion safety.",
+        "Observed performance helps assess readiness for self-care."
+      ],
+      "answer": "Informed participation includes the right to decline.",
+      "explanation": "Informed participation includes the right to decline. Explore the concerns, respect the decision, and communicate as appropriate."
+    },
+    {
+      "topic": "Escalation after deterioration",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: reassess promptly and use the appropriate escalation process?",
+      "choices": [
+        "An infusion label does not match the patient's identifiers.",
+        "A patient develops a concerning change during a scheduled routine task.",
+        "The transfer orders and the patient's verified medicines disagree.",
+        "A scheduled recheck falls just after a shift change."
+      ],
+      "answer": "A patient develops a concerning change during a scheduled routine task.",
+      "explanation": "Clinical deterioration changes priorities. Reassess promptly and use the appropriate escalation process."
+    },
+    {
+      "topic": "Pain reassessment",
+      "question": "In Registered Nurse (RN) practice, an intervention was given but its effect was not assessed. Which response best addresses the issue?",
+      "choices": [
+        "Assess promptly and follow the applicable infusion complication protocol.",
+        "Clarify the intended schedule before proceeding.",
+        "Reassess pain and relevant adverse effects.",
+        "Review ongoing indication with the care team."
+      ],
+      "answer": "Reassess pain and relevant adverse effects.",
+      "explanation": "Evaluation determines response and potential harm. Reassess pain and relevant adverse effects."
+    },
+    {
+      "topic": "Escalation after deterioration",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “The existing schedule takes precedence over a new change.” Which principle corrects that conclusion?",
+      "choices": [
+        "The newest list always overrides a verified home regimen.",
+        "Clinical deterioration changes priorities.",
+        "A matching room number is sufficient for an infusion.",
+        "A visible task in the chart guarantees someone will do it."
+      ],
+      "answer": "Clinical deterioration changes priorities.",
+      "explanation": "Clinical deterioration changes priorities. Reassess promptly and use the appropriate escalation process."
+    },
+    {
+      "topic": "Delegation",
+      "question": "In Registered Nurse (RN) practice, a task is proposed for a colleague whose competence and scope have not been established. Which response best addresses the issue?",
+      "choices": [
+        "Check assignment, competence, and supervision requirements.",
+        "Choose protective measures appropriate to the anticipated exposure.",
+        "Clarify key steps and ask for teach-back again.",
+        "Reassess risk and update precautions."
+      ],
+      "answer": "Check assignment, competence, and supervision requirements.",
+      "explanation": "Safe delegation depends on the situation and applicable scope. Check assignment, competence, and supervision requirements."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: clarify the discrepancy before giving the affected medicine?",
+      "choices": [
+        "A scheduled recheck falls just after a shift change.",
+        "Serial observations worsen despite one value remaining within its reference range.",
+        "An infusion label does not match the patient's identifiers.",
+        "The transfer orders and the patient's verified medicines disagree."
+      ],
+      "answer": "The transfer orders and the patient's verified medicines disagree.",
+      "explanation": "Transitions can introduce omissions or duplication. Clarify the discrepancy before giving the affected medicine."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “A routine order eliminates the patient's ability to refuse.” Which principle corrects that conclusion?",
+      "choices": [
+        "Informed participation includes the right to decline.",
+        "The later confirmation time should replace the entire sequence.",
+        "Watching one demonstration establishes independent use.",
+        "A prior compatible result resolves any new label mismatch."
+      ],
+      "answer": "Informed participation includes the right to decline.",
+      "explanation": "Informed participation includes the right to decline. Explore the concerns, respect the decision, and communicate as appropriate."
+    },
+    {
+      "topic": "Escalation after deterioration",
+      "question": "In Registered Nurse (RN) practice, a patient develops a concerning change during a scheduled routine task. The planned response is to reassess promptly and use the appropriate escalation process. What supports that decision?",
+      "choices": [
+        "Unclear ownership can lead to omitted care.",
+        "Transitions can introduce omissions or duplication.",
+        "Infusions require reliable matching to patient and order.",
+        "Clinical deterioration changes priorities."
+      ],
+      "answer": "Clinical deterioration changes priorities.",
+      "explanation": "Clinical deterioration changes priorities. Reassess promptly and use the appropriate escalation process."
+    },
+    {
+      "topic": "Pain reassessment",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: reassess pain and relevant adverse effects?",
+      "choices": [
+        "New discomfort and swelling appear around an infusion site.",
+        "An intervention was given but its effect was not assessed.",
+        "The prescribed timing conflicts with the administration record.",
+        "A patient still has a catheter after the original indication may have resolved."
+      ],
+      "answer": "An intervention was given but its effect was not assessed.",
+      "explanation": "Evaluation determines response and potential harm. Reassess pain and relevant adverse effects."
+    },
+    {
+      "topic": "Isolation assessment",
+      "question": "In Registered Nurse (RN) practice, anticipated care involves exposure different from the previous task. The planned response is to choose protective measures appropriate to the anticipated exposure. What supports that decision?",
+      "choices": [
+        "Medical devices can contribute to localized pressure injury.",
+        "Safe delegation depends on the situation and applicable scope.",
+        "Precautions are matched to exposure and any additional requirements.",
+        "Fall risk can change during care."
+      ],
+      "answer": "Precautions are matched to exposure and any additional requirements.",
+      "explanation": "Precautions are matched to exposure and any additional requirements. Choose protective measures appropriate to the anticipated exposure."
+    },
+    {
+      "topic": "Patient teaching",
+      "question": "In Registered Nurse (RN) practice, a patient cannot describe the plan after saying they understand. The planned response is to clarify key steps and ask for teach-back again. What supports that decision?",
+      "choices": [
+        "Fall risk can change during care.",
+        "Precautions are matched to exposure and any additional requirements.",
+        "Recall in one's own words can reveal gaps.",
+        "Safe delegation depends on the situation and applicable scope."
+      ],
+      "answer": "Recall in one's own words can reveal gaps.",
+      "explanation": "Recall in one's own words can reveal gaps. Clarify key steps and ask for teach-back again."
+    },
+    {
+      "topic": "Urinary catheter review",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: review ongoing indication with the care team?",
+      "choices": [
+        "The prescribed timing conflicts with the administration record.",
+        "Precise output is important but several values were estimated without labels.",
+        "An intervention was given but its effect was not assessed.",
+        "A patient still has a catheter after the original indication may have resolved."
+      ],
+      "answer": "A patient still has a catheter after the original indication may have resolved.",
+      "explanation": "Unnecessary device days can increase harm. Review ongoing indication with the care team."
+    },
+    {
+      "topic": "Discharge readiness",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “Watching one demonstration establishes independent use.” Which principle corrects that conclusion?",
+      "choices": [
+        "A routine order eliminates the patient's ability to refuse.",
+        "Uncertain cause means the event should go undocumented.",
+        "Observed performance helps assess readiness for self-care.",
+        "A prior compatible result resolves any new label mismatch."
+      ],
+      "answer": "Observed performance helps assess readiness for self-care.",
+      "explanation": "Observed performance helps assess readiness for self-care. Arrange a practical demonstration and address barriers."
+    },
+    {
+      "topic": "Falls reassessment",
+      "question": "In Registered Nurse (RN) practice, a patient's mobility and alertness change after the initial fall assessment. The planned response is to reassess risk and update precautions. What supports that decision?",
+      "choices": [
+        "Precautions are matched to exposure and any additional requirements.",
+        "Fall risk can change during care.",
+        "Safe delegation depends on the situation and applicable scope.",
+        "Recall in one's own words can reveal gaps."
+      ],
+      "answer": "Fall risk can change during care.",
+      "explanation": "Fall risk can change during care. Reassess risk and update precautions."
+    },
+    {
+      "topic": "Pressure injury prevention",
+      "question": "In Registered Nurse (RN) practice, a new device produces prolonged pressure against a vulnerable area. The planned response is to assess the contact area and adapt prevention measures under protocol. What supports that decision?",
+      "choices": [
+        "Safe delegation depends on the situation and applicable scope.",
+        "Recall in one's own words can reveal gaps.",
+        "Medical devices can contribute to localized pressure injury.",
+        "Precautions are matched to exposure and any additional requirements."
+      ],
+      "answer": "Medical devices can contribute to localized pressure injury.",
+      "explanation": "Medical devices can contribute to localized pressure injury. Assess the contact area and adapt prevention measures under protocol."
+    },
+    {
+      "topic": "Blood product verification",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: hold administration and contact the appropriate service under protocol?",
+      "choices": [
+        "The patient will use equipment at home but has only observed it.",
+        "A patient declines a treatment and expresses concerns about its effects.",
+        "A product intended for administration has an unresolved identifier mismatch.",
+        "A monitor finding was noticed at one time and later confirmed at another."
+      ],
+      "answer": "A product intended for administration has an unresolved identifier mismatch.",
+      "explanation": "Correct matching is essential for transfusion safety. Hold administration and contact the appropriate service under protocol."
+    },
+    {
+      "topic": "Adverse event response",
+      "question": "In Registered Nurse (RN) practice, patient harm is suspected after an error and details remain uncertain. Which topic is most directly tested by this case?",
+      "choices": [
+        "Adverse event response",
+        "Care refusal",
+        "Blood product verification",
+        "Discharge readiness"
+      ],
+      "answer": "Adverse event response",
+      "explanation": "Immediate response and accurate factual reporting support safety. Prioritize assessment and follow reporting and disclosure procedures."
+    },
+    {
+      "topic": "Care refusal",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: explore the concerns, respect the decision, and communicate as appropriate?",
+      "choices": [
+        "A product intended for administration has an unresolved identifier mismatch.",
+        "A patient declines a treatment and expresses concerns about its effects.",
+        "A monitor finding was noticed at one time and later confirmed at another.",
+        "The patient will use equipment at home but has only observed it."
+      ],
+      "answer": "A patient declines a treatment and expresses concerns about its effects.",
+      "explanation": "Informed participation includes the right to decline. Explore the concerns, respect the decision, and communicate as appropriate."
+    },
+    {
+      "topic": "Discharge readiness",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: arrange a practical demonstration and address barriers?",
+      "choices": [
+        "A patient declines a treatment and expresses concerns about its effects.",
+        "Patient harm is suspected after an error and details remain uncertain.",
+        "A product intended for administration has an unresolved identifier mismatch.",
+        "The patient will use equipment at home but has only observed it."
+      ],
+      "answer": "The patient will use equipment at home but has only observed it.",
+      "explanation": "Observed performance helps assess readiness for self-care. Arrange a practical demonstration and address barriers."
+    },
+    {
+      "topic": "Isolation assessment",
+      "question": "In Registered Nurse (RN) practice, anticipated care involves exposure different from the previous task. Which topic is most directly tested by this case?",
+      "choices": [
+        "Falls reassessment",
+        "Isolation assessment",
+        "Delegation",
+        "Pressure injury prevention"
+      ],
+      "answer": "Isolation assessment",
+      "explanation": "Precautions are matched to exposure and any additional requirements. Choose protective measures appropriate to the anticipated exposure."
+    },
+    {
+      "topic": "Isolation assessment",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “The same protective equipment is required for every task regardless of exposure.” Which principle corrects that conclusion?",
+      "choices": [
+        "An admission score covers the entire stay.",
+        "Precautions are matched to exposure and any additional requirements.",
+        "Device-related skin checks are unnecessary if the device works.",
+        "Any available person may perform any task."
+      ],
+      "answer": "Precautions are matched to exposure and any additional requirements.",
+      "explanation": "Precautions are matched to exposure and any additional requirements. Choose protective measures appropriate to the anticipated exposure."
+    },
+    {
+      "topic": "Fluid balance",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: identify observed and estimated values and improve measurement?",
+      "choices": [
+        "The prescribed timing conflicts with the administration record.",
+        "Precise output is important but several values were estimated without labels.",
+        "A patient still has a catheter after the original indication may have resolved.",
+        "An intervention was given but its effect was not assessed."
+      ],
+      "answer": "Precise output is important but several values were estimated without labels.",
+      "explanation": "Meaningful intake and output records depend on measurement quality. Identify observed and estimated values and improve measurement."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “The newest list always overrides a verified home regimen.” Which principle corrects that conclusion?",
+      "choices": [
+        "A result within range rules out deterioration.",
+        "A matching room number is sufficient for an infusion.",
+        "A visible task in the chart guarantees someone will do it.",
+        "Transitions can introduce omissions or duplication."
+      ],
+      "answer": "Transitions can introduce omissions or duplication.",
+      "explanation": "Transitions can introduce omissions or duplication. Clarify the discrepancy before giving the affected medicine."
+    },
+    {
+      "topic": "Infusion site assessment",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: assess promptly and follow the applicable infusion complication protocol?",
+      "choices": [
+        "New discomfort and swelling appear around an infusion site.",
+        "The prescribed timing conflicts with the administration record.",
+        "Precise output is important but several values were estimated without labels.",
+        "An intervention was given but its effect was not assessed."
+      ],
+      "answer": "New discomfort and swelling appear around an infusion site.",
+      "explanation": "A local change can signal a complication requiring prompt action. Assess promptly and follow the applicable infusion complication protocol."
+    },
+    {
+      "topic": "Falls reassessment",
+      "question": "In Registered Nurse (RN) practice, a patient's mobility and alertness change after the initial fall assessment. Which topic is most directly tested by this case?",
+      "choices": [
+        "Patient teaching",
+        "Delegation",
+        "Falls reassessment",
+        "Isolation assessment"
+      ],
+      "answer": "Falls reassessment",
+      "explanation": "Fall risk can change during care. Reassess risk and update precautions."
+    },
+    {
+      "topic": "Blood product verification",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “A prior compatible result resolves any new label mismatch.” Which principle corrects that conclusion?",
+      "choices": [
+        "Correct matching is essential for transfusion safety.",
+        "A routine order eliminates the patient's ability to refuse.",
+        "Watching one demonstration establishes independent use.",
+        "The later confirmation time should replace the entire sequence."
+      ],
+      "answer": "Correct matching is essential for transfusion safety.",
+      "explanation": "Correct matching is essential for transfusion safety. Hold administration and contact the appropriate service under protocol."
+    },
+    {
+      "topic": "Infusion site assessment",
+      "question": "In Registered Nurse (RN) practice, new discomfort and swelling appear around an infusion site. The planned response is to assess promptly and follow the applicable infusion complication protocol. What supports that decision?",
+      "choices": [
+        "Timing can affect efficacy and safety of some medicines.",
+        "Evaluation determines response and potential harm.",
+        "A local change can signal a complication requiring prompt action.",
+        "Meaningful intake and output records depend on measurement quality."
+      ],
+      "answer": "A local change can signal a complication requiring prompt action.",
+      "explanation": "A local change can signal a complication requiring prompt action. Assess promptly and follow the applicable infusion complication protocol."
+    },
+    {
+      "topic": "Discharge readiness",
+      "question": "In Registered Nurse (RN) practice, the patient will use equipment at home but has only observed it. Which topic is most directly tested by this case?",
+      "choices": [
+        "Blood product verification",
+        "Discharge readiness",
+        "Care refusal",
+        "Adverse event response"
+      ],
+      "answer": "Discharge readiness",
+      "explanation": "Observed performance helps assess readiness for self-care. Arrange a practical demonstration and address barriers."
+    },
+    {
+      "topic": "Infusion site assessment",
+      "question": "In Registered Nurse (RN) practice, new discomfort and swelling appear around an infusion site. Which topic is most directly tested by this case?",
+      "choices": [
+        "Pain reassessment",
+        "Infusion site assessment",
+        "Medication timing",
+        "Fluid balance"
+      ],
+      "answer": "Infusion site assessment",
+      "explanation": "A local change can signal a complication requiring prompt action. Assess promptly and follow the applicable infusion complication protocol."
+    },
+    {
+      "topic": "Falls reassessment",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “An admission score covers the entire stay.” Which principle corrects that conclusion?",
+      "choices": [
+        "Any available person may perform any task.",
+        "Verbal agreement demonstrates understanding.",
+        "The same protective equipment is required for every task regardless of exposure.",
+        "Fall risk can change during care."
+      ],
+      "answer": "Fall risk can change during care.",
+      "explanation": "Fall risk can change during care. Reassess risk and update precautions."
+    },
+    {
+      "topic": "Handoff and ownership",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “A visible task in the chart guarantees someone will do it.” Which principle corrects that conclusion?",
+      "choices": [
+        "The newest list always overrides a verified home regimen.",
+        "A result within range rules out deterioration.",
+        "Unclear ownership can lead to omitted care.",
+        "The existing schedule takes precedence over a new change."
+      ],
+      "answer": "Unclear ownership can lead to omitted care.",
+      "explanation": "Unclear ownership can lead to omitted care. Transfer explicit responsibility and the reason for rechecking."
+    },
+    {
+      "topic": "Care documentation",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: record the observed sequence and actions accurately?",
+      "choices": [
+        "A monitor finding was noticed at one time and later confirmed at another.",
+        "A patient declines a treatment and expresses concerns about its effects.",
+        "The patient will use equipment at home but has only observed it.",
+        "A product intended for administration has an unresolved identifier mismatch."
+      ],
+      "answer": "A monitor finding was noticed at one time and later confirmed at another.",
+      "explanation": "Distinct times support interpretation and continuity. Record the observed sequence and actions accurately."
+    },
+    {
+      "topic": "Escalation after deterioration",
+      "question": "In Registered Nurse (RN) practice, a patient develops a concerning change during a scheduled routine task. Which topic is most directly tested by this case?",
+      "choices": [
+        "Escalation after deterioration",
+        "Patient identification",
+        "Handoff and ownership",
+        "Medication reconciliation"
+      ],
+      "answer": "Escalation after deterioration",
+      "explanation": "Clinical deterioration changes priorities. Reassess promptly and use the appropriate escalation process."
+    },
+    {
+      "topic": "Care documentation",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “The later confirmation time should replace the entire sequence.” Which principle corrects that conclusion?",
+      "choices": [
+        "Distinct times support interpretation and continuity.",
+        "Watching one demonstration establishes independent use.",
+        "A prior compatible result resolves any new label mismatch.",
+        "A routine order eliminates the patient's ability to refuse."
+      ],
+      "answer": "Distinct times support interpretation and continuity.",
+      "explanation": "Distinct times support interpretation and continuity. Record the observed sequence and actions accurately."
+    },
+    {
+      "topic": "Pressure injury prevention",
+      "question": "In Registered Nurse (RN) practice, a new device produces prolonged pressure against a vulnerable area. Which response best addresses the issue?",
+      "choices": [
+        "Assess the contact area and adapt prevention measures under protocol.",
+        "Check assignment, competence, and supervision requirements.",
+        "Clarify key steps and ask for teach-back again.",
+        "Choose protective measures appropriate to the anticipated exposure."
+      ],
+      "answer": "Assess the contact area and adapt prevention measures under protocol.",
+      "explanation": "Medical devices can contribute to localized pressure injury. Assess the contact area and adapt prevention measures under protocol."
+    },
+    {
+      "topic": "Trend interpretation",
+      "question": "In Registered Nurse (RN) practice, serial observations worsen despite one value remaining within its reference range. The planned response is to assess the trend and the patient's overall condition. What supports that decision?",
+      "choices": [
+        "A meaningful change can occur before an individual threshold is crossed.",
+        "Transitions can introduce omissions or duplication.",
+        "Infusions require reliable matching to patient and order.",
+        "Clinical deterioration changes priorities."
+      ],
+      "answer": "A meaningful change can occur before an individual threshold is crossed.",
+      "explanation": "A meaningful change can occur before an individual threshold is crossed. Assess the trend and the patient's overall condition."
+    },
+    {
+      "topic": "Urinary catheter review",
+      "question": "In Registered Nurse (RN) practice, a patient still has a catheter after the original indication may have resolved. The planned response is to review ongoing indication with the care team. What supports that decision?",
+      "choices": [
+        "Timing can affect efficacy and safety of some medicines.",
+        "Meaningful intake and output records depend on measurement quality.",
+        "Evaluation determines response and potential harm.",
+        "Unnecessary device days can increase harm."
+      ],
+      "answer": "Unnecessary device days can increase harm.",
+      "explanation": "Unnecessary device days can increase harm. Review ongoing indication with the care team."
+    },
+    {
+      "topic": "Pressure injury prevention",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: assess the contact area and adapt prevention measures under protocol?",
+      "choices": [
+        "Anticipated care involves exposure different from the previous task.",
+        "A new device produces prolonged pressure against a vulnerable area.",
+        "A patient cannot describe the plan after saying they understand.",
+        "A task is proposed for a colleague whose competence and scope have not been established."
+      ],
+      "answer": "A new device produces prolonged pressure against a vulnerable area.",
+      "explanation": "Medical devices can contribute to localized pressure injury. Assess the contact area and adapt prevention measures under protocol."
+    },
+    {
+      "topic": "Pain reassessment",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “Medication administration documents pain relief.” Which principle corrects that conclusion?",
+      "choices": [
+        "An inserted catheter remains indicated until discharge.",
+        "Flow on the pump establishes that the site is healthy.",
+        "The schedule matters only for intravenous medications.",
+        "Evaluation determines response and potential harm."
+      ],
+      "answer": "Evaluation determines response and potential harm.",
+      "explanation": "Evaluation determines response and potential harm. Reassess pain and relevant adverse effects."
+    },
+    {
+      "topic": "Handoff and ownership",
+      "question": "In Registered Nurse (RN) practice, a scheduled recheck falls just after a shift change. The planned response is to transfer explicit responsibility and the reason for rechecking. What supports that decision?",
+      "choices": [
+        "A meaningful change can occur before an individual threshold is crossed.",
+        "Unclear ownership can lead to omitted care.",
+        "Transitions can introduce omissions or duplication.",
+        "Clinical deterioration changes priorities."
+      ],
+      "answer": "Unclear ownership can lead to omitted care.",
+      "explanation": "Unclear ownership can lead to omitted care. Transfer explicit responsibility and the reason for rechecking."
+    },
+    {
+      "topic": "Patient teaching",
+      "question": "In Registered Nurse (RN) practice, a patient cannot describe the plan after saying they understand. Which response best addresses the issue?",
+      "choices": [
+        "Choose protective measures appropriate to the anticipated exposure.",
+        "Reassess risk and update precautions.",
+        "Check assignment, competence, and supervision requirements.",
+        "Clarify key steps and ask for teach-back again."
+      ],
+      "answer": "Clarify key steps and ask for teach-back again.",
+      "explanation": "Recall in one's own words can reveal gaps. Clarify key steps and ask for teach-back again."
+    },
+    {
+      "topic": "Isolation assessment",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: choose protective measures appropriate to the anticipated exposure?",
+      "choices": [
+        "Anticipated care involves exposure different from the previous task.",
+        "A task is proposed for a colleague whose competence and scope have not been established.",
+        "A new device produces prolonged pressure against a vulnerable area.",
+        "A patient's mobility and alertness change after the initial fall assessment."
+      ],
+      "answer": "Anticipated care involves exposure different from the previous task.",
+      "explanation": "Precautions are matched to exposure and any additional requirements. Choose protective measures appropriate to the anticipated exposure."
+    },
+    {
+      "topic": "Delegation",
+      "question": "In Registered Nurse (RN) practice, a task is proposed for a colleague whose competence and scope have not been established. Which topic is most directly tested by this case?",
+      "choices": [
+        "Delegation",
+        "Isolation assessment",
+        "Patient teaching",
+        "Falls reassessment"
+      ],
+      "answer": "Delegation",
+      "explanation": "Safe delegation depends on the situation and applicable scope. Check assignment, competence, and supervision requirements."
+    },
+    {
+      "topic": "Falls reassessment",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: reassess risk and update precautions?",
+      "choices": [
+        "A patient's mobility and alertness change after the initial fall assessment.",
+        "Anticipated care involves exposure different from the previous task.",
+        "A task is proposed for a colleague whose competence and scope have not been established.",
+        "A patient cannot describe the plan after saying they understand."
+      ],
+      "answer": "A patient's mobility and alertness change after the initial fall assessment.",
+      "explanation": "Fall risk can change during care. Reassess risk and update precautions."
+    },
+    {
+      "topic": "Isolation assessment",
+      "question": "In Registered Nurse (RN) practice, anticipated care involves exposure different from the previous task. Which response best addresses the issue?",
+      "choices": [
+        "Reassess risk and update precautions.",
+        "Check assignment, competence, and supervision requirements.",
+        "Choose protective measures appropriate to the anticipated exposure.",
+        "Assess the contact area and adapt prevention measures under protocol."
+      ],
+      "answer": "Choose protective measures appropriate to the anticipated exposure.",
+      "explanation": "Precautions are matched to exposure and any additional requirements. Choose protective measures appropriate to the anticipated exposure."
+    },
+    {
+      "topic": "Medication timing",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: clarify the intended schedule before proceeding?",
+      "choices": [
+        "The prescribed timing conflicts with the administration record.",
+        "New discomfort and swelling appear around an infusion site.",
+        "Precise output is important but several values were estimated without labels.",
+        "A patient still has a catheter after the original indication may have resolved."
+      ],
+      "answer": "The prescribed timing conflicts with the administration record.",
+      "explanation": "Timing can affect efficacy and safety of some medicines. Clarify the intended schedule before proceeding."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "In Registered Nurse (RN) practice, the transfer orders and the patient's verified medicines disagree. Which topic is most directly tested by this case?",
+      "choices": [
+        "Handoff and ownership",
+        "Trend interpretation",
+        "Patient identification",
+        "Medication reconciliation"
+      ],
+      "answer": "Medication reconciliation",
+      "explanation": "Transitions can introduce omissions or duplication. Clarify the discrepancy before giving the affected medicine."
+    },
+    {
+      "topic": "Fluid balance",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “An estimate can be entered as measured without qualification.” Which principle corrects that conclusion?",
+      "choices": [
+        "The schedule matters only for intravenous medications.",
+        "Medication administration documents pain relief.",
+        "Meaningful intake and output records depend on measurement quality.",
+        "An inserted catheter remains indicated until discharge."
+      ],
+      "answer": "Meaningful intake and output records depend on measurement quality.",
+      "explanation": "Meaningful intake and output records depend on measurement quality. Identify observed and estimated values and improve measurement."
+    },
+    {
+      "topic": "Pain reassessment",
+      "question": "In Registered Nurse (RN) practice, an intervention was given but its effect was not assessed. The planned response is to reassess pain and relevant adverse effects. What supports that decision?",
+      "choices": [
+        "Unnecessary device days can increase harm.",
+        "Timing can affect efficacy and safety of some medicines.",
+        "Evaluation determines response and potential harm.",
+        "A local change can signal a complication requiring prompt action."
+      ],
+      "answer": "Evaluation determines response and potential harm.",
+      "explanation": "Evaluation determines response and potential harm. Reassess pain and relevant adverse effects."
+    },
+    {
+      "topic": "Escalation after deterioration",
+      "question": "In Registered Nurse (RN) practice, a patient develops a concerning change during a scheduled routine task. Which response best addresses the issue?",
+      "choices": [
+        "Stop and resolve the mismatch before administration.",
+        "Clarify the discrepancy before giving the affected medicine.",
+        "Transfer explicit responsibility and the reason for rechecking.",
+        "Reassess promptly and use the appropriate escalation process."
+      ],
+      "answer": "Reassess promptly and use the appropriate escalation process.",
+      "explanation": "Clinical deterioration changes priorities. Reassess promptly and use the appropriate escalation process."
+    },
+    {
+      "topic": "Medication timing",
+      "question": "In Registered Nurse (RN) practice, the prescribed timing conflicts with the administration record. The planned response is to clarify the intended schedule before proceeding. What supports that decision?",
+      "choices": [
+        "Timing can affect efficacy and safety of some medicines.",
+        "Meaningful intake and output records depend on measurement quality.",
+        "Unnecessary device days can increase harm.",
+        "A local change can signal a complication requiring prompt action."
+      ],
+      "answer": "Timing can affect efficacy and safety of some medicines.",
+      "explanation": "Timing can affect efficacy and safety of some medicines. Clarify the intended schedule before proceeding."
+    },
+    {
+      "topic": "Handoff and ownership",
+      "question": "In Registered Nurse (RN) practice, a scheduled recheck falls just after a shift change. Which response best addresses the issue?",
+      "choices": [
+        "Assess the trend and the patient's overall condition.",
+        "Reassess promptly and use the appropriate escalation process.",
+        "Clarify the discrepancy before giving the affected medicine.",
+        "Transfer explicit responsibility and the reason for rechecking."
+      ],
+      "answer": "Transfer explicit responsibility and the reason for rechecking.",
+      "explanation": "Unclear ownership can lead to omitted care. Transfer explicit responsibility and the reason for rechecking."
+    },
+    {
+      "topic": "Discharge readiness",
+      "question": "In Registered Nurse (RN) practice, the patient will use equipment at home but has only observed it. Which response best addresses the issue?",
+      "choices": [
+        "Prioritize assessment and follow reporting and disclosure procedures.",
+        "Explore the concerns, respect the decision, and communicate as appropriate.",
+        "Hold administration and contact the appropriate service under protocol.",
+        "Arrange a practical demonstration and address barriers."
+      ],
+      "answer": "Arrange a practical demonstration and address barriers.",
+      "explanation": "Observed performance helps assess readiness for self-care. Arrange a practical demonstration and address barriers."
+    },
+    {
+      "topic": "Fluid balance",
+      "question": "In Registered Nurse (RN) practice, precise output is important but several values were estimated without labels. Which topic is most directly tested by this case?",
+      "choices": [
+        "Urinary catheter review",
+        "Fluid balance",
+        "Medication timing",
+        "Pain reassessment"
+      ],
+      "answer": "Fluid balance",
+      "explanation": "Meaningful intake and output records depend on measurement quality. Identify observed and estimated values and improve measurement."
+    },
+    {
+      "topic": "Patient teaching",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “Verbal agreement demonstrates understanding.” Which principle corrects that conclusion?",
+      "choices": [
+        "Recall in one's own words can reveal gaps.",
+        "The same protective equipment is required for every task regardless of exposure.",
+        "Any available person may perform any task.",
+        "An admission score covers the entire stay."
+      ],
+      "answer": "Recall in one's own words can reveal gaps.",
+      "explanation": "Recall in one's own words can reveal gaps. Clarify key steps and ask for teach-back again."
+    },
+    {
+      "topic": "Patient identification",
+      "question": "In Registered Nurse (RN) practice, an infusion label does not match the patient's identifiers. Which topic is most directly tested by this case?",
+      "choices": [
+        "Handoff and ownership",
+        "Medication reconciliation",
+        "Trend interpretation",
+        "Patient identification"
+      ],
+      "answer": "Patient identification",
+      "explanation": "Infusions require reliable matching to patient and order. Stop and resolve the mismatch before administration."
+    },
+    {
+      "topic": "Medication timing",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “The schedule matters only for intravenous medications.” Which principle corrects that conclusion?",
+      "choices": [
+        "Timing can affect efficacy and safety of some medicines.",
+        "Flow on the pump establishes that the site is healthy.",
+        "An inserted catheter remains indicated until discharge.",
+        "An estimate can be entered as measured without qualification."
+      ],
+      "answer": "Timing can affect efficacy and safety of some medicines.",
+      "explanation": "Timing can affect efficacy and safety of some medicines. Clarify the intended schedule before proceeding."
+    },
+    {
+      "topic": "Infusion site assessment",
+      "question": "In Registered Nurse (RN) practice, new discomfort and swelling appear around an infusion site. Which response best addresses the issue?",
+      "choices": [
+        "Assess promptly and follow the applicable infusion complication protocol.",
+        "Clarify the intended schedule before proceeding.",
+        "Identify observed and estimated values and improve measurement.",
+        "Reassess pain and relevant adverse effects."
+      ],
+      "answer": "Assess promptly and follow the applicable infusion complication protocol.",
+      "explanation": "A local change can signal a complication requiring prompt action. Assess promptly and follow the applicable infusion complication protocol."
+    },
+    {
+      "topic": "Blood product verification",
+      "question": "In Registered Nurse (RN) practice, a product intended for administration has an unresolved identifier mismatch. Which topic is most directly tested by this case?",
+      "choices": [
+        "Blood product verification",
+        "Discharge readiness",
+        "Care refusal",
+        "Care documentation"
+      ],
+      "answer": "Blood product verification",
+      "explanation": "Correct matching is essential for transfusion safety. Hold administration and contact the appropriate service under protocol."
+    },
+    {
+      "topic": "Handoff and ownership",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: transfer explicit responsibility and the reason for rechecking?",
+      "choices": [
+        "The transfer orders and the patient's verified medicines disagree.",
+        "A patient develops a concerning change during a scheduled routine task.",
+        "Serial observations worsen despite one value remaining within its reference range.",
+        "A scheduled recheck falls just after a shift change."
+      ],
+      "answer": "A scheduled recheck falls just after a shift change.",
+      "explanation": "Unclear ownership can lead to omitted care. Transfer explicit responsibility and the reason for rechecking."
+    },
+    {
+      "topic": "Fluid balance",
+      "question": "In Registered Nurse (RN) practice, precise output is important but several values were estimated without labels. The planned response is to identify observed and estimated values and improve measurement. What supports that decision?",
+      "choices": [
+        "Evaluation determines response and potential harm.",
+        "Meaningful intake and output records depend on measurement quality.",
+        "Unnecessary device days can increase harm.",
+        "Timing can affect efficacy and safety of some medicines."
+      ],
+      "answer": "Meaningful intake and output records depend on measurement quality.",
+      "explanation": "Meaningful intake and output records depend on measurement quality. Identify observed and estimated values and improve measurement."
+    },
+    {
+      "topic": "Pain reassessment",
+      "question": "In Registered Nurse (RN) practice, an intervention was given but its effect was not assessed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Urinary catheter review",
+        "Pain reassessment",
+        "Medication timing",
+        "Infusion site assessment"
+      ],
+      "answer": "Pain reassessment",
+      "explanation": "Evaluation determines response and potential harm. Reassess pain and relevant adverse effects."
+    },
+    {
+      "topic": "Urinary catheter review",
+      "question": "In Registered Nurse (RN) practice, a patient still has a catheter after the original indication may have resolved. Which response best addresses the issue?",
+      "choices": [
+        "Identify observed and estimated values and improve measurement.",
+        "Reassess pain and relevant adverse effects.",
+        "Review ongoing indication with the care team.",
+        "Clarify the intended schedule before proceeding."
+      ],
+      "answer": "Review ongoing indication with the care team.",
+      "explanation": "Unnecessary device days can increase harm. Review ongoing indication with the care team."
+    },
+    {
+      "topic": "Adverse event response",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “Uncertain cause means the event should go undocumented.” Which principle corrects that conclusion?",
+      "choices": [
+        "Watching one demonstration establishes independent use.",
+        "A prior compatible result resolves any new label mismatch.",
+        "A routine order eliminates the patient's ability to refuse.",
+        "Immediate response and accurate factual reporting support safety."
+      ],
+      "answer": "Immediate response and accurate factual reporting support safety.",
+      "explanation": "Immediate response and accurate factual reporting support safety. Prioritize assessment and follow reporting and disclosure procedures."
+    },
+    {
+      "topic": "Fluid balance",
+      "question": "In Registered Nurse (RN) practice, precise output is important but several values were estimated without labels. Which response best addresses the issue?",
+      "choices": [
+        "Identify observed and estimated values and improve measurement.",
+        "Clarify the intended schedule before proceeding.",
+        "Review ongoing indication with the care team.",
+        "Reassess pain and relevant adverse effects."
+      ],
+      "answer": "Identify observed and estimated values and improve measurement.",
+      "explanation": "Meaningful intake and output records depend on measurement quality. Identify observed and estimated values and improve measurement."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "In Registered Nurse (RN) practice, the transfer orders and the patient's verified medicines disagree. The planned response is to clarify the discrepancy before giving the affected medicine. What supports that decision?",
+      "choices": [
+        "Transitions can introduce omissions or duplication.",
+        "A meaningful change can occur before an individual threshold is crossed.",
+        "Unclear ownership can lead to omitted care.",
+        "Infusions require reliable matching to patient and order."
+      ],
+      "answer": "Transitions can introduce omissions or duplication.",
+      "explanation": "Transitions can introduce omissions or duplication. Clarify the discrepancy before giving the affected medicine."
+    },
+    {
+      "topic": "Patient identification",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: stop and resolve the mismatch before administration?",
+      "choices": [
+        "Serial observations worsen despite one value remaining within its reference range.",
+        "A scheduled recheck falls just after a shift change.",
+        "An infusion label does not match the patient's identifiers.",
+        "The transfer orders and the patient's verified medicines disagree."
+      ],
+      "answer": "An infusion label does not match the patient's identifiers.",
+      "explanation": "Infusions require reliable matching to patient and order. Stop and resolve the mismatch before administration."
+    },
+    {
+      "topic": "Pressure injury prevention",
+      "question": "A learner reviewing Registered Nurse (RN) practice concludes, “Device-related skin checks are unnecessary if the device works.” Which principle corrects that conclusion?",
+      "choices": [
+        "Any available person may perform any task.",
+        "Medical devices can contribute to localized pressure injury.",
+        "The same protective equipment is required for every task regardless of exposure.",
+        "Verbal agreement demonstrates understanding."
+      ],
+      "answer": "Medical devices can contribute to localized pressure injury.",
+      "explanation": "Medical devices can contribute to localized pressure injury. Assess the contact area and adapt prevention measures under protocol."
+    },
+    {
+      "topic": "Blood product verification",
+      "question": "In Registered Nurse (RN) practice, a product intended for administration has an unresolved identifier mismatch. Which response best addresses the issue?",
+      "choices": [
+        "Hold administration and contact the appropriate service under protocol.",
+        "Arrange a practical demonstration and address barriers.",
+        "Record the observed sequence and actions accurately.",
+        "Explore the concerns, respect the decision, and communicate as appropriate."
+      ],
+      "answer": "Hold administration and contact the appropriate service under protocol.",
+      "explanation": "Correct matching is essential for transfusion safety. Hold administration and contact the appropriate service under protocol."
+    },
+    {
+      "topic": "Delegation",
+      "question": "In Registered Nurse (RN) practice, a task is proposed for a colleague whose competence and scope have not been established. The planned response is to check assignment, competence, and supervision requirements. What supports that decision?",
+      "choices": [
+        "Safe delegation depends on the situation and applicable scope.",
+        "Precautions are matched to exposure and any additional requirements.",
+        "Fall risk can change during care.",
+        "Recall in one's own words can reveal gaps."
+      ],
+      "answer": "Safe delegation depends on the situation and applicable scope.",
+      "explanation": "Safe delegation depends on the situation and applicable scope. Check assignment, competence, and supervision requirements."
+    },
+    {
+      "topic": "Trend interpretation",
+      "question": "Which observation most directly supports this follow-up in Registered Nurse (RN) practice: assess the trend and the patient's overall condition?",
+      "choices": [
+        "Serial observations worsen despite one value remaining within its reference range.",
+        "An infusion label does not match the patient's identifiers.",
+        "The transfer orders and the patient's verified medicines disagree.",
+        "A patient develops a concerning change during a scheduled routine task."
+      ],
+      "answer": "Serial observations worsen despite one value remaining within its reference range.",
+      "explanation": "A meaningful change can occur before an individual threshold is crossed. Assess the trend and the patient's overall condition."
+    },
+    {
+      "topic": "Adverse event response",
+      "question": "In Registered Nurse (RN) practice, patient harm is suspected after an error and details remain uncertain. Which response best addresses the issue?",
+      "choices": [
+        "Prioritize assessment and follow reporting and disclosure procedures.",
+        "Explore the concerns, respect the decision, and communicate as appropriate.",
+        "Arrange a practical demonstration and address barriers.",
+        "Hold administration and contact the appropriate service under protocol."
+      ],
+      "answer": "Prioritize assessment and follow reporting and disclosure procedures.",
+      "explanation": "Immediate response and accurate factual reporting support safety. Prioritize assessment and follow reporting and disclosure procedures."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "In Registered Nurse (RN) practice, the transfer orders and the patient's verified medicines disagree. Which response best addresses the issue?",
+      "choices": [
+        "Stop and resolve the mismatch before administration.",
+        "Assess the trend and the patient's overall condition.",
+        "Clarify the discrepancy before giving the affected medicine.",
+        "Transfer explicit responsibility and the reason for rechecking."
+      ],
+      "answer": "Clarify the discrepancy before giving the affected medicine.",
+      "explanation": "Transitions can introduce omissions or duplication. Clarify the discrepancy before giving the affected medicine."
+    },
+    {
+      "topic": "Discharge readiness",
+      "question": "In Registered Nurse (RN) practice, the patient will use equipment at home but has only observed it. The planned response is to arrange a practical demonstration and address barriers. What supports that decision?",
+      "choices": [
+        "Correct matching is essential for transfusion safety.",
+        "Immediate response and accurate factual reporting support safety.",
+        "Observed performance helps assess readiness for self-care.",
+        "Informed participation includes the right to decline."
+      ],
+      "answer": "Observed performance helps assess readiness for self-care.",
+      "explanation": "Observed performance helps assess readiness for self-care. Arrange a practical demonstration and address barriers."
+    },
+    {
+      "topic": "Pressure injury prevention",
+      "question": "In Registered Nurse (RN) practice, a new device produces prolonged pressure against a vulnerable area. Which topic is most directly tested by this case?",
+      "choices": [
+        "Delegation",
+        "Pressure injury prevention",
+        "Isolation assessment",
+        "Patient teaching"
+      ],
+      "answer": "Pressure injury prevention",
+      "explanation": "Medical devices can contribute to localized pressure injury. Assess the contact area and adapt prevention measures under protocol."
+    }
+  ],
+  "credential": "NCLEX-RN",
+  "outline_checked": "2026-11-30"
+}

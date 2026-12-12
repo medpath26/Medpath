@@ -1,0 +1,1216 @@
+{
+  "pathway": "Doctor of Medicine (MD)",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications"
+  ],
+  "questions": [
+    {
+      "topic": "Selection bias",
+      "question": "In Doctor of Medicine (MD) practice, only patients who completed long follow-up are analyzed despite unequal dropout. The planned response is to examine whether analyzed participants differ systematically. What supports that decision?",
+      "choices": [
+        "Positive predictive value depends on disease prevalence as well as test performance.",
+        "Absolute reduction subtracts the intervention risk from the comparator risk.",
+        "Differential participation can distort an observed association.",
+        "Sensitivity describes detection among people who have the condition."
+      ],
+      "answer": "Differential participation can distort an observed association.",
+      "explanation": "Differential participation can distort an observed association. Examine whether analyzed participants differ systematically."
+    },
+    {
+      "topic": "Renal clearance",
+      "question": "In Doctor of Medicine (MD) practice, a patient has a changing renal function estimate and takes a renally cleared medicine. Which response best addresses the issue?",
+      "choices": [
+        "Separate exposure changes from additional therapeutic effect.",
+        "Clarify and reconcile the discrepancy with reliable information.",
+        "Reassess the differential using the new evidence.",
+        "Reassess dosing using the drug and patient context."
+      ],
+      "answer": "Reassess dosing using the drug and patient context.",
+      "explanation": "Altered clearance can change drug exposure over time. Reassess dosing using the drug and patient context."
+    },
+    {
+      "topic": "Sensitivity analysis",
+      "question": "In Doctor of Medicine (MD) practice, a trial conclusion changes when missing data assumptions change. The planned response is to report the dependency of the conclusion on those assumptions. What supports that decision?",
+      "choices": [
+        "Sensitivity analysis tests robustness to analytic choices.",
+        "A decision's content is different from the abilities involved in making it.",
+        "Explicit ownership reduces missed follow-up across transitions.",
+        "Clear communication can acknowledge what is known without speculation."
+      ],
+      "answer": "Sensitivity analysis tests robustness to analytic choices.",
+      "explanation": "Sensitivity analysis tests robustness to analytic choices. Report the dependency of the conclusion on those assumptions."
+    },
+    {
+      "topic": "Inflammation and anemia",
+      "question": "In Doctor of Medicine (MD) practice, a patient has low transferrin saturation and a ferritin value affected by inflammation. Which topic is most directly tested by this case?",
+      "choices": [
+        "Interpreting an incidental finding",
+        "Informed consent",
+        "Physiologic reserve",
+        "Inflammation and anemia"
+      ],
+      "answer": "Inflammation and anemia",
+      "explanation": "Ferritin can rise with inflammation independently of iron stores. Interpret iron studies with inflammatory and clinical context."
+    },
+    {
+      "topic": "Inflammation and anemia",
+      "question": "In Doctor of Medicine (MD) practice, a patient has low transferrin saturation and a ferritin value affected by inflammation. The planned response is to interpret iron studies with inflammatory and clinical context. What supports that decision?",
+      "choices": [
+        "Incidental findings may coexist without causing the presenting concern.",
+        "Resting measurements may not reveal limitations under physiologic stress.",
+        "Ferritin can rise with inflammation independently of iron stores.",
+        "Informed consent includes understanding material alternatives in context."
+      ],
+      "answer": "Ferritin can rise with inflammation independently of iron stores.",
+      "explanation": "Ferritin can rise with inflammation independently of iron stores. Interpret iron studies with inflammatory and clinical context."
+    },
+    {
+      "topic": "Volume of distribution",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: consider distribution outside the measured plasma compartment?",
+      "choices": [
+        "A patient has a changing renal function estimate and takes a renally cleared medicine.",
+        "A larger dose raises exposure but the measured effect is already near a plateau.",
+        "A compound has a high apparent volume of distribution in an exercise.",
+        "New findings contradict the initial working diagnosis."
+      ],
+      "answer": "A compound has a high apparent volume of distribution in an exercise.",
+      "explanation": "The parameter relates amount in the body to measured plasma concentration. Consider distribution outside the measured plasma compartment."
+    },
+    {
+      "topic": "Physiologic reserve",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Normal resting values establish adequate reserve.” Which principle corrects that conclusion?",
+      "choices": [
+        "Naming the planned procedure establishes informed consent.",
+        "Resting measurements may not reveal limitations under physiologic stress.",
+        "Every observed abnormality accounts for the chief symptom.",
+        "Ferritin always gives an unambiguous measure of available iron."
+      ],
+      "answer": "Resting measurements may not reveal limitations under physiologic stress.",
+      "explanation": "Resting measurements may not reveal limitations under physiologic stress. Consider functional status as part of risk assessment."
+    },
+    {
+      "topic": "Absolute risk reduction",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: calculate the difference as four percentage points?",
+      "choices": [
+        "An exposure and outcome association weakens after accounting for age.",
+        "Event rates are 10 percent with usual care and 6 percent with an intervention.",
+        "A low-risk screening population has many positive results with an imperfect test.",
+        "Only patients who completed long follow-up are analyzed despite unequal dropout."
+      ],
+      "answer": "Event rates are 10 percent with usual care and 6 percent with an intervention.",
+      "explanation": "Absolute reduction subtracts the intervention risk from the comparator risk. Calculate the difference as four percentage points."
+    },
+    {
+      "topic": "Capacity assessment",
+      "question": "In Doctor of Medicine (MD) practice, an adult disagrees with the team's recommendation and explains their rationale. The planned response is to assess the decision-specific abilities rather than using disagreement alone. What supports that decision?",
+      "choices": [
+        "Clear communication can acknowledge what is known without speculation.",
+        "A decision's content is different from the abilities involved in making it.",
+        "Safety netting addresses possibilities that remain unresolved.",
+        "Sensitivity analysis tests robustness to analytic choices."
+      ],
+      "answer": "A decision's content is different from the abilities involved in making it.",
+      "explanation": "A decision's content is different from the abilities involved in making it. Assess the decision-specific abilities rather than using disagreement alone."
+    },
+    {
+      "topic": "Dose-response interpretation",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: separate exposure changes from additional therapeutic effect?",
+      "choices": [
+        "A patient has a changing renal function estimate and takes a renally cleared medicine.",
+        "New findings contradict the initial working diagnosis.",
+        "The chart omits a medicine the patient reports taking daily.",
+        "A larger dose raises exposure but the measured effect is already near a plateau."
+      ],
+      "answer": "A larger dose raises exposure but the measured effect is already near a plateau.",
+      "explanation": "Once response approaches a maximum, higher exposure may add limited effect. Separate exposure changes from additional therapeutic effect."
+    },
+    {
+      "topic": "Absolute risk reduction",
+      "question": "In Doctor of Medicine (MD) practice, event rates are 10 percent with usual care and 6 percent with an intervention. Which topic is most directly tested by this case?",
+      "choices": [
+        "Confounding",
+        "Selection bias",
+        "Pretest probability",
+        "Absolute risk reduction"
+      ],
+      "answer": "Absolute risk reduction",
+      "explanation": "Absolute reduction subtracts the intervention risk from the comparator risk. Calculate the difference as four percentage points."
+    },
+    {
+      "topic": "Dose-response interpretation",
+      "question": "In Doctor of Medicine (MD) practice, a larger dose raises exposure but the measured effect is already near a plateau. The planned response is to separate exposure changes from additional therapeutic effect. What supports that decision?",
+      "choices": [
+        "Changes in care settings can introduce medication-list discrepancies.",
+        "Once response approaches a maximum, higher exposure may add limited effect.",
+        "Altered clearance can change drug exposure over time.",
+        "A tentative diagnosis should be updated when evidence changes."
+      ],
+      "answer": "Once response approaches a maximum, higher exposure may add limited effect.",
+      "explanation": "Once response approaches a maximum, higher exposure may add limited effect. Separate exposure changes from additional therapeutic effect."
+    },
+    {
+      "topic": "Diagnostic uncertainty",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “An uncertain diagnosis prevents meaningful follow-up instructions.” Which principle corrects that conclusion?",
+      "choices": [
+        "A sensitivity analysis can only repeat the main result.",
+        "Declining a recommendation automatically establishes lack of capacity.",
+        "Listing a pending test assigns responsibility automatically.",
+        "Safety netting addresses possibilities that remain unresolved."
+      ],
+      "answer": "Safety netting addresses possibilities that remain unresolved.",
+      "explanation": "Safety netting addresses possibilities that remain unresolved. Explain the follow-up plan and situations that require reassessment."
+    },
+    {
+      "topic": "Volume of distribution",
+      "question": "In Doctor of Medicine (MD) practice, a compound has a high apparent volume of distribution in an exercise. Which topic is most directly tested by this case?",
+      "choices": [
+        "Volume of distribution",
+        "Renal clearance",
+        "Dose-response interpretation",
+        "Diagnostic anchoring"
+      ],
+      "answer": "Volume of distribution",
+      "explanation": "The parameter relates amount in the body to measured plasma concentration. Consider distribution outside the measured plasma compartment."
+    },
+    {
+      "topic": "Confounding",
+      "question": "In Doctor of Medicine (MD) practice, an exposure and outcome association weakens after accounting for age. Which response best addresses the issue?",
+      "choices": [
+        "Calculate the difference as four percentage points.",
+        "Use the true-positive proportion among affected individuals.",
+        "Consider whether age confounded the initial association.",
+        "Examine whether analyzed participants differ systematically."
+      ],
+      "answer": "Consider whether age confounded the initial association.",
+      "explanation": "A confounder is associated with exposure and outcome without lying on the causal pathway. Consider whether age confounded the initial association."
+    },
+    {
+      "topic": "Renal clearance",
+      "question": "In Doctor of Medicine (MD) practice, a patient has a changing renal function estimate and takes a renally cleared medicine. Which topic is most directly tested by this case?",
+      "choices": [
+        "Renal clearance",
+        "Diagnostic anchoring",
+        "Dose-response interpretation",
+        "Medication reconciliation"
+      ],
+      "answer": "Renal clearance",
+      "explanation": "Altered clearance can change drug exposure over time. Reassess dosing using the drug and patient context."
+    },
+    {
+      "topic": "Diagnostic uncertainty",
+      "question": "In Doctor of Medicine (MD) practice, a patient leaves before the cause of a symptom is fully established. The planned response is to explain the follow-up plan and situations that require reassessment. What supports that decision?",
+      "choices": [
+        "Explicit ownership reduces missed follow-up across transitions.",
+        "Safety netting addresses possibilities that remain unresolved.",
+        "A decision's content is different from the abilities involved in making it.",
+        "Sensitivity analysis tests robustness to analytic choices."
+      ],
+      "answer": "Safety netting addresses possibilities that remain unresolved.",
+      "explanation": "Safety netting addresses possibilities that remain unresolved. Explain the follow-up plan and situations that require reassessment."
+    },
+    {
+      "topic": "Diagnostic uncertainty",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: explain the follow-up plan and situations that require reassessment?",
+      "choices": [
+        "A receiving clinician inherits an unresolved test result expected after transfer.",
+        "A trial conclusion changes when missing data assumptions change.",
+        "A patient leaves before the cause of a symptom is fully established.",
+        "An adult disagrees with the team's recommendation and explains their rationale."
+      ],
+      "answer": "A patient leaves before the cause of a symptom is fully established.",
+      "explanation": "Safety netting addresses possibilities that remain unresolved. Explain the follow-up plan and situations that require reassessment."
+    },
+    {
+      "topic": "Sensitivity",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: use the true-positive proportion among affected individuals?",
+      "choices": [
+        "Only patients who completed long follow-up are analyzed despite unequal dropout.",
+        "Event rates are 10 percent with usual care and 6 percent with an intervention.",
+        "An exercise asks which diagnostic property counts positives among people with disease.",
+        "A low-risk screening population has many positive results with an imperfect test."
+      ],
+      "answer": "An exercise asks which diagnostic property counts positives among people with disease.",
+      "explanation": "Sensitivity describes detection among people who have the condition. Use the true-positive proportion among affected individuals."
+    },
+    {
+      "topic": "Interpreting an incidental finding",
+      "question": "In Doctor of Medicine (MD) practice, an unexpected imaging finding may be clinically unrelated. Which response best addresses the issue?",
+      "choices": [
+        "Review its significance and follow-up criteria before attributing symptoms.",
+        "Consider whether a second acid-base process is present.",
+        "Consider functional status as part of risk assessment.",
+        "Discuss alternatives and revisit understanding."
+      ],
+      "answer": "Review its significance and follow-up criteria before attributing symptoms.",
+      "explanation": "Incidental findings may coexist without causing the presenting concern. Review its significance and follow-up criteria before attributing symptoms."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “A charted list overrides the patient's report without checking.” Which principle corrects that conclusion?",
+      "choices": [
+        "Changes in care settings can introduce medication-list discrepancies.",
+        "Renal function is irrelevant after the initial prescription.",
+        "A doubled dose always doubles the clinical effect.",
+        "The apparent volume must equal an actual anatomical fluid volume."
+      ],
+      "answer": "Changes in care settings can introduce medication-list discrepancies.",
+      "explanation": "Changes in care settings can introduce medication-list discrepancies. Clarify and reconcile the discrepancy with reliable information."
+    },
+    {
+      "topic": "Selection bias",
+      "question": "In Doctor of Medicine (MD) practice, only patients who completed long follow-up are analyzed despite unequal dropout. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sensitivity",
+        "Selection bias",
+        "Pretest probability",
+        "Absolute risk reduction"
+      ],
+      "answer": "Selection bias",
+      "explanation": "Differential participation can distort an observed association. Examine whether analyzed participants differ systematically."
+    },
+    {
+      "topic": "Dose-response interpretation",
+      "question": "In Doctor of Medicine (MD) practice, a larger dose raises exposure but the measured effect is already near a plateau. Which topic is most directly tested by this case?",
+      "choices": [
+        "Renal clearance",
+        "Medication reconciliation",
+        "Dose-response interpretation",
+        "Diagnostic anchoring"
+      ],
+      "answer": "Dose-response interpretation",
+      "explanation": "Once response approaches a maximum, higher exposure may add limited effect. Separate exposure changes from additional therapeutic effect."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "In Doctor of Medicine (MD) practice, the chart omits a medicine the patient reports taking daily. Which response best addresses the issue?",
+      "choices": [
+        "Reassess dosing using the drug and patient context.",
+        "Separate exposure changes from additional therapeutic effect.",
+        "Clarify and reconcile the discrepancy with reliable information.",
+        "Consider distribution outside the measured plasma compartment."
+      ],
+      "answer": "Clarify and reconcile the discrepancy with reliable information.",
+      "explanation": "Changes in care settings can introduce medication-list discrepancies. Clarify and reconcile the discrepancy with reliable information."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "In Doctor of Medicine (MD) practice, the chart omits a medicine the patient reports taking daily. Which topic is most directly tested by this case?",
+      "choices": [
+        "Volume of distribution",
+        "Dose-response interpretation",
+        "Medication reconciliation",
+        "Renal clearance"
+      ],
+      "answer": "Medication reconciliation",
+      "explanation": "Changes in care settings can introduce medication-list discrepancies. Clarify and reconcile the discrepancy with reliable information."
+    },
+    {
+      "topic": "Renal clearance",
+      "question": "In Doctor of Medicine (MD) practice, a patient has a changing renal function estimate and takes a renally cleared medicine. The planned response is to reassess dosing using the drug and patient context. What supports that decision?",
+      "choices": [
+        "Once response approaches a maximum, higher exposure may add limited effect.",
+        "Altered clearance can change drug exposure over time.",
+        "Changes in care settings can introduce medication-list discrepancies.",
+        "A tentative diagnosis should be updated when evidence changes."
+      ],
+      "answer": "Altered clearance can change drug exposure over time.",
+      "explanation": "Altered clearance can change drug exposure over time. Reassess dosing using the drug and patient context."
+    },
+    {
+      "topic": "Pretest probability",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: interpret positive results in light of baseline prevalence?",
+      "choices": [
+        "Event rates are 10 percent with usual care and 6 percent with an intervention.",
+        "An exercise asks which diagnostic property counts positives among people with disease.",
+        "A low-risk screening population has many positive results with an imperfect test.",
+        "An exposure and outcome association weakens after accounting for age."
+      ],
+      "answer": "A low-risk screening population has many positive results with an imperfect test.",
+      "explanation": "Positive predictive value depends on disease prevalence as well as test performance. Interpret positive results in light of baseline prevalence."
+    },
+    {
+      "topic": "Dose-response interpretation",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “A doubled dose always doubles the clinical effect.” Which principle corrects that conclusion?",
+      "choices": [
+        "Once response approaches a maximum, higher exposure may add limited effect.",
+        "Renal function is irrelevant after the initial prescription.",
+        "A charted list overrides the patient's report without checking.",
+        "Early agreement protects a diagnosis from disconfirming evidence."
+      ],
+      "answer": "Once response approaches a maximum, higher exposure may add limited effect.",
+      "explanation": "Once response approaches a maximum, higher exposure may add limited effect. Separate exposure changes from additional therapeutic effect."
+    },
+    {
+      "topic": "Diagnostic anchoring",
+      "question": "In Doctor of Medicine (MD) practice, new findings contradict the initial working diagnosis. Which response best addresses the issue?",
+      "choices": [
+        "Separate exposure changes from additional therapeutic effect.",
+        "Reassess dosing using the drug and patient context.",
+        "Clarify and reconcile the discrepancy with reliable information.",
+        "Reassess the differential using the new evidence."
+      ],
+      "answer": "Reassess the differential using the new evidence.",
+      "explanation": "A tentative diagnosis should be updated when evidence changes. Reassess the differential using the new evidence."
+    },
+    {
+      "topic": "Inflammation and anemia",
+      "question": "In Doctor of Medicine (MD) practice, a patient has low transferrin saturation and a ferritin value affected by inflammation. Which response best addresses the issue?",
+      "choices": [
+        "Discuss alternatives and revisit understanding.",
+        "Interpret iron studies with inflammatory and clinical context.",
+        "Consider functional status as part of risk assessment.",
+        "Review its significance and follow-up criteria before attributing symptoms."
+      ],
+      "answer": "Interpret iron studies with inflammatory and clinical context.",
+      "explanation": "Ferritin can rise with inflammation independently of iron stores. Interpret iron studies with inflammatory and clinical context."
+    },
+    {
+      "topic": "Communication after harm",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “All communication must wait until every cause is certain.” Which principle corrects that conclusion?",
+      "choices": [
+        "An uncertain diagnosis prevents meaningful follow-up instructions.",
+        "Declining a recommendation automatically establishes lack of capacity.",
+        "Listing a pending test assigns responsibility automatically.",
+        "Clear communication can acknowledge what is known without speculation."
+      ],
+      "answer": "Clear communication can acknowledge what is known without speculation.",
+      "explanation": "Clear communication can acknowledge what is known without speculation. Follow the disclosure process and distinguish facts from unresolved questions."
+    },
+    {
+      "topic": "Communication after harm",
+      "question": "In Doctor of Medicine (MD) practice, an unexpected event is identified and its mechanism is still under investigation. Which response best addresses the issue?",
+      "choices": [
+        "Assess the decision-specific abilities rather than using disagreement alone.",
+        "Follow the disclosure process and distinguish facts from unresolved questions.",
+        "Explain the follow-up plan and situations that require reassessment.",
+        "Identify the pending result and who will follow it."
+      ],
+      "answer": "Follow the disclosure process and distinguish facts from unresolved questions.",
+      "explanation": "Clear communication can acknowledge what is known without speculation. Follow the disclosure process and distinguish facts from unresolved questions."
+    },
+    {
+      "topic": "Sensitivity analysis",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: report the dependency of the conclusion on those assumptions?",
+      "choices": [
+        "An adult disagrees with the team's recommendation and explains their rationale.",
+        "A trial conclusion changes when missing data assumptions change.",
+        "An unexpected event is identified and its mechanism is still under investigation.",
+        "A receiving clinician inherits an unresolved test result expected after transfer."
+      ],
+      "answer": "A trial conclusion changes when missing data assumptions change.",
+      "explanation": "Sensitivity analysis tests robustness to analytic choices. Report the dependency of the conclusion on those assumptions."
+    },
+    {
+      "topic": "Sensitivity",
+      "question": "In Doctor of Medicine (MD) practice, an exercise asks which diagnostic property counts positives among people with disease. Which response best addresses the issue?",
+      "choices": [
+        "Calculate the difference as four percentage points.",
+        "Examine whether analyzed participants differ systematically.",
+        "Interpret positive results in light of baseline prevalence.",
+        "Use the true-positive proportion among affected individuals."
+      ],
+      "answer": "Use the true-positive proportion among affected individuals.",
+      "explanation": "Sensitivity describes detection among people who have the condition. Use the true-positive proportion among affected individuals."
+    },
+    {
+      "topic": "Volume of distribution",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “The apparent volume must equal an actual anatomical fluid volume.” Which principle corrects that conclusion?",
+      "choices": [
+        "Renal function is irrelevant after the initial prescription.",
+        "Early agreement protects a diagnosis from disconfirming evidence.",
+        "The parameter relates amount in the body to measured plasma concentration.",
+        "A doubled dose always doubles the clinical effect."
+      ],
+      "answer": "The parameter relates amount in the body to measured plasma concentration.",
+      "explanation": "The parameter relates amount in the body to measured plasma concentration. Consider distribution outside the measured plasma compartment."
+    },
+    {
+      "topic": "Diagnostic uncertainty",
+      "question": "In Doctor of Medicine (MD) practice, a patient leaves before the cause of a symptom is fully established. Which topic is most directly tested by this case?",
+      "choices": [
+        "Capacity assessment",
+        "Sensitivity analysis",
+        "Diagnostic uncertainty",
+        "Clinical handoff"
+      ],
+      "answer": "Diagnostic uncertainty",
+      "explanation": "Safety netting addresses possibilities that remain unresolved. Explain the follow-up plan and situations that require reassessment."
+    },
+    {
+      "topic": "Clinical handoff",
+      "question": "In Doctor of Medicine (MD) practice, a receiving clinician inherits an unresolved test result expected after transfer. Which response best addresses the issue?",
+      "choices": [
+        "Explain the follow-up plan and situations that require reassessment.",
+        "Follow the disclosure process and distinguish facts from unresolved questions.",
+        "Identify the pending result and who will follow it.",
+        "Assess the decision-specific abilities rather than using disagreement alone."
+      ],
+      "answer": "Identify the pending result and who will follow it.",
+      "explanation": "Explicit ownership reduces missed follow-up across transitions. Identify the pending result and who will follow it."
+    },
+    {
+      "topic": "Informed consent",
+      "question": "In Doctor of Medicine (MD) practice, a patient can repeat the proposed procedure but cannot explain their options. The planned response is to discuss alternatives and revisit understanding. What supports that decision?",
+      "choices": [
+        "Resting measurements may not reveal limitations under physiologic stress.",
+        "Expected compensation provides a comparison for detecting mixed disorders.",
+        "Ferritin can rise with inflammation independently of iron stores.",
+        "Informed consent includes understanding material alternatives in context."
+      ],
+      "answer": "Informed consent includes understanding material alternatives in context.",
+      "explanation": "Informed consent includes understanding material alternatives in context. Discuss alternatives and revisit understanding."
+    },
+    {
+      "topic": "Clinical handoff",
+      "question": "In Doctor of Medicine (MD) practice, a receiving clinician inherits an unresolved test result expected after transfer. Which topic is most directly tested by this case?",
+      "choices": [
+        "Clinical handoff",
+        "Diagnostic uncertainty",
+        "Capacity assessment",
+        "Communication after harm"
+      ],
+      "answer": "Clinical handoff",
+      "explanation": "Explicit ownership reduces missed follow-up across transitions. Identify the pending result and who will follow it."
+    },
+    {
+      "topic": "Communication after harm",
+      "question": "In Doctor of Medicine (MD) practice, an unexpected event is identified and its mechanism is still under investigation. Which topic is most directly tested by this case?",
+      "choices": [
+        "Diagnostic uncertainty",
+        "Capacity assessment",
+        "Communication after harm",
+        "Clinical handoff"
+      ],
+      "answer": "Communication after harm",
+      "explanation": "Clear communication can acknowledge what is known without speculation. Follow the disclosure process and distinguish facts from unresolved questions."
+    },
+    {
+      "topic": "Communication after harm",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: follow the disclosure process and distinguish facts from unresolved questions?",
+      "choices": [
+        "An adult disagrees with the team's recommendation and explains their rationale.",
+        "An unexpected event is identified and its mechanism is still under investigation.",
+        "A patient leaves before the cause of a symptom is fully established.",
+        "A receiving clinician inherits an unresolved test result expected after transfer."
+      ],
+      "answer": "An unexpected event is identified and its mechanism is still under investigation.",
+      "explanation": "Clear communication can acknowledge what is known without speculation. Follow the disclosure process and distinguish facts from unresolved questions."
+    },
+    {
+      "topic": "Clinical handoff",
+      "question": "In Doctor of Medicine (MD) practice, a receiving clinician inherits an unresolved test result expected after transfer. The planned response is to identify the pending result and who will follow it. What supports that decision?",
+      "choices": [
+        "Explicit ownership reduces missed follow-up across transitions.",
+        "Clear communication can acknowledge what is known without speculation.",
+        "A decision's content is different from the abilities involved in making it.",
+        "Safety netting addresses possibilities that remain unresolved."
+      ],
+      "answer": "Explicit ownership reduces missed follow-up across transitions.",
+      "explanation": "Explicit ownership reduces missed follow-up across transitions. Identify the pending result and who will follow it."
+    },
+    {
+      "topic": "Dose-response interpretation",
+      "question": "In Doctor of Medicine (MD) practice, a larger dose raises exposure but the measured effect is already near a plateau. Which response best addresses the issue?",
+      "choices": [
+        "Reassess the differential using the new evidence.",
+        "Reassess dosing using the drug and patient context.",
+        "Separate exposure changes from additional therapeutic effect.",
+        "Clarify and reconcile the discrepancy with reliable information."
+      ],
+      "answer": "Separate exposure changes from additional therapeutic effect.",
+      "explanation": "Once response approaches a maximum, higher exposure may add limited effect. Separate exposure changes from additional therapeutic effect."
+    },
+    {
+      "topic": "Sensitivity analysis",
+      "question": "In Doctor of Medicine (MD) practice, a trial conclusion changes when missing data assumptions change. Which response best addresses the issue?",
+      "choices": [
+        "Follow the disclosure process and distinguish facts from unresolved questions.",
+        "Identify the pending result and who will follow it.",
+        "Assess the decision-specific abilities rather than using disagreement alone.",
+        "Report the dependency of the conclusion on those assumptions."
+      ],
+      "answer": "Report the dependency of the conclusion on those assumptions.",
+      "explanation": "Sensitivity analysis tests robustness to analytic choices. Report the dependency of the conclusion on those assumptions."
+    },
+    {
+      "topic": "Sensitivity analysis",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “A sensitivity analysis can only repeat the main result.” Which principle corrects that conclusion?",
+      "choices": [
+        "Sensitivity analysis tests robustness to analytic choices.",
+        "All communication must wait until every cause is certain.",
+        "Declining a recommendation automatically establishes lack of capacity.",
+        "Listing a pending test assigns responsibility automatically."
+      ],
+      "answer": "Sensitivity analysis tests robustness to analytic choices.",
+      "explanation": "Sensitivity analysis tests robustness to analytic choices. Report the dependency of the conclusion on those assumptions."
+    },
+    {
+      "topic": "Capacity assessment",
+      "question": "In Doctor of Medicine (MD) practice, an adult disagrees with the team's recommendation and explains their rationale. Which topic is most directly tested by this case?",
+      "choices": [
+        "Communication after harm",
+        "Diagnostic uncertainty",
+        "Capacity assessment",
+        "Sensitivity analysis"
+      ],
+      "answer": "Capacity assessment",
+      "explanation": "A decision's content is different from the abilities involved in making it. Assess the decision-specific abilities rather than using disagreement alone."
+    },
+    {
+      "topic": "Interpreting an incidental finding",
+      "question": "In Doctor of Medicine (MD) practice, an unexpected imaging finding may be clinically unrelated. The planned response is to review its significance and follow-up criteria before attributing symptoms. What supports that decision?",
+      "choices": [
+        "Informed consent includes understanding material alternatives in context.",
+        "Resting measurements may not reveal limitations under physiologic stress.",
+        "Expected compensation provides a comparison for detecting mixed disorders.",
+        "Incidental findings may coexist without causing the presenting concern."
+      ],
+      "answer": "Incidental findings may coexist without causing the presenting concern.",
+      "explanation": "Incidental findings may coexist without causing the presenting concern. Review its significance and follow-up criteria before attributing symptoms."
+    },
+    {
+      "topic": "Volume of distribution",
+      "question": "In Doctor of Medicine (MD) practice, a compound has a high apparent volume of distribution in an exercise. The planned response is to consider distribution outside the measured plasma compartment. What supports that decision?",
+      "choices": [
+        "Altered clearance can change drug exposure over time.",
+        "The parameter relates amount in the body to measured plasma concentration.",
+        "A tentative diagnosis should be updated when evidence changes.",
+        "Once response approaches a maximum, higher exposure may add limited effect."
+      ],
+      "answer": "The parameter relates amount in the body to measured plasma concentration.",
+      "explanation": "The parameter relates amount in the body to measured plasma concentration. Consider distribution outside the measured plasma compartment."
+    },
+    {
+      "topic": "Compensation in acid-base interpretation",
+      "question": "In Doctor of Medicine (MD) practice, PaCO2 differs from the expected compensation in a metabolic disorder exercise. Which topic is most directly tested by this case?",
+      "choices": [
+        "Physiologic reserve",
+        "Inflammation and anemia",
+        "Informed consent",
+        "Compensation in acid-base interpretation"
+      ],
+      "answer": "Compensation in acid-base interpretation",
+      "explanation": "Expected compensation provides a comparison for detecting mixed disorders. Consider whether a second acid-base process is present."
+    },
+    {
+      "topic": "Pretest probability",
+      "question": "In Doctor of Medicine (MD) practice, a low-risk screening population has many positive results with an imperfect test. Which topic is most directly tested by this case?",
+      "choices": [
+        "Confounding",
+        "Sensitivity",
+        "Absolute risk reduction",
+        "Pretest probability"
+      ],
+      "answer": "Pretest probability",
+      "explanation": "Positive predictive value depends on disease prevalence as well as test performance. Interpret positive results in light of baseline prevalence."
+    },
+    {
+      "topic": "Pretest probability",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Predictive value is fixed across all tested populations.” Which principle corrects that conclusion?",
+      "choices": [
+        "The absolute reduction is 40 percentage points.",
+        "Sensitivity is the proportion of positive results that are true.",
+        "Adjustment always removes part of the causal effect.",
+        "Positive predictive value depends on disease prevalence as well as test performance."
+      ],
+      "answer": "Positive predictive value depends on disease prevalence as well as test performance.",
+      "explanation": "Positive predictive value depends on disease prevalence as well as test performance. Interpret positive results in light of baseline prevalence."
+    },
+    {
+      "topic": "Clinical handoff",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Listing a pending test assigns responsibility automatically.” Which principle corrects that conclusion?",
+      "choices": [
+        "An uncertain diagnosis prevents meaningful follow-up instructions.",
+        "Declining a recommendation automatically establishes lack of capacity.",
+        "Explicit ownership reduces missed follow-up across transitions.",
+        "All communication must wait until every cause is certain."
+      ],
+      "answer": "Explicit ownership reduces missed follow-up across transitions.",
+      "explanation": "Explicit ownership reduces missed follow-up across transitions. Identify the pending result and who will follow it."
+    },
+    {
+      "topic": "Compensation in acid-base interpretation",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: consider whether a second acid-base process is present?",
+      "choices": [
+        "A patient can repeat the proposed procedure but cannot explain their options.",
+        "PaCO2 differs from the expected compensation in a metabolic disorder exercise.",
+        "A patient has low transferrin saturation and a ferritin value affected by inflammation.",
+        "A patient at baseline tolerates activities poorly despite nearly normal resting measures."
+      ],
+      "answer": "PaCO2 differs from the expected compensation in a metabolic disorder exercise.",
+      "explanation": "Expected compensation provides a comparison for detecting mixed disorders. Consider whether a second acid-base process is present."
+    },
+    {
+      "topic": "Physiologic reserve",
+      "question": "In Doctor of Medicine (MD) practice, a patient at baseline tolerates activities poorly despite nearly normal resting measures. Which topic is most directly tested by this case?",
+      "choices": [
+        "Physiologic reserve",
+        "Interpreting an incidental finding",
+        "Inflammation and anemia",
+        "Informed consent"
+      ],
+      "answer": "Physiologic reserve",
+      "explanation": "Resting measurements may not reveal limitations under physiologic stress. Consider functional status as part of risk assessment."
+    },
+    {
+      "topic": "Communication after harm",
+      "question": "In Doctor of Medicine (MD) practice, an unexpected event is identified and its mechanism is still under investigation. The planned response is to follow the disclosure process and distinguish facts from unresolved questions. What supports that decision?",
+      "choices": [
+        "Explicit ownership reduces missed follow-up across transitions.",
+        "A decision's content is different from the abilities involved in making it.",
+        "Safety netting addresses possibilities that remain unresolved.",
+        "Clear communication can acknowledge what is known without speculation."
+      ],
+      "answer": "Clear communication can acknowledge what is known without speculation.",
+      "explanation": "Clear communication can acknowledge what is known without speculation. Follow the disclosure process and distinguish facts from unresolved questions."
+    },
+    {
+      "topic": "Physiologic reserve",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: consider functional status as part of risk assessment?",
+      "choices": [
+        "A patient at baseline tolerates activities poorly despite nearly normal resting measures.",
+        "An unexpected imaging finding may be clinically unrelated.",
+        "A patient can repeat the proposed procedure but cannot explain their options.",
+        "A patient has low transferrin saturation and a ferritin value affected by inflammation."
+      ],
+      "answer": "A patient at baseline tolerates activities poorly despite nearly normal resting measures.",
+      "explanation": "Resting measurements may not reveal limitations under physiologic stress. Consider functional status as part of risk assessment."
+    },
+    {
+      "topic": "Diagnostic anchoring",
+      "question": "In Doctor of Medicine (MD) practice, new findings contradict the initial working diagnosis. The planned response is to reassess the differential using the new evidence. What supports that decision?",
+      "choices": [
+        "Changes in care settings can introduce medication-list discrepancies.",
+        "Once response approaches a maximum, higher exposure may add limited effect.",
+        "Altered clearance can change drug exposure over time.",
+        "A tentative diagnosis should be updated when evidence changes."
+      ],
+      "answer": "A tentative diagnosis should be updated when evidence changes.",
+      "explanation": "A tentative diagnosis should be updated when evidence changes. Reassess the differential using the new evidence."
+    },
+    {
+      "topic": "Informed consent",
+      "question": "In Doctor of Medicine (MD) practice, a patient can repeat the proposed procedure but cannot explain their options. Which topic is most directly tested by this case?",
+      "choices": [
+        "Inflammation and anemia",
+        "Physiologic reserve",
+        "Informed consent",
+        "Compensation in acid-base interpretation"
+      ],
+      "answer": "Informed consent",
+      "explanation": "Informed consent includes understanding material alternatives in context. Discuss alternatives and revisit understanding."
+    },
+    {
+      "topic": "Sensitivity",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Sensitivity is the proportion of positive results that are true.” Which principle corrects that conclusion?",
+      "choices": [
+        "The absolute reduction is 40 percentage points.",
+        "Larger sample size automatically removes selection bias.",
+        "Predictive value is fixed across all tested populations.",
+        "Sensitivity describes detection among people who have the condition."
+      ],
+      "answer": "Sensitivity describes detection among people who have the condition.",
+      "explanation": "Sensitivity describes detection among people who have the condition. Use the true-positive proportion among affected individuals."
+    },
+    {
+      "topic": "Diagnostic uncertainty",
+      "question": "In Doctor of Medicine (MD) practice, a patient leaves before the cause of a symptom is fully established. Which response best addresses the issue?",
+      "choices": [
+        "Report the dependency of the conclusion on those assumptions.",
+        "Explain the follow-up plan and situations that require reassessment.",
+        "Assess the decision-specific abilities rather than using disagreement alone.",
+        "Identify the pending result and who will follow it."
+      ],
+      "answer": "Explain the follow-up plan and situations that require reassessment.",
+      "explanation": "Safety netting addresses possibilities that remain unresolved. Explain the follow-up plan and situations that require reassessment."
+    },
+    {
+      "topic": "Diagnostic anchoring",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Early agreement protects a diagnosis from disconfirming evidence.” Which principle corrects that conclusion?",
+      "choices": [
+        "A charted list overrides the patient's report without checking.",
+        "A doubled dose always doubles the clinical effect.",
+        "A tentative diagnosis should be updated when evidence changes.",
+        "Renal function is irrelevant after the initial prescription."
+      ],
+      "answer": "A tentative diagnosis should be updated when evidence changes.",
+      "explanation": "A tentative diagnosis should be updated when evidence changes. Reassess the differential using the new evidence."
+    },
+    {
+      "topic": "Capacity assessment",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Declining a recommendation automatically establishes lack of capacity.” Which principle corrects that conclusion?",
+      "choices": [
+        "An uncertain diagnosis prevents meaningful follow-up instructions.",
+        "All communication must wait until every cause is certain.",
+        "A sensitivity analysis can only repeat the main result.",
+        "A decision's content is different from the abilities involved in making it."
+      ],
+      "answer": "A decision's content is different from the abilities involved in making it.",
+      "explanation": "A decision's content is different from the abilities involved in making it. Assess the decision-specific abilities rather than using disagreement alone."
+    },
+    {
+      "topic": "Selection bias",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Larger sample size automatically removes selection bias.” Which principle corrects that conclusion?",
+      "choices": [
+        "Differential participation can distort an observed association.",
+        "The absolute reduction is 40 percentage points.",
+        "Predictive value is fixed across all tested populations.",
+        "Sensitivity is the proportion of positive results that are true."
+      ],
+      "answer": "Differential participation can distort an observed association.",
+      "explanation": "Differential participation can distort an observed association. Examine whether analyzed participants differ systematically."
+    },
+    {
+      "topic": "Compensation in acid-base interpretation",
+      "question": "In Doctor of Medicine (MD) practice, PaCO2 differs from the expected compensation in a metabolic disorder exercise. Which response best addresses the issue?",
+      "choices": [
+        "Consider whether a second acid-base process is present.",
+        "Discuss alternatives and revisit understanding.",
+        "Consider functional status as part of risk assessment.",
+        "Interpret iron studies with inflammatory and clinical context."
+      ],
+      "answer": "Consider whether a second acid-base process is present.",
+      "explanation": "Expected compensation provides a comparison for detecting mixed disorders. Consider whether a second acid-base process is present."
+    },
+    {
+      "topic": "Physiologic reserve",
+      "question": "In Doctor of Medicine (MD) practice, a patient at baseline tolerates activities poorly despite nearly normal resting measures. The planned response is to consider functional status as part of risk assessment. What supports that decision?",
+      "choices": [
+        "Ferritin can rise with inflammation independently of iron stores.",
+        "Incidental findings may coexist without causing the presenting concern.",
+        "Informed consent includes understanding material alternatives in context.",
+        "Resting measurements may not reveal limitations under physiologic stress."
+      ],
+      "answer": "Resting measurements may not reveal limitations under physiologic stress.",
+      "explanation": "Resting measurements may not reveal limitations under physiologic stress. Consider functional status as part of risk assessment."
+    },
+    {
+      "topic": "Capacity assessment",
+      "question": "In Doctor of Medicine (MD) practice, an adult disagrees with the team's recommendation and explains their rationale. Which response best addresses the issue?",
+      "choices": [
+        "Report the dependency of the conclusion on those assumptions.",
+        "Explain the follow-up plan and situations that require reassessment.",
+        "Assess the decision-specific abilities rather than using disagreement alone.",
+        "Follow the disclosure process and distinguish facts from unresolved questions."
+      ],
+      "answer": "Assess the decision-specific abilities rather than using disagreement alone.",
+      "explanation": "A decision's content is different from the abilities involved in making it. Assess the decision-specific abilities rather than using disagreement alone."
+    },
+    {
+      "topic": "Diagnostic anchoring",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: reassess the differential using the new evidence?",
+      "choices": [
+        "The chart omits a medicine the patient reports taking daily.",
+        "A larger dose raises exposure but the measured effect is already near a plateau.",
+        "New findings contradict the initial working diagnosis.",
+        "A patient has a changing renal function estimate and takes a renally cleared medicine."
+      ],
+      "answer": "New findings contradict the initial working diagnosis.",
+      "explanation": "A tentative diagnosis should be updated when evidence changes. Reassess the differential using the new evidence."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "In Doctor of Medicine (MD) practice, the chart omits a medicine the patient reports taking daily. The planned response is to clarify and reconcile the discrepancy with reliable information. What supports that decision?",
+      "choices": [
+        "Once response approaches a maximum, higher exposure may add limited effect.",
+        "Altered clearance can change drug exposure over time.",
+        "Changes in care settings can introduce medication-list discrepancies.",
+        "The parameter relates amount in the body to measured plasma concentration."
+      ],
+      "answer": "Changes in care settings can introduce medication-list discrepancies.",
+      "explanation": "Changes in care settings can introduce medication-list discrepancies. Clarify and reconcile the discrepancy with reliable information."
+    },
+    {
+      "topic": "Compensation in acid-base interpretation",
+      "question": "In Doctor of Medicine (MD) practice, PaCO2 differs from the expected compensation in a metabolic disorder exercise. The planned response is to consider whether a second acid-base process is present. What supports that decision?",
+      "choices": [
+        "Informed consent includes understanding material alternatives in context.",
+        "Expected compensation provides a comparison for detecting mixed disorders.",
+        "Resting measurements may not reveal limitations under physiologic stress.",
+        "Ferritin can rise with inflammation independently of iron stores."
+      ],
+      "answer": "Expected compensation provides a comparison for detecting mixed disorders.",
+      "explanation": "Expected compensation provides a comparison for detecting mixed disorders. Consider whether a second acid-base process is present."
+    },
+    {
+      "topic": "Medication reconciliation",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: clarify and reconcile the discrepancy with reliable information?",
+      "choices": [
+        "A larger dose raises exposure but the measured effect is already near a plateau.",
+        "A compound has a high apparent volume of distribution in an exercise.",
+        "A patient has a changing renal function estimate and takes a renally cleared medicine.",
+        "The chart omits a medicine the patient reports taking daily."
+      ],
+      "answer": "The chart omits a medicine the patient reports taking daily.",
+      "explanation": "Changes in care settings can introduce medication-list discrepancies. Clarify and reconcile the discrepancy with reliable information."
+    },
+    {
+      "topic": "Capacity assessment",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: assess the decision-specific abilities rather than using disagreement alone?",
+      "choices": [
+        "An adult disagrees with the team's recommendation and explains their rationale.",
+        "An unexpected event is identified and its mechanism is still under investigation.",
+        "A trial conclusion changes when missing data assumptions change.",
+        "A patient leaves before the cause of a symptom is fully established."
+      ],
+      "answer": "An adult disagrees with the team's recommendation and explains their rationale.",
+      "explanation": "A decision's content is different from the abilities involved in making it. Assess the decision-specific abilities rather than using disagreement alone."
+    },
+    {
+      "topic": "Volume of distribution",
+      "question": "In Doctor of Medicine (MD) practice, a compound has a high apparent volume of distribution in an exercise. Which response best addresses the issue?",
+      "choices": [
+        "Separate exposure changes from additional therapeutic effect.",
+        "Reassess dosing using the drug and patient context.",
+        "Reassess the differential using the new evidence.",
+        "Consider distribution outside the measured plasma compartment."
+      ],
+      "answer": "Consider distribution outside the measured plasma compartment.",
+      "explanation": "The parameter relates amount in the body to measured plasma concentration. Consider distribution outside the measured plasma compartment."
+    },
+    {
+      "topic": "Pretest probability",
+      "question": "In Doctor of Medicine (MD) practice, a low-risk screening population has many positive results with an imperfect test. The planned response is to interpret positive results in light of baseline prevalence. What supports that decision?",
+      "choices": [
+        "Sensitivity describes detection among people who have the condition.",
+        "A confounder is associated with exposure and outcome without lying on the causal pathway.",
+        "Positive predictive value depends on disease prevalence as well as test performance.",
+        "Absolute reduction subtracts the intervention risk from the comparator risk."
+      ],
+      "answer": "Positive predictive value depends on disease prevalence as well as test performance.",
+      "explanation": "Positive predictive value depends on disease prevalence as well as test performance. Interpret positive results in light of baseline prevalence."
+    },
+    {
+      "topic": "Informed consent",
+      "question": "In Doctor of Medicine (MD) practice, a patient can repeat the proposed procedure but cannot explain their options. Which response best addresses the issue?",
+      "choices": [
+        "Interpret iron studies with inflammatory and clinical context.",
+        "Consider functional status as part of risk assessment.",
+        "Consider whether a second acid-base process is present.",
+        "Discuss alternatives and revisit understanding."
+      ],
+      "answer": "Discuss alternatives and revisit understanding.",
+      "explanation": "Informed consent includes understanding material alternatives in context. Discuss alternatives and revisit understanding."
+    },
+    {
+      "topic": "Confounding",
+      "question": "In Doctor of Medicine (MD) practice, an exposure and outcome association weakens after accounting for age. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sensitivity",
+        "Confounding",
+        "Absolute risk reduction",
+        "Selection bias"
+      ],
+      "answer": "Confounding",
+      "explanation": "A confounder is associated with exposure and outcome without lying on the causal pathway. Consider whether age confounded the initial association."
+    },
+    {
+      "topic": "Selection bias",
+      "question": "In Doctor of Medicine (MD) practice, only patients who completed long follow-up are analyzed despite unequal dropout. Which response best addresses the issue?",
+      "choices": [
+        "Interpret positive results in light of baseline prevalence.",
+        "Examine whether analyzed participants differ systematically.",
+        "Calculate the difference as four percentage points.",
+        "Use the true-positive proportion among affected individuals."
+      ],
+      "answer": "Examine whether analyzed participants differ systematically.",
+      "explanation": "Differential participation can distort an observed association. Examine whether analyzed participants differ systematically."
+    },
+    {
+      "topic": "Sensitivity",
+      "question": "In Doctor of Medicine (MD) practice, an exercise asks which diagnostic property counts positives among people with disease. The planned response is to use the true-positive proportion among affected individuals. What supports that decision?",
+      "choices": [
+        "Positive predictive value depends on disease prevalence as well as test performance.",
+        "Absolute reduction subtracts the intervention risk from the comparator risk.",
+        "Differential participation can distort an observed association.",
+        "Sensitivity describes detection among people who have the condition."
+      ],
+      "answer": "Sensitivity describes detection among people who have the condition.",
+      "explanation": "Sensitivity describes detection among people who have the condition. Use the true-positive proportion among affected individuals."
+    },
+    {
+      "topic": "Interpreting an incidental finding",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: review its significance and follow-up criteria before attributing symptoms?",
+      "choices": [
+        "PaCO2 differs from the expected compensation in a metabolic disorder exercise.",
+        "A patient at baseline tolerates activities poorly despite nearly normal resting measures.",
+        "An unexpected imaging finding may be clinically unrelated.",
+        "A patient can repeat the proposed procedure but cannot explain their options."
+      ],
+      "answer": "An unexpected imaging finding may be clinically unrelated.",
+      "explanation": "Incidental findings may coexist without causing the presenting concern. Review its significance and follow-up criteria before attributing symptoms."
+    },
+    {
+      "topic": "Absolute risk reduction",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “The absolute reduction is 40 percentage points.” Which principle corrects that conclusion?",
+      "choices": [
+        "Predictive value is fixed across all tested populations.",
+        "Larger sample size automatically removes selection bias.",
+        "Adjustment always removes part of the causal effect.",
+        "Absolute reduction subtracts the intervention risk from the comparator risk."
+      ],
+      "answer": "Absolute reduction subtracts the intervention risk from the comparator risk.",
+      "explanation": "Absolute reduction subtracts the intervention risk from the comparator risk. Calculate the difference as four percentage points."
+    },
+    {
+      "topic": "Confounding",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Adjustment always removes part of the causal effect.” Which principle corrects that conclusion?",
+      "choices": [
+        "A confounder is associated with exposure and outcome without lying on the causal pathway.",
+        "Larger sample size automatically removes selection bias.",
+        "Sensitivity is the proportion of positive results that are true.",
+        "The absolute reduction is 40 percentage points."
+      ],
+      "answer": "A confounder is associated with exposure and outcome without lying on the causal pathway.",
+      "explanation": "A confounder is associated with exposure and outcome without lying on the causal pathway. Consider whether age confounded the initial association."
+    },
+    {
+      "topic": "Absolute risk reduction",
+      "question": "In Doctor of Medicine (MD) practice, event rates are 10 percent with usual care and 6 percent with an intervention. Which response best addresses the issue?",
+      "choices": [
+        "Calculate the difference as four percentage points.",
+        "Consider whether age confounded the initial association.",
+        "Examine whether analyzed participants differ systematically.",
+        "Interpret positive results in light of baseline prevalence."
+      ],
+      "answer": "Calculate the difference as four percentage points.",
+      "explanation": "Absolute reduction subtracts the intervention risk from the comparator risk. Calculate the difference as four percentage points."
+    },
+    {
+      "topic": "Selection bias",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: examine whether analyzed participants differ systematically?",
+      "choices": [
+        "A low-risk screening population has many positive results with an imperfect test.",
+        "Only patients who completed long follow-up are analyzed despite unequal dropout.",
+        "An exercise asks which diagnostic property counts positives among people with disease.",
+        "Event rates are 10 percent with usual care and 6 percent with an intervention."
+      ],
+      "answer": "Only patients who completed long follow-up are analyzed despite unequal dropout.",
+      "explanation": "Differential participation can distort an observed association. Examine whether analyzed participants differ systematically."
+    },
+    {
+      "topic": "Renal clearance",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Renal function is irrelevant after the initial prescription.” Which principle corrects that conclusion?",
+      "choices": [
+        "Early agreement protects a diagnosis from disconfirming evidence.",
+        "Altered clearance can change drug exposure over time.",
+        "A charted list overrides the patient's report without checking.",
+        "A doubled dose always doubles the clinical effect."
+      ],
+      "answer": "Altered clearance can change drug exposure over time.",
+      "explanation": "Altered clearance can change drug exposure over time. Reassess dosing using the drug and patient context."
+    },
+    {
+      "topic": "Clinical handoff",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: identify the pending result and who will follow it?",
+      "choices": [
+        "A receiving clinician inherits an unresolved test result expected after transfer.",
+        "An unexpected event is identified and its mechanism is still under investigation.",
+        "An adult disagrees with the team's recommendation and explains their rationale.",
+        "A patient leaves before the cause of a symptom is fully established."
+      ],
+      "answer": "A receiving clinician inherits an unresolved test result expected after transfer.",
+      "explanation": "Explicit ownership reduces missed follow-up across transitions. Identify the pending result and who will follow it."
+    },
+    {
+      "topic": "Renal clearance",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: reassess dosing using the drug and patient context?",
+      "choices": [
+        "A larger dose raises exposure but the measured effect is already near a plateau.",
+        "A patient has a changing renal function estimate and takes a renally cleared medicine.",
+        "New findings contradict the initial working diagnosis.",
+        "The chart omits a medicine the patient reports taking daily."
+      ],
+      "answer": "A patient has a changing renal function estimate and takes a renally cleared medicine.",
+      "explanation": "Altered clearance can change drug exposure over time. Reassess dosing using the drug and patient context."
+    },
+    {
+      "topic": "Absolute risk reduction",
+      "question": "In Doctor of Medicine (MD) practice, event rates are 10 percent with usual care and 6 percent with an intervention. The planned response is to calculate the difference as four percentage points. What supports that decision?",
+      "choices": [
+        "Differential participation can distort an observed association.",
+        "Positive predictive value depends on disease prevalence as well as test performance.",
+        "Absolute reduction subtracts the intervention risk from the comparator risk.",
+        "A confounder is associated with exposure and outcome without lying on the causal pathway."
+      ],
+      "answer": "Absolute reduction subtracts the intervention risk from the comparator risk.",
+      "explanation": "Absolute reduction subtracts the intervention risk from the comparator risk. Calculate the difference as four percentage points."
+    },
+    {
+      "topic": "Inflammation and anemia",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: interpret iron studies with inflammatory and clinical context?",
+      "choices": [
+        "An unexpected imaging finding may be clinically unrelated.",
+        "A patient at baseline tolerates activities poorly despite nearly normal resting measures.",
+        "A patient can repeat the proposed procedure but cannot explain their options.",
+        "A patient has low transferrin saturation and a ferritin value affected by inflammation."
+      ],
+      "answer": "A patient has low transferrin saturation and a ferritin value affected by inflammation.",
+      "explanation": "Ferritin can rise with inflammation independently of iron stores. Interpret iron studies with inflammatory and clinical context."
+    },
+    {
+      "topic": "Interpreting an incidental finding",
+      "question": "In Doctor of Medicine (MD) practice, an unexpected imaging finding may be clinically unrelated. Which topic is most directly tested by this case?",
+      "choices": [
+        "Physiologic reserve",
+        "Interpreting an incidental finding",
+        "Compensation in acid-base interpretation",
+        "Informed consent"
+      ],
+      "answer": "Interpreting an incidental finding",
+      "explanation": "Incidental findings may coexist without causing the presenting concern. Review its significance and follow-up criteria before attributing symptoms."
+    },
+    {
+      "topic": "Sensitivity analysis",
+      "question": "In Doctor of Medicine (MD) practice, a trial conclusion changes when missing data assumptions change. Which topic is most directly tested by this case?",
+      "choices": [
+        "Communication after harm",
+        "Sensitivity analysis",
+        "Capacity assessment",
+        "Clinical handoff"
+      ],
+      "answer": "Sensitivity analysis",
+      "explanation": "Sensitivity analysis tests robustness to analytic choices. Report the dependency of the conclusion on those assumptions."
+    },
+    {
+      "topic": "Confounding",
+      "question": "In Doctor of Medicine (MD) practice, an exposure and outcome association weakens after accounting for age. The planned response is to consider whether age confounded the initial association. What supports that decision?",
+      "choices": [
+        "Differential participation can distort an observed association.",
+        "Absolute reduction subtracts the intervention risk from the comparator risk.",
+        "A confounder is associated with exposure and outcome without lying on the causal pathway.",
+        "Sensitivity describes detection among people who have the condition."
+      ],
+      "answer": "A confounder is associated with exposure and outcome without lying on the causal pathway.",
+      "explanation": "A confounder is associated with exposure and outcome without lying on the causal pathway. Consider whether age confounded the initial association."
+    },
+    {
+      "topic": "Informed consent",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: discuss alternatives and revisit understanding?",
+      "choices": [
+        "A patient can repeat the proposed procedure but cannot explain their options.",
+        "A patient has low transferrin saturation and a ferritin value affected by inflammation.",
+        "PaCO2 differs from the expected compensation in a metabolic disorder exercise.",
+        "A patient at baseline tolerates activities poorly despite nearly normal resting measures."
+      ],
+      "answer": "A patient can repeat the proposed procedure but cannot explain their options.",
+      "explanation": "Informed consent includes understanding material alternatives in context. Discuss alternatives and revisit understanding."
+    },
+    {
+      "topic": "Inflammation and anemia",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Ferritin always gives an unambiguous measure of available iron.” Which principle corrects that conclusion?",
+      "choices": [
+        "Every observed abnormality accounts for the chief symptom.",
+        "Naming the planned procedure establishes informed consent.",
+        "Ferritin can rise with inflammation independently of iron stores.",
+        "Normal resting values establish adequate reserve."
+      ],
+      "answer": "Ferritin can rise with inflammation independently of iron stores.",
+      "explanation": "Ferritin can rise with inflammation independently of iron stores. Interpret iron studies with inflammatory and clinical context."
+    },
+    {
+      "topic": "Compensation in acid-base interpretation",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Any change in PaCO2 proves compensation is appropriate.” Which principle corrects that conclusion?",
+      "choices": [
+        "Naming the planned procedure establishes informed consent.",
+        "Expected compensation provides a comparison for detecting mixed disorders.",
+        "Normal resting values establish adequate reserve.",
+        "Ferritin always gives an unambiguous measure of available iron."
+      ],
+      "answer": "Expected compensation provides a comparison for detecting mixed disorders.",
+      "explanation": "Expected compensation provides a comparison for detecting mixed disorders. Consider whether a second acid-base process is present."
+    },
+    {
+      "topic": "Diagnostic anchoring",
+      "question": "In Doctor of Medicine (MD) practice, new findings contradict the initial working diagnosis. Which topic is most directly tested by this case?",
+      "choices": [
+        "Renal clearance",
+        "Medication reconciliation",
+        "Dose-response interpretation",
+        "Diagnostic anchoring"
+      ],
+      "answer": "Diagnostic anchoring",
+      "explanation": "A tentative diagnosis should be updated when evidence changes. Reassess the differential using the new evidence."
+    },
+    {
+      "topic": "Interpreting an incidental finding",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Every observed abnormality accounts for the chief symptom.” Which principle corrects that conclusion?",
+      "choices": [
+        "Naming the planned procedure establishes informed consent.",
+        "Incidental findings may coexist without causing the presenting concern.",
+        "Any change in PaCO2 proves compensation is appropriate.",
+        "Normal resting values establish adequate reserve."
+      ],
+      "answer": "Incidental findings may coexist without causing the presenting concern.",
+      "explanation": "Incidental findings may coexist without causing the presenting concern. Review its significance and follow-up criteria before attributing symptoms."
+    },
+    {
+      "topic": "Physiologic reserve",
+      "question": "In Doctor of Medicine (MD) practice, a patient at baseline tolerates activities poorly despite nearly normal resting measures. Which response best addresses the issue?",
+      "choices": [
+        "Consider functional status as part of risk assessment.",
+        "Interpret iron studies with inflammatory and clinical context.",
+        "Review its significance and follow-up criteria before attributing symptoms.",
+        "Discuss alternatives and revisit understanding."
+      ],
+      "answer": "Consider functional status as part of risk assessment.",
+      "explanation": "Resting measurements may not reveal limitations under physiologic stress. Consider functional status as part of risk assessment."
+    },
+    {
+      "topic": "Sensitivity",
+      "question": "In Doctor of Medicine (MD) practice, an exercise asks which diagnostic property counts positives among people with disease. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sensitivity",
+        "Selection bias",
+        "Absolute risk reduction",
+        "Pretest probability"
+      ],
+      "answer": "Sensitivity",
+      "explanation": "Sensitivity describes detection among people who have the condition. Use the true-positive proportion among affected individuals."
+    },
+    {
+      "topic": "Informed consent",
+      "question": "A learner reviewing Doctor of Medicine (MD) practice concludes, “Naming the planned procedure establishes informed consent.” Which principle corrects that conclusion?",
+      "choices": [
+        "Any change in PaCO2 proves compensation is appropriate.",
+        "Normal resting values establish adequate reserve.",
+        "Ferritin always gives an unambiguous measure of available iron.",
+        "Informed consent includes understanding material alternatives in context."
+      ],
+      "answer": "Informed consent includes understanding material alternatives in context.",
+      "explanation": "Informed consent includes understanding material alternatives in context. Discuss alternatives and revisit understanding."
+    },
+    {
+      "topic": "Confounding",
+      "question": "Which observation most directly supports this follow-up in Doctor of Medicine (MD) practice: consider whether age confounded the initial association?",
+      "choices": [
+        "Event rates are 10 percent with usual care and 6 percent with an intervention.",
+        "Only patients who completed long follow-up are analyzed despite unequal dropout.",
+        "An exercise asks which diagnostic property counts positives among people with disease.",
+        "An exposure and outcome association weakens after accounting for age."
+      ],
+      "answer": "An exposure and outcome association weakens after accounting for age.",
+      "explanation": "A confounder is associated with exposure and outcome without lying on the causal pathway. Consider whether age confounded the initial association."
+    },
+    {
+      "topic": "Pretest probability",
+      "question": "In Doctor of Medicine (MD) practice, a low-risk screening population has many positive results with an imperfect test. Which response best addresses the issue?",
+      "choices": [
+        "Interpret positive results in light of baseline prevalence.",
+        "Use the true-positive proportion among affected individuals.",
+        "Consider whether age confounded the initial association.",
+        "Calculate the difference as four percentage points."
+      ],
+      "answer": "Interpret positive results in light of baseline prevalence.",
+      "explanation": "Positive predictive value depends on disease prevalence as well as test performance. Interpret positive results in light of baseline prevalence."
+    }
+  ]
+}

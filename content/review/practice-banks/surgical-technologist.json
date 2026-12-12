@@ -1,0 +1,1217 @@
+{
+  "pathway": "Surgical Technologist",
+  "status": "draft-awaiting-qualified-review",
+  "authoring": {
+    "prepared_by": "Codex",
+    "prepared_on": "2026-12-12",
+    "case_topics": 20,
+    "prior_draft_items_retained": 0,
+    "method": "Original case sets with related variants for response selection, reasoning, topic recognition, supporting observations, and correcting misconceptions. Variants revisit the same concepts."
+  },
+  "references": [
+    "https://www.ncctinc.com/Documents/24%20TS-C%20DTP.pdf",
+    "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilizing-practices.html"
+  ],
+  "questions": [
+    {
+      "topic": "Specimen handling",
+      "question": "In Surgical Technologist practice, a specimen requires special handling instructions communicated by the surgeon. The planned response is to confirm and coordinate the correct transfer method. What supports that decision?",
+      "choices": [
+        "Handling requirements vary by intended analysis.",
+        "Correct labels link the sample to its clinical context.",
+        "A connected device may still be unready or unsafe.",
+        "Equipment selection and setup affect safe operation."
+      ],
+      "answer": "Handling requirements vary by intended analysis.",
+      "explanation": "Handling requirements vary by intended analysis. Confirm and coordinate the correct transfer method."
+    },
+    {
+      "topic": "Electrosurgical safety",
+      "question": "In Surgical Technologist practice, a setup concern arises with the planned electrosurgical accessories. The planned response is to bring the issue to the team and verify the approved setup. What supports that decision?",
+      "choices": [
+        "Handling requirements vary by intended analysis.",
+        "Equipment selection and setup affect safe operation.",
+        "Correct labels link the sample to its clinical context.",
+        "A connected device may still be unready or unsafe."
+      ],
+      "answer": "Equipment selection and setup affect safe operation.",
+      "explanation": "Equipment selection and setup affect safe operation. Bring the issue to the team and verify the approved setup."
+    },
+    {
+      "topic": "Sterile opening",
+      "question": "In Surgical Technologist practice, a sterile wrapper is punctured before any item is passed. The planned response is to remove the package from the setup and obtain an acceptable replacement. What supports that decision?",
+      "choices": [
+        "A current baseline helps reconcile items at closure.",
+        "Functional defects can interfere with safe use.",
+        "Early recognition allows contamination to be managed.",
+        "Package damage compromises the sterile barrier."
+      ],
+      "answer": "Package damage compromises the sterile barrier.",
+      "explanation": "Package damage compromises the sterile barrier. Remove the package from the setup and obtain an acceptable replacement."
+    },
+    {
+      "topic": "Turnover handoff",
+      "question": "In Surgical Technologist practice, an equipment issue occurred but the next team has not been told. Which response best addresses the issue?",
+      "choices": [
+        "Follow the required verification and labeling procedure.",
+        "Isolate it and follow the applicable handling procedure.",
+        "Confirm the requested solution before passing it.",
+        "Communicate the issue and equipment disposition during turnover."
+      ],
+      "answer": "Communicate the issue and equipment disposition during turnover.",
+      "explanation": "Turnover communication can prevent reuse of unsuitable equipment. Communicate the issue and equipment disposition during turnover."
+    },
+    {
+      "topic": "Irrigation communication",
+      "question": "In Surgical Technologist practice, the surgeon asks for a solution that differs from the one available. The planned response is to confirm the requested solution before passing it. What supports that decision?",
+      "choices": [
+        "Turnover communication can prevent reuse of unsuitable equipment.",
+        "Unlabeled solutions cannot be identified reliably by appearance.",
+        "Explicit confirmation prevents substitutions and misunderstandings.",
+        "Preference cards support preparation but can be outdated."
+      ],
+      "answer": "Explicit confirmation prevents substitutions and misunderstandings.",
+      "explanation": "Explicit confirmation prevents substitutions and misunderstandings. Confirm the requested solution before passing it."
+    },
+    {
+      "topic": "Contaminated instrument isolation",
+      "question": "In Surgical Technologist practice, a used instrument needs removal from an otherwise sterile work area. Which response best addresses the issue?",
+      "choices": [
+        "Confirm the correct setup with the team.",
+        "Follow the required verification and labeling procedure.",
+        "Isolate it and follow the applicable handling procedure.",
+        "Communicate the issue and equipment disposition during turnover."
+      ],
+      "answer": "Isolate it and follow the applicable handling procedure.",
+      "explanation": "Segregation helps protect the field and staff from contamination. Isolate it and follow the applicable handling procedure."
+    },
+    {
+      "topic": "Sterile field observation",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: voice the breach and address it with the team?",
+      "choices": [
+        "An expected item is missing at a required count.",
+        "A counted item is added to the field after the initial count.",
+        "A nonsterile item contacts part of the field.",
+        "A ratcheted instrument does not close smoothly during setup."
+      ],
+      "answer": "A nonsterile item contacts part of the field.",
+      "explanation": "Early recognition allows contamination to be managed. Voice the breach and address it with the team."
+    },
+    {
+      "topic": "Instrument inspection",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “An instrument should be passed unchanged if it looks clean.” Which principle corrects that conclusion?",
+      "choices": [
+        "Functional defects can interfere with safe use.",
+        "A process indicator permits use of a punctured wrapper.",
+        "The count can be marked correct while an item is missing.",
+        "Items added after the first count never need tracking."
+      ],
+      "answer": "Functional defects can interfere with safe use.",
+      "explanation": "Functional defects can interfere with safe use. Set it aside and obtain a functioning instrument."
+    },
+    {
+      "topic": "Sharps transfer",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: use the agreed sharps transfer method and alert the team as appropriate?",
+      "choices": [
+        "A connected device has not passed the required pre-use checks.",
+        "The named specimen site differs from the proposed label.",
+        "Team members repeatedly reach for sharps in the same crowded area.",
+        "A setup concern arises with the planned electrosurgical accessories."
+      ],
+      "answer": "Team members repeatedly reach for sharps in the same crowded area.",
+      "explanation": "A consistent method can reduce inadvertent contact. Use the agreed sharps transfer method and alert the team as appropriate."
+    },
+    {
+      "topic": "Instrument inspection",
+      "question": "In Surgical Technologist practice, a ratcheted instrument does not close smoothly during setup. Which response best addresses the issue?",
+      "choices": [
+        "Notify the team and follow the discrepancy procedure.",
+        "Set it aside and obtain a functioning instrument.",
+        "Communicate the addition and update the count under policy.",
+        "Remove the package from the setup and obtain an acceptable replacement."
+      ],
+      "answer": "Set it aside and obtain a functioning instrument.",
+      "explanation": "Functional defects can interfere with safe use. Set it aside and obtain a functioning instrument."
+    },
+    {
+      "topic": "Count baseline",
+      "question": "In Surgical Technologist practice, a counted item is added to the field after the initial count. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sterile opening",
+        "Instrument inspection",
+        "Count discrepancy",
+        "Count baseline"
+      ],
+      "answer": "Count baseline",
+      "explanation": "A current baseline helps reconcile items at closure. Communicate the addition and update the count under policy."
+    },
+    {
+      "topic": "Electrosurgical safety",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “Accessories with a similar connector are automatically interchangeable.” Which principle corrects that conclusion?",
+      "choices": [
+        "A description of specimen color establishes its anatomical source.",
+        "Equipment selection and setup affect safe operation.",
+        "Power status alone establishes full readiness.",
+        "All specimens should go into the same container."
+      ],
+      "answer": "Equipment selection and setup affect safe operation.",
+      "explanation": "Equipment selection and setup affect safe operation. Bring the issue to the team and verify the approved setup."
+    },
+    {
+      "topic": "Equipment readiness",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “Power status alone establishes full readiness.” Which principle corrects that conclusion?",
+      "choices": [
+        "All specimens should go into the same container.",
+        "A description of specimen color establishes its anatomical source.",
+        "A crowded field makes standard sharps communication optional.",
+        "A connected device may still be unready or unsafe."
+      ],
+      "answer": "A connected device may still be unready or unsafe.",
+      "explanation": "A connected device may still be unready or unsafe. Perform or arrange the specified checks before relying on it."
+    },
+    {
+      "topic": "Positioning preparation",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: notify the team and obtain approved support before proceeding?",
+      "choices": [
+        "Several frequently passed items are difficult to locate quickly.",
+        "A planned position requires a support device that is missing.",
+        "The procedure being discussed differs from indicated setup information.",
+        "A package label and intended implant entry do not match."
+      ],
+      "answer": "A planned position requires a support device that is missing.",
+      "explanation": "Appropriate support contributes to safe positioning. Notify the team and obtain approved support before proceeding."
+    },
+    {
+      "topic": "Surgical preference card",
+      "question": "In Surgical Technologist practice, a preference card conflicts with a procedure-specific direction. Which topic is most directly tested by this case?",
+      "choices": [
+        "Surgical preference card",
+        "Turnover handoff",
+        "Irrigation communication",
+        "Contaminated instrument isolation"
+      ],
+      "answer": "Surgical preference card",
+      "explanation": "Preference cards support preparation but can be outdated. Confirm the correct setup with the team."
+    },
+    {
+      "topic": "Equipment readiness",
+      "question": "In Surgical Technologist practice, a connected device has not passed the required pre-use checks. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the discrepancy before transfer.",
+        "Perform or arrange the specified checks before relying on it.",
+        "Use the agreed sharps transfer method and alert the team as appropriate.",
+        "Confirm and coordinate the correct transfer method."
+      ],
+      "answer": "Perform or arrange the specified checks before relying on it.",
+      "explanation": "A connected device may still be unready or unsafe. Perform or arrange the specified checks before relying on it."
+    },
+    {
+      "topic": "Fluid labeling",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “Clarity proves the liquid is the expected sterile solution.” Which principle corrects that conclusion?",
+      "choices": [
+        "Moving equipment to a different position communicates its status.",
+        "A used instrument can be returned to the sterile tray because it was sterile earlier.",
+        "Any sterile solution can replace another when both look clear.",
+        "Unlabeled solutions cannot be identified reliably by appearance."
+      ],
+      "answer": "Unlabeled solutions cannot be identified reliably by appearance.",
+      "explanation": "Unlabeled solutions cannot be identified reliably by appearance. Follow the required verification and labeling procedure."
+    },
+    {
+      "topic": "Count baseline",
+      "question": "In Surgical Technologist practice, a counted item is added to the field after the initial count. The planned response is to communicate the addition and update the count under policy. What supports that decision?",
+      "choices": [
+        "Clear escalation helps address retained-item risk.",
+        "Functional defects can interfere with safe use.",
+        "Package damage compromises the sterile barrier.",
+        "A current baseline helps reconcile items at closure."
+      ],
+      "answer": "A current baseline helps reconcile items at closure.",
+      "explanation": "A current baseline helps reconcile items at closure. Communicate the addition and update the count under policy."
+    },
+    {
+      "topic": "Positioning preparation",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “Improvised positioning supports are equivalent by default.” Which principle corrects that conclusion?",
+      "choices": [
+        "Mixed placement always improves instrument retrieval.",
+        "Appropriate support contributes to safe positioning.",
+        "The implant size can be inferred from outer package shape.",
+        "Only one designated person is responsible for noticing verification errors."
+      ],
+      "answer": "Appropriate support contributes to safe positioning.",
+      "explanation": "Appropriate support contributes to safe positioning. Notify the team and obtain approved support before proceeding."
+    },
+    {
+      "topic": "Implant traceability",
+      "question": "In Surgical Technologist practice, a package label and intended implant entry do not match. Which response best addresses the issue?",
+      "choices": [
+        "Verify the implant with the team and record the correct identifier.",
+        "Speak up and help reconcile the discrepancy during verification.",
+        "Arrange the field according to planned use and team workflow.",
+        "Identify and pass the specifically requested instrument."
+      ],
+      "answer": "Verify the implant with the team and record the correct identifier.",
+      "explanation": "Correct device records support traceability and follow-up. Verify the implant with the team and record the correct identifier."
+    },
+    {
+      "topic": "Turnover handoff",
+      "question": "In Surgical Technologist practice, an equipment issue occurred but the next team has not been told. Which topic is most directly tested by this case?",
+      "choices": [
+        "Contaminated instrument isolation",
+        "Turnover handoff",
+        "Fluid labeling",
+        "Irrigation communication"
+      ],
+      "answer": "Turnover handoff",
+      "explanation": "Turnover communication can prevent reuse of unsuitable equipment. Communicate the issue and equipment disposition during turnover."
+    },
+    {
+      "topic": "Irrigation communication",
+      "question": "In Surgical Technologist practice, the surgeon asks for a solution that differs from the one available. Which topic is most directly tested by this case?",
+      "choices": [
+        "Turnover handoff",
+        "Irrigation communication",
+        "Surgical preference card",
+        "Fluid labeling"
+      ],
+      "answer": "Irrigation communication",
+      "explanation": "Explicit confirmation prevents substitutions and misunderstandings. Confirm the requested solution before passing it."
+    },
+    {
+      "topic": "Positioning preparation",
+      "question": "In Surgical Technologist practice, a planned position requires a support device that is missing. Which response best addresses the issue?",
+      "choices": [
+        "Speak up and help reconcile the discrepancy during verification.",
+        "Notify the team and obtain approved support before proceeding.",
+        "Arrange the field according to planned use and team workflow.",
+        "Verify the implant with the team and record the correct identifier."
+      ],
+      "answer": "Notify the team and obtain approved support before proceeding.",
+      "explanation": "Appropriate support contributes to safe positioning. Notify the team and obtain approved support before proceeding."
+    },
+    {
+      "topic": "Turnover handoff",
+      "question": "In Surgical Technologist practice, an equipment issue occurred but the next team has not been told. The planned response is to communicate the issue and equipment disposition during turnover. What supports that decision?",
+      "choices": [
+        "Turnover communication can prevent reuse of unsuitable equipment.",
+        "Explicit confirmation prevents substitutions and misunderstandings.",
+        "Segregation helps protect the field and staff from contamination.",
+        "Unlabeled solutions cannot be identified reliably by appearance."
+      ],
+      "answer": "Turnover communication can prevent reuse of unsuitable equipment.",
+      "explanation": "Turnover communication can prevent reuse of unsuitable equipment. Communicate the issue and equipment disposition during turnover."
+    },
+    {
+      "topic": "Sterile opening",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: remove the package from the setup and obtain an acceptable replacement?",
+      "choices": [
+        "A sterile wrapper is punctured before any item is passed.",
+        "A counted item is added to the field after the initial count.",
+        "A ratcheted instrument does not close smoothly during setup.",
+        "A nonsterile item contacts part of the field."
+      ],
+      "answer": "A sterile wrapper is punctured before any item is passed.",
+      "explanation": "Package damage compromises the sterile barrier. Remove the package from the setup and obtain an acceptable replacement."
+    },
+    {
+      "topic": "Implant traceability",
+      "question": "In Surgical Technologist practice, a package label and intended implant entry do not match. The planned response is to verify the implant with the team and record the correct identifier. What supports that decision?",
+      "choices": [
+        "Consistent organization supports efficient and safer access.",
+        "Correct device records support traceability and follow-up.",
+        "Every team member can contribute to detecting inconsistencies.",
+        "Working-end design determines how an instrument is used."
+      ],
+      "answer": "Correct device records support traceability and follow-up.",
+      "explanation": "Correct device records support traceability and follow-up. Verify the implant with the team and record the correct identifier."
+    },
+    {
+      "topic": "Surgical site verification",
+      "question": "In Surgical Technologist practice, the procedure being discussed differs from indicated setup information. Which topic is most directly tested by this case?",
+      "choices": [
+        "Surgical site verification",
+        "Instrument selection",
+        "Positioning preparation",
+        "Implant traceability"
+      ],
+      "answer": "Surgical site verification",
+      "explanation": "Every team member can contribute to detecting inconsistencies. Speak up and help reconcile the discrepancy during verification."
+    },
+    {
+      "topic": "Sterile field observation",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “A contact can be ignored if it happened outside the center of the field.” Which principle corrects that conclusion?",
+      "choices": [
+        "The count can be marked correct while an item is missing.",
+        "Early recognition allows contamination to be managed.",
+        "An instrument should be passed unchanged if it looks clean.",
+        "Items added after the first count never need tracking."
+      ],
+      "answer": "Early recognition allows contamination to be managed.",
+      "explanation": "Early recognition allows contamination to be managed. Voice the breach and address it with the team."
+    },
+    {
+      "topic": "Positioning preparation",
+      "question": "In Surgical Technologist practice, a planned position requires a support device that is missing. Which topic is most directly tested by this case?",
+      "choices": [
+        "Positioning preparation",
+        "Surgical site verification",
+        "Implant traceability",
+        "Field organization"
+      ],
+      "answer": "Positioning preparation",
+      "explanation": "Appropriate support contributes to safe positioning. Notify the team and obtain approved support before proceeding."
+    },
+    {
+      "topic": "Surgical preference card",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “A card should override clarified current instructions.” Which principle corrects that conclusion?",
+      "choices": [
+        "Preference cards support preparation but can be outdated.",
+        "Moving equipment to a different position communicates its status.",
+        "Any sterile solution can replace another when both look clear.",
+        "A used instrument can be returned to the sterile tray because it was sterile earlier."
+      ],
+      "answer": "Preference cards support preparation but can be outdated.",
+      "explanation": "Preference cards support preparation but can be outdated. Confirm the correct setup with the team."
+    },
+    {
+      "topic": "Specimen handling",
+      "question": "In Surgical Technologist practice, a specimen requires special handling instructions communicated by the surgeon. Which topic is most directly tested by this case?",
+      "choices": [
+        "Specimen handling",
+        "Specimen identification",
+        "Electrosurgical safety",
+        "Equipment readiness"
+      ],
+      "answer": "Specimen handling",
+      "explanation": "Handling requirements vary by intended analysis. Confirm and coordinate the correct transfer method."
+    },
+    {
+      "topic": "Instrument selection",
+      "question": "In Surgical Technologist practice, the surgeon requests a tool with a different working-end shape. The planned response is to identify and pass the specifically requested instrument. What supports that decision?",
+      "choices": [
+        "Working-end design determines how an instrument is used.",
+        "Correct device records support traceability and follow-up.",
+        "Every team member can contribute to detecting inconsistencies.",
+        "Consistent organization supports efficient and safer access."
+      ],
+      "answer": "Working-end design determines how an instrument is used.",
+      "explanation": "Working-end design determines how an instrument is used. Identify and pass the specifically requested instrument."
+    },
+    {
+      "topic": "Electrosurgical safety",
+      "question": "In Surgical Technologist practice, a setup concern arises with the planned electrosurgical accessories. Which topic is most directly tested by this case?",
+      "choices": [
+        "Electrosurgical safety",
+        "Equipment readiness",
+        "Specimen handling",
+        "Specimen identification"
+      ],
+      "answer": "Electrosurgical safety",
+      "explanation": "Equipment selection and setup affect safe operation. Bring the issue to the team and verify the approved setup."
+    },
+    {
+      "topic": "Turnover handoff",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: communicate the issue and equipment disposition during turnover?",
+      "choices": [
+        "An equipment issue occurred but the next team has not been told.",
+        "A solution in a container on the field is unlabeled.",
+        "A used instrument needs removal from an otherwise sterile work area.",
+        "The surgeon asks for a solution that differs from the one available."
+      ],
+      "answer": "An equipment issue occurred but the next team has not been told.",
+      "explanation": "Turnover communication can prevent reuse of unsuitable equipment. Communicate the issue and equipment disposition during turnover."
+    },
+    {
+      "topic": "Specimen handling",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: confirm and coordinate the correct transfer method?",
+      "choices": [
+        "The named specimen site differs from the proposed label.",
+        "A specimen requires special handling instructions communicated by the surgeon.",
+        "A connected device has not passed the required pre-use checks.",
+        "A setup concern arises with the planned electrosurgical accessories."
+      ],
+      "answer": "A specimen requires special handling instructions communicated by the surgeon.",
+      "explanation": "Handling requirements vary by intended analysis. Confirm and coordinate the correct transfer method."
+    },
+    {
+      "topic": "Electrosurgical safety",
+      "question": "In Surgical Technologist practice, a setup concern arises with the planned electrosurgical accessories. Which response best addresses the issue?",
+      "choices": [
+        "Clarify the discrepancy before transfer.",
+        "Confirm and coordinate the correct transfer method.",
+        "Perform or arrange the specified checks before relying on it.",
+        "Bring the issue to the team and verify the approved setup."
+      ],
+      "answer": "Bring the issue to the team and verify the approved setup.",
+      "explanation": "Equipment selection and setup affect safe operation. Bring the issue to the team and verify the approved setup."
+    },
+    {
+      "topic": "Implant traceability",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “The implant size can be inferred from outer package shape.” Which principle corrects that conclusion?",
+      "choices": [
+        "Correct device records support traceability and follow-up.",
+        "Mixed placement always improves instrument retrieval.",
+        "Only one designated person is responsible for noticing verification errors.",
+        "Similar handle appearance makes instruments interchangeable."
+      ],
+      "answer": "Correct device records support traceability and follow-up.",
+      "explanation": "Correct device records support traceability and follow-up. Verify the implant with the team and record the correct identifier."
+    },
+    {
+      "topic": "Sharps transfer",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “A crowded field makes standard sharps communication optional.” Which principle corrects that conclusion?",
+      "choices": [
+        "A consistent method can reduce inadvertent contact.",
+        "A description of specimen color establishes its anatomical source.",
+        "Power status alone establishes full readiness.",
+        "Accessories with a similar connector are automatically interchangeable."
+      ],
+      "answer": "A consistent method can reduce inadvertent contact.",
+      "explanation": "A consistent method can reduce inadvertent contact. Use the agreed sharps transfer method and alert the team as appropriate."
+    },
+    {
+      "topic": "Equipment readiness",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: perform or arrange the specified checks before relying on it?",
+      "choices": [
+        "Team members repeatedly reach for sharps in the same crowded area.",
+        "A specimen requires special handling instructions communicated by the surgeon.",
+        "A connected device has not passed the required pre-use checks.",
+        "The named specimen site differs from the proposed label."
+      ],
+      "answer": "A connected device has not passed the required pre-use checks.",
+      "explanation": "A connected device may still be unready or unsafe. Perform or arrange the specified checks before relying on it."
+    },
+    {
+      "topic": "Surgical preference card",
+      "question": "In Surgical Technologist practice, a preference card conflicts with a procedure-specific direction. The planned response is to confirm the correct setup with the team. What supports that decision?",
+      "choices": [
+        "Explicit confirmation prevents substitutions and misunderstandings.",
+        "Preference cards support preparation but can be outdated.",
+        "Turnover communication can prevent reuse of unsuitable equipment.",
+        "Segregation helps protect the field and staff from contamination."
+      ],
+      "answer": "Preference cards support preparation but can be outdated.",
+      "explanation": "Preference cards support preparation but can be outdated. Confirm the correct setup with the team."
+    },
+    {
+      "topic": "Instrument selection",
+      "question": "In Surgical Technologist practice, the surgeon requests a tool with a different working-end shape. Which response best addresses the issue?",
+      "choices": [
+        "Speak up and help reconcile the discrepancy during verification.",
+        "Arrange the field according to planned use and team workflow.",
+        "Identify and pass the specifically requested instrument.",
+        "Verify the implant with the team and record the correct identifier."
+      ],
+      "answer": "Identify and pass the specifically requested instrument.",
+      "explanation": "Working-end design determines how an instrument is used. Identify and pass the specifically requested instrument."
+    },
+    {
+      "topic": "Turnover handoff",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “Moving equipment to a different position communicates its status.” Which principle corrects that conclusion?",
+      "choices": [
+        "A used instrument can be returned to the sterile tray because it was sterile earlier.",
+        "Turnover communication can prevent reuse of unsuitable equipment.",
+        "Clarity proves the liquid is the expected sterile solution.",
+        "Any sterile solution can replace another when both look clear."
+      ],
+      "answer": "Turnover communication can prevent reuse of unsuitable equipment.",
+      "explanation": "Turnover communication can prevent reuse of unsuitable equipment. Communicate the issue and equipment disposition during turnover."
+    },
+    {
+      "topic": "Field organization",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “Mixed placement always improves instrument retrieval.” Which principle corrects that conclusion?",
+      "choices": [
+        "Consistent organization supports efficient and safer access.",
+        "Only one designated person is responsible for noticing verification errors.",
+        "The implant size can be inferred from outer package shape.",
+        "Similar handle appearance makes instruments interchangeable."
+      ],
+      "answer": "Consistent organization supports efficient and safer access.",
+      "explanation": "Consistent organization supports efficient and safer access. Arrange the field according to planned use and team workflow."
+    },
+    {
+      "topic": "Irrigation communication",
+      "question": "In Surgical Technologist practice, the surgeon asks for a solution that differs from the one available. Which response best addresses the issue?",
+      "choices": [
+        "Confirm the correct setup with the team.",
+        "Confirm the requested solution before passing it.",
+        "Follow the required verification and labeling procedure.",
+        "Communicate the issue and equipment disposition during turnover."
+      ],
+      "answer": "Confirm the requested solution before passing it.",
+      "explanation": "Explicit confirmation prevents substitutions and misunderstandings. Confirm the requested solution before passing it."
+    },
+    {
+      "topic": "Surgical site verification",
+      "question": "In Surgical Technologist practice, the procedure being discussed differs from indicated setup information. The planned response is to speak up and help reconcile the discrepancy during verification. What supports that decision?",
+      "choices": [
+        "Correct device records support traceability and follow-up.",
+        "Working-end design determines how an instrument is used.",
+        "Appropriate support contributes to safe positioning.",
+        "Every team member can contribute to detecting inconsistencies."
+      ],
+      "answer": "Every team member can contribute to detecting inconsistencies.",
+      "explanation": "Every team member can contribute to detecting inconsistencies. Speak up and help reconcile the discrepancy during verification."
+    },
+    {
+      "topic": "Electrosurgical safety",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: bring the issue to the team and verify the approved setup?",
+      "choices": [
+        "A specimen requires special handling instructions communicated by the surgeon.",
+        "A connected device has not passed the required pre-use checks.",
+        "A setup concern arises with the planned electrosurgical accessories.",
+        "The named specimen site differs from the proposed label."
+      ],
+      "answer": "A setup concern arises with the planned electrosurgical accessories.",
+      "explanation": "Equipment selection and setup affect safe operation. Bring the issue to the team and verify the approved setup."
+    },
+    {
+      "topic": "Sterile opening",
+      "question": "In Surgical Technologist practice, a sterile wrapper is punctured before any item is passed. Which response best addresses the issue?",
+      "choices": [
+        "Voice the breach and address it with the team.",
+        "Set it aside and obtain a functioning instrument.",
+        "Remove the package from the setup and obtain an acceptable replacement.",
+        "Communicate the addition and update the count under policy."
+      ],
+      "answer": "Remove the package from the setup and obtain an acceptable replacement.",
+      "explanation": "Package damage compromises the sterile barrier. Remove the package from the setup and obtain an acceptable replacement."
+    },
+    {
+      "topic": "Equipment readiness",
+      "question": "In Surgical Technologist practice, a connected device has not passed the required pre-use checks. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sharps transfer",
+        "Specimen identification",
+        "Equipment readiness",
+        "Specimen handling"
+      ],
+      "answer": "Equipment readiness",
+      "explanation": "A connected device may still be unready or unsafe. Perform or arrange the specified checks before relying on it."
+    },
+    {
+      "topic": "Specimen identification",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “A description of specimen color establishes its anatomical source.” Which principle corrects that conclusion?",
+      "choices": [
+        "Accessories with a similar connector are automatically interchangeable.",
+        "A crowded field makes standard sharps communication optional.",
+        "Correct labels link the sample to its clinical context.",
+        "Power status alone establishes full readiness."
+      ],
+      "answer": "Correct labels link the sample to its clinical context.",
+      "explanation": "Correct labels link the sample to its clinical context. Clarify the discrepancy before transfer."
+    },
+    {
+      "topic": "Surgical preference card",
+      "question": "In Surgical Technologist practice, a preference card conflicts with a procedure-specific direction. Which response best addresses the issue?",
+      "choices": [
+        "Isolate it and follow the applicable handling procedure.",
+        "Communicate the issue and equipment disposition during turnover.",
+        "Confirm the requested solution before passing it.",
+        "Confirm the correct setup with the team."
+      ],
+      "answer": "Confirm the correct setup with the team.",
+      "explanation": "Preference cards support preparation but can be outdated. Confirm the correct setup with the team."
+    },
+    {
+      "topic": "Specimen identification",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: clarify the discrepancy before transfer?",
+      "choices": [
+        "A connected device has not passed the required pre-use checks.",
+        "Team members repeatedly reach for sharps in the same crowded area.",
+        "The named specimen site differs from the proposed label.",
+        "A setup concern arises with the planned electrosurgical accessories."
+      ],
+      "answer": "The named specimen site differs from the proposed label.",
+      "explanation": "Correct labels link the sample to its clinical context. Clarify the discrepancy before transfer."
+    },
+    {
+      "topic": "Implant traceability",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: verify the implant with the team and record the correct identifier?",
+      "choices": [
+        "The procedure being discussed differs from indicated setup information.",
+        "A package label and intended implant entry do not match.",
+        "The surgeon requests a tool with a different working-end shape.",
+        "Several frequently passed items are difficult to locate quickly."
+      ],
+      "answer": "A package label and intended implant entry do not match.",
+      "explanation": "Correct device records support traceability and follow-up. Verify the implant with the team and record the correct identifier."
+    },
+    {
+      "topic": "Contaminated instrument isolation",
+      "question": "In Surgical Technologist practice, a used instrument needs removal from an otherwise sterile work area. The planned response is to isolate it and follow the applicable handling procedure. What supports that decision?",
+      "choices": [
+        "Segregation helps protect the field and staff from contamination.",
+        "Unlabeled solutions cannot be identified reliably by appearance.",
+        "Turnover communication can prevent reuse of unsuitable equipment.",
+        "Preference cards support preparation but can be outdated."
+      ],
+      "answer": "Segregation helps protect the field and staff from contamination.",
+      "explanation": "Segregation helps protect the field and staff from contamination. Isolate it and follow the applicable handling procedure."
+    },
+    {
+      "topic": "Implant traceability",
+      "question": "In Surgical Technologist practice, a package label and intended implant entry do not match. Which topic is most directly tested by this case?",
+      "choices": [
+        "Implant traceability",
+        "Field organization",
+        "Surgical site verification",
+        "Instrument selection"
+      ],
+      "answer": "Implant traceability",
+      "explanation": "Correct device records support traceability and follow-up. Verify the implant with the team and record the correct identifier."
+    },
+    {
+      "topic": "Instrument selection",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “Similar handle appearance makes instruments interchangeable.” Which principle corrects that conclusion?",
+      "choices": [
+        "Only one designated person is responsible for noticing verification errors.",
+        "The implant size can be inferred from outer package shape.",
+        "Mixed placement always improves instrument retrieval.",
+        "Working-end design determines how an instrument is used."
+      ],
+      "answer": "Working-end design determines how an instrument is used.",
+      "explanation": "Working-end design determines how an instrument is used. Identify and pass the specifically requested instrument."
+    },
+    {
+      "topic": "Surgical preference card",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: confirm the correct setup with the team?",
+      "choices": [
+        "A preference card conflicts with a procedure-specific direction.",
+        "An equipment issue occurred but the next team has not been told.",
+        "A used instrument needs removal from an otherwise sterile work area.",
+        "The surgeon asks for a solution that differs from the one available."
+      ],
+      "answer": "A preference card conflicts with a procedure-specific direction.",
+      "explanation": "Preference cards support preparation but can be outdated. Confirm the correct setup with the team."
+    },
+    {
+      "topic": "Field organization",
+      "question": "In Surgical Technologist practice, several frequently passed items are difficult to locate quickly. Which response best addresses the issue?",
+      "choices": [
+        "Verify the implant with the team and record the correct identifier.",
+        "Speak up and help reconcile the discrepancy during verification.",
+        "Identify and pass the specifically requested instrument.",
+        "Arrange the field according to planned use and team workflow."
+      ],
+      "answer": "Arrange the field according to planned use and team workflow.",
+      "explanation": "Consistent organization supports efficient and safer access. Arrange the field according to planned use and team workflow."
+    },
+    {
+      "topic": "Field organization",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: arrange the field according to planned use and team workflow?",
+      "choices": [
+        "The surgeon requests a tool with a different working-end shape.",
+        "The procedure being discussed differs from indicated setup information.",
+        "Several frequently passed items are difficult to locate quickly.",
+        "A package label and intended implant entry do not match."
+      ],
+      "answer": "Several frequently passed items are difficult to locate quickly.",
+      "explanation": "Consistent organization supports efficient and safer access. Arrange the field according to planned use and team workflow."
+    },
+    {
+      "topic": "Instrument inspection",
+      "question": "In Surgical Technologist practice, a ratcheted instrument does not close smoothly during setup. The planned response is to set it aside and obtain a functioning instrument. What supports that decision?",
+      "choices": [
+        "Clear escalation helps address retained-item risk.",
+        "A current baseline helps reconcile items at closure.",
+        "Package damage compromises the sterile barrier.",
+        "Functional defects can interfere with safe use."
+      ],
+      "answer": "Functional defects can interfere with safe use.",
+      "explanation": "Functional defects can interfere with safe use. Set it aside and obtain a functioning instrument."
+    },
+    {
+      "topic": "Specimen handling",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “All specimens should go into the same container.” Which principle corrects that conclusion?",
+      "choices": [
+        "Power status alone establishes full readiness.",
+        "A description of specimen color establishes its anatomical source.",
+        "Accessories with a similar connector are automatically interchangeable.",
+        "Handling requirements vary by intended analysis."
+      ],
+      "answer": "Handling requirements vary by intended analysis.",
+      "explanation": "Handling requirements vary by intended analysis. Confirm and coordinate the correct transfer method."
+    },
+    {
+      "topic": "Irrigation communication",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “Any sterile solution can replace another when both look clear.” Which principle corrects that conclusion?",
+      "choices": [
+        "Explicit confirmation prevents substitutions and misunderstandings.",
+        "A card should override clarified current instructions.",
+        "Moving equipment to a different position communicates its status.",
+        "Clarity proves the liquid is the expected sterile solution."
+      ],
+      "answer": "Explicit confirmation prevents substitutions and misunderstandings.",
+      "explanation": "Explicit confirmation prevents substitutions and misunderstandings. Confirm the requested solution before passing it."
+    },
+    {
+      "topic": "Fluid labeling",
+      "question": "In Surgical Technologist practice, a solution in a container on the field is unlabeled. The planned response is to follow the required verification and labeling procedure. What supports that decision?",
+      "choices": [
+        "Segregation helps protect the field and staff from contamination.",
+        "Explicit confirmation prevents substitutions and misunderstandings.",
+        "Turnover communication can prevent reuse of unsuitable equipment.",
+        "Unlabeled solutions cannot be identified reliably by appearance."
+      ],
+      "answer": "Unlabeled solutions cannot be identified reliably by appearance.",
+      "explanation": "Unlabeled solutions cannot be identified reliably by appearance. Follow the required verification and labeling procedure."
+    },
+    {
+      "topic": "Equipment readiness",
+      "question": "In Surgical Technologist practice, a connected device has not passed the required pre-use checks. The planned response is to perform or arrange the specified checks before relying on it. What supports that decision?",
+      "choices": [
+        "Correct labels link the sample to its clinical context.",
+        "A connected device may still be unready or unsafe.",
+        "Handling requirements vary by intended analysis.",
+        "A consistent method can reduce inadvertent contact."
+      ],
+      "answer": "A connected device may still be unready or unsafe.",
+      "explanation": "A connected device may still be unready or unsafe. Perform or arrange the specified checks before relying on it."
+    },
+    {
+      "topic": "Specimen identification",
+      "question": "In Surgical Technologist practice, the named specimen site differs from the proposed label. Which topic is most directly tested by this case?",
+      "choices": [
+        "Equipment readiness",
+        "Specimen identification",
+        "Electrosurgical safety",
+        "Sharps transfer"
+      ],
+      "answer": "Specimen identification",
+      "explanation": "Correct labels link the sample to its clinical context. Clarify the discrepancy before transfer."
+    },
+    {
+      "topic": "Count discrepancy",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: notify the team and follow the discrepancy procedure?",
+      "choices": [
+        "An expected item is missing at a required count.",
+        "A nonsterile item contacts part of the field.",
+        "A ratcheted instrument does not close smoothly during setup.",
+        "A counted item is added to the field after the initial count."
+      ],
+      "answer": "An expected item is missing at a required count.",
+      "explanation": "Clear escalation helps address retained-item risk. Notify the team and follow the discrepancy procedure."
+    },
+    {
+      "topic": "Count discrepancy",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “The count can be marked correct while an item is missing.” Which principle corrects that conclusion?",
+      "choices": [
+        "A contact can be ignored if it happened outside the center of the field.",
+        "Clear escalation helps address retained-item risk.",
+        "Items added after the first count never need tracking.",
+        "An instrument should be passed unchanged if it looks clean."
+      ],
+      "answer": "Clear escalation helps address retained-item risk.",
+      "explanation": "Clear escalation helps address retained-item risk. Notify the team and follow the discrepancy procedure."
+    },
+    {
+      "topic": "Surgical site verification",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: speak up and help reconcile the discrepancy during verification?",
+      "choices": [
+        "The surgeon requests a tool with a different working-end shape.",
+        "A package label and intended implant entry do not match.",
+        "The procedure being discussed differs from indicated setup information.",
+        "A planned position requires a support device that is missing."
+      ],
+      "answer": "The procedure being discussed differs from indicated setup information.",
+      "explanation": "Every team member can contribute to detecting inconsistencies. Speak up and help reconcile the discrepancy during verification."
+    },
+    {
+      "topic": "Surgical site verification",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “Only one designated person is responsible for noticing verification errors.” Which principle corrects that conclusion?",
+      "choices": [
+        "Improvised positioning supports are equivalent by default.",
+        "Similar handle appearance makes instruments interchangeable.",
+        "The implant size can be inferred from outer package shape.",
+        "Every team member can contribute to detecting inconsistencies."
+      ],
+      "answer": "Every team member can contribute to detecting inconsistencies.",
+      "explanation": "Every team member can contribute to detecting inconsistencies. Speak up and help reconcile the discrepancy during verification."
+    },
+    {
+      "topic": "Surgical site verification",
+      "question": "In Surgical Technologist practice, the procedure being discussed differs from indicated setup information. Which response best addresses the issue?",
+      "choices": [
+        "Speak up and help reconcile the discrepancy during verification.",
+        "Notify the team and obtain approved support before proceeding.",
+        "Identify and pass the specifically requested instrument.",
+        "Verify the implant with the team and record the correct identifier."
+      ],
+      "answer": "Speak up and help reconcile the discrepancy during verification.",
+      "explanation": "Every team member can contribute to detecting inconsistencies. Speak up and help reconcile the discrepancy during verification."
+    },
+    {
+      "topic": "Fluid labeling",
+      "question": "In Surgical Technologist practice, a solution in a container on the field is unlabeled. Which response best addresses the issue?",
+      "choices": [
+        "Confirm the requested solution before passing it.",
+        "Isolate it and follow the applicable handling procedure.",
+        "Follow the required verification and labeling procedure.",
+        "Communicate the issue and equipment disposition during turnover."
+      ],
+      "answer": "Follow the required verification and labeling procedure.",
+      "explanation": "Unlabeled solutions cannot be identified reliably by appearance. Follow the required verification and labeling procedure."
+    },
+    {
+      "topic": "Count baseline",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: communicate the addition and update the count under policy?",
+      "choices": [
+        "An expected item is missing at a required count.",
+        "A ratcheted instrument does not close smoothly during setup.",
+        "A sterile wrapper is punctured before any item is passed.",
+        "A counted item is added to the field after the initial count."
+      ],
+      "answer": "A counted item is added to the field after the initial count.",
+      "explanation": "A current baseline helps reconcile items at closure. Communicate the addition and update the count under policy."
+    },
+    {
+      "topic": "Count discrepancy",
+      "question": "In Surgical Technologist practice, an expected item is missing at a required count. Which response best addresses the issue?",
+      "choices": [
+        "Voice the breach and address it with the team.",
+        "Communicate the addition and update the count under policy.",
+        "Notify the team and follow the discrepancy procedure.",
+        "Set it aside and obtain a functioning instrument."
+      ],
+      "answer": "Notify the team and follow the discrepancy procedure.",
+      "explanation": "Clear escalation helps address retained-item risk. Notify the team and follow the discrepancy procedure."
+    },
+    {
+      "topic": "Specimen identification",
+      "question": "In Surgical Technologist practice, the named specimen site differs from the proposed label. Which response best addresses the issue?",
+      "choices": [
+        "Perform or arrange the specified checks before relying on it.",
+        "Use the agreed sharps transfer method and alert the team as appropriate.",
+        "Clarify the discrepancy before transfer.",
+        "Bring the issue to the team and verify the approved setup."
+      ],
+      "answer": "Clarify the discrepancy before transfer.",
+      "explanation": "Correct labels link the sample to its clinical context. Clarify the discrepancy before transfer."
+    },
+    {
+      "topic": "Count baseline",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “Items added after the first count never need tracking.” Which principle corrects that conclusion?",
+      "choices": [
+        "An instrument should be passed unchanged if it looks clean.",
+        "A current baseline helps reconcile items at closure.",
+        "The count can be marked correct while an item is missing.",
+        "A process indicator permits use of a punctured wrapper."
+      ],
+      "answer": "A current baseline helps reconcile items at closure.",
+      "explanation": "A current baseline helps reconcile items at closure. Communicate the addition and update the count under policy."
+    },
+    {
+      "topic": "Sterile field observation",
+      "question": "In Surgical Technologist practice, a nonsterile item contacts part of the field. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sterile field observation",
+        "Count discrepancy",
+        "Instrument inspection",
+        "Count baseline"
+      ],
+      "answer": "Sterile field observation",
+      "explanation": "Early recognition allows contamination to be managed. Voice the breach and address it with the team."
+    },
+    {
+      "topic": "Count discrepancy",
+      "question": "In Surgical Technologist practice, an expected item is missing at a required count. Which topic is most directly tested by this case?",
+      "choices": [
+        "Instrument inspection",
+        "Count baseline",
+        "Count discrepancy",
+        "Sterile field observation"
+      ],
+      "answer": "Count discrepancy",
+      "explanation": "Clear escalation helps address retained-item risk. Notify the team and follow the discrepancy procedure."
+    },
+    {
+      "topic": "Count discrepancy",
+      "question": "In Surgical Technologist practice, an expected item is missing at a required count. The planned response is to notify the team and follow the discrepancy procedure. What supports that decision?",
+      "choices": [
+        "Functional defects can interfere with safe use.",
+        "A current baseline helps reconcile items at closure.",
+        "Early recognition allows contamination to be managed.",
+        "Clear escalation helps address retained-item risk."
+      ],
+      "answer": "Clear escalation helps address retained-item risk.",
+      "explanation": "Clear escalation helps address retained-item risk. Notify the team and follow the discrepancy procedure."
+    },
+    {
+      "topic": "Count baseline",
+      "question": "In Surgical Technologist practice, a counted item is added to the field after the initial count. Which response best addresses the issue?",
+      "choices": [
+        "Notify the team and follow the discrepancy procedure.",
+        "Communicate the addition and update the count under policy.",
+        "Remove the package from the setup and obtain an acceptable replacement.",
+        "Set it aside and obtain a functioning instrument."
+      ],
+      "answer": "Communicate the addition and update the count under policy.",
+      "explanation": "A current baseline helps reconcile items at closure. Communicate the addition and update the count under policy."
+    },
+    {
+      "topic": "Sharps transfer",
+      "question": "In Surgical Technologist practice, team members repeatedly reach for sharps in the same crowded area. Which response best addresses the issue?",
+      "choices": [
+        "Use the agreed sharps transfer method and alert the team as appropriate.",
+        "Clarify the discrepancy before transfer.",
+        "Bring the issue to the team and verify the approved setup.",
+        "Perform or arrange the specified checks before relying on it."
+      ],
+      "answer": "Use the agreed sharps transfer method and alert the team as appropriate.",
+      "explanation": "A consistent method can reduce inadvertent contact. Use the agreed sharps transfer method and alert the team as appropriate."
+    },
+    {
+      "topic": "Irrigation communication",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: confirm the requested solution before passing it?",
+      "choices": [
+        "A preference card conflicts with a procedure-specific direction.",
+        "A solution in a container on the field is unlabeled.",
+        "The surgeon asks for a solution that differs from the one available.",
+        "An equipment issue occurred but the next team has not been told."
+      ],
+      "answer": "The surgeon asks for a solution that differs from the one available.",
+      "explanation": "Explicit confirmation prevents substitutions and misunderstandings. Confirm the requested solution before passing it."
+    },
+    {
+      "topic": "Contaminated instrument isolation",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: isolate it and follow the applicable handling procedure?",
+      "choices": [
+        "A solution in a container on the field is unlabeled.",
+        "A preference card conflicts with a procedure-specific direction.",
+        "A used instrument needs removal from an otherwise sterile work area.",
+        "An equipment issue occurred but the next team has not been told."
+      ],
+      "answer": "A used instrument needs removal from an otherwise sterile work area.",
+      "explanation": "Segregation helps protect the field and staff from contamination. Isolate it and follow the applicable handling procedure."
+    },
+    {
+      "topic": "Field organization",
+      "question": "In Surgical Technologist practice, several frequently passed items are difficult to locate quickly. Which topic is most directly tested by this case?",
+      "choices": [
+        "Instrument selection",
+        "Implant traceability",
+        "Field organization",
+        "Surgical site verification"
+      ],
+      "answer": "Field organization",
+      "explanation": "Consistent organization supports efficient and safer access. Arrange the field according to planned use and team workflow."
+    },
+    {
+      "topic": "Specimen handling",
+      "question": "In Surgical Technologist practice, a specimen requires special handling instructions communicated by the surgeon. Which response best addresses the issue?",
+      "choices": [
+        "Confirm and coordinate the correct transfer method.",
+        "Perform or arrange the specified checks before relying on it.",
+        "Clarify the discrepancy before transfer.",
+        "Bring the issue to the team and verify the approved setup."
+      ],
+      "answer": "Confirm and coordinate the correct transfer method.",
+      "explanation": "Handling requirements vary by intended analysis. Confirm and coordinate the correct transfer method."
+    },
+    {
+      "topic": "Fluid labeling",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: follow the required verification and labeling procedure?",
+      "choices": [
+        "An equipment issue occurred but the next team has not been told.",
+        "A solution in a container on the field is unlabeled.",
+        "The surgeon asks for a solution that differs from the one available.",
+        "A used instrument needs removal from an otherwise sterile work area."
+      ],
+      "answer": "A solution in a container on the field is unlabeled.",
+      "explanation": "Unlabeled solutions cannot be identified reliably by appearance. Follow the required verification and labeling procedure."
+    },
+    {
+      "topic": "Instrument inspection",
+      "question": "In Surgical Technologist practice, a ratcheted instrument does not close smoothly during setup. Which topic is most directly tested by this case?",
+      "choices": [
+        "Count baseline",
+        "Instrument inspection",
+        "Sterile opening",
+        "Count discrepancy"
+      ],
+      "answer": "Instrument inspection",
+      "explanation": "Functional defects can interfere with safe use. Set it aside and obtain a functioning instrument."
+    },
+    {
+      "topic": "Instrument selection",
+      "question": "In Surgical Technologist practice, the surgeon requests a tool with a different working-end shape. Which topic is most directly tested by this case?",
+      "choices": [
+        "Surgical site verification",
+        "Implant traceability",
+        "Field organization",
+        "Instrument selection"
+      ],
+      "answer": "Instrument selection",
+      "explanation": "Working-end design determines how an instrument is used. Identify and pass the specifically requested instrument."
+    },
+    {
+      "topic": "Sharps transfer",
+      "question": "In Surgical Technologist practice, team members repeatedly reach for sharps in the same crowded area. The planned response is to use the agreed sharps transfer method and alert the team as appropriate. What supports that decision?",
+      "choices": [
+        "Equipment selection and setup affect safe operation.",
+        "A connected device may still be unready or unsafe.",
+        "Correct labels link the sample to its clinical context.",
+        "A consistent method can reduce inadvertent contact."
+      ],
+      "answer": "A consistent method can reduce inadvertent contact.",
+      "explanation": "A consistent method can reduce inadvertent contact. Use the agreed sharps transfer method and alert the team as appropriate."
+    },
+    {
+      "topic": "Field organization",
+      "question": "In Surgical Technologist practice, several frequently passed items are difficult to locate quickly. The planned response is to arrange the field according to planned use and team workflow. What supports that decision?",
+      "choices": [
+        "Working-end design determines how an instrument is used.",
+        "Consistent organization supports efficient and safer access.",
+        "Every team member can contribute to detecting inconsistencies.",
+        "Correct device records support traceability and follow-up."
+      ],
+      "answer": "Consistent organization supports efficient and safer access.",
+      "explanation": "Consistent organization supports efficient and safer access. Arrange the field according to planned use and team workflow."
+    },
+    {
+      "topic": "Sterile opening",
+      "question": "In Surgical Technologist practice, a sterile wrapper is punctured before any item is passed. Which topic is most directly tested by this case?",
+      "choices": [
+        "Count baseline",
+        "Sterile opening",
+        "Sterile field observation",
+        "Instrument inspection"
+      ],
+      "answer": "Sterile opening",
+      "explanation": "Package damage compromises the sterile barrier. Remove the package from the setup and obtain an acceptable replacement."
+    },
+    {
+      "topic": "Contaminated instrument isolation",
+      "question": "In Surgical Technologist practice, a used instrument needs removal from an otherwise sterile work area. Which topic is most directly tested by this case?",
+      "choices": [
+        "Fluid labeling",
+        "Turnover handoff",
+        "Contaminated instrument isolation",
+        "Surgical preference card"
+      ],
+      "answer": "Contaminated instrument isolation",
+      "explanation": "Segregation helps protect the field and staff from contamination. Isolate it and follow the applicable handling procedure."
+    },
+    {
+      "topic": "Instrument selection",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: identify and pass the specifically requested instrument?",
+      "choices": [
+        "The surgeon requests a tool with a different working-end shape.",
+        "The procedure being discussed differs from indicated setup information.",
+        "A package label and intended implant entry do not match.",
+        "Several frequently passed items are difficult to locate quickly."
+      ],
+      "answer": "The surgeon requests a tool with a different working-end shape.",
+      "explanation": "Working-end design determines how an instrument is used. Identify and pass the specifically requested instrument."
+    },
+    {
+      "topic": "Sterile field observation",
+      "question": "In Surgical Technologist practice, a nonsterile item contacts part of the field. Which response best addresses the issue?",
+      "choices": [
+        "Set it aside and obtain a functioning instrument.",
+        "Voice the breach and address it with the team.",
+        "Notify the team and follow the discrepancy procedure.",
+        "Communicate the addition and update the count under policy."
+      ],
+      "answer": "Voice the breach and address it with the team.",
+      "explanation": "Early recognition allows contamination to be managed. Voice the breach and address it with the team."
+    },
+    {
+      "topic": "Specimen identification",
+      "question": "In Surgical Technologist practice, the named specimen site differs from the proposed label. The planned response is to clarify the discrepancy before transfer. What supports that decision?",
+      "choices": [
+        "A consistent method can reduce inadvertent contact.",
+        "Equipment selection and setup affect safe operation.",
+        "Correct labels link the sample to its clinical context.",
+        "A connected device may still be unready or unsafe."
+      ],
+      "answer": "Correct labels link the sample to its clinical context.",
+      "explanation": "Correct labels link the sample to its clinical context. Clarify the discrepancy before transfer."
+    },
+    {
+      "topic": "Sterile opening",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “A process indicator permits use of a punctured wrapper.” Which principle corrects that conclusion?",
+      "choices": [
+        "A contact can be ignored if it happened outside the center of the field.",
+        "Items added after the first count never need tracking.",
+        "Package damage compromises the sterile barrier.",
+        "An instrument should be passed unchanged if it looks clean."
+      ],
+      "answer": "Package damage compromises the sterile barrier.",
+      "explanation": "Package damage compromises the sterile barrier. Remove the package from the setup and obtain an acceptable replacement."
+    },
+    {
+      "topic": "Contaminated instrument isolation",
+      "question": "A learner reviewing Surgical Technologist practice concludes, “A used instrument can be returned to the sterile tray because it was sterile earlier.” Which principle corrects that conclusion?",
+      "choices": [
+        "Clarity proves the liquid is the expected sterile solution.",
+        "Moving equipment to a different position communicates its status.",
+        "Segregation helps protect the field and staff from contamination.",
+        "A card should override clarified current instructions."
+      ],
+      "answer": "Segregation helps protect the field and staff from contamination.",
+      "explanation": "Segregation helps protect the field and staff from contamination. Isolate it and follow the applicable handling procedure."
+    },
+    {
+      "topic": "Sterile field observation",
+      "question": "In Surgical Technologist practice, a nonsterile item contacts part of the field. The planned response is to voice the breach and address it with the team. What supports that decision?",
+      "choices": [
+        "A current baseline helps reconcile items at closure.",
+        "Early recognition allows contamination to be managed.",
+        "Functional defects can interfere with safe use.",
+        "Clear escalation helps address retained-item risk."
+      ],
+      "answer": "Early recognition allows contamination to be managed.",
+      "explanation": "Early recognition allows contamination to be managed. Voice the breach and address it with the team."
+    },
+    {
+      "topic": "Instrument inspection",
+      "question": "Which observation most directly supports this follow-up in Surgical Technologist practice: set it aside and obtain a functioning instrument?",
+      "choices": [
+        "A ratcheted instrument does not close smoothly during setup.",
+        "An expected item is missing at a required count.",
+        "A counted item is added to the field after the initial count.",
+        "A sterile wrapper is punctured before any item is passed."
+      ],
+      "answer": "A ratcheted instrument does not close smoothly during setup.",
+      "explanation": "Functional defects can interfere with safe use. Set it aside and obtain a functioning instrument."
+    },
+    {
+      "topic": "Positioning preparation",
+      "question": "In Surgical Technologist practice, a planned position requires a support device that is missing. The planned response is to notify the team and obtain approved support before proceeding. What supports that decision?",
+      "choices": [
+        "Every team member can contribute to detecting inconsistencies.",
+        "Appropriate support contributes to safe positioning.",
+        "Correct device records support traceability and follow-up.",
+        "Consistent organization supports efficient and safer access."
+      ],
+      "answer": "Appropriate support contributes to safe positioning.",
+      "explanation": "Appropriate support contributes to safe positioning. Notify the team and obtain approved support before proceeding."
+    },
+    {
+      "topic": "Fluid labeling",
+      "question": "In Surgical Technologist practice, a solution in a container on the field is unlabeled. Which topic is most directly tested by this case?",
+      "choices": [
+        "Irrigation communication",
+        "Fluid labeling",
+        "Turnover handoff",
+        "Contaminated instrument isolation"
+      ],
+      "answer": "Fluid labeling",
+      "explanation": "Unlabeled solutions cannot be identified reliably by appearance. Follow the required verification and labeling procedure."
+    },
+    {
+      "topic": "Sharps transfer",
+      "question": "In Surgical Technologist practice, team members repeatedly reach for sharps in the same crowded area. Which topic is most directly tested by this case?",
+      "choices": [
+        "Sharps transfer",
+        "Electrosurgical safety",
+        "Equipment readiness",
+        "Specimen identification"
+      ],
+      "answer": "Sharps transfer",
+      "explanation": "A consistent method can reduce inadvertent contact. Use the agreed sharps transfer method and alert the team as appropriate."
+    }
+  ]
+}
